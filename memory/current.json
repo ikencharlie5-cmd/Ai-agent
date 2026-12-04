@@ -1,6 +1,5 @@
 {
-  "step": "voice",
-  "video": "012-the-first-toast",
-  "msg": "Laura narrates the clinking-glasses legend",
-  "time": "2026-12-04T04:39:46.760Z"
+  "step": "idle",
+  "msg": "012-015 rendered: clink glasses, soap doctor, pebble count, fog bell; shaded accessories locked to head",
+  "time": "2026-12-04T04:56:25.870Z"
 }
