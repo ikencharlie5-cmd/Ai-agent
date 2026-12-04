@@ -1,5 +1,6 @@
 {
-  "step": "idle",
-  "msg": "Switched to PS1 look (explainer settings), re-rendered test video",
-  "time": "2026-12-04T00:14:20.660Z"
+  "step": "script",
+  "video": "002-the-janitor",
+  "msg": "Writing the script",
+  "time": "2026-12-04T00:32:26.975Z"
 }

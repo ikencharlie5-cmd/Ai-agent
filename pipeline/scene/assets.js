@@ -107,6 +107,11 @@ export const PROPS = {
     m.mat('stone'); m.radial(9, (a) => a.sphere({ r: 0.13, seg: 5, rings: 3, pos: [0.55, 0.06, 0], color: '#8a8a90', jitter: 0.03 }));
     m.mat('neon'); m.cone({ r: 0.28, h: 0.75, seg: 6, pos: [0, 0.45, 0], color: '#ff8a2a', jitter: 0.04 }); m.cone({ r: 0.15, h: 0.45, seg: 5, pos: [0.05, 0.35, 0.05], color: '#ffd84a' });
   }),
+  broom: () => model('broom', (m) => {
+    m.mat('wood').cyl({ h: 1.5, r: 0.035, seg: 6, pos: [0, 0.95, 0], color: '#b07a45' });
+    m.mat('fabric').box({ size: [0.42, 0.22, 0.12], bevel: 0.03, pos: [0, 0.12, 0], color: '#d9b45a' });
+    m.mat('metal').box({ size: [0.2, 0.06, 0.08], pos: [0, 0.25, 0], color: '#5a5a60' });
+  }),
   crate: () => model('crate', (m) => {
     m.mat('wood').box({ size: 0.8, bevel: 0.04, pos: [0, 0.4, 0], color: '#b78a4f' });
     m.box({ size: [0.84, 0.1, 0.84], pos: [0, 0.4, 0], color: '#8a6232' });

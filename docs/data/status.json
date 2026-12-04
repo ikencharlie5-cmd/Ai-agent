@@ -1,13 +1,14 @@
 {
-  "updated": "2026-12-04T00:14:32.715Z",
+  "updated": "2026-12-04T00:32:27.001Z",
   "channel": {
     "name": "TBD",
     "niche": "Low-poly 3D story shorts: short moral / emotional stories with a twist"
   },
   "current": {
-    "step": "idle",
-    "msg": "Switched to PS1 look (explainer settings), re-rendered test video",
-    "time": "2026-12-04T00:14:20.660Z"
+    "step": "script",
+    "video": "002-the-janitor",
+    "msg": "Writing the script",
+    "time": "2026-12-04T00:32:26.975Z"
   },
   "totals": {
     "views": 0,
@@ -16,6 +17,32 @@
   },
   "videos": [
     {
+      "slug": "002-the-janitor",
+      "title": "He mocked the janitor… then learned who paid his school fees",
+      "hook": "He laughed at the janitor every day",
+      "moral": "Respect everyone. You never know their story.",
+      "status": "scripted",
+      "scenes": 12,
+      "script": "Ethan laughed at the school janitor every single day. Old Sam just smiled and kept sweeping. Hey loser, you missed a spot! Everyone laughed. Sam said nothing. Then one night, Ethan's dad sat him down. The money was gone. Ethan would have to leave his school. But the next morning, the principal said his fees were paid. Paid in full, by someone who wanted to stay secret. Days later, Ethan saw who it was. Old Sam, paying at the office. Your grandpa helped me once, son. Now it's my turn. Ethan cried and hugged the man he'd mocked for years. Now they sweep the halls together. Respect everyone. You never know their story.",
+      "thumb": null,
+      "video": null,
+      "stills": [],
+      "created": "2026-12-04T00:00:00Z",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Picked 'rich kid mocks janitor' — first idea in the bank and a strong 'hidden kindness' twist like 001. Narrator George (warm British storyteller) for a heartfelt story; Liam for Ethan's taunt, Bill (older male) for Sam's reveal line. 12 scenes, twist at scene 9 (~75%). First shot: medium two-shot of the mockery so the conflict is visible in second 1. Added a 'broom' prop for the janitor.",
+      "status_label": "scripted"
+    },
+    {
       "slug": "001-the-last-apple",
       "title": "He gave away his last apple… then this happened",
       "hook": "He gave away the only food he had",
@@ -23,19 +50,9 @@
       "status": "rendered",
       "scenes": 9,
       "script": "Leo had one apple. That was his lunch, his dinner, everything. On the way home, he saw an old man sitting alone by the road. The man hadn't eaten in two days. Leo didn't think twice. He handed him the apple. That night, Leo went to bed hungry. Years later, Leo's family lost everything. Then a stranger knocked on their door. It was the old man. He'd built a business, and he never forgot the boy with the apple. He gave them a home. All for one apple.",
-      "thumb": "videos/001-the-last-apple/thumb.jpg",
-      "video": "videos/001-the-last-apple/video.mp4",
-      "stills": [
-        "videos/001-the-last-apple/scene01.jpg",
-        "videos/001-the-last-apple/scene02.jpg",
-        "videos/001-the-last-apple/scene03.jpg",
-        "videos/001-the-last-apple/scene04.jpg",
-        "videos/001-the-last-apple/scene05.jpg",
-        "videos/001-the-last-apple/scene06.jpg",
-        "videos/001-the-last-apple/scene07.jpg",
-        "videos/001-the-last-apple/scene08.jpg",
-        "videos/001-the-last-apple/scene09.jpg"
-      ],
+      "thumb": null,
+      "video": null,
+      "stills": [],
       "notes": "Test video made while building the agent. Rendered without voice — re-run make.mjs once ElevenLabs is set up, then it can be posted.",
       "status_label": "rendered"
     }
@@ -53,6 +70,18 @@
   ],
   "learnings": [],
   "log": [
+    {
+      "time": "2026-12-04T00:32:26.975Z",
+      "step": "script",
+      "video": "002-the-janitor",
+      "msg": "Writing the script"
+    },
+    {
+      "time": "2026-12-04T00:31:37.956Z",
+      "step": "idea",
+      "video": "002-the-janitor",
+      "msg": "Picking idea: the rich kid who mocked the janitor"
+    },
     {
       "time": "2026-12-04T00:14:20.660Z",
       "step": null,

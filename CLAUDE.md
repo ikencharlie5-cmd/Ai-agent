@@ -87,7 +87,7 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 - `voice` (per scene, optional): voice name for that line, e.g. when a character speaks. Default = `narrator`.
 - facing: `face: "<actorId>"`, or `yaw` in radians; walking actors face where they go
 - **props:** tree, pine, bush, rock, grass, flower, house, building, bench, lamp, table, chair, car, fence,
-  campfire, crate, bed, door, cloud (`variant` 0–3 changes colors). Sets already scatter scenery in a ring
+  campfire, crate, bed, door, cloud, broom (`variant` 0–3 changes colors). Sets already scatter scenery in a ring
   from ~5 units out, so keep the action within about 4 units of 0,0.
 - **camera:** `shot` wide | medium | close | extreme | aerial | low; `move` push | pull | orbit | pan | rise | shake;
   `target` actor id, optional `target2` for a two-shot; `angle` in degrees only if needed
