@@ -1,13 +1,14 @@
 {
-  "updated": "2026-12-04T02:24:29.493Z",
+  "updated": "2026-12-04T03:07:54.988Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "idle",
-    "msg": "Posted 003 + 002 to YouTube; Lowpoly Lore pfp/banner made; music loops + lip sync added",
-    "time": "2026-12-04T02:08:01.101Z"
+    "step": "render",
+    "video": "004-the-lighthouse-glass",
+    "msg": "Rendering the first 2D-cartoon video",
+    "time": "2026-12-04T03:01:54.277Z"
   },
   "totals": {
     "views": 0,
@@ -15,6 +16,78 @@
     "posted": 0
   },
   "videos": [
+    {
+      "slug": "004-the-lighthouse-glass",
+      "title": "The Glass That Beat a Bonfire",
+      "hook": "THEY LAUGHED AT HIS GLASS",
+      "moral": "You don't need a bigger fire. You need better glass.",
+      "status": "rendered",
+      "scenes": 35,
+      "script": "In 1822, every lighthouse on the coast burned a giant fire. And every winter, ships still smashed into the rocks. So the king had a simple plan. Build a bigger fire. Then a quiet glassmaker named Elias raised his hand. You don't need a bigger fire. You need better glass. The whole court burst out laughing. Glass? A pretty window for a candle! So Elias went home and built it anyway. Hundreds of glass rings, stacked like a beehive. It took him three years and every coin he had. His neighbors said he had lost his mind. But he carried it up the oldest lighthouse on the coast. One tiny lamp inside. Barely bigger than a candle. And that night, the beam reached twenty miles out to sea. Fishermen thought the moon had fallen into the water. But that's not even the crazy part. That winter, the worst storm in a hundred years hit the coast. The king's giant fire tower roared into the sky. The rain put it out in four minutes. Forty ships were out there in total darkness. Every captain was searching for one thing. A light. And there it was. One beam, cutting straight through the storm. Every single ship made it home. So how did a candle beat a bonfire? A normal fire throws light everywhere. Up, down, into the ground. Most of it is wasted before it ever reaches a ship. Elias's rings caught that wasted light and bent it. Each ring tilted it a little, until every ray pointed the same way. One straight beam. A whole bonfire, squeezed into a laser. The next morning, the king knocked on his door. He wasn't laughing this time. He ordered one for every lighthouse in the kingdom. And those rings are still out there today, bending light the same way. Because you don't need a bigger fire. You need better glass.",
+      "thumb": "videos/004-the-lighthouse-glass/thumb.jpg",
+      "video": "videos/004-the-lighthouse-glass/video.mp4",
+      "stills": [
+        "videos/004-the-lighthouse-glass/scene01a.jpg",
+        "videos/004-the-lighthouse-glass/scene01b.jpg",
+        "videos/004-the-lighthouse-glass/scene02.jpg",
+        "videos/004-the-lighthouse-glass/scene03a.jpg",
+        "videos/004-the-lighthouse-glass/scene03b.jpg",
+        "videos/004-the-lighthouse-glass/scene04a.jpg",
+        "videos/004-the-lighthouse-glass/scene04b.jpg",
+        "videos/004-the-lighthouse-glass/scene05.jpg",
+        "videos/004-the-lighthouse-glass/scene06.jpg",
+        "videos/004-the-lighthouse-glass/scene07.jpg",
+        "videos/004-the-lighthouse-glass/scene08.jpg",
+        "videos/004-the-lighthouse-glass/scene09a.jpg",
+        "videos/004-the-lighthouse-glass/scene09b.jpg",
+        "videos/004-the-lighthouse-glass/scene10.jpg",
+        "videos/004-the-lighthouse-glass/scene11a.jpg",
+        "videos/004-the-lighthouse-glass/scene11b.jpg",
+        "videos/004-the-lighthouse-glass/scene12.jpg",
+        "videos/004-the-lighthouse-glass/scene13.jpg",
+        "videos/004-the-lighthouse-glass/scene14a.jpg",
+        "videos/004-the-lighthouse-glass/scene14b.jpg",
+        "videos/004-the-lighthouse-glass/scene15a.jpg",
+        "videos/004-the-lighthouse-glass/scene15b.jpg",
+        "videos/004-the-lighthouse-glass/scene16.jpg",
+        "videos/004-the-lighthouse-glass/scene17.jpg",
+        "videos/004-the-lighthouse-glass/scene18a.jpg",
+        "videos/004-the-lighthouse-glass/scene18b.jpg",
+        "videos/004-the-lighthouse-glass/scene19a.jpg",
+        "videos/004-the-lighthouse-glass/scene19b.jpg",
+        "videos/004-the-lighthouse-glass/scene20.jpg",
+        "videos/004-the-lighthouse-glass/scene21.jpg",
+        "videos/004-the-lighthouse-glass/scene22a.jpg",
+        "videos/004-the-lighthouse-glass/scene22b.jpg",
+        "videos/004-the-lighthouse-glass/scene23.jpg",
+        "videos/004-the-lighthouse-glass/scene24.jpg",
+        "videos/004-the-lighthouse-glass/scene25.jpg",
+        "videos/004-the-lighthouse-glass/scene26.jpg",
+        "videos/004-the-lighthouse-glass/scene27.jpg",
+        "videos/004-the-lighthouse-glass/scene28.jpg",
+        "videos/004-the-lighthouse-glass/scene29.jpg",
+        "videos/004-the-lighthouse-glass/scene30.jpg",
+        "videos/004-the-lighthouse-glass/scene31.jpg",
+        "videos/004-the-lighthouse-glass/scene32.jpg",
+        "videos/004-the-lighthouse-glass/scene33.jpg",
+        "videos/004-the-lighthouse-glass/scene34.jpg",
+        "videos/004-the-lighthouse-glass/scene35.jpg"
+      ],
+      "created": "2026-12-04T03:10:00Z",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "First video in the new 2D cartoon look and the new story format Charlie picked after seeing @RicksClips3000: a half-true history legend (Fresnel-style lighthouse lens, 1820s) told as an underdog story — laughed at by the king, vindicated by a storm, then a 'how it works' explanation, with a loop ending back to 'better glass'. Calmer storyteller than the brainrot cut: narrator Chris (charming, down-to-earth, new voice to compare), Eric for Elias, Callum for the king. Fewer stickers (2) and fx; mostly smooth push/crane moves like the reference. 35 scenes / 316 words, aiming ~1:45. | First cartoon-look video + first Ricks-style half-true legend (111.6s). QA flags only on lip-sync mouth (sc7) and far outline edges in a pan (sc20) — fine. Compare vs 002/003 brainrot: if legends retain better, keep the format.",
+      "status_label": "rendered"
+    },
     {
       "slug": "003-the-sandwich",
       "title": "He got fired for ONE free sandwich… 20 years later an army showed up",
@@ -166,10 +239,39 @@
     "A boy laughs at his mom's old phone; he finds out what she sold to buy his",
     "A girl draws the same lighthouse every day; the last drawing explains why",
     "A kid trades his skateboard for a \"magic\" rock; it turns out to be a dragon egg that hatches during a city exam",
-    "A lazy guard sleeps through his whole shift; the one night he stays awake, the entire kingdom owes him"
+    "A lazy guard sleeps through his whole shift; the one night he stays awake, the entire kingdom owes him",
+    "**The Bridge That Sang** — engineer warned the bridge would shake itself apart in wind; everyone laughed; payoff = cutaway of resonance. Title: \"The Bridge That Was Too Perfect\"",
+    "**Why Sidewalks Have Cracks On Purpose** — a kid cuts lines in fresh concrete, gets yelled at; next summer every smooth sidewalk in town splits except his. Cutaway: heat expansion.",
+    "**The Fool Who Salted the Roads** — a village boy throws salt on the icy hill road, the baker calls it a waste of good salt; then the royal carriage slides toward the cliff and only his road holds. Cutaway: salt lowers the freezing point.",
+    "**The Chimney That Pulled Smoke Up** — a smoky castle everyone coughs in; a mason builds a tall narrow chimney, the court laughs at the \"tower for smoke\"; the feast is saved. Cutaway: hot air rises, the draft.",
+    "**The Map With a Blank Spot** — a mapmaker refuses to draw land he hasn't seen and leaves it blank; the king wants it filled; the explorers who trust the blank survive. Cutaway: why maps once had \"here be dragons\"."
   ],
   "learnings": [],
   "log": [
+    {
+      "time": "2026-12-04T03:01:54.277Z",
+      "step": "render",
+      "video": "004-the-lighthouse-glass",
+      "msg": "Rendering the first 2D-cartoon video"
+    },
+    {
+      "time": "2026-12-04T02:59:20.445Z",
+      "step": "scenes",
+      "video": "004-the-lighthouse-glass",
+      "msg": "Rendering stills to check every shot"
+    },
+    {
+      "time": "2026-12-04T02:59:04.888Z",
+      "step": "voice",
+      "video": "004-the-lighthouse-glass",
+      "msg": "Recording voice: Chris narrates, Eric = Elias, Callum = king"
+    },
+    {
+      "time": "2026-12-04T02:58:54.519Z",
+      "step": "script",
+      "video": "004-the-lighthouse-glass",
+      "msg": "Writing a Ricks-style legend: the glass that beat a bonfire"
+    },
     {
       "time": "2026-12-04T02:08:01.101Z",
       "step": null,
