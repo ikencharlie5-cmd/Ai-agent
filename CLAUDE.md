@@ -119,7 +119,7 @@ hook, mid-hooks, pacing and loop ending.
 - **time:** day, sunset, night, rain, snow (white ground, snowy peaks), indoor (room defaults to indoor). `"snow": true` on a
   scene keeps the snowy ground at sunset/night.
 - **look** (in `cast`, or per-actor `look` to override, e.g. older = `height: 1.15`):
-  skin, shirt, pants, shoes, hair, eyes, `hairStyle` (short, spiky, long, bun, bald, cap), `capColor`, `beard` (color),
+  skin, shirt, pants, shoes, hair, eyes, `hairStyle` (short, spiky, long, bun, bald, cap), `capColor`, `beard` (color, full jaw beard + moustache),
   `glasses` (true), `jacket` (color), `height` (0.8 kid … 1.15 adult)
 - **actions:** idle, walk, run (+`to`, `then`), wave, talk, sad, cry, happy, cheer, smile, jump, sit, sit_sad, lie,
   point, give, hug, think, shock, angry, fall
@@ -159,7 +159,7 @@ Default `look` = **cartoon** (`config/channel.json` → `look`; a story can set 
 Charlie loved the cartoon look (2D drawn characters in the 3D world) — keep it.
 - **cartoon:** the toon world below, but characters are flat 2D drawn cartoons (`pipeline/scene/cartoon2d.js`) on
   camera-facing cards with ink outline + blob shadow: big round heads, expressive eyes/mouths, lip sync, every action
-  posed. Extra look keys: `crown` (true), `patch` ('left'/'right' eye patch), `sword` (true, right hand), `helmet` (steel color), `visor` ('down' hides the face, 'up'), `plume` (color), plus all the usual ones. Characters turn left/right with their facing.
+  posed. Accessories are shaded (gloss) and locked to the head/face so they move with the character, never on their own. Extra look keys: `crown` (true), `patch` ('left'/'right' eye patch), `sword` (true, right hand), `helmet` (steel color), `visor` ('down' hides the face, 'up'), `plume` (color), plus all the usual ones. Characters turn left/right with their facing.
 Charlie asked for "cool art like @RicksClips3000 but more engaging" (see `memory/research-ricks-clips.md`).
 - **toon:** 540×960 render, smooth round Mini3D models (LOWPOLY off), 3-band cel shading, ink outlines from depth
   edges, punchy saturated grade, brighter light, chibi heads (`headScale` 1.35, override per cast). Cartoon emotions:

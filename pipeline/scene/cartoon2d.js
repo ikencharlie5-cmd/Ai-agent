@@ -106,6 +106,7 @@ function drawCharacter(g, L, p) {
       if (sword) { const d = Math.hypot(hx - x0, hy - y0) || 1, ux = (hx - x0) / d, uy = (hy - y0) / d;
         shape(g, '#d9dee6', () => { g.moveTo(hx + uy * 9, hy - ux * 9); g.lineTo(hx + ux * 95 + uy * 7, hy + uy * 95 - ux * 7); g.lineTo(hx + ux * 112, hy + uy * 112);
           g.lineTo(hx + ux * 95 - uy * 7, hy + uy * 95 + ux * 7); g.lineTo(hx - uy * 9, hy + ux * 9); g.closePath(); }, 5);
+        g.strokeStyle = 'rgba(255,255,255,0.9)'; g.lineWidth = 3; g.beginPath(); g.moveTo(hx + ux * 14 + uy * 2, hy + uy * 14 - ux * 2); g.lineTo(hx + ux * 92 + uy * 2, hy + uy * 92 - ux * 2); g.stroke();
         limb(g, hx + ux * 8 - uy * 22, hy + uy * 8 + ux * 22, hx + ux * 8 + uy * 22, hy + uy * 8 - ux * 22, 10, '#b8923a'); }
       shape(g, L.skin, () => g.arc(hx, hy, 14, 0, Math.PI * 2)); };
   };
@@ -125,24 +126,14 @@ function drawCharacter(g, L, p) {
   // ears
   if (Math.abs(turn) < 0.7) [-1, 1].forEach((e) => shape(g, face, () => g.ellipse(hx + e * (R - 2) - turn * 10, hy + 4, 12, 17, 0, 0, Math.PI * 2), 5));
   hair(g, L, hx, hy, R, turn);
-  if (L.crown) shape(g, '#f2c230', () => { const by = hy - R * 0.78, w = 58; g.moveTo(hx - w, by); g.lineTo(hx - w, by - 34); g.lineTo(hx - w / 2, by - 14);
-    g.lineTo(hx, by - 44); g.lineTo(hx + w / 2, by - 14); g.lineTo(hx + w, by - 34); g.lineTo(hx + w, by); g.closePath(); }, 6);
-  if (L.beard) shape(g, L.beard, () => { g.ellipse(hx + fx * 0.5, hy + 40, R * 0.78, 46, 0, 0, Math.PI); });
+  if (L.beard) beard(g, L.beard, hx + fx, hy, R);          // locked to the face (mouth sits at fx), so it never slides
+  if (L.crown) crown(g, hx, hy - R * 0.78, fx);
   // blush
   g.fillStyle = 'rgba(255,120,120,0.45)'; [-1, 1].forEach((e) => { g.beginPath(); g.ellipse(hx + fx + e * 44, hy + 22, 15, 9, 0, 0, Math.PI * 2); g.fill(); });
   eyes(g, L, hx + fx, hy - 6, p);
   brows(g, L, hx + fx, hy - 44 + (p.browY || 0), p);
   mouth(g, hx + fx * 1.1, hy + 36, p);
-  if (L.helmet) {                                   // knight helmet: helmet: '#9aa3ad' (steel colour), visor: 'down' hides the face, 'up' shows it; plume: colour
-    const steel = typeof L.helmet === 'string' ? L.helmet : '#9aa3ad';
-    if (L.plume) shape(g, L.plume, () => { g.moveTo(hx - 8, hy - R * 0.95); g.quadraticCurveTo(hx + 40, hy - R * 1.7, hx + 70, hy - R * 1.05); g.quadraticCurveTo(hx + 30, hy - R * 1.2, hx + 10, hy - R * 0.9); g.closePath(); }, 5);
-    shape(g, steel, () => { g.arc(hx, hy - 4, R * 1.04, Math.PI * 1.02, Math.PI * 1.98); g.closePath(); }, 6);
-    shape(g, steel, () => { g.rect(hx - R * 1.04, hy - 8, 26, R * 0.95); g.rect(hx + R * 1.04 - 26, hy - 8, 26, R * 0.95); }, 6);
-    if (L.visor === 'down') { shape(g, steel, () => roundRect(g, hx - R * 0.86, hy - 34, R * 1.72, R * 1.25, 30), 6);
-      g.lineWidth = 8; g.strokeStyle = INK; for (const e of [-1, 1]) { g.beginPath(); g.moveTo(hx + fx + e * 28 - 20, hy - 6); g.lineTo(hx + fx + e * 28 + 20, hy - 6); g.stroke(); }
-      for (let k = 0; k < 4; k++) { g.beginPath(); g.arc(hx + fx - 27 + k * 18, hy + 34, 3.5, 0, Math.PI * 2); g.fillStyle = INK; g.fill(); } }
-    else shape(g, steel, () => roundRect(g, hx - R * 0.86, hy - R * 1.02, R * 1.72, 34, 14), 6);
-  }
+  if (L.helmet) helmet(g, L, hx, hy, R, fx);
   if (L.patch) { const e = L.patch === 'right' ? 1 : -1, ex = hx + fx + e * 28, ey = hy - 6;   // pirate eye patch (patch: true | 'left' | 'right')
     g.lineWidth = 7; g.strokeStyle = INK; g.beginPath(); g.moveTo(hx - R * 0.95, hy - 40 - e * 6); g.lineTo(hx + R * 0.95, hy - 22 + e * 6); g.stroke();
     shape(g, '#1c1c22', () => g.ellipse(ex, ey, 24, 27, 0, 0, Math.PI * 2), 6); }
@@ -165,8 +156,9 @@ function hair(g, L, x, y, R, turn) {
   if (st === 'bald') { [-1, 1].forEach((e) => shape(g, c, () => g.ellipse(x + e * (R - 10), y - 22, 8, 14, e * 0.3, 0, Math.PI * 2), 4)); return; }
   if (st === 'cap') {
     const cc = L.capColor || '#d6453d';
-    shape(g, cc, () => { g.arc(x, y - 6, R + 4, Math.PI * 1.02, Math.PI * 1.98); g.closePath(); });
-    shape(g, cc, () => g.ellipse(x + (turn >= 0 ? 1 : -1) * 40 + turn * 20, y - 10, 58, 13, 0, 0, Math.PI * 2), 6);
+    gloss(g, cc, () => { g.arc(x, y - 6, R + 4, Math.PI * 1.02, Math.PI * 1.98); g.closePath(); }, x - R, y - R - 10, 2 * R, R);
+    shape(g, mix(cc, '#ffffff', 0.25), () => g.arc(x, y - R - 9, 9, 0, Math.PI * 2), 5);
+    shape(g, mix(cc, '#1b1b22', 0.25), () => g.ellipse(x + (turn >= 0 ? 1 : -1) * 40 + turn * 20, y - 10, 58, 13, 0, 0, Math.PI * 2), 6);
     return;
   }
   // top hair: a cap of hair over the top of the head with a wavy fringe
@@ -219,4 +211,67 @@ function mouth(g, x, y, p) {
       if (h > 16) { g.fillStyle = '#e0656a'; g.beginPath(); g.ellipse(x, y + 2 + h * 0.55, w * 0.6, h * 0.35, 0, Math.PI, Math.PI * 2); g.fill(); }
     }
   }
+}
+
+// ---------- accessories (shaded so they read as metal / gold / fluff, not flat cut-outs) ----------
+// fill a path, then inside it a soft shadow on the lower right and a glossy streak on the upper left, then ink it
+function gloss(g, base, fn, x, y, w, h, lw = LW, shade = 0.3, hl = 0.55) {
+  g.save(); g.beginPath(); fn(); g.fillStyle = base; g.fill(); g.clip();
+  g.fillStyle = mix(base, '#1b1b22', shade); g.beginPath(); g.ellipse(x + w * 0.95, y + h * 1.05, w * 0.6, h * 0.55, 0, 0, Math.PI * 2); g.fill();
+  if (hl) { g.fillStyle = `rgba(255,255,255,${hl})`; g.beginPath(); g.ellipse(x + w * 0.24, y + h * 0.32, Math.max(4, w * 0.06), h * 0.22, 0.4, 0, Math.PI * 2); g.fill(); }
+  g.restore(); if (lw) { g.beginPath(); fn(); g.lineWidth = lw; g.strokeStyle = INK; g.stroke(); }
+}
+function spark(g, x, y, r) { g.fillStyle = 'rgba(255,255,255,0.9)'; g.beginPath(); g.arc(x - r * 0.3, y - r * 0.3, r * 0.35, 0, Math.PI * 2); g.fill(); }
+
+function crown(g, hx, by, fx) {
+  const gold = '#f7c531', w = 62, bh = 28, tip = [[hx - w, by - bh - 26], [hx, by - bh - 40], [hx + w, by - bh - 26]];
+  const path = () => { g.moveTo(hx - w, by); g.lineTo(...tip[0]); g.lineTo(hx - w * 0.5, by - bh); g.lineTo(...tip[1]); g.lineTo(hx + w * 0.5, by - bh); g.lineTo(...tip[2]); g.lineTo(hx + w, by); g.closePath(); };
+  gloss(g, gold, path, hx - w, by - bh - 40, 2 * w, bh + 40, 6, 0.35);
+  g.lineWidth = 5; g.strokeStyle = INK; g.beginPath(); g.moveTo(hx - w, by - bh + 2); g.lineTo(hx + w, by - bh + 2); g.stroke();   // band edge
+  tip.forEach(([x, y]) => { shape(g, gold, () => g.arc(x, y, 9, 0, Math.PI * 2), 5); spark(g, x, y, 8); });
+  const gx = hx, gy = by - bh * 0.48;
+  shape(g, '#e2304d', () => g.ellipse(gx, gy, 10, 12, 0, 0, Math.PI * 2), 4); spark(g, gx, gy, 10);
+  [-1, 1].forEach((e) => { shape(g, '#3d8bff', () => g.arc(gx + e * 36, gy, 7, 0, Math.PI * 2), 4); spark(g, gx + e * 36, gy, 7); });
+}
+
+function beard(g, c, bx, hy, R) {          // jaw beard that hugs around the mouth (mouth stays readable), + moustache
+  const yb = hy + R * 1.12, n = 4, w = R * 0.84, r = w / n;     // hangs below the chin
+  const path = () => { g.moveTo(bx - w, hy + 6); g.lineTo(bx - w, yb - r * 0.3);
+    for (let i = 0; i < n; i++) g.arc(bx - w + r + i * 2 * r, yb + (i === 1 || i === 2 ? 10 : 0), r, Math.PI, 0, true);
+    g.lineTo(bx + w, hy + 6); g.quadraticCurveTo(bx + w * 0.5, hy + 26, bx + 30, hy + 60); g.quadraticCurveTo(bx, hy + 74, bx - 30, hy + 60);
+    g.quadraticCurveTo(bx - w * 0.5, hy + 26, bx - w, hy + 6); g.closePath(); };
+  gloss(g, c, path, bx - w, hy + 6, 2 * w, yb - hy + r, 6, 0.18, 0);
+  g.strokeStyle = mix(c, '#1b1b22', 0.3); g.lineWidth = 3;
+  for (const e of [-1, 1]) { g.beginPath(); g.moveTo(bx + e * 46, yb - 22); g.quadraticCurveTo(bx + e * 50, yb - 4, bx + e * 44, yb + 10); g.stroke(); }
+  [-1, 1].forEach((e) => shape(g, c, () => { g.moveTo(bx, hy + 20); g.quadraticCurveTo(bx + e * 30, hy + 8, bx + e * 44, hy + 26); g.quadraticCurveTo(bx + e * 24, hy + 30, bx, hy + 26); g.closePath(); }, 5));
+}
+
+// knight helmet: helmet: steel colour, visor: 'down' (full faceplate) | 'up' (open face, nose guard), plume: colour
+function helmet(g, L, hx, hy, R, fx) {
+  hx += fx * 0.5; fx *= 0.5;                                        // the helmet turns with the head (half the face shift), so it never slides off
+  const vx = hx + fx * 0.4;                                          // the visor moves as ONE piece with the face
+  const steel = typeof L.helmet === 'string' ? L.helmet : '#aab3be', dark = mix(steel, '#1b1b22', 0.32), W = R * 1.16, rim = hy - R * 0.42;
+  if (L.plume) for (let k = 2; k >= 0; k--) {                         // three swept-back feathers
+    const col = mix(L.plume, k === 1 ? '#ffffff' : '#1b1b22', 0.18 * (k !== 0)), ox = k * 10, oy = k * 12;
+    shape(g, col, () => { g.moveTo(hx - 6, hy - R * 1.08); g.bezierCurveTo(hx + 20 + ox, hy - R * 1.9 + oy, hx + 80 + ox, hy - R * 1.6 + oy, hx + 92 + ox, hy - R * 0.9 + oy);
+      g.bezierCurveTo(hx + 62 + ox, hy - R * 1.3 + oy, hx + 30, hy - R * 1.2, hx + 12, hy - R * 0.98); g.closePath(); }, 5);
+  }
+  // dome + cheek guards as one piece
+  const dome = () => { g.moveTo(hx - W, hy + R * 0.5); g.lineTo(hx - W, rim); g.bezierCurveTo(hx - W, hy - R * 1.6, hx + W, hy - R * 1.6, hx + W, rim);
+    g.lineTo(hx + W, hy + R * 0.5); g.quadraticCurveTo(hx + W - 12, hy + R * 0.62, hx + W - 24, hy + R * 0.45); g.lineTo(hx + W - 24, rim + 18);
+    g.lineTo(hx - W + 24, rim + 18); g.lineTo(hx - W + 24, hy + R * 0.45); g.quadraticCurveTo(hx - W + 12, hy + R * 0.62, hx - W, hy + R * 0.5); g.closePath(); };
+  gloss(g, steel, dome, hx - W, hy - R * 1.25, 2 * W, R * 1.8, 6, 0.28);
+  g.strokeStyle = dark; g.lineWidth = 4; g.beginPath(); g.moveTo(hx, hy - R * 1.2); g.quadraticCurveTo(hx + 2, hy - R * 0.9, hx, rim); g.stroke();   // centre ridge
+  if (L.visor === 'down') {
+    const fp = () => roundRect(g, vx - R * 0.86, rim + 6, R * 1.72, hy + R * 0.66 - rim - 6, 32);
+    gloss(g, steel, fp, vx - R * 0.86, rim + 6, R * 1.72, R * 1.0, 6, 0.25);
+    shape(g, '#23232b', () => roundRect(g, vx - R * 0.66, hy - 16, R * 1.32, 16, 8), 5);       // eye slit
+    g.strokeStyle = dark; g.lineWidth = 4; g.beginPath(); g.moveTo(vx, hy + 6); g.lineTo(vx, hy + R * 0.6); g.stroke();  // snout ridge
+    g.fillStyle = INK; for (let r = 0; r < 2; r++) for (let k = 0; k < 3; k++) { g.beginPath(); g.arc(vx + 16 + k * 14, hy + 26 + r * 14, 3.5, 0, Math.PI * 2); g.fill(); }
+  } else {
+    shape(g, steel, () => roundRect(g, hx + fx * 2 - 7, rim + 10, 14, 50, 6), 5);                   // nose guard
+  }
+  // brow band with rivets
+  gloss(g, dark, () => roundRect(g, hx - W - 3, rim - 6, 2 * W + 6, 22, 9), hx - W, rim - 6, 2 * W, 22, 6, 0.2);
+  for (let k = -3; k <= 3; k++) { g.fillStyle = mix(steel, '#ffffff', 0.5); g.beginPath(); g.arc(hx + k * W * 0.28, rim + 5, 4, 0, Math.PI * 2); g.fill(); }
 }
