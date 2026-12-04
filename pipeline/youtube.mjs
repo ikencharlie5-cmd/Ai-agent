@@ -6,6 +6,7 @@
 //   node pipeline/youtube.mjs channel                → prints the connected channel
 // Big files can't go straight through MCP, so the video is sent in ~1.4MB pieces into
 // Composio's sandbox, uploaded to their file store there, then handed to YOUTUBE_UPLOAD_VIDEO.
+import { thumbnail } from './thumbnail.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -77,13 +78,14 @@ function uploadCopy(dir) {
 }
 
 // Manual posting: writes videos/<slug>/post.txt with the title, description and tags to paste into YouTube Studio.
-function postText(dir) {
+async function postText(dir) {
   const story = JSON.parse(fs.readFileSync(path.join(dir, 'story.json'), 'utf8'));
   let title = story.title.trim();
   if (title.length > 70) title = title.slice(0, 69).replace(/\s+\S*$/, '') + '…';
   const desc = [story.description || story.hook, story.moral, '', cfg.youtube.description_footer].filter((x) => x !== undefined).join('\n');
   const tags = [...new Set([...cfg.youtube.default_tags, ...(story.tags || [])])];
-  const txt = `TITLE\n${title}\n\nDESCRIPTION\n${desc}\n\nTAGS\n${tags.join(', ')}\n`;
+  const thumbText = await thumbnail(dir);
+  const txt = `THUMBNAIL\nthumbnail.jpg (text: ${thumbText})\n\nTITLE\n${title}\n\nDESCRIPTION\n${desc}\n\nTAGS\n${tags.join(', ')}\n`;
   fs.writeFileSync(path.join(dir, 'post.txt'), txt);
   console.log(txt);
 }
@@ -191,7 +193,7 @@ async function banner(file) {
 const [cmd, arg] = process.argv.slice(2);
 try {
   if (cmd === 'upload') await upload(arg);
-  else if (cmd === 'post-text') postText(arg);
+  else if (cmd === 'post-text') await postText(arg);
   else if (cmd === 'stats') await stats();
   else if (cmd === 'channel') await channel();
   else if (cmd === 'banner') await banner(arg);

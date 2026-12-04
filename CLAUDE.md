@@ -44,7 +44,9 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 7. **Post:** Charlie uploads by hand (`auto_post` is false — Composio's shared YouTube quota was unreliable and its
    upload tool broke files). Make sure story.json has a `title` ≤ 70 chars with a curiosity gap (not clickbait lies) and
    `tags` (3 story-specific; config tags are added), run `node pipeline/youtube.mjs post-text videos/<slug>` (writes
-   `post.txt`), then send Charlie `final.mp4` + the post text. `youtube.mjs upload` still exists if `auto_post` is turned back on.
+   `post.txt` and `thumbnail.jpg`: a clean close-up of a main character's reaction + big hook text). **Look at the
+   thumbnail**; if it's weak, set `"thumb": {"scene": N, "text": "..."}` in story.json and re-run. Then send Charlie
+   `final.mp4` + `thumbnail.jpg` and write the **title, description and thumbnail** in the chat every time. `youtube.mjs upload` still exists if `auto_post` is turned back on.
 8. **Stats** (for every posted video): `node pipeline/youtube.mjs stats` finds Charlie's uploads by title, then saves views, likes, comments in each
    `meta.json` → `stats` with `checked_at`.
    Then update `memory/learnings.md`: compare hooks, story types, length, first-scene shot, settings, titles.
@@ -156,7 +158,7 @@ Captions stay crisp at full res in both.
 
 ## Files
 - `pipeline/youtube.mjs` upload/stats/banner via `pipeline/composio.mjs` (Composio Connect MCP; key is injected by the proxy)
-- `pipeline/branding.mjs` channel pfp + banner (`branding/`)
+- `pipeline/branding.mjs` channel pfp + banner (`branding/`); `pipeline/thumbnail.mjs` video thumbnails
 - `pipeline/` voice, render (three.js + Mini3D in headless Chrome → ffmpeg), dashboard, log
 - `pipeline/scene/mini3d.js` Mini3D modeling engine (from Charlie's Mini3D tool); `assets.js` all models
 - `videos/<slug>/` story.json, meta.json, voice.mp3, alignment.json (final.mp4 + stills are git-ignored)

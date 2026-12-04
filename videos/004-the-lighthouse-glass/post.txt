@@ -1,3 +1,6 @@
+THUMBNAIL
+thumbnail.jpg (text: THEY LAUGHED AT HIS GLASS)
+
 TITLE
 The Glass That Beat a Bonfire
 
