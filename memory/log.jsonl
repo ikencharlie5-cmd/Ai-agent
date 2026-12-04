@@ -15,3 +15,5 @@
 {"time":"2026-12-04T00:57:53.011Z","step":null,"video":null,"msg":"New brainrot + epic style live. 003-the-sandwich rendered (78s). Not posted: needs Composio."}
 {"time":"2026-12-04T01:02:25.000Z","step":"render","video":"003-the-sandwich","msg":"Fixed overlapping scenery; re-rendering 003"}
 {"time":"2026-12-04T01:04:25.464Z","step":null,"video":null,"msg":"003-the-sandwich re-rendered with overlap fixes (78s). Not posted: needs Composio."}
+{"time":"2026-12-04T01:23:42.301Z","step":"voice","video":"003-the-sandwich","msg":"Extended to ~2 min: re-recording voice"}
+{"time":"2026-12-04T01:24:27.478Z","step":"render","video":"003-the-sandwich","msg":"Rendering 2-min version with flicker fixes"}

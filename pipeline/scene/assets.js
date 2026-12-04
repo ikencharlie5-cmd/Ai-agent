@@ -131,10 +131,10 @@ export const PROPS = {
   }),
   // ---- grand backdrop pieces (placed far away, scaled up) ----
   mountain: (v = 0) => model('mountain' + v, (m) => {
-    const [base, mid, cap] = [['#5d7a4a', '#7c8a6a', '#f4f6fa'], ['#6e6f78', '#8a8b94', '#f4f6fa'], ['#4f6b45', '#66804f', '#7c9a5c'], ['#c7834f', '#d99a5c', '#e8b878']][v % 4];
-    m.mat('stone').cone({ r: 1, h: 1.6, seg: 6, pos: [0, 0.8, 0], color: base, jitter: 0.08, seed: v + 1, smooth: false });
-    m.cone({ r: 0.62, h: 1.1, seg: 5, pos: [0.45, 0.55, 0.25], color: mid, jitter: 0.06, seed: v + 5, smooth: false });
-    m.cone({ r: 0.32, h: 0.5, seg: 6, pos: [0, 1.36, 0], color: cap, smooth: false });
+    // one clean cone (no intersecting parts = no flicker); the cap sits clearly outside the slope
+    const [base, cap] = [['#5d7a4a', '#f4f6fa'], ['#6e6f78', '#d9dce2'], ['#4f6b45', null], ['#c7834f', null]][v % 4];
+    m.mat('stone').cone({ r: 1, h: 1.6, seg: 6, pos: [0, 0.8, 0], color: base, smooth: false });
+    if (cap) m.cone({ r: 0.4, h: 0.66, seg: 6, pos: [0, 1.3, 0], color: cap, smooth: false });
   }),
   tower: (v = 0) => model('tower' + v, (m) => {
     const r = rng(v + 41), h = 26 + Math.floor(r() * 4) * 6, c = ['#8fa3b8', '#b8c4d0', '#6f7f94', '#c7bfb0'][v % 4];

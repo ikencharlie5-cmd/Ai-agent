@@ -178,14 +178,16 @@ function animate(a, action, t, local, seed) {
 // ---------- scene build ----------
 let story, timing, scene, built = -1, actors = {}, lights = [];
 
-function terrain(color, r, room, texKind) {
+function terrain(color, r, room, texKind, road) {
   const size = room ? 160 : 700, seg = room ? 1 : 60;
   const geo = new THREE.PlaneGeometry(size, size, seg, seg); geo.rotateX(-Math.PI / 2);
   const pos = geo.attributes.position, cols = [], base = new THREE.Color(color), c = new THREE.Color();
   for (let i = 0; i < pos.count; i++) {
     const x = pos.getX(i), z = pos.getZ(i), d = Math.hypot(x, z);
     const n = Math.sin(x * 0.11) * Math.cos(z * 0.09) + Math.sin(x * 0.05 + z * 0.07) * 1.6;
-    if (!room) pos.setY(i, Math.max(0, d - 30) * 0.05 * (1.2 + n) + (d > 30 ? n * 0.6 : 0));
+    if (!room) { let y = Math.max(0, d - 30) * 0.05 * (1.2 + n) + (d > 30 ? n * 0.6 : 0);
+      if (road) y *= Math.min(1, Math.max(0, (Math.abs(x + 2) - 10) / 12));   // keep the street corridor flat
+      pos.setY(i, Math.max(0, y)); }
     c.copy(base).multiplyScalar(0.9 + (Math.sin(x * 1.3) * Math.cos(z * 1.7) + 1) * 0.06 + r() * 0.04);
     cols.push(c.r, c.g, c.b);
   }
@@ -202,11 +204,13 @@ let taken = [];
 // Is there room for a prop of radius rad at x,z? Mountains may overlap each other a little (ranges), nothing else may.
 function free(type, x, z, rad) {
   for (const o of taken) {
-    const k = type === 'mountain' && o.type === 'mountain' ? 0.6 : 1;
+    const k = 1;
     if (Math.hypot(x - o.x, z - o.z) < (rad + o.rad) * k) return false;
   }
   return true;
 }
+// flat things lying on the ground: pulled toward the camera in the depth test so they never flicker against it
+function decal(opts, level) { return new THREE.MeshLambertMaterial({ ...opts, polygonOffset: true, polygonOffsetFactor: -level, polygonOffsetUnits: -level * 4 }); }
 function place(obj, x, z, rot = 0, scale = 1) { obj.userData.blocker = true; obj.position.set(x, 0, z); obj.rotation.y = rot; obj.scale.setScalar(scale); scene.add(obj); return obj; }
 function addPointLight(x, y, z, color = '#ffd28a', power = 12) {
   if (lights.length >= 6) return;
@@ -218,7 +222,7 @@ const timeOf = (sc) => sc.time || (sc.set === 'room' ? 'indoor' : 'day');
 function buildScene(i) {
   const sc = story.scenes[i];
   const r = rng(hash(story.slug + ':' + (sc.set || 'village')));
-  scene = new THREE.Scene(); lights = []; taken = [];
+  scene = new THREE.Scene(); lights = []; taken = []; shotKey = ''; hidden.length = 0;
   const time = timeOf(sc), T = TIMES[time] || TIMES.day;
   scene.fog = new THREE.Fog(T.fog, 70, set0(sc).room ? 120 : 420);
   scene.add(skyDome(T.top, T.bot));
@@ -230,14 +234,14 @@ function buildScene(i) {
   scene.add(sun, sun.target); scene.userData.sun = sun; scene.userData.sunPos = T.sunPos;
 
   const set = SETS[sc.set] || SETS.village;
-  scene.add(terrain(set.ground, r, set.room, set.tex));
+  scene.add(terrain(set.ground, r, set.room, set.tex, set.road));
   if (set.road) {
-    const road = new THREE.Mesh(new THREE.PlaneGeometry(7, 600), new THREE.MeshLambertMaterial({ color: '#3a3d44', map: paint('road', 1) }));
-    road.rotation.x = -Math.PI / 2; road.position.set(-6, 0.02, 0); road.receiveShadow = true; scene.add(road);
-    const dashM = new THREE.MeshLambertMaterial({ color: '#f2e6a0' });
-    for (let z = -150; z < 150; z += 4) { const d = new THREE.Mesh(new THREE.PlaneGeometry(0.25, 1.8), dashM); d.rotation.x = -Math.PI / 2; d.position.set(-6, 0.03, z); scene.add(d); }
-    const walk = new THREE.Mesh(new THREE.PlaneGeometry(8, 600), new THREE.MeshLambertMaterial({ color: '#a7a9ad' }));
-    walk.rotation.x = -Math.PI / 2; walk.position.set(1.5, 0.015, 0); walk.receiveShadow = true; scene.add(walk);
+    const road = new THREE.Mesh(new THREE.PlaneGeometry(7, 600), decal({ color: '#3a3d44', map: paint('road', 1) }, 2));
+    road.rotation.x = -Math.PI / 2; road.position.set(-6, 0.04, 0); road.receiveShadow = true; scene.add(road);
+    const dashM = decal({ color: '#f2e6a0' }, 3);
+    for (let z = -150; z < 150; z += 4) { const d = new THREE.Mesh(new THREE.PlaneGeometry(0.25, 1.8), dashM); d.rotation.x = -Math.PI / 2; d.position.set(-6, 0.06, z); scene.add(d); }
+    const walk = new THREE.Mesh(new THREE.PlaneGeometry(8, 600), decal({ color: '#a7a9ad' }, 1));
+    walk.rotation.x = -Math.PI / 2; walk.position.set(1.5, 0.02, 0); walk.receiveShadow = true; scene.add(walk);
   }
   if (set.water) {
     const w = new THREE.Mesh(new THREE.PlaneGeometry(900, 400), new THREE.MeshLambertMaterial({ color: '#3fa7d6' }));
@@ -314,25 +318,26 @@ function buildScene(i) {
 
 // Like a game camera: any scenery piece between the camera and the subject is hidden for that frame.
 const ray = new THREE.Raycaster(), hidden = [];
-function hideBlockers(from, to) {
-  for (const o of hidden) o.visible = true; hidden.length = 0; scene.updateMatrixWorld();
-  // anything standing right next to the camera would fill the frame: hide it too
-  // ...and so would any building/tree standing in front of the subject inside the view (horizontal fov ~ ±20°)
+function findBlockers(from, to) {
+  scene.updateMatrixWorld();
+  const out = [];
+  // anything right next to the camera, or standing in front of the subject inside the view (horizontal fov ~ ±20°)
   const vx = to.x - from.x, vz = to.z - from.z, D = Math.hypot(vx, vz) || 1, ux = vx / D, uz = vz / D;
   for (const o of scene.children) {
-    const f = o.userData.foot; if (!f || !o.visible) continue;
+    const f = o.userData.foot; if (!f) continue;
     const wx = o.position.x - from.x, wz = o.position.z - from.z, along = wx * ux + wz * uz, lat = Math.abs(wx * uz - wz * ux);
-    const near = Math.hypot(wx, wz) < f + 5, inFront = along > 0 && along < D - f * 0.5 && lat - f < along * 0.37 + 1;
-    if (near || inFront) { o.visible = false; hidden.push(o); }
+    if (Math.hypot(wx, wz) < f + 5 || (along > 0 && along < D - f * 0.5 && lat - f < along * 0.37 + 1)) out.push(o);
   }
+  // and anything the line of sight passes through
   const dir = to.clone().sub(from), len = dir.length(); dir.normalize();
   for (const y of [0, 0.8]) {
     ray.set(from, dir.clone().add(new THREE.Vector3(0, y / Math.max(1, len), 0)).normalize()); ray.far = len - 0.5;
     for (const hit of ray.intersectObjects(scene.children, true)) {
       let o = hit.object; while (o && !o.userData.blocker) o = o.parent;
-      if (o && o.visible && o.parent === scene) { o.visible = false; hidden.push(o); }
+      if (o && o.parent === scene) out.push(o);
     }
   }
+  return out;
 }
 
 function actorPos(spec, p) {
@@ -340,7 +345,8 @@ function actorPos(spec, p) {
   return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
 }
 
-function updateScene(i, t, p) {
+let shotKey = '';
+function updateScene(i, t, p, probe = false) {
   const sc = story.scenes[i];
   for (const id in actors) {
     const { obj, spec, seed } = actors[id];
@@ -408,12 +414,27 @@ function updateScene(i, t, p) {
   if (camera.fov !== fov) { camera.fov = fov; camera.updateProjectionMatrix(); }
   if (shake) { camera.position.x += Math.sin(t * 47) * shake; camera.position.y += Math.cos(t * 39) * shake; }
   camera.lookAt(tgt.x, look, tgt.z);
-  hideBlockers(camera.position, new THREE.Vector3(tgt.x, Math.min(look, 1.5), tgt.z));
+  const blockers = findBlockers(camera.position, new THREE.Vector3(tgt.x, Math.min(look, 1.5), tgt.z));
+  if (probe) return blockers;
+  // decide what to hide ONCE per shot (sampled over the whole shot), so nothing pops in and out while the camera moves
+  const key = i + ':' + ci;
+  if (key !== shotKey) {
+    shotKey = key;
+    for (const o of hidden) o.visible = true; hidden.length = 0;
+    const all = new Set(blockers), t0 = timing.scenes[i].start, sd = timing.scenes[i].end - t0;
+    for (const f of [0, 0.15, 0.3, 0.45, 0.6, 0.75, 0.9, 1]) {
+      const ps = (acc + f * wts[ci] * 0.999) / wsum;
+      for (const o of updateScene(i, t0 + ps * sd, ps, true)) all.add(o);
+    }
+    for (const o of all) { o.visible = false; hidden.push(o); }
+    return updateScene(i, t, p);
+  }
   if (shake) camera.rotation.z += Math.sin(t * 31) * shake * 0.25;
   postMat.uniforms.mono.value = fx.includes('mono') ? 1 : 0;
   postMat.uniforms.tint.value.set(...(fx.includes('red') ? [1, 0.05, 0.05] : fx.includes('blue') ? [0.1, 0.3, 1] : [0, 0, 0]));
   const sun = scene.userData.sun, sp = scene.userData.sunPos;
-  sun.position.set(tgt.x + sp[0], sp[1], tgt.z + sp[2]); sun.target.position.copy(tgt);
+  const gx = Math.round(tgt.x / 4) * 4, gz = Math.round(tgt.z / 4) * 4;   // snapped so shadow edges don't crawl
+  sun.position.set(gx + sp[0], sp[1], gz + sp[2]); sun.target.position.set(gx, 0, gz);
 }
 
 // ---------- captions ----------

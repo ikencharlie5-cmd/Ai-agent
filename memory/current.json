@@ -1,5 +1,6 @@
 {
-  "step": "idle",
-  "msg": "003-the-sandwich re-rendered with overlap fixes (78s). Not posted: needs Composio.",
-  "time": "2026-12-04T01:04:25.464Z"
+  "step": "render",
+  "video": "003-the-sandwich",
+  "msg": "Rendering 2-min version with flicker fixes",
+  "time": "2026-12-04T01:24:27.478Z"
 }

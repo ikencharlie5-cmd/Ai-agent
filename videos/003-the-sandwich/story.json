@@ -56,6 +56,15 @@
    "shirt": "#d63d8a",
    "hairStyle": "bun",
    "height": 0.85
+  },
+  "hermit": {
+   "shirt": "#8a7a5a",
+   "pants": "#5a4a3a",
+   "hair": "#e8e8e8",
+   "hairStyle": "long",
+   "beard": "#f0f0f0",
+   "skin": "#d9a77a",
+   "height": 1.0
   }
  },
  "scenes": [
@@ -525,6 +534,221 @@
    "text": "0 CUSTOMERS"
   },
   {
+   "line": "Year three, a sandstorm eats his entire crate.",
+   "set": "desert",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock",
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "gus",
+     "move": "shake"
+    },
+    {
+     "shot": "close",
+     "target": "gus",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "shake",
+    "whoosh"
+   ],
+   "text": "SANDSTORM"
+  },
+  {
+   "line": "Year seven, he builds a brand new one. Out of rocks.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cheer",
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "gus",
+    "move": "orbit"
+   },
+   "props": [
+    {
+     "type": "rock",
+     "pos": [
+      1.2,
+      0.3
+     ],
+     "scale": 0.7
+    },
+    {
+     "type": "rock",
+     "pos": [
+      1.6,
+      -0.3
+     ],
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Year twelve, he starts talking to a rock named Kevin.",
+   "set": "desert",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "yaw": 0.9,
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "gus",
+     "move": "push"
+    },
+    {
+     "shot": "low",
+     "target": "gus",
+     "angle": 40,
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "rock",
+     "pos": [
+      1.6,
+      0.8
+     ],
+     "scale": 0.8
+    }
+   ],
+   "text": "KEVIN",
+   "textColor": "#3be3ff"
+  },
+  {
+   "line": "Kevin was a great listener. Terrible tipper.",
+   "set": "desert",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sit_sad",
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "gus",
+    "move": "pull"
+   },
+   "props": [
+    {
+     "type": "rock",
+     "pos": [
+      1.6,
+      0.8
+     ],
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "line": "Meanwhile, back in the city, the old boss got richer and richer.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "establishing",
+     "target": "boss",
+     "move": "fly"
+    },
+    {
+     "shot": "low",
+     "target": "boss",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Forty restaurants. And free food banned in every single one.",
+   "set": "city",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point",
+     "yaw": 0.3
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "boss",
+    "move": "crash"
+   },
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "banned"
+   ],
+   "text": "NO FREE FOOD"
+  },
+  {
    "line": "But that's not even the crazy part.",
    "set": "desert",
    "time": "sunset",
@@ -873,6 +1097,209 @@
    "voice": "Liam"
   },
   {
+   "line": "Wait. How does a starving kid become a king?",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "king",
+    "move": "whip"
+   },
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Turns out, that night he walked into the mountains with his sandwich.",
+   "set": "mountains",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      -3,
+      3
+     ],
+     "to": [
+      1,
+      -1
+     ],
+     "action": "walk",
+     "then": "idle"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "target": "pip",
+     "angle": 20,
+     "move": "crane"
+    },
+    {
+     "shot": "medium",
+     "target": "pip",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "mono"
+   ]
+  },
+  {
+   "line": "At the top, he finds an old hermit. Starving. Just like him.",
+   "set": "mountains",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "hermit",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sit_sad"
+    },
+    {
+     "id": "pip",
+     "pos": [
+      2.8,
+      1.6
+     ],
+     "action": "sad",
+     "face": "hermit"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "hermit",
+     "target2": "pip",
+     "angle": 0,
+     "move": "pan"
+    },
+    {
+     "shot": "close",
+     "target": "hermit",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "So the kid splits the sandwich in half.",
+   "set": "mountains",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      0.9,
+      0.6
+     ],
+     "action": "give",
+     "face": "hermit"
+    },
+    {
+     "id": "hermit",
+     "pos": [
+      -0.9,
+      -0.2
+     ],
+     "action": "happy",
+     "face": "pip"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "pip",
+    "target2": "hermit",
+    "angle": 0,
+    "move": "push"
+   },
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Plot twist. The hermit was the old king. And he had no heir.",
+   "set": "mountains",
+   "time": "day",
+   "actors": [
+    {
+     "id": "hermit",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point",
+     "yaw": 0.4,
+     "look": {
+      "jacket": "#d9b24a",
+      "shirt": "#7a2a8a"
+     }
+    },
+    {
+     "id": "pip",
+     "pos": [
+      2.4,
+      1.2
+     ],
+     "action": "shock",
+     "face": "hermit"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "hermit",
+     "move": "crash"
+    },
+    {
+     "shot": "epic",
+     "target": "hermit",
+     "target2": "pip",
+     "angle": 0,
+     "move": "crane"
+    }
+   ],
+   "fx": [
+    "flash",
+    "boom"
+   ],
+   "punch": [
+    "king"
+   ],
+   "text": "PLOT TWIST"
+  },
+  {
+   "line": "One sandwich. Shared twice. One whole kingdom.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "establishing",
+    "target": "king",
+    "move": "fly"
+   }
+  },
+  {
    "line": "That sandwich powered twenty years of pure grinding.",
    "set": "desert",
    "time": "sunset",
@@ -1074,6 +1501,112 @@
    "punch": [
     "share"
    ]
+  },
+  {
+   "line": "The boss walks home. All forty restaurants? Completely empty.",
+   "set": "city",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      3,
+      3
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "action": "walk",
+     "then": "sad"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "boss",
+     "move": "pan"
+    },
+    {
+     "shot": "close",
+     "target": "boss",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "mono"
+   ],
+   "text": "0 CUSTOMERS"
+  },
+  {
+   "line": "Because the whole city is eating free sandwiches at the castle.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "give",
+     "yaw": 0.3,
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd",
+      "shirt": "#ffffff",
+      "jacket": "#d9b24a"
+     }
+    },
+    {
+     "id": "c1",
+     "pos": [
+      3,
+      -1.2
+     ],
+     "action": "cheer",
+     "face": "gus"
+    },
+    {
+     "id": "c2",
+     "pos": [
+      -3,
+      1.5
+     ],
+     "action": "happy",
+     "face": "gus"
+    },
+    {
+     "id": "c3",
+     "pos": [
+      1.5,
+      -2.2
+     ],
+     "action": "jump",
+     "face": "gus"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "drone",
+     "target": "gus",
+     "move": "orbit"
+    },
+    {
+     "shot": "medium",
+     "target": "gus",
+     "move": "push",
+     "angle": 0
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "free"
+   ],
+   "text": "FREE FOOD",
+   "textColor": "#3bff6f"
   },
   {
    "line": "Feed the hungry kid. He might be a king.",
