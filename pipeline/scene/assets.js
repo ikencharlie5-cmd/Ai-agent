@@ -235,6 +235,41 @@ export const PROPS = {
     for (let k = 0; k < 24; k++) { const a = k * 30;
       m.mat('stone').box({ size: [1.9, 0.22, 0.75], pos: [Math.cos(a * Math.PI / 180) * 1.3, 0.19 + k * 0.25, -Math.sin(a * Math.PI / 180) * 1.3], rot: [0, a, 0], color: k % 2 ? '#6f6a62' : '#7d776d' }); }
   }),
+  barn: (v = 0) => model('barn' + v, (m) => {     // 6 wide (x) x 7 deep, ~6 tall; v0 red + white trim, v1 grey weathered wood, v2 sagging/broken grey
+    const wall = ['#c0392b', '#8f8a7a', '#7d786a'][v % 3], trim = v === 0 ? '#f4f1ea' : '#6a655a', roof = v === 0 ? '#4a3a32' : '#5a5448';
+    const tilt = v === 2 ? 9 : 0, sag = v === 2 ? -0.8 : 0;
+    m.group({ rot: [0, 0, tilt] }, (b) => {
+      b.mat('wood').box({ size: [6, 3.6 + sag, 7], pos: [0, (3.6 + sag) / 2, 0], color: wall });
+      b.extrude({ points: [[-3.3, 0], [3.3, 0], [0, 2.4]], depth: 7.4, pos: [0, 3.6 + sag, -3.7], color: roof });
+      b.extrude({ points: [[-3, 0], [3, 0], [0, 2.1]], depth: 0.1, pos: [0, 3.6 + sag, 3.45], color: wall });
+      b.box({ size: [2.4, 2.6, 0.1], pos: [0, 1.3, 3.52], color: v === 0 ? '#a83226' : '#6f6a5c' });
+      for (const s of [-1, 1]) b.box({ size: [0.16, 3.0, 0.12], pos: [s * 1.2, 1.4, 3.6], color: trim });
+      b.box({ size: [2.6, 0.16, 0.12], pos: [0, 2.7, 3.6], color: trim });
+      b.box({ size: [2.4, 0.14, 0.12], pos: [0, 1.3, 3.6], rot: [0, 0, 47], color: trim });
+      b.box({ size: [2.4, 0.14, 0.12], pos: [0, 1.3, 3.6], rot: [0, 0, -47], color: trim });
+      if (v === 2) b.mat('wood').box({ size: [1.6, 1.2, 0.12], pos: [-2.1, 0.7, 3.56], rot: [0, 0, 25], color: '#3a3630' });
+    });
+  }),
+  bucket: () => model('bucket', (m) => {          // paint bucket of red paint, ~0.5 tall
+    m.mat('wood').cyl({ h: 0.5, rTop: 0.3, rBot: 0.24, seg: 12, pos: [0, 0.25, 0], color: '#8a6440' });
+    m.cyl({ h: 0.03, r: 0.27, seg: 12, pos: [0, 0.48, 0], color: '#c0392b' });
+    m.mat('metal').box({ size: [0.04, 0.04, 0.62], pos: [0, 0.62, 0], color: '#3a3a44' });
+  }),
+  oven: () => model('oven', (m) => {              // brick bread oven, ~2.6 tall, opening faces +z, glows inside
+    m.mat('stone').box({ size: [3.2, 1.0, 2.8], pos: [0, 0.5, 0], color: '#9a5a3a' });
+    m.sphere({ r: 1.4, seg: 14, rings: 8, scale: [1, 0.85, 0.95], pos: [0, 1.0, 0], color: '#b0674a' });
+    m.box({ size: [1.1, 0.8, 0.3], pos: [0, 1.4, 1.25], color: '#2a1a14' });
+    m.mat('neon').box({ size: [0.9, 0.35, 0.1], pos: [0, 1.2, 1.36], color: '#ff9a3a' });
+    m.mat('stone').cyl({ h: 1.2, r: 0.22, seg: 8, pos: [0.5, 2.5, -0.4], color: '#8a4a32' });
+  }),
+  loaf: (v = 0) => model('loaf' + v, (m) => {     // big round loaf ~0.9 wide; v1 = cut open, raw pale middle
+    m.mat('fabric').sphere({ r: 0.45, seg: 12, rings: 8, scale: [1, 0.6, 1], pos: [0, 0.25, 0], color: v === 1 ? '#7a4a22' : '#b8732e' });
+    if (v === 1) m.cyl({ h: 0.03, r: 0.36, seg: 12, pos: [0, 0.27, 0.0], rot: [90, 0, 0], color: '#f4ecd8' });
+    else for (const x of [-0.18, 0, 0.18]) m.box({ size: [0.05, 0.03, 0.5], pos: [x, 0.52, 0], rot: [0, 30, 0], color: '#e0a860' });
+  }),
+  ring: () => model('ring', (m) => {              // ring bread (bagel/donut), ~0.7 wide, lying flat
+    m.mat('fabric').torus({ R: 0.27, r: 0.11, seg: 14, tube: 8, pos: [0, 0.1, 0], rot: [90, 0, 0], color: '#c98a3e' });
+  }),
   cloud: (v = 0) => model('cloud' + v, (m) => {
     [[0, 0, 0, 1.6], [1.5, -0.2, 0.2, 1.1], [-1.4, -0.25, 0, 1.15], [0.6, 0.6, -0.2, 1.0]].forEach(([x, y, z, s], i) =>
       m.sphere({ r: s, seg: 8, rings: 5, pos: [x, y, z], color: '#ffffff', jitter: 0.08, seed: v + i, smooth: false }));

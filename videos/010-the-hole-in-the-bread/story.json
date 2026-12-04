@@ -1,0 +1,1563 @@
+{
+ "slug": "010-the-hole-in-the-bread",
+ "title": "Why Do Donuts Have a Hole?",
+ "hook": "HE SOLD BREAD WITH A HOLE",
+ "description": "A baker's boy poked a hole through his bread. His boss laughed him out of the kitchen. Then the king bit into a raw loaf.",
+ "moral": "Sometimes the best part is the part that's missing.",
+ "narrator": "Charlie",
+ "voice_speed": 1.08,
+ "look": "cartoon",
+ "music": "beat_bounce.mp3",
+ "tags": [
+  "donut",
+  "history",
+  "food"
+ ],
+ "thumb": {
+  "scene": 18,
+  "text": "WHY DONUTS HAVE A HOLE"
+ },
+ "cast": {
+  "nico": {
+   "skin": "#c98e62",
+   "shirt": "#f2f2f2",
+   "jacket": "#3d7dd6",
+   "pants": "#4a5a7a",
+   "hair": "#2a1a10",
+   "hairStyle": "spiky",
+   "height": 0.9
+  },
+  "hugo": {
+   "skin": "#f2c9a0",
+   "shirt": "#f2f2f2",
+   "jacket": "#f2f2f2",
+   "pants": "#3a3a44",
+   "hairStyle": "cap",
+   "capColor": "#f4f4f4",
+   "beard": "#3a2616",
+   "height": 1.15
+  },
+  "king": {
+   "skin": "#f2c9a0",
+   "shirt": "#7a2a8a",
+   "jacket": "#d9b24a",
+   "pants": "#3a1f4a",
+   "hair": "#9a9a9a",
+   "hairStyle": "bald",
+   "beard": "#cfcfcf",
+   "crown": true,
+   "height": 1.08
+  },
+  "n1": {
+   "shirt": "#3bb36f",
+   "hairStyle": "bun",
+   "hair": "#2a1a10",
+   "skin": "#f2c9a0"
+  },
+  "n2": {
+   "shirt": "#e0a030",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  },
+  "g1": {
+   "shirt": "#3d5a8a",
+   "pants": "#2a2f3a",
+   "hairStyle": "cap",
+   "capColor": "#2a3550",
+   "skin": "#c98e62"
+  }
+ },
+ "scenes": [
+  {
+   "line": "Two hundred years ago, a boy got laughed out of a bakery for putting a hole in his bread.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "nico",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    },
+    {
+     "type": "ring",
+     "pos": [
+      1.3,
+      -1
+     ],
+     "rot": 0,
+     "y": 0.78
+    },
+    {
+     "type": "ring",
+     "pos": [
+      1.8,
+      -0.9
+     ],
+     "rot": 0,
+     "y": 0.78
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -1
+     ],
+     "move": "push",
+     "lookY": 1.2,
+     "zoom": 0.45
+    },
+    {
+     "shot": "close",
+     "target": "nico",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "And that hole is probably in your breakfast right now.",
+   "set": "room",
+   "actors": [],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "ring",
+     "pos": [
+      -0.25,
+      0
+     ],
+     "rot": 0,
+     "y": 0.78
+    },
+    {
+     "type": "ring",
+     "pos": [
+      0.3,
+      0.1
+     ],
+     "rot": 0,
+     "y": 0.78
+    },
+    {
+     "type": "ring",
+     "pos": [
+      0,
+      -0.3
+     ],
+     "rot": 0,
+     "y": 0.78
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "lookY": 0.9,
+    "zoom": 0.7
+   },
+   "fx": [
+    "ding"
+   ],
+   "punch": [
+    "breakfast"
+   ]
+  },
+  {
+   "line": "His name was Nico, and he worked for the best baker in the city.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "nico",
+     "pos": [
+      -1.6,
+      0
+     ],
+     "action": "happy",
+     "face": "hugo"
+    },
+    {
+     "id": "hugo",
+     "pos": [
+      1.8,
+      0
+     ],
+     "action": "idle",
+     "face": "nico"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "nico",
+    "target2": "hugo",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Hugo made giant round loaves, famous across the whole kingdom.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "hugo",
+     "pos": [
+      -1.5,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      1.2,
+      -1
+     ],
+     "variant": 0,
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      1.8,
+      -0.9
+     ],
+     "variant": 0,
+     "y": 0.78
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "hugo",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "at": [
+      1.5,
+      -1
+     ],
+     "move": "push",
+     "lookY": 0.9,
+     "zoom": 0.7
+    }
+   ]
+  },
+  {
+   "line": "But they had one big problem.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "nico",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "nico",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "The outside burned before the inside could cook.",
+   "set": "room",
+   "actors": [],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     -3,
+     -3.5
+    ],
+    "move": "push",
+    "lookY": 1.3,
+    "zoom": 0.9
+   },
+   "fx": [
+    "red"
+   ]
+  },
+  {
+   "line": "Cut one open, and the middle was still raw dough.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "nico",
+     "pos": [
+      -1,
+      0.5
+     ],
+     "action": "shock"
+    }
+   ],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      1.5,
+      -1
+     ],
+     "variant": 1,
+     "y": 0.78
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "at": [
+      1.5,
+      -1
+     ],
+     "move": "crash",
+     "lookY": 0.9,
+     "zoom": 0.6
+    },
+    {
+     "shot": "close",
+     "target": "nico",
+     "move": "crash"
+    }
+   ],
+   "text": "RAW",
+   "punch": [
+    "raw"
+   ]
+  },
+  {
+   "line": "So one morning, Nico poked a hole right through the middle.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "nico",
+     "pos": [
+      0.6,
+      0.3
+     ],
+     "action": "give"
+    }
+   ],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    },
+    {
+     "type": "ring",
+     "pos": [
+      1.4,
+      -0.9
+     ],
+     "rot": 0,
+     "y": 0.78
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "nico",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Ring shaped bread.",
+   "set": "room",
+   "actors": [],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "ring",
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0,
+     "y": 0.78
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0,
+     0
+    ],
+    "move": "crash",
+    "lookY": 0.85,
+    "zoom": 0.5
+   },
+   "fx": [
+    "ding"
+   ],
+   "punch": [
+    "ring"
+   ]
+  },
+  {
+   "line": "Hugo almost fell over laughing.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "hugo",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "hugo",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "hugo",
+     "move": "crash"
+    }
+   ],
+   "text": "HAHAHA"
+  },
+  {
+   "line": "You can't sell people a hole!",
+   "set": "room",
+   "voice": "Adam",
+   "speaker": "hugo",
+   "actors": [
+    {
+     "id": "hugo",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "face": "nico"
+    },
+    {
+     "id": "nico",
+     "pos": [
+      -3.2,
+      0.6
+     ],
+     "action": "sad",
+     "face": "hugo"
+    }
+   ],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "hugo",
+    "move": "push"
+   }
+  },
+  {
+   "line": "The customers laughed too. Bread with nothing in the middle.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.2,
+      0
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.2,
+      0
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "nico",
+     "pos": [
+      0,
+      2
+     ],
+     "action": "sad"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "n1",
+    "target2": "n2",
+    "move": "pull"
+   }
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "nico",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "nico",
+    "move": "push"
+   }
+  },
+  {
+   "line": "That winter, the king threw the biggest feast the city had ever seen.",
+   "set": "kingdom",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -2.5,
+      -1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.5,
+      -1
+     ]
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.7,
+      -1.1
+     ],
+     "variant": 0,
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.2,
+      -0.9
+     ],
+     "variant": 0,
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.3,
+      -1
+     ],
+     "variant": 0,
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.1
+     ],
+     "variant": 0,
+     "y": 0.78
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "target": "king",
+     "move": "crane"
+    },
+    {
+     "shot": "medium",
+     "target": "king",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "feast"
+   ]
+  },
+  {
+   "line": "And he ordered a thousand of Hugo's famous loaves.",
+   "set": "kingdom",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "point"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -2.5,
+      -1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.5,
+      -1
+     ]
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.7,
+      -1.1
+     ],
+     "variant": 0,
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.2,
+      -0.9
+     ],
+     "variant": 0,
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.3,
+      -1
+     ],
+     "variant": 0,
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.1
+     ],
+     "variant": 0,
+     "y": 0.78
+    }
+   ],
+   "camera": {
+    "shot": "low",
+    "target": "king",
+    "move": "push"
+   },
+   "text": "1000 LOAVES"
+  },
+  {
+   "line": "Hugo baked all night. Bigger loaves. Hotter ovens.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "hugo",
+     "pos": [
+      0.5,
+      0.5
+     ],
+     "action": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      1.2,
+      -1
+     ],
+     "variant": 0,
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      1.8,
+      -0.9
+     ],
+     "variant": 0,
+     "y": 0.78
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "hugo",
+     "move": "push"
+    },
+    {
+     "shot": "medium",
+     "at": [
+      -3,
+      -3.5
+     ],
+     "move": "crash",
+     "lookY": 1.3,
+     "zoom": 0.9
+    }
+   ],
+   "fx": [
+    "red"
+   ]
+  },
+  {
+   "line": "At the feast, the king picked up the very first loaf.",
+   "set": "kingdom",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "give"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.2
+     ]
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      0.3,
+      -1.2
+     ],
+     "variant": 0,
+     "y": 0.78
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "king",
+    "move": "push"
+   }
+  },
+  {
+   "line": "And bit straight into raw, gooey dough.",
+   "set": "kingdom",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "king",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "boom",
+    "shake"
+   ],
+   "punch": [
+    "gooey"
+   ],
+   "text": "GOOEY"
+  },
+  {
+   "line": "Every loaf on every table was the same.",
+   "set": "kingdom",
+   "time": "snow",
+   "actors": [],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -2.5,
+      -1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.5,
+      -1
+     ]
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.7,
+      -1.1
+     ],
+     "variant": 0,
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.2,
+      -0.9
+     ],
+     "variant": 0,
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.3,
+      -1
+     ],
+     "variant": 0,
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.1
+     ],
+     "variant": 0,
+     "y": 0.78
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -4
+     ]
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      0,
+      -4
+     ],
+     "variant": 1,
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      0.5,
+      -4
+     ],
+     "variant": 1,
+     "y": 0.78
+    }
+   ],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     -2
+    ],
+    "move": "fly"
+   }
+  },
+  {
+   "line": "The king was furious.",
+   "set": "kingdom",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "king",
+    "move": "crash"
+   },
+   "fx": [
+    "red"
+   ],
+   "punch": [
+    "furious"
+   ]
+  },
+  {
+   "line": "Then somebody noticed a little basket in the corner.",
+   "set": "kingdom",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "g1",
+     "pos": [
+      -1.5,
+      0.5
+     ],
+     "action": "point"
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      1.5,
+      -0.5
+     ]
+    },
+    {
+     "type": "ring",
+     "pos": [
+      1.4,
+      -0.5
+     ],
+     "rot": 0,
+     "y": 0.95
+    },
+    {
+     "type": "ring",
+     "pos": [
+      1.65,
+      -0.4
+     ],
+     "rot": 0,
+     "y": 1.0
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "g1",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Nico's rings. Crispy outside. Cooked all the way through.",
+   "set": "kingdom",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "nico",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "give"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "nico",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "nico",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Who made these?",
+   "set": "kingdom",
+   "time": "snow",
+   "voice": "Callum",
+   "speaker": "king",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "king",
+    "move": "push"
+   }
+  },
+  {
+   "line": "The king ate six of them.",
+   "set": "kingdom",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "king",
+    "move": "push"
+   },
+   "text": "SIX",
+   "punch": [
+    "six"
+   ]
+  },
+  {
+   "line": "So how does a hole fix bread?",
+   "set": "room",
+   "actors": [
+    {
+     "id": "nico",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "nico",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Heat cooks bread from the outside in.",
+   "set": "room",
+   "actors": [],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     -3,
+     -3.5
+    ],
+    "move": "push",
+    "lookY": 1.3,
+    "zoom": 1.2,
+    "angle": 0
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "And the middle of a big loaf is the farthest spot from the heat.",
+   "set": "room",
+   "actors": [],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1,
+     "y": 0.78
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "lookY": 0.9,
+    "zoom": 0.5
+   }
+  },
+  {
+   "line": "Poke a hole there, and there's no middle left.",
+   "set": "room",
+   "actors": [],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "ring",
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0,
+     "y": 0.78
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "lookY": 0.85,
+    "zoom": 0.5
+   },
+   "punch": [
+    "hole"
+   ]
+  },
+  {
+   "line": "Every bite sits close to the hot air, so it all cooks at once.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "nico",
+     "pos": [
+      -1.4,
+      0.6
+     ],
+     "action": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    },
+    {
+     "type": "ring",
+     "pos": [
+      1.2,
+      -1
+     ],
+     "rot": 0,
+     "y": 0.78
+    },
+    {
+     "type": "ring",
+     "pos": [
+      1.7,
+      -0.8
+     ],
+     "rot": 0,
+     "y": 0.78
+    },
+    {
+     "type": "ring",
+     "pos": [
+      1.5,
+      -1.3
+     ],
+     "rot": 0,
+     "y": 0.78
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "nico",
+    "move": "pan"
+   }
+  },
+  {
+   "line": "The next morning, the king made Nico the royal baker.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      -2,
+      0
+     ],
+     "action": "point",
+     "face": "nico"
+    },
+    {
+     "id": "nico",
+     "pos": [
+      1.8,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "king",
+     "target2": "nico",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "nico",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "And Hugo? He started poking holes in everything.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "hugo",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "give"
+    }
+   ],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    },
+    {
+     "type": "ring",
+     "pos": [
+      1.3,
+      -1
+     ],
+     "rot": 0,
+     "y": 0.78
+    },
+    {
+     "type": "ring",
+     "pos": [
+      1.8,
+      -0.9
+     ],
+     "rot": 0,
+     "y": 0.78
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "hugo",
+    "move": "push"
+   },
+   "text": "EVERYTHING"
+  },
+  {
+   "line": "Today we call them bagels and donuts.",
+   "set": "city",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly"
+   }
+  },
+  {
+   "line": "All because a boy got laughed out of a bakery for putting a hole in his bread.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "nico",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "oven",
+     "pos": [
+      -3,
+      -3.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    },
+    {
+     "type": "ring",
+     "pos": [
+      1.3,
+      -1
+     ],
+     "rot": 0,
+     "y": 0.78
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "nico",
+     "move": "pull"
+    },
+    {
+     "shot": "close",
+     "target": "nico",
+     "move": "push"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
-  "step": "scenes",
+  "step": "render",
   "video": "008-the-backwards-stairs",
-  "msg": "Stills pass 1",
-  "time": "2026-12-04T03:59:43.415Z"
+  "msg": "Rendering (106s)",
+  "time": "2026-12-04T04:01:47.753Z"
 }

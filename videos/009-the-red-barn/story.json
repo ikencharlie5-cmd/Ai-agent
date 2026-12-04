@@ -1,0 +1,1332 @@
+{
+ "slug": "009-the-red-barn",
+ "title": "Why Are Barns Painted Red?",
+ "hook": "SHE PAINTED IT WITH RUST",
+ "description": "A poor farm girl couldn't afford paint, so she made her own out of rust and milk. The whole valley laughed. Then came the wettest winter in history.",
+ "moral": "Cheap and weird beat expensive and normal.",
+ "narrator": "Jessica",
+ "voice_speed": 1.08,
+ "look": "cartoon",
+ "music": "beat_bounce.mp3",
+ "tags": [
+  "barn",
+  "history",
+  "farm"
+ ],
+ "thumb": {
+  "scene": 21,
+  "shot": 1,
+  "text": "WHY BARNS ARE RED"
+ },
+ "cast": {
+  "greta": {
+   "skin": "#f2c9a0",
+   "shirt": "#f2ecdc",
+   "jacket": "#3d7dd6",
+   "pants": "#3a4a6a",
+   "hair": "#d9a030",
+   "hairStyle": "long",
+   "height": 0.88
+  },
+  "otto": {
+   "skin": "#e0a878",
+   "shirt": "#f2ecdc",
+   "jacket": "#2f5a34",
+   "pants": "#4a3b2e",
+   "hairStyle": "cap",
+   "capColor": "#6b4a2a",
+   "beard": "#cfcfcf",
+   "height": 1.12
+  },
+  "n1": {
+   "shirt": "#3bb36f",
+   "hairStyle": "bun",
+   "hair": "#2a1a10",
+   "skin": "#f2c9a0"
+  },
+  "n2": {
+   "shirt": "#e0a030",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "Two hundred years ago, a girl painted her barn with rust and milk.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "greta",
+     "pos": [
+      1.5,
+      1
+     ],
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -6
+     ],
+     "variant": 0,
+     "rot": 0
+    },
+    {
+     "type": "bucket",
+     "pos": [
+      2.6,
+      1.4
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -4
+     ],
+     "move": "crane",
+     "lookY": 2.5,
+     "zoom": 0.8,
+     "angle": 10
+    },
+    {
+     "shot": "close",
+     "target": "greta",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "And the whole village said she had ruined it.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2,
+      0
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2,
+      0.3
+     ],
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -7
+     ],
+     "variant": 0,
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "n1",
+    "target2": "n2",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Her name was Greta, and her family had the poorest farm in the valley.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "greta",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -7
+     ],
+     "variant": 1,
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "greta",
+     "move": "pull"
+    },
+    {
+     "shot": "medium",
+     "target": "greta",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "Real paint cost more than a cow.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "greta",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "greta",
+    "move": "crash"
+   },
+   "text": "MORE THAN A COW",
+   "punch": [
+    "cow"
+   ]
+  },
+  {
+   "line": "So she decided to make her own.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "greta",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "props": [
+    {
+     "type": "bucket",
+     "pos": [
+      1,
+      0.4
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -1.6,
+      -0.6
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "greta",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Milk from the cows. Oil squeezed from flax seeds.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "greta",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "give"
+    }
+   ],
+   "props": [
+    {
+     "type": "bucket",
+     "pos": [
+      0.9,
+      0.5
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -1.2,
+      0.3
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "greta",
+    "move": "push"
+   }
+  },
+  {
+   "line": "And rust, scraped off every old nail and horseshoe she could find.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "greta",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "bucket",
+     "pos": [
+      0.9,
+      0.5
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -1.4,
+      0
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "greta",
+     "move": "pan"
+    },
+    {
+     "shot": "extreme",
+     "target": "greta",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "She stirred it all together, and painted the whole barn.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "greta",
+     "pos": [
+      -2,
+      -2.2
+     ],
+     "to": [
+      2,
+      -2.2
+     ],
+     "action": "walk",
+     "then": "give",
+     "yaw": 3.14
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -6
+     ],
+     "variant": 1,
+     "rot": 0
+    },
+    {
+     "type": "bucket",
+     "pos": [
+      0,
+      -2
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -4
+    ],
+    "move": "pan",
+    "lookY": 2.2,
+    "zoom": 0.7,
+    "angle": 10
+   }
+  },
+  {
+   "line": "It came out bright red.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "greta",
+     "pos": [
+      2.6,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -6
+     ],
+     "variant": 0,
+     "rot": 0
+    },
+    {
+     "type": "bucket",
+     "pos": [
+      3.4,
+      0.4
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -6
+    ],
+    "move": "push",
+    "lookY": 2.2,
+    "zoom": 1.5,
+    "angle": 0
+   },
+   "fx": [
+    "flash"
+   ],
+   "punch": [
+    "red"
+   ]
+  },
+  {
+   "line": "The neighbors laughed so hard they could barely breathe.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.4,
+      0
+     ],
+     "action": "happy",
+     "face": "n2"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.4,
+      0
+     ],
+     "action": "cheer",
+     "face": "n1"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 0,
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "n1",
+     "target2": "n2",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "n2",
+     "move": "crash"
+    }
+   ],
+   "text": "HAHAHA"
+  },
+  {
+   "line": "Otto, the richest farmer around, called it the ugliest barn in the land.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      5,
+      -7
+     ],
+     "variant": 1,
+     "rot": -0.3
+    }
+   ],
+   "camera": {
+    "shot": "low",
+    "target": "otto",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Looks like a barn that lost a fight!",
+   "set": "field",
+   "time": "day",
+   "voice": "Wyatt",
+   "speaker": "otto",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "face": "greta"
+    },
+    {
+     "id": "greta",
+     "pos": [
+      -3.2,
+      0.6
+     ],
+     "action": "sad",
+     "face": "otto"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      -3,
+      -8
+     ],
+     "variant": 0,
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "otto",
+    "move": "push"
+   }
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "field",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "greta",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -6
+     ],
+     "variant": 0,
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "greta",
+    "move": "push"
+   }
+  },
+  {
+   "line": "That winter was the wettest anyone could remember.",
+   "set": "field",
+   "time": "rain",
+   "actors": [],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      -6,
+      -8
+     ],
+     "variant": 0,
+     "rot": 0
+    },
+    {
+     "type": "barn",
+     "pos": [
+      6,
+      -9
+     ],
+     "variant": 1,
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -8
+    ],
+    "move": "fly"
+   },
+   "fx": [
+    "blue"
+   ]
+  },
+  {
+   "line": "Rain for months. Then snow. Then even more rain.",
+   "set": "field",
+   "time": "snow",
+   "actors": [],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      -6,
+      -8
+     ],
+     "variant": 0,
+     "rot": 0
+    },
+    {
+     "type": "barn",
+     "pos": [
+      6,
+      -9
+     ],
+     "variant": 1,
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     -8
+    ],
+    "move": "pan"
+   },
+   "punch": [
+    "snow"
+   ]
+  },
+  {
+   "line": "By spring, every barn in the valley had gone soft and green.",
+   "set": "field",
+   "time": "rain",
+   "actors": [],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -5
+     ],
+     "variant": 1,
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     0,
+     -5
+    ],
+    "move": "push",
+    "lookY": 2.2,
+    "zoom": 4.6,
+    "angle": 0
+   }
+  },
+  {
+   "line": "Otto's barn started to sag. Then it cracked.",
+   "set": "field",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      2.8,
+      1
+     ],
+     "action": "shock"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      -1.5,
+      -5
+     ],
+     "variant": 2,
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -1.5,
+      -5
+     ],
+     "move": "push",
+     "lookY": 2.2,
+     "zoom": 1.5,
+     "angle": 0
+    },
+    {
+     "shot": "close",
+     "target": "otto",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "punch": [
+    "cracked"
+   ]
+  },
+  {
+   "line": "Then the whole thing fell over. With all his hay inside.",
+   "set": "field",
+   "time": "rain",
+   "actors": [],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -5
+     ],
+     "variant": 2,
+     "rot": 0.6
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -5
+    ],
+    "move": "shake",
+    "lookY": 1.8,
+    "zoom": 1.6,
+    "angle": 20
+   },
+   "fx": [
+    "boom",
+    "shake"
+   ],
+   "punch": [
+    "fell"
+   ],
+   "text": "TIMBER"
+  },
+  {
+   "line": "One by one, the barns came down.",
+   "set": "field",
+   "time": "rain",
+   "actors": [],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      -8,
+      -10
+     ],
+     "variant": 2,
+     "rot": 0
+    },
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -14
+     ],
+     "variant": 2,
+     "rot": 0.4
+    },
+    {
+     "type": "barn",
+     "pos": [
+      8,
+      -10
+     ],
+     "variant": 2,
+     "rot": -0.3
+    }
+   ],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     -11
+    ],
+    "move": "fly"
+   }
+  },
+  {
+   "line": "All except one.",
+   "set": "field",
+   "time": "sunset",
+   "actors": [],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -6
+     ],
+     "variant": 0,
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -6
+    ],
+    "move": "push",
+    "lookY": 2.2,
+    "zoom": 1.4,
+    "angle": 0
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "Greta's ugly red barn didn't have a single rotten board.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "greta",
+     "pos": [
+      2,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -6
+     ],
+     "variant": 0,
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -6
+     ],
+     "move": "push",
+     "lookY": 2.2,
+     "zoom": 1.5,
+     "angle": 5
+    },
+    {
+     "shot": "close",
+     "target": "greta",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "ding"
+   ],
+   "text": "NOT ONE"
+  },
+  {
+   "line": "So how did rust and milk beat a whole year of rain?",
+   "set": "room",
+   "actors": [
+    {
+     "id": "greta",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "props": [
+    {
+     "type": "bucket",
+     "pos": [
+      1,
+      0.4
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "greta",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Wood rots because tiny mold and fungus eat it when it gets wet.",
+   "set": "field",
+   "time": "rain",
+   "actors": [],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -5
+     ],
+     "variant": 1,
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     0,
+     -5
+    ],
+    "move": "push",
+    "lookY": 2.2,
+    "zoom": 4.0,
+    "angle": 0
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "But rust is poison to mold. Nothing could grow on Greta's boards.",
+   "set": "field",
+   "time": "day",
+   "actors": [],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -5
+     ],
+     "variant": 0,
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     0,
+     -5
+    ],
+    "move": "push",
+    "lookY": 2.2,
+    "zoom": 4.0,
+    "angle": 0
+   },
+   "punch": [
+    "poison"
+   ]
+  },
+  {
+   "line": "And the oil soaked in and sealed the wood, so water just rolled off.",
+   "set": "field",
+   "time": "rain",
+   "actors": [],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -5
+     ],
+     "variant": 0,
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     0,
+     -5
+    ],
+    "move": "pan",
+    "lookY": 2.2,
+    "zoom": 4.8,
+    "angle": -20
+   }
+  },
+  {
+   "line": "Her homemade paint beat the expensive kind.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "greta",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -7
+     ],
+     "variant": 0,
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "greta",
+    "move": "push"
+   }
+  },
+  {
+   "line": "That summer, Otto showed up at her farm holding a bucket.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      -4,
+      2
+     ],
+     "to": [
+      -1.8,
+      0.5
+     ],
+     "action": "walk",
+     "then": "sad",
+     "face": "greta"
+    },
+    {
+     "id": "greta",
+     "pos": [
+      1.8,
+      0
+     ],
+     "action": "idle",
+     "face": "otto"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -6
+     ],
+     "variant": 0,
+     "rot": 0
+    },
+    {
+     "type": "bucket",
+     "pos": [
+      -1.2,
+      0.9
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "otto",
+    "target2": "greta",
+    "move": "push"
+   }
+  },
+  {
+   "line": "He wasn't laughing anymore.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      2,
+      -7
+     ],
+     "variant": 0,
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "otto",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Within ten years, every barn in the valley was red.",
+   "set": "field",
+   "time": "sunset",
+   "actors": [],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      -9,
+      -9
+     ],
+     "variant": 0,
+     "rot": 0.3
+    },
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -14
+     ],
+     "variant": 0,
+     "rot": 0
+    },
+    {
+     "type": "barn",
+     "pos": [
+      9,
+      -9
+     ],
+     "variant": 0,
+     "rot": -0.3
+    },
+    {
+     "type": "barn",
+     "pos": [
+      -4,
+      -22
+     ],
+     "variant": 0,
+     "rot": 0.2
+    },
+    {
+     "type": "barn",
+     "pos": [
+      6,
+      -20
+     ],
+     "variant": 0,
+     "rot": -0.2
+    }
+   ],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     -13
+    ],
+    "move": "fly"
+   },
+   "fx": [
+    "ding"
+   ],
+   "punch": [
+    "red"
+   ]
+  },
+  {
+   "line": "Then every barn in the country.",
+   "set": "field",
+   "time": "sunset",
+   "actors": [],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      -9,
+      -9
+     ],
+     "variant": 0,
+     "rot": 0.3
+    },
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -14
+     ],
+     "variant": 0,
+     "rot": 0
+    },
+    {
+     "type": "barn",
+     "pos": [
+      9,
+      -9
+     ],
+     "variant": 0,
+     "rot": -0.3
+    },
+    {
+     "type": "barn",
+     "pos": [
+      -4,
+      -22
+     ],
+     "variant": 0,
+     "rot": 0.2
+    },
+    {
+     "type": "barn",
+     "pos": [
+      6,
+      -20
+     ],
+     "variant": 0,
+     "rot": -0.2
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -9,
+     -9
+    ],
+    "move": "pull",
+    "zoom": 1.5,
+    "lookY": 2.2
+   }
+  },
+  {
+   "line": "And that's why, to this day, so many barns are painted red.",
+   "set": "field",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "greta",
+     "pos": [
+      2,
+      0.5
+     ],
+     "action": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -6
+     ],
+     "variant": 0,
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -3
+    ],
+    "move": "pull",
+    "lookY": 2.4,
+    "zoom": 0.8,
+    "angle": 5
+   }
+  },
+  {
+   "line": "All because a girl painted her barn with rust and milk.",
+   "set": "field",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "greta",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "barn",
+     "pos": [
+      0,
+      -7
+     ],
+     "variant": 0,
+     "rot": 0
+    },
+    {
+     "type": "bucket",
+     "pos": [
+      0.9,
+      0.4
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "greta",
+     "move": "pull"
+    },
+    {
+     "shot": "close",
+     "target": "greta",
+     "move": "push"
+    }
+   ]
+  }
+ ]
+}
