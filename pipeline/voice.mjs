@@ -1,35 +1,100 @@
-// Step 2: ElevenLabs voiceover with word timings.
-// Usage: node pipeline/voice.mjs videos/<slug>
+// Step 4: ElevenLabs voiceover with word timings. The agent picks the voices.
+// Usage:
+//   node pipeline/voice.mjs videos/<slug>     make voice.mp3 + alignment.json
+//   node pipeline/voice.mjs --list            refresh + print the voices on the account (config/voices.json)
+//
+// story.json:  "narrator": "<voice name or id>"            (voice for every line)
+//              scenes[i].voice: "<voice name or id>"        (optional: that line in another voice, e.g. a character speaking)
+// Names are matched against config/voices.json (case-insensitive, partial match ok).
 import fs from 'node:fs';
 import path from 'node:path';
-import { fullText } from './timing.mjs';
+import os from 'node:os';
+import { execFileSync } from 'node:child_process';
 import { loadEnv, proxyFetch } from './util.mjs';
+
+const API = 'https://api.elevenlabs.io/v1';
+
+async function listVoices(key) {
+  const res = await proxyFetch(`${API}/voices`, { headers: { 'xi-api-key': key } });
+  if (!res.ok) throw new Error(`ElevenLabs voices ${res.status}: ${await res.text()}`);
+  const { voices } = await res.json();
+  const slim = voices.map((v) => ({ id: v.voice_id, name: v.name, category: v.category, labels: v.labels || {}, description: v.description || '' }));
+  fs.writeFileSync('config/voices.json', JSON.stringify(slim, null, 2));
+  return slim;
+}
+
+function resolve(spec, voices) {
+  if (!spec) return null;
+  const s = String(spec).toLowerCase();
+  return voices.find((v) => v.id === spec) || voices.find((v) => v.name.toLowerCase() === s) || voices.find((v) => v.name.toLowerCase().includes(s)) || null;
+}
+
+// Default narrator if the story doesn't name one: a voice labelled for narration/stories.
+function defaultNarrator(voices) {
+  const score = (v) => { const l = JSON.stringify(v.labels).toLowerCase() + ' ' + v.description.toLowerCase();
+    return (/narrat|story|audiobook/.test(l) ? 3 : 0) + (/calm|warm|deep|soft/.test(l) ? 1 : 0); };
+  return voices.slice().sort((a, b) => score(b) - score(a))[0];
+}
+
+const duration = (f) => parseFloat(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString());
 
 export async function makeVoice(dir) {
   loadEnv();
+  const key = process.env.ELEVENLABS_API_KEY;
+  if (!key) throw new Error('ELEVENLABS_API_KEY is not set (see README).');
   const story = JSON.parse(fs.readFileSync(path.join(dir, 'story.json'), 'utf8'));
   const cfg = JSON.parse(fs.readFileSync('config/channel.json', 'utf8'));
-  const key = process.env.ELEVENLABS_API_KEY;
-  const voice = story.voice_id || process.env.ELEVENLABS_VOICE_ID || cfg.voice.voice_id;
-  if (!key) throw new Error('ELEVENLABS_API_KEY is not set (see README).');
-  if (!voice) throw new Error('No voice id. Set ELEVENLABS_VOICE_ID or config/channel.json voice.voice_id');
+  const voices = fs.existsSync('config/voices.json') ? JSON.parse(fs.readFileSync('config/voices.json', 'utf8')) : await listVoices(key);
 
-  const res = await proxyFetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice}/with-timestamps`, {
-    method: 'POST',
-    headers: { 'xi-api-key': key, 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      text: fullText(story),
-      model_id: cfg.voice.model_id || 'eleven_multilingual_v2',
-      voice_settings: cfg.voice.settings,
-    }),
-  });
-  if (!res.ok) throw new Error(`ElevenLabs ${res.status}: ${await res.text()}`);
-  const data = await res.json();
-  fs.writeFileSync(path.join(dir, 'voice.mp3'), Buffer.from(data.audio_base64, 'base64'));
-  fs.writeFileSync(path.join(dir, 'alignment.json'), JSON.stringify(data.alignment));
-  console.log('voice: saved voice.mp3 + alignment.json');
+  const narrator = resolve(story.narrator || process.env.ELEVENLABS_VOICE_ID || cfg.voice.voice_id, voices) || defaultNarrator(voices);
+  if (!narrator) throw new Error('No voices on this ElevenLabs account.');
+
+  // group consecutive lines that use the same voice into one request (sounds more natural)
+  const groups = [];
+  for (const sc of story.scenes) {
+    const v = resolve(sc.voice, voices) || narrator;
+    if (sc.voice && !resolve(sc.voice, voices)) console.warn(`voice: "${sc.voice}" not found, using narrator ${narrator.name}`);
+    const last = groups[groups.length - 1];
+    if (last && last.voice.id === v.id) last.text += ' ' + sc.line.trim(); else groups.push({ voice: v, text: sc.line.trim() });
+  }
+
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'voice-'));
+  const files = [], al = { characters: [], character_start_times_seconds: [], character_end_times_seconds: [] };
+  let offset = 0;
+  for (const [i, g] of groups.entries()) {
+    const res = await proxyFetch(`${API}/text-to-speech/${g.voice.id}/with-timestamps`, {
+      method: 'POST',
+      headers: { 'xi-api-key': key, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: g.text, model_id: cfg.voice.model_id || 'eleven_multilingual_v2', voice_settings: cfg.voice.settings }),
+    });
+    if (!res.ok) throw new Error(`ElevenLabs ${res.status}: ${await res.text()}`);
+    const data = await res.json();
+    const f = path.join(tmp, `${i}.mp3`);
+    fs.writeFileSync(f, Buffer.from(data.audio_base64, 'base64'));
+    files.push(f);
+    if (i > 0) { al.characters.push(' '); al.character_start_times_seconds.push(offset); al.character_end_times_seconds.push(offset); }
+    al.characters.push(...data.alignment.characters);
+    al.character_start_times_seconds.push(...data.alignment.character_start_times_seconds.map((t) => t + offset));
+    al.character_end_times_seconds.push(...data.alignment.character_end_times_seconds.map((t) => t + offset));
+    offset += duration(f);
+    console.log(`voice: part ${i + 1}/${groups.length} — ${g.voice.name}`);
+  }
+  const list = path.join(tmp, 'list.txt');
+  fs.writeFileSync(list, files.map((f) => `file '${f}'`).join('\n'));
+  execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list, '-c:a', 'libmp3lame', '-b:a', '192k', path.join(dir, 'voice.mp3')]);
+  fs.writeFileSync(path.join(dir, 'alignment.json'), JSON.stringify(al));
+  fs.rmSync(tmp, { recursive: true, force: true });
+  console.log(`voice: saved voice.mp3 + alignment.json (narrator: ${narrator.name}, ${new Set(groups.map((g) => g.voice.name)).size} voice(s))`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  makeVoice(process.argv[2]).catch((e) => { console.error(e.message); process.exit(1); });
+  const arg = process.argv[2];
+  (async () => {
+    if (arg === '--list') {
+      loadEnv();
+      if (!process.env.ELEVENLABS_API_KEY) throw new Error('ELEVENLABS_API_KEY is not set.');
+      for (const v of await listVoices(process.env.ELEVENLABS_API_KEY))
+        console.log(`${v.name} — ${Object.values(v.labels).join(', ')}${v.description ? ' — ' + v.description.slice(0, 80) : ''}`);
+    } else await makeVoice(arg);
+  })().catch((e) => { console.error(e.message); process.exit(1); });
 }

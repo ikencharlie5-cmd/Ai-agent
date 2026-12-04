@@ -25,7 +25,12 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 2. **Idea:** read `memory/learnings.md`, then pick from `ideas/bank.md` (or write a better one that fits the learnings).
    Add 2–3 fresh ideas to the bank every run so it never runs dry. Next slug = next number, e.g. `002-the-janitor`.
 3. **Script:** write `videos/<slug>/story.json` (format below).
-4. **Voice:** `node pipeline/voice.mjs videos/<slug>` (ElevenLabs, saves `voice.mp3` + word timings).
+4. **Voice:** you pick the voices. Run `node pipeline/voice.mjs --list` (saves `config/voices.json`) if you haven't
+   this session, then set `narrator` in story.json to a voice that fits the story (warm storyteller for sad/heartfelt,
+   brighter for funny). When a character says a line out loud, give that scene `"voice"` with a voice that fits them
+   (old man → older male voice, kid → young voice). Use 1–3 voices per video, keep the same voice for the same
+   character, and vary narrators across videos so you can learn which does best (note it in `meta.json`).
+   Then `node pipeline/voice.mjs videos/<slug>` (saves `voice.mp3` + word timings).
 5. **Scenes:** `node pipeline/render.mjs videos/<slug> --stills` then **look at every still** in
    `videos/<slug>/stills/`. Fix anything bad in story.json and re-run stills: faces hidden, camera in a wall,
    characters overlapping or off screen, night too dark, captions covering a face. Do at least one fix pass.
@@ -61,7 +66,7 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 ## story.json format
 ```json
 {
-  "slug": "002-the-janitor", "title": "YouTube title", "hook": "On-screen hook text", "moral": "...",
+  "slug": "002-the-janitor", "title": "YouTube title", "hook": "On-screen hook text", "moral": "...", "narrator": "<voice name>",
   "cast": { "max": { "shirt": "#3d7dd6", "pants": "#2f3b52", "hair": "#1e1a16", "hairStyle": "spiky", "skin": "#c98e62" } },
   "scenes": [
     { "line": "Narration for this scene.",
@@ -79,6 +84,7 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
   `glasses` (true), `jacket` (color), `height` (0.8 kid … 1.15 adult)
 - **actions:** idle, walk, run (+`to`, `then`), wave, talk, sad, cry, happy, cheer, smile, jump, sit, sit_sad, lie,
   point, give, hug, think, shock, angry, fall
+- `voice` (per scene, optional): voice name for that line, e.g. when a character speaks. Default = `narrator`.
 - facing: `face: "<actorId>"`, or `yaw` in radians; walking actors face where they go
 - **props:** tree, pine, bush, rock, grass, flower, house, building, bench, lamp, table, chair, car, fence,
   campfire, crate, bed, door, cloud (`variant` 0–3 changes colors). Sets already scatter scenery in a ring
@@ -104,5 +110,5 @@ vertices snapped to a 2px grid, 6 colour levels with Bayer dithering, flat shadi
 
 ## Setup checks (start of every run)
 `npm install` if `node_modules` is missing (if Chrome isn't found, set `CHROME_PATH`).
-Needs `ELEVENLABS_API_KEY` (+ `ELEVENLABS_VOICE_ID` or `config.voice.voice_id`) and the Composio YouTube connection.
+Needs `ELEVENLABS_API_KEY` (network access to `api.elevenlabs.io`) and the Composio YouTube connection.
 If something's missing, still do everything you can (script, stills, silent render with `--silent`) and say clearly what Charlie needs to set up.
