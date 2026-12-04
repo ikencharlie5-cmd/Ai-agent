@@ -1,4 +1,5 @@
 // YouTube posting + stats through Composio (see composio.mjs).
+//   node pipeline/youtube.mjs post-text videos/<slug> → post.txt (title/description/tags) for posting by hand
 //   node pipeline/youtube.mjs upload videos/<slug>   → posts final.mp4 publicly, saves id/url in meta.json
 //   node pipeline/youtube.mjs stats                  → refreshes stats for every posted video
 //   node pipeline/youtube.mjs banner <image.png>     → sets the channel banner
@@ -75,6 +76,18 @@ function uploadCopy(dir) {
   return out;
 }
 
+// Manual posting: writes videos/<slug>/post.txt with the title, description and tags to paste into YouTube Studio.
+function postText(dir) {
+  const story = JSON.parse(fs.readFileSync(path.join(dir, 'story.json'), 'utf8'));
+  let title = story.title.trim();
+  if (title.length > 70) title = title.slice(0, 69).replace(/\s+\S*$/, '') + '…';
+  const desc = [story.description || story.hook, story.moral, '', cfg.youtube.description_footer].filter((x) => x !== undefined).join('\n');
+  const tags = [...new Set([...cfg.youtube.default_tags, ...(story.tags || [])])];
+  const txt = `TITLE\n${title}\n\nDESCRIPTION\n${desc}\n\nTAGS\n${tags.join(', ')}\n`;
+  fs.writeFileSync(path.join(dir, 'post.txt'), txt);
+  console.log(txt);
+}
+
 async function upload(dir) {
   const story = JSON.parse(fs.readFileSync(path.join(dir, 'story.json'), 'utf8'));
   const metaPath = path.join(dir, 'meta.json');
@@ -119,8 +132,27 @@ async function waitProcessed(id) {
   return 'timeout';
 }
 
+// Videos Charlie uploads by hand: find them on the channel by title and save their ids in meta.json.
+async function linkManual(dirs) {
+  const todo = dirs.map((d) => [d, JSON.parse(fs.readFileSync(path.join(d, 'meta.json'), 'utf8'))]).filter(([, m]) => !m.youtube_id);
+  if (!todo.length) return;
+  const r = await app('YOUTUBE_LIST_CHANNEL_VIDEOS', { mine: true, part: 'snippet', maxResults: 50 });
+  const items = r.data?.items || [];
+  const norm = (x) => String(x || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 40);
+  for (const [d, m] of todo) {
+    const t = norm(JSON.parse(fs.readFileSync(path.join(d, 'story.json'), 'utf8')).title);
+    const hit = items.find((it) => norm(it.snippet?.title) === t);
+    const id = hit?.snippet?.resourceId?.videoId || hit?.contentDetails?.videoId;
+    if (!id) continue;
+    Object.assign(m, { status: 'posted', youtube_id: id, url: `https://youtube.com/shorts/${id}`, posted_at: hit.snippet.publishedAt, title_posted: hit.snippet.title });
+    fs.writeFileSync(path.join(d, 'meta.json'), JSON.stringify(m, null, 1));
+    console.log(`linked ${path.basename(d)} → ${m.url}`);
+  }
+}
+
 async function stats() {
   const dirs = fs.readdirSync('videos').map((s) => path.join('videos', s)).filter((d) => fs.existsSync(path.join(d, 'meta.json')));
+  await linkManual(dirs);
   const posted = dirs.map((d) => [d, JSON.parse(fs.readFileSync(path.join(d, 'meta.json'), 'utf8'))]).filter(([, m]) => m.youtube_id);
   if (!posted.length) { console.log('no posted videos'); return; }
   const r = await app('YOUTUBE_GET_VIDEO_DETAILS_BATCH', { id: posted.map(([, m]) => m.youtube_id), parts: ['statistics', 'status', 'contentDetails'] });
@@ -159,6 +191,7 @@ async function banner(file) {
 const [cmd, arg] = process.argv.slice(2);
 try {
   if (cmd === 'upload') await upload(arg);
+  else if (cmd === 'post-text') postText(arg);
   else if (cmd === 'stats') await stats();
   else if (cmd === 'channel') await channel();
   else if (cmd === 'banner') await banner(arg);

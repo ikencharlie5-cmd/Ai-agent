@@ -4,7 +4,7 @@
   "platforms": [
     "youtube_shorts"
   ],
-  "auto_post": true,
+  "auto_post": false,
   "videos_per_run": 1,
   "target_length_sec": [
     110,

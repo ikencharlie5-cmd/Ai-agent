@@ -41,12 +41,11 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 6. **Render:** `node pipeline/render.mjs videos/<slug>`. It takes **~2 min** (longer for long videos), so run it in the background and
    wait for it, never with a short timeout. Then check 3–4 frames
    (`ffmpeg -ss <t> -i final.mp4 -frames:v 1 /tmp/f.jpg`), and play the start to confirm audio is there.
-7. **Post** (if `config/channel.json` → `auto_post` is true): `node pipeline/youtube.mjs upload videos/<slug>`.
-   It posts `final.mp4` as public through Composio (compresses a copy if big, sends it in pieces, ~3 min) and saves the
-   video id + URL in `meta.json`. Before that, make sure story.json has a `title` ≤ 70 chars with a curiosity gap (not
-   clickbait lies) and `tags` (3 story-specific ones; config tags are added). Description = hook + moral + footer.
-   If it fails with a Composio auth error, set status `rendered`, log "needs Composio", and keep going.
-8. **Stats** (for every posted video): `node pipeline/youtube.mjs stats` saves views, likes, comments in each
+7. **Post:** Charlie uploads by hand (`auto_post` is false — Composio's shared YouTube quota was unreliable and its
+   upload tool broke files). Make sure story.json has a `title` ≤ 70 chars with a curiosity gap (not clickbait lies) and
+   `tags` (3 story-specific; config tags are added), run `node pipeline/youtube.mjs post-text videos/<slug>` (writes
+   `post.txt`), then send Charlie `final.mp4` + the post text. `youtube.mjs upload` still exists if `auto_post` is turned back on.
+8. **Stats** (for every posted video): `node pipeline/youtube.mjs stats` finds Charlie's uploads by title, then saves views, likes, comments in each
    `meta.json` → `stats` with `checked_at`.
    Then update `memory/learnings.md`: compare hooks, story types, length, first-scene shot, settings, titles.
    Only write a learning when 2+ videos back it up, and include the evidence. Remove learnings the data disproves.
