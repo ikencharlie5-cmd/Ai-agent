@@ -1,0 +1,1356 @@
+{
+ "slug": "008-the-backwards-stairs",
+ "title": "Why Castle Stairs Spiral the 'Wrong' Way",
+ "hook": "HE BUILT THE STAIRS BACKWARDS",
+ "description": "A mason built a castle staircase backwards. The architect wanted it torn down. Ten years later, an army stormed the tower.",
+ "moral": "Backwards to them. Genius to the king.",
+ "narrator": "Liam",
+ "voice_speed": 1.05,
+ "look": "cartoon",
+ "music": "beat_chase.mp3",
+ "tags": [
+  "castle",
+  "history",
+  "medieval"
+ ],
+ "thumb": {
+  "scene": 7,
+  "text": "HE BUILT THE STAIRS BACKWARDS"
+ },
+ "cast": {
+  "bram": {
+   "skin": "#d9a77a",
+   "shirt": "#efe3c8",
+   "jacket": "#8a6440",
+   "pants": "#4a3b2e",
+   "hair": "#7a4a22",
+   "hairStyle": "short",
+   "beard": "#7a4a22",
+   "height": 1.02
+  },
+  "king": {
+   "skin": "#f2c9a0",
+   "shirt": "#7a2a8a",
+   "jacket": "#d9b24a",
+   "pants": "#3a1f4a",
+   "hair": "#9a9a9a",
+   "hairStyle": "bald",
+   "beard": "#cfcfcf",
+   "crown": true,
+   "height": 1.08
+  },
+  "arch": {
+   "skin": "#f2c9a0",
+   "shirt": "#f2f2f2",
+   "jacket": "#2a3a6a",
+   "pants": "#1f2330",
+   "hair": "#1e1a16",
+   "hairStyle": "short",
+   "glasses": true,
+   "height": 1.05
+  },
+  "g1": {
+   "shirt": "#3d5a8a",
+   "pants": "#2a2f3a",
+   "hairStyle": "cap",
+   "capColor": "#2a3550",
+   "skin": "#c98e62",
+   "sword": true
+  },
+  "g2": {
+   "shirt": "#8a3d3d",
+   "pants": "#2a2f3a",
+   "hairStyle": "cap",
+   "capColor": "#5a2a2a",
+   "skin": "#f2c9a0",
+   "sword": true
+  },
+  "i1": {
+   "skin": "#c98e62",
+   "shirt": "#3a3a44",
+   "jacket": "#6a6e78",
+   "pants": "#2a2a30",
+   "hairStyle": "cap",
+   "capColor": "#5a1f1f",
+   "sword": true
+  },
+  "i2": {
+   "skin": "#f2c9a0",
+   "shirt": "#3a3a44",
+   "jacket": "#6a6e78",
+   "pants": "#2a2a30",
+   "hairStyle": "cap",
+   "capColor": "#5a1f1f",
+   "sword": true
+  },
+  "i3": {
+   "skin": "#a86e4a",
+   "shirt": "#3a3a44",
+   "jacket": "#6a6e78",
+   "pants": "#2a2a30",
+   "hairStyle": "cap",
+   "capColor": "#5a1f1f",
+   "sword": true
+  },
+  "i4": {
+   "skin": "#e8b48c",
+   "shirt": "#3a3a44",
+   "jacket": "#6a6e78",
+   "pants": "#2a2a30",
+   "hairStyle": "cap",
+   "capColor": "#5a1f1f",
+   "sword": true
+  },
+  "n1": {
+   "shirt": "#3bb36f",
+   "hairStyle": "bun",
+   "hair": "#2a1a10",
+   "skin": "#f2c9a0"
+  },
+  "n2": {
+   "shirt": "#e0a030",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "Eight hundred years ago, a mason built a castle staircase completely backwards.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "bram",
+     "pos": [
+      0.65,
+      -1.13
+     ],
+     "y": 0.8,
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "crane",
+     "lookY": 2.5,
+     "zoom": 0.45
+    },
+    {
+     "shot": "close",
+     "target": "bram",
+     "move": "push",
+     "angle": 165
+    }
+   ]
+  },
+  {
+   "line": "And that mistake ended up saving the whole kingdom.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -20
+    ],
+    "move": "fly"
+   },
+   "punch": [
+    "saving"
+   ]
+  },
+  {
+   "line": "His name was Bram, and he had built stairs his entire life.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "bram",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      1.6,
+      -0.6
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "bram",
+    "move": "push"
+   }
+  },
+  {
+   "line": "The king wanted a new tower. The tallest in the land.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "low",
+     "target": "king",
+     "move": "push"
+    }
+   ],
+   "punch": [
+    "tallest"
+   ]
+  },
+  {
+   "line": "The royal architect drew the plans. Stairs turning the normal way.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "arch",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      3.4,
+      0.5
+     ],
+     "action": "idle",
+     "face": "arch"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -1
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "arch",
+    "move": "push"
+   }
+  },
+  {
+   "line": "But Bram built them turning the other way.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "bram",
+     "pos": [
+      -1.13,
+      -0.65
+     ],
+     "y": 1.55,
+     "action": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "bram",
+     "move": "push",
+     "angle": -105
+    }
+   ]
+  },
+  {
+   "line": "The architect was furious.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "arch",
+     "pos": [
+      -3,
+      1
+     ],
+     "action": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "arch",
+    "move": "crash"
+   },
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "furious"
+   ]
+  },
+  {
+   "line": "You built it backwards! Tear it down!",
+   "set": "room",
+   "voice": "Roger",
+   "speaker": "arch",
+   "actors": [
+    {
+     "id": "arch",
+     "pos": [
+      -3,
+      1
+     ],
+     "action": "talk",
+     "face": "bram"
+    },
+    {
+     "id": "bram",
+     "pos": [
+      0.0,
+      -1.3
+     ],
+     "y": 1.05,
+     "action": "sad",
+     "face": "arch"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "arch",
+    "move": "push"
+   },
+   "text": "BACKWARDS?!"
+  },
+  {
+   "line": "The whole court laughed at the mason who couldn't read a plan.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "bram",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "n1",
+     "pos": [
+      -3.2,
+      -1.2
+     ],
+     "action": "happy",
+     "face": "bram"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      3.2,
+      -1
+     ],
+     "action": "cheer",
+     "face": "bram"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "bram",
+     "move": "pull"
+    },
+    {
+     "shot": "close",
+     "target": "bram",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "Even the king said it looked silly.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "king",
+    "move": "push"
+   }
+  },
+  {
+   "line": "But Bram only said one thing.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "bram",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "bram",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "Trust me. One day, you'll see.",
+   "set": "kingdom",
+   "time": "sunset",
+   "voice": "Eric",
+   "speaker": "bram",
+   "actors": [
+    {
+     "id": "bram",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "bram",
+    "move": "push"
+   }
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "room",
+   "actors": [],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "low",
+    "at": [
+     0,
+     0
+    ],
+    "move": "rise",
+    "lookY": 3,
+    "zoom": 1.4
+   }
+  },
+  {
+   "line": "Ten years later, an army marched on the castle.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "i1",
+     "pos": [
+      -3,
+      5
+     ],
+     "to": [
+      -3,
+      1
+     ],
+     "action": "walk"
+    },
+    {
+     "id": "i2",
+     "pos": [
+      0,
+      6
+     ],
+     "to": [
+      0,
+      2
+     ],
+     "action": "walk"
+    },
+    {
+     "id": "i3",
+     "pos": [
+      3,
+      5
+     ],
+     "to": [
+      3,
+      1
+     ],
+     "action": "walk"
+    },
+    {
+     "id": "i4",
+     "pos": [
+      1.5,
+      8
+     ],
+     "to": [
+      1.5,
+      4
+     ],
+     "action": "walk"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "target": "i2",
+     "move": "crane",
+     "angle": 180
+    },
+    {
+     "shot": "medium",
+     "target": "i2",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "army"
+   ],
+   "text": "UH OH"
+  },
+  {
+   "line": "They smashed through the gate in a single night.",
+   "set": "kingdom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "i1",
+     "pos": [
+      -2,
+      2
+     ],
+     "to": [
+      1,
+      -2
+     ],
+     "action": "run"
+    },
+    {
+     "id": "i3",
+     "pos": [
+      2,
+      3
+     ],
+     "to": [
+      3,
+      -1
+     ],
+     "action": "run"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "i1",
+    "move": "whip"
+   },
+   "fx": [
+    "shake",
+    "whoosh"
+   ]
+  },
+  {
+   "line": "The king ran for the tower. The only way up was Bram's backwards staircase.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0.65,
+      -1.13
+     ],
+     "y": 3.8,
+     "action": "run"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "king",
+     "move": "pan",
+     "angle": 165,
+     "zoom": 0.6
+    },
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "rise",
+     "lookY": 3,
+     "zoom": 0.5
+    }
+   ]
+  },
+  {
+   "line": "The invaders charged up after him, swords out.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "i1",
+     "pos": [
+      0.0,
+      -1.3
+     ],
+     "y": 1.05,
+     "action": "angry"
+    },
+    {
+     "id": "i2",
+     "pos": [
+      1.13,
+      -0.65
+     ],
+     "y": 0.55,
+     "action": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "low",
+    "target": "i1",
+    "move": "push",
+    "angle": 195
+   },
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": "And that's when it got weird.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "i1",
+     "pos": [
+      -0.65,
+      -1.13
+     ],
+     "y": 1.3,
+     "action": "think"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "i1",
+    "move": "push",
+    "angle": -135
+   }
+  },
+  {
+   "line": "Every time they tried to swing, their swords smacked into the stone.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "i1",
+     "pos": [
+      -1.13,
+      -0.65
+     ],
+     "y": 1.55,
+     "action": "point"
+    },
+    {
+     "id": "i2",
+     "pos": [
+      0.0,
+      -1.3
+     ],
+     "y": 1.05,
+     "action": "point"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "i1",
+     "move": "shake",
+     "angle": -105
+    },
+    {
+     "shot": "close",
+     "target": "i2",
+     "move": "crash",
+     "angle": 195
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "punch": [
+    "smacked"
+   ],
+   "text": "CLANG"
+  },
+  {
+   "line": "Swing. Clang. Swing. Clang.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "i2",
+     "pos": [
+      -0.65,
+      -1.13
+     ],
+     "y": 1.3,
+     "action": "angry"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "i2",
+     "move": "crash",
+     "angle": -135
+    },
+    {
+     "shot": "extreme",
+     "target": "i2",
+     "move": "crash",
+     "angle": -135
+    }
+   ],
+   "punch": [
+    "clang"
+   ]
+  },
+  {
+   "line": "But the guards coming down? They had all the room in the world.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "g1",
+     "pos": [
+      1.3,
+      0.0
+     ],
+     "y": 3.3,
+     "action": "cheer"
+    },
+    {
+     "id": "g2",
+     "pos": [
+      0.65,
+      -1.13
+     ],
+     "y": 3.8,
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "g1",
+    "move": "push",
+    "angle": 105
+   }
+  },
+  {
+   "line": "Two guards held the whole tower against an entire army.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "g1",
+     "pos": [
+      1.13,
+      0.65
+     ],
+     "y": 3.05,
+     "action": "point"
+    },
+    {
+     "id": "g2",
+     "pos": [
+      1.13,
+      -0.65
+     ],
+     "y": 3.55,
+     "action": "cheer"
+    },
+    {
+     "id": "i1",
+     "pos": [
+      -1.13,
+      0.65
+     ],
+     "y": 2.05,
+     "action": "shock"
+    },
+    {
+     "id": "i2",
+     "pos": [
+      -1.13,
+      -0.65
+     ],
+     "y": 1.55,
+     "action": "shock"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "move": "orbit",
+    "lookY": 2.8,
+    "zoom": 0.55
+   },
+   "text": "2 VS AN ARMY",
+   "punch": [
+    "entire"
+   ]
+  },
+  {
+   "line": "By sunrise, the invaders gave up and went home.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "i1",
+     "pos": [
+      0,
+      1
+     ],
+     "to": [
+      -2,
+      7
+     ],
+     "action": "walk"
+    },
+    {
+     "id": "i2",
+     "pos": [
+      2,
+      1
+     ],
+     "to": [
+      0,
+      7
+     ],
+     "action": "walk"
+    },
+    {
+     "id": "i3",
+     "pos": [
+      -2,
+      1
+     ],
+     "to": [
+      -4,
+      7
+     ],
+     "action": "walk"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "i2",
+    "move": "pull",
+    "angle": 200
+   },
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "So how does a staircase win a sword fight?",
+   "set": "room",
+   "actors": [
+    {
+     "id": "bram",
+     "pos": [
+      -3,
+      1
+     ],
+     "action": "think"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "bram",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Most people swing a sword with their right hand.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "i1",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "i1",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Climbing these stairs, the stone column sits right next to your sword arm.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "i1",
+     "pos": [
+      -1.3,
+      -0.0
+     ],
+     "y": 1.8,
+     "action": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "i1",
+    "move": "push",
+    "angle": -75
+   }
+  },
+  {
+   "line": "No room to swing.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "i1",
+     "pos": [
+      -1.3,
+      -0.0
+     ],
+     "y": 1.8,
+     "action": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "i1",
+    "move": "push",
+    "angle": -75
+   },
+   "punch": [
+    "room"
+   ]
+  },
+  {
+   "line": "But coming down, your sword arm swings out into the open side.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "g1",
+     "pos": [
+      -0.0,
+      1.3
+     ],
+     "y": 2.55,
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "g1",
+    "move": "push",
+    "angle": 15
+   }
+  },
+  {
+   "line": "Same stairs. One side gets all the space.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "g1",
+     "pos": [
+      0.65,
+      1.13
+     ],
+     "y": 2.8,
+     "action": "point"
+    },
+    {
+     "id": "i1",
+     "pos": [
+      -1.3,
+      -0.0
+     ],
+     "y": 1.8,
+     "action": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     0,
+     0
+    ],
+    "move": "spin",
+    "zoom": 0.4
+   }
+  },
+  {
+   "line": "The next morning, the king climbed those stairs to find Bram.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      -0.65,
+      1.13
+     ],
+     "y": 2.3,
+     "action": "walk",
+     "face": "bram"
+    },
+    {
+     "id": "bram",
+     "pos": [
+      1.13,
+      0.65
+     ],
+     "y": 3.05,
+     "action": "shock",
+     "face": "king"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "king",
+    "target2": "bram",
+    "move": "push",
+    "angle": -15
+   }
+  },
+  {
+   "line": "He made him royal builder on the spot.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      -2,
+      0
+     ],
+     "action": "happy",
+     "face": "bram"
+    },
+    {
+     "id": "bram",
+     "pos": [
+      1.8,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "king",
+     "target2": "bram",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "bram",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "And the architect? He got a new job. Sweeping the stairs.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "arch",
+     "pos": [
+      -0.65,
+      -1.13
+     ],
+     "y": 1.3,
+     "action": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "broom",
+     "pos": [
+      1.3,
+      -0.6
+     ],
+     "y": 1.3
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "arch",
+    "move": "push",
+    "angle": -135
+   },
+   "text": "DEMOTED"
+  },
+  {
+   "line": "People still argue about whether this is really why castle stairs spiral.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -20
+    ],
+    "move": "pull"
+   }
+  },
+  {
+   "line": "But it all started when a mason built a castle staircase completely backwards.",
+   "set": "room",
+   "actors": [
+    {
+     "id": "bram",
+     "pos": [
+      0.65,
+      -1.13
+     ],
+     "y": 0.8,
+     "action": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "spiral",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "bram",
+     "move": "pull",
+     "angle": 165
+    },
+    {
+     "shot": "close",
+     "target": "bram",
+     "move": "push",
+     "angle": 165
+    }
+   ]
+  }
+ ]
+}

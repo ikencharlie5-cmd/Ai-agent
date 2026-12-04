@@ -229,6 +229,12 @@ export const PROPS = {
     m.mat('glass').box({ size: [9, 0.05, 80], pos: [0, 0.05, 0], color: '#3fa7d6' });
     for (const x of [-4.8, 4.8]) m.mat('stone').box({ size: [0.8, 0.25, 80], pos: [x, 0.1, 0], color: '#8a8478' });
   }),
+  spiral: () => model('spiral', (m) => {           // spiral staircase around a stone column: 24 steps, 30° each, +0.25 high each.
+    // step k sits at angle θ=k·30° (x = 1.3cosθ, z = -1.3sinθ), top y = 0.25k + 0.3 → stand actors there (spiral turns anticlockwise from above going up)
+    m.mat('stone').cyl({ h: 6.6, r: 0.42, seg: 12, pos: [0, 3.3, 0], color: '#5a564f' });
+    for (let k = 0; k < 24; k++) { const a = k * 30;
+      m.mat('stone').box({ size: [1.9, 0.22, 0.75], pos: [Math.cos(a * Math.PI / 180) * 1.3, 0.19 + k * 0.25, -Math.sin(a * Math.PI / 180) * 1.3], rot: [0, a, 0], color: k % 2 ? '#6f6a62' : '#7d776d' }); }
+  }),
   cloud: (v = 0) => model('cloud' + v, (m) => {
     [[0, 0, 0, 1.6], [1.5, -0.2, 0.2, 1.1], [-1.4, -0.25, 0, 1.15], [0.6, 0.6, -0.2, 1.0]].forEach(([x, y, z, s], i) =>
       m.sphere({ r: s, seg: 8, rings: 5, pos: [x, y, z], color: '#ffffff', jitter: 0.08, seed: v + i, smooth: false }));

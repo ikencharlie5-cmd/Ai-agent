@@ -101,7 +101,13 @@ function drawCharacter(g, L, p) {
   const arm = (sx, a, hand) => {
     const x0 = sx * 52, y0 = shY + 14;
     const [hx, hy] = hand || [x0 + sx * Math.sin(a) * 92, y0 + Math.cos(a) * 92];
-    return () => { limb(g, x0, y0, hx, hy, 24, L.jacket || L.shirt); shape(g, L.skin, () => g.arc(hx, hy, 14, 0, Math.PI * 2)); };
+    const sword = L.sword && sx > 0; // sword: true → a cartoon sword in the right hand, pointing along the arm
+    return () => { limb(g, x0, y0, hx, hy, 24, L.jacket || L.shirt);
+      if (sword) { const d = Math.hypot(hx - x0, hy - y0) || 1, ux = (hx - x0) / d, uy = (hy - y0) / d;
+        shape(g, '#d9dee6', () => { g.moveTo(hx + uy * 9, hy - ux * 9); g.lineTo(hx + ux * 95 + uy * 7, hy + uy * 95 - ux * 7); g.lineTo(hx + ux * 112, hy + uy * 112);
+          g.lineTo(hx + ux * 95 - uy * 7, hy + uy * 95 + ux * 7); g.lineTo(hx - uy * 9, hy + ux * 9); g.closePath(); }, 5);
+        limb(g, hx + ux * 8 - uy * 22, hy + uy * 8 + ux * 22, hx + ux * 8 + uy * 22, hy + uy * 8 - ux * 22, 10, '#b8923a'); }
+      shape(g, L.skin, () => g.arc(hx, hy, 14, 0, Math.PI * 2)); };
   };
   const armL = arm(-1, p.armL, p.handL), armR = arm(1, p.armR, p.handR);
 
