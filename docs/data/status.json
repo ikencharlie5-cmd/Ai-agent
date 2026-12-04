@@ -1,13 +1,14 @@
 {
-  "updated": "2026-12-04T01:46:02.746Z",
+  "updated": "2026-12-04T02:04:53.774Z",
   "channel": {
-    "name": "TBD",
+    "name": "Lowpoly Lore",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "idle",
-    "msg": "003-the-sandwich re-rendered: shadow flicker fixed, motion QA added. Not posted: needs Composio.",
-    "time": "2026-12-04T01:45:40.669Z"
+    "step": "post",
+    "video": "003-the-sandwich",
+    "msg": "Uploading to YouTube via Composio",
+    "time": "2026-12-04T02:03:01.173Z"
   },
   "totals": {
     "views": 0,
@@ -170,6 +171,12 @@
   ],
   "learnings": [],
   "log": [
+    {
+      "time": "2026-12-04T02:03:01.173Z",
+      "step": "post",
+      "video": "003-the-sandwich",
+      "msg": "Uploading to YouTube via Composio"
+    },
     {
       "time": "2026-12-04T01:45:40.669Z",
       "step": null,

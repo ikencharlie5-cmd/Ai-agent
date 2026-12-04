@@ -1,6 +1,6 @@
 {
   "slug": "002-the-janitor",
-  "title": "He mocked the janitor\u2026 then learned who paid his school fees",
+  "title": "He mocked the janitor… then learned who paid his school fees",
   "hook": "He laughed at the janitor every day",
   "moral": "Respect everyone. You never know their story.",
   "narrator": "George",
@@ -433,5 +433,10 @@
         "move": "pull"
       }
     }
+  ],
+  "tags": [
+    "janitor",
+    "plot twist",
+    "respect"
   ]
 }

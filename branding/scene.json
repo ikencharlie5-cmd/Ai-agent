@@ -1,0 +1,145 @@
+{
+ "slug": "branding",
+ "title": "",
+ "hook": "",
+ "narrator": "",
+ "cast": {
+  "gus": {
+   "shirt": "#f2f2f2",
+   "pants": "#3a3a44",
+   "hair": "#4a3020",
+   "hairStyle": "short",
+   "skin": "#e3b48c",
+   "jacket": "#c0392b",
+   "height": 1.1
+  },
+  "boss": {
+   "shirt": "#2a2a33",
+   "pants": "#1e1e24",
+   "hair": "#1e1a16",
+   "hairStyle": "bald",
+   "beard": "#1e1a16",
+   "skin": "#f2c9a0",
+   "height": 1.15,
+   "jacket": "#7a1a1a"
+  },
+  "pip": {
+   "shirt": "#7a8a99",
+   "pants": "#4a4a55",
+   "hair": "#e0b050",
+   "hairStyle": "spiky",
+   "skin": "#c98e62",
+   "height": 0.8
+  },
+  "king": {
+   "shirt": "#7a2a8a",
+   "pants": "#2a1a3a",
+   "hair": "#e0b050",
+   "hairStyle": "spiky",
+   "skin": "#c98e62",
+   "height": 1.15,
+   "jacket": "#d9b24a"
+  },
+  "c1": {
+   "shirt": "#3bb36f",
+   "hairStyle": "long",
+   "hair": "#2a1a10"
+  },
+  "c2": {
+   "shirt": "#e0a030",
+   "hairStyle": "cap",
+   "capColor": "#3d7dd6"
+  },
+  "c3": {
+   "shirt": "#d63d8a",
+   "hairStyle": "bun",
+   "height": 0.85
+  },
+  "hermit": {
+   "shirt": "#8a7a5a",
+   "pants": "#5a4a3a",
+   "hair": "#e8e8e8",
+   "hairStyle": "long",
+   "beard": "#f0f0f0",
+   "skin": "#d9a77a",
+   "height": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "line": "banner",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "king",
+     "pos": [
+      -3.2,
+      0.8
+     ],
+     "action": "point",
+     "face": "gus"
+    },
+    {
+     "id": "pip",
+     "pos": [
+      2.6,
+      0.6
+     ],
+     "action": "jump"
+    },
+    {
+     "id": "boss",
+     "pos": [
+      5.2,
+      1.6
+     ],
+     "action": "shock",
+     "face": "gus"
+    },
+    {
+     "id": "hermit",
+     "pos": [
+      -5.8,
+      1.8
+     ],
+     "action": "wave"
+    }
+   ],
+   "camera": {
+    "shot": "low",
+    "target": "gus",
+    "move": "push",
+    "zoom": 1.5
+   }
+  },
+  {
+   "line": "pfp",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "gus",
+    "move": "push"
+   }
+  }
+ ]
+}

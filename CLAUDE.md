@@ -41,12 +41,13 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 6. **Render:** `node pipeline/render.mjs videos/<slug>`. It takes **~2 min** (longer for long videos), so run it in the background and
    wait for it, never with a short timeout. Then check 3–4 frames
    (`ffmpeg -ss <t> -i final.mp4 -frames:v 1 /tmp/f.jpg`), and play the start to confirm audio is there.
-7. **Post** (if `config/channel.json` → `auto_post` is true) with the **Composio YouTube tools**: upload `final.mp4`
-   as public, title ≤ 70 chars with a curiosity gap (not clickbait lies), description = 1–2 lines + moral +
-   `youtube.description_footer`, tags from config + 3 story-specific ones. Save the video id + URL in `meta.json`.
-   If Composio isn't connected, set status `rendered`, log "needs Composio", and keep going.
-8. **Stats** (for every posted video): use Composio YouTube tools to get views, likes, comments (and average view
-   percentage / retention if available). Save in `meta.json` → `stats` with `checked_at`.
+7. **Post** (if `config/channel.json` → `auto_post` is true): `node pipeline/youtube.mjs upload videos/<slug>`.
+   It posts `final.mp4` as public through Composio (compresses a copy if big, sends it in pieces, ~3 min) and saves the
+   video id + URL in `meta.json`. Before that, make sure story.json has a `title` ≤ 70 chars with a curiosity gap (not
+   clickbait lies) and `tags` (3 story-specific ones; config tags are added). Description = hook + moral + footer.
+   If it fails with a Composio auth error, set status `rendered`, log "needs Composio", and keep going.
+8. **Stats** (for every posted video): `node pipeline/youtube.mjs stats` saves views, likes, comments in each
+   `meta.json` → `stats` with `checked_at`.
    Then update `memory/learnings.md`: compare hooks, story types, length, first-scene shot, settings, titles.
    Only write a learning when 2+ videos back it up, and include the evidence. Remove learnings the data disproves.
 9. Mark the idea `[x]` in the bank, rebuild the dashboard, commit, push, `--done`.
@@ -132,6 +133,8 @@ vertices snapped to a 2px grid, 6 colour levels with Bayer dithering, flat shadi
 (`LOWPOLY` in mini3d.js caps segments), 64px code-painted textures. Captions stay crisp at full res.
 
 ## Files
+- `pipeline/youtube.mjs` upload/stats/banner via `pipeline/composio.mjs` (Composio Connect MCP; key is injected by the proxy)
+- `pipeline/branding.mjs` channel pfp + banner (`branding/`)
 - `pipeline/` voice, render (three.js + Mini3D in headless Chrome → ffmpeg), dashboard, log
 - `pipeline/scene/mini3d.js` Mini3D modeling engine (from Charlie's Mini3D tool); `assets.js` all models
 - `videos/<slug>/` story.json, meta.json, voice.mp3, alignment.json (final.mp4 + stills are git-ignored)

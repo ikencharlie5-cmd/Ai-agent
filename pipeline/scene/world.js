@@ -542,4 +542,16 @@ window.qaFrame = (t) => {
   for (let k = 0; k < g.length; k++) g[k] = (d[k * 4] * 3 + d[k * 4 + 1] * 6 + d[k * 4 + 2]) / 10 | 0;
   return g;
 };
+// Channel art: render only the 3D picture at a custom low-res size (any aspect), same PS1 look.
+window.renderArt = (t, lw, lh) => {
+  window.__qa = true; // no camera shake
+  gl.width = lw; gl.height = lh; renderer.setSize(lw, lh, false); rt.setSize(lw, lh);
+  camera.aspect = lw / lh; camera.updateProjectionMatrix();
+  let i = timing.scenes.findIndex((sc) => t >= sc.start && t < sc.end);
+  if (i < 0) i = timing.scenes.length - 1;
+  if (i !== built) buildScene(i);
+  const sc = timing.scenes[i], p = Math.min(1, Math.max(0, (t - sc.start) / (sc.end - sc.start)));
+  updateScene(i, t, p); camera.aspect = lw / lh; camera.updateProjectionMatrix(); renderFrame();
+  return gl.toDataURL('image/png');
+};
 window.ready = true;
