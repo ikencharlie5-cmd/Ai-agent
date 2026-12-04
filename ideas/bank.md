@@ -17,3 +17,8 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [ ] A girl draws the same lighthouse every day; the last drawing explains why
 - [ ] A kid trades his skateboard for a "magic" rock; it turns out to be a dragon egg that hatches during a city exam
 - [ ] A lazy guard sleeps through his whole shift; the one night he stays awake, the entire kingdom owes him
+
+## Invention/underdog format (from @RicksClips3000 research)
+- [ ] **The Bridge That Sang** — engineer warned the bridge would shake itself apart in wind; everyone laughed; payoff = cutaway of resonance. Title: "The Bridge That Was Too Perfect"
+- [ ] **Why Sidewalks Have Cracks On Purpose** — a kid cuts lines in fresh concrete, gets yelled at; next summer every smooth sidewalk in town splits except his. Cutaway: heat expansion.
+- [ ] **The Lighthouse With No Fire** — keeper uses a giant glass lens instead of a bigger fire, the town calls it a toy, then the storm. Cutaway: how the lens bends light.
