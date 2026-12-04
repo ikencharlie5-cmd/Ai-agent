@@ -1,14 +1,13 @@
 {
-  "updated": "2026-12-04T00:33:48.686Z",
+  "updated": "2026-12-04T00:35:11.551Z",
   "channel": {
     "name": "TBD",
     "niche": "Low-poly 3D story shorts: short moral / emotional stories with a twist"
   },
   "current": {
-    "step": "scenes",
-    "video": "002-the-janitor",
-    "msg": "Rendering stills to check every scene",
-    "time": "2026-12-04T00:32:47.800Z"
+    "step": "idle",
+    "msg": "002-the-janitor rendered (41.6s, George + Liam + Bill). Not posted: needs Composio YouTube connection.",
+    "time": "2026-12-04T00:35:10.782Z"
   },
   "totals": {
     "views": 0,
@@ -21,11 +20,11 @@
       "title": "He mocked the janitor… then learned who paid his school fees",
       "hook": "He laughed at the janitor every day",
       "moral": "Respect everyone. You never know their story.",
-      "status": "voiced",
+      "status": "rendered",
       "scenes": 12,
       "script": "Ethan laughed at the school janitor every single day. Old Sam just smiled and kept sweeping. Hey loser, you missed a spot! Everyone laughed. Sam said nothing. Then one night, Ethan's dad sat him down. The money was gone. Ethan would have to leave his school. But the next morning, the principal said his fees were paid. Paid in full, by someone who wanted to stay secret. Days later, Ethan saw who it was. Old Sam, paying at the office. Your grandpa helped me once, son. Now it's my turn. Ethan cried and hugged the man he'd mocked for years. Now they sweep the halls together. Respect everyone. You never know their story.",
-      "thumb": null,
-      "video": null,
+      "thumb": "videos/002-the-janitor/thumb.jpg",
+      "video": "videos/002-the-janitor/video.mp4",
       "stills": [
         "videos/002-the-janitor/scene01.jpg",
         "videos/002-the-janitor/scene02.jpg",
@@ -52,8 +51,8 @@
         "avg_view_pct": null,
         "checked_at": ""
       },
-      "notes": "Picked 'rich kid mocks janitor' — first idea in the bank and a strong 'hidden kindness' twist like 001. Narrator George (warm British storyteller) for a heartfelt story; Liam for Ethan's taunt, Bill (older male) for Sam's reveal line. 12 scenes, twist at scene 9 (~75%). First shot: medium two-shot of the mockery so the conflict is visible in second 1. Added a 'broom' prop for the janitor.",
-      "status_label": "voiced"
+      "notes": "Picked 'rich kid mocks janitor' — first idea in the bank and a strong 'hidden kindness' twist like 001. Narrator George (warm British storyteller) for a heartfelt story; Liam for Ethan's taunt, Bill (older male) for Sam's reveal line. 12 scenes, twist at scene 9 (~75%). First shot: medium two-shot of the mockery so the conflict is visible in second 1. Added a 'broom' prop for the janitor. Stills fix pass: Sam showed his back and Ethan blocked his dad when actors used 'face' on each other, so I switched two-shots to cheated 3/4 yaws (~±0.7) with camera angle 0, and tightened scene 9 where the medium shot cropped everyone. Final: 41.6s. Not posted: the Composio YouTube tools aren't connected in this session. Planned title: 'He mocked the janitor… then learned who paid his school fees'.",
+      "status_label": "rendered"
     },
     {
       "slug": "001-the-last-apple",
@@ -71,7 +70,6 @@
     }
   ],
   "ideas": [
-    "The rich kid who mocked the janitor finds out who paid for his school",
     "A girl returns a lost wallet with $2,000 in it; the owner's reaction changes her life",
     "A dog waits at the bus stop every day for an owner who isn't coming back",
     "A boy lies about his grades to his dad, then finds his dad's old report card",
@@ -79,10 +77,31 @@
     "A new kid sits alone at lunch every day until one person sits down",
     "A grandpa keeps fixing the same old bike; nobody knows why until the end",
     "A girl saves every coin for a year; everyone thinks it's for her, it isn't",
-    "A bully gets bullied and the kid he picked on is the only one who helps"
+    "A bully gets bullied and the kid he picked on is the only one who helps",
+    "A boy laughs at his mom's old phone; he finds out what she sold to buy his",
+    "A waiter is fired for feeding a hungry kid for free; the kid comes back years later",
+    "A girl draws the same lighthouse every day; the last drawing explains why"
   ],
   "learnings": [],
   "log": [
+    {
+      "time": "2026-12-04T00:35:10.782Z",
+      "step": null,
+      "video": null,
+      "msg": "002-the-janitor rendered (41.6s, George + Liam + Bill). Not posted: needs Composio YouTube connection."
+    },
+    {
+      "time": "2026-12-04T00:35:03.846Z",
+      "step": "post",
+      "video": "002-the-janitor",
+      "msg": "needs Composio: YouTube tools not connected, video left as rendered"
+    },
+    {
+      "time": "2026-12-04T00:33:50.804Z",
+      "step": "render",
+      "video": "002-the-janitor",
+      "msg": "Rendering final video (~2 min)"
+    },
     {
       "time": "2026-12-04T00:32:47.800Z",
       "step": "scenes",
