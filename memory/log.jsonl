@@ -36,3 +36,4 @@
 {"time":"2026-12-04T03:18:13.182Z","step":"render","video":"005-the-salt-road","msg":"Rendering (118s)"}
 {"time":"2026-12-04T03:24:04.517Z","step":"render","video":"006-the-dancing-bridge","msg":"Rendering (107s)"}
 {"time":"2026-12-04T03:30:02.084Z","step":"render","video":"007-the-eye-patch","msg":"Rendering (116s)"}
+{"time":"2026-12-04T03:36:49.960Z","step":null,"video":null,"msg":"005-007 rendered: salt road, dancing bridge, eye patch"}

@@ -1,6 +1,5 @@
 {
-  "step": "render",
-  "video": "007-the-eye-patch",
-  "msg": "Rendering (116s)",
-  "time": "2026-12-04T03:30:02.084Z"
+  "step": "idle",
+  "msg": "005-007 rendered: salt road, dancing bridge, eye patch",
+  "time": "2026-12-04T03:36:49.960Z"
 }
