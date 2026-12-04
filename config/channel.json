@@ -14,12 +14,13 @@
     "voice_id": "",
     "model_id": "eleven_multilingual_v2",
     "settings": {
-      "stability": 0.32,
+      "stability": 0.26,
       "similarity_boost": 0.8,
-      "style": 0.6,
+      "style": 0.78,
       "use_speaker_boost": true,
-      "speed": 1.1
-    }
+      "speed": 1.2
+    },
+    "tempo": 1.05
   },
   "youtube": {
     "default_tags": [

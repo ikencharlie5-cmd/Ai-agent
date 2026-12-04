@@ -82,6 +82,15 @@ export async function makeVoice(dir) {
   const list = path.join(tmp, 'list.txt');
   fs.writeFileSync(list, files.map((f) => `file '${f}'`).join('\n'));
   execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list, '-c:a', 'libmp3lame', '-b:a', '192k', path.join(dir, 'voice.mp3')]);
+  // tempo: speed the finished voice up without changing pitch (ElevenLabs caps speed at 1.2), and scale the word timings to match
+  const tempo = story.tempo ?? cfg.voice.tempo ?? 1;
+  if (tempo !== 1) {
+    const vf = path.join(dir, 'voice.mp3'), fast = path.join(tmp, 'fast.mp3');
+    execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', vf, '-filter:a', `atempo=${tempo}`, '-c:a', 'libmp3lame', '-b:a', '192k', fast]);
+    fs.copyFileSync(fast, vf);
+    al.character_start_times_seconds = al.character_start_times_seconds.map((t) => t / tempo);
+    al.character_end_times_seconds = al.character_end_times_seconds.map((t) => t / tempo);
+  }
   fs.writeFileSync(path.join(dir, 'alignment.json'), JSON.stringify(al));
   fs.rmSync(tmp, { recursive: true, force: true });
   console.log(`voice: saved voice.mp3 + alignment.json (narrator: ${narrator.name}, ${new Set(groups.map((g) => g.voice.name)).size} voice(s))`);

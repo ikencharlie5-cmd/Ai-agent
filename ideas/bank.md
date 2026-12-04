@@ -33,3 +33,7 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [ ] **Why Bells Ring on Ships in Fog** (kept from above) — or swap for: **The Shepherd Who Counted Sheep With Stones** — a shepherd boy drops a pebble in a bag for each sheep; the village calls it a waste of rocks; the night of the wolf, his count is the only one right. Cutaway: one-to-one counting, the origin of 'calculate' (Latin calculus = pebble).
 - [ ] **The Night Watchman Who Shouted the Hour** — a watchman yells the time every hour all night; the town complains; the night of the fire, everyone already knows the streets. Cutaway: why town criers existed.
 - [ ] **The Fool Who Put Cork in the Bottle** — a monk seals wine with tree bark; the abbot laughs; years later, his is the only cellar that didn't turn to vinegar. Cutaway: cork squeezes in and springs back to seal.
+
+- [x] **Why Do Soldiers Salute?** — 011
+- [ ] **Why Doctors Wash Their Hands** — a young doctor scrubs before every patient and the hospital mocks his 'wasted soap'; then the fever ward. Cutaway: germs you can't see.
+- [ ] **Why We Clink Glasses** — a royal taster splashes drinks together at a feast; the court calls it rude; the poisoned cup gets caught. Cutaway: legend of sloshing drinks to share.

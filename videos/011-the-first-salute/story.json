@@ -1,0 +1,1074 @@
+{
+ "slug": "011-the-first-salute",
+ "title": "Why Do Soldiers Salute?",
+ "hook": "ONE KNIGHT SAVED THE KING",
+ "description": "Every knight kept his visor down. Except Tom. Everyone laughed at him, until a stranger in gold armor walked up to the king.",
+ "moral": "Show your face.",
+ "narrator": "Liam",
+ "look": "cartoon",
+ "music": "beat_chase.mp3",
+ "tags": [
+  "knights",
+  "history",
+  "salute"
+ ],
+ "thumb": {
+  "scene": 16,
+  "shot": 1,
+  "text": "WHY SOLDIERS SALUTE"
+ },
+ "cast": {
+  "tom": {
+   "skin": "#f2c9a0",
+   "shirt": "#7d8691",
+   "jacket": "#9aa3ad",
+   "pants": "#5a626c",
+   "hairStyle": "short",
+   "hair": "#3a2616",
+   "helmet": "#9aa3ad",
+   "visor": "up",
+   "plume": "#3d7dd6"
+  },
+  "k1": {
+   "skin": "#c98e62",
+   "shirt": "#7d8691",
+   "jacket": "#9aa3ad",
+   "pants": "#5a626c",
+   "hairStyle": "short",
+   "hair": "#3a2616",
+   "helmet": "#9aa3ad",
+   "visor": "down",
+   "plume": "#c0392b"
+  },
+  "k2": {
+   "skin": "#e8b48c",
+   "shirt": "#7d8691",
+   "jacket": "#9aa3ad",
+   "pants": "#5a626c",
+   "hairStyle": "short",
+   "hair": "#3a2616",
+   "helmet": "#9aa3ad",
+   "visor": "down",
+   "plume": "#2f8a4a"
+  },
+  "k3": {
+   "skin": "#a86e4a",
+   "shirt": "#7d8691",
+   "jacket": "#9aa3ad",
+   "pants": "#5a626c",
+   "hairStyle": "short",
+   "hair": "#3a2616",
+   "helmet": "#9aa3ad",
+   "visor": "down",
+   "plume": "#e0a030"
+  },
+  "spy": {
+   "skin": "#d9a77a",
+   "shirt": "#b8a050",
+   "jacket": "#d8c070",
+   "pants": "#4a4030",
+   "hairStyle": "short",
+   "hair": "#3a2616",
+   "helmet": "#d8c070",
+   "visor": "down",
+   "plume": "#1c1c22"
+  },
+  "king": {
+   "skin": "#f2c9a0",
+   "shirt": "#7a2a8a",
+   "jacket": "#d9b24a",
+   "pants": "#3a1f4a",
+   "hair": "#9a9a9a",
+   "hairStyle": "bald",
+   "beard": "#cfcfcf",
+   "crown": true,
+   "height": 1.08
+  },
+  "g1": {
+   "shirt": "#3d5a8a",
+   "pants": "#2a2f3a",
+   "hairStyle": "cap",
+   "capColor": "#2a3550",
+   "skin": "#c98e62"
+  },
+  "n1": {
+   "shirt": "#3bb36f",
+   "hairStyle": "bun",
+   "hair": "#2a1a10",
+   "skin": "#f2c9a0"
+  },
+  "n2": {
+   "shirt": "#e0a030",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This is the story of how one knight lifting his visor saved a king.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "tom",
+     "pos": [
+      -1.5,
+      0
+     ],
+     "action": "idle",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      2,
+      0.5
+     ],
+     "action": "shock",
+     "face": "tom"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "target": "tom",
+     "move": "crane"
+    },
+    {
+     "shot": "close",
+     "target": "tom",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "saved"
+   ]
+  },
+  {
+   "line": "And why soldiers still do it every single day.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "tom",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "tom",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Ok so, a thousand years ago, every knight wore a helmet with the visor down.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "k1",
+     "pos": [
+      -3,
+      0
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "k2",
+     "pos": [
+      0,
+      0.4
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "k3",
+     "pos": [
+      3,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "k2",
+    "move": "pan"
+   }
+  },
+  {
+   "line": "Which means you never saw anyone's face. Ever.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "k2",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "k2",
+    "move": "crash"
+   },
+   "text": "NO FACES"
+  },
+  {
+   "line": "Except Tom.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "tom",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "tom",
+    "move": "push"
+   },
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Every time Tom walked past the king, he flipped his visor up.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "tom",
+     "pos": [
+      -4,
+      1
+     ],
+     "to": [
+      -1.2,
+      0.6
+     ],
+     "action": "walk",
+     "then": "wave",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      2,
+      0
+     ],
+     "action": "idle",
+     "face": "tom"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "tom",
+    "target2": "king",
+    "move": "push"
+   }
+  },
+  {
+   "line": "So the king could see exactly who he was.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "tom",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "tom",
+    "move": "push"
+   }
+  },
+  {
+   "line": "The other knights thought this was the dumbest thing ever.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "k1",
+     "pos": [
+      -2.5,
+      0
+     ],
+     "action": "happy",
+     "face": "tom"
+    },
+    {
+     "id": "tom",
+     "pos": [
+      0,
+      1
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "k3",
+     "pos": [
+      2.5,
+      0
+     ],
+     "action": "cheer",
+     "face": "tom"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "tom",
+     "move": "pull"
+    },
+    {
+     "shot": "close",
+     "target": "k1",
+     "move": "crash"
+    }
+   ],
+   "text": "HAHAHA"
+  },
+  {
+   "line": "Bro, it's a helmet, not a door!",
+   "set": "kingdom",
+   "time": "day",
+   "voice": "Harry",
+   "speaker": "k1",
+   "actors": [
+    {
+     "id": "k1",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "face": "tom"
+    },
+    {
+     "id": "tom",
+     "pos": [
+      -3,
+      0.6
+     ],
+     "action": "sad",
+     "face": "k1"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "k1",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Even the king thought it was a little weird.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "king",
+    "move": "push"
+   }
+  },
+  {
+   "line": "But wait, because this is where it gets crazy.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "tom",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "tom",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "The royal tournament. Every knight in the land, lined up in front of the king.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "k1",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "action": "idle",
+     "yaw": 3.14
+    },
+    {
+     "id": "k2",
+     "pos": [
+      -1.5,
+      1
+     ],
+     "action": "idle",
+     "yaw": 3.14
+    },
+    {
+     "id": "tom",
+     "pos": [
+      1.5,
+      1
+     ],
+     "action": "idle",
+     "yaw": 3.14
+    },
+    {
+     "id": "k3",
+     "pos": [
+      4.5,
+      1
+     ],
+     "action": "idle",
+     "yaw": 3.14
+    },
+    {
+     "id": "king",
+     "pos": [
+      0,
+      -4
+     ],
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "fence",
+     "pos": [
+      -4,
+      -2.5
+     ]
+    },
+    {
+     "type": "fence",
+     "pos": [
+      0,
+      -2.8
+     ]
+    },
+    {
+     "type": "fence",
+     "pos": [
+      4,
+      -2.5
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "target": "king",
+     "move": "crane",
+     "angle": 180
+    },
+    {
+     "shot": "wide",
+     "target": "king",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "tournament"
+   ]
+  },
+  {
+   "line": "Then a knight nobody recognized walked right up to the king.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "spy",
+     "pos": [
+      -4,
+      3
+     ],
+     "to": [
+      -1.4,
+      0.4
+     ],
+     "action": "walk",
+     "then": "idle",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      2,
+      0
+     ],
+     "action": "happy",
+     "face": "spy"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "spy",
+    "target2": "king",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Shiny gold armor. Visor down.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "spy",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "low",
+     "target": "spy",
+     "move": "push"
+    },
+    {
+     "shot": "extreme",
+     "target": "spy",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "mono"
+   ]
+  },
+  {
+   "line": "I am Sir Gareth, your most loyal knight.",
+   "set": "kingdom",
+   "time": "day",
+   "voice": "Victor",
+   "speaker": "spy",
+   "actors": [
+    {
+     "id": "spy",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "face": "king"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "spy",
+    "move": "push"
+   }
+  },
+  {
+   "line": "And he reached for the king's crown.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "spy",
+     "pos": [
+      -1.2,
+      0.4
+     ],
+     "action": "give",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      1.4,
+      0
+     ],
+     "action": "shock",
+     "face": "spy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "spy",
+     "target2": "king",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "king",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "punch": [
+    "crown"
+   ],
+   "text": "NO WAY"
+  },
+  {
+   "line": "Then Tom stepped forward and lifted his visor.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "tom",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "tom",
+    "move": "crash"
+   },
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "If you're really Sir Gareth, show us your face!",
+   "set": "kingdom",
+   "time": "day",
+   "voice": "Will",
+   "speaker": "tom",
+   "actors": [
+    {
+     "id": "tom",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "face": "spy"
+    },
+    {
+     "id": "spy",
+     "pos": [
+      3.2,
+      0.5
+     ],
+     "action": "idle",
+     "face": "tom"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "tom",
+    "move": "push"
+   }
+  },
+  {
+   "line": "The stranger froze.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "spy",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "spy",
+    "move": "crash"
+   },
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "froze"
+   ]
+  },
+  {
+   "line": "Every knight turned and stared at him.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "k1",
+     "pos": [
+      -3,
+      1.5
+     ],
+     "action": "point",
+     "face": "spy"
+    },
+    {
+     "id": "spy",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "k3",
+     "pos": [
+      3,
+      1.5
+     ],
+     "action": "point",
+     "face": "spy"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "spy",
+    "move": "push"
+   }
+  },
+  {
+   "line": "He wasn't Sir Gareth. He was a crown thief from across the sea.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "spy",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad",
+     "look": {
+      "visor": "up"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "spy",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "flash"
+   ],
+   "text": "CROWN THIEF"
+  },
+  {
+   "line": "The guards walked him straight out of the kingdom.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "g1",
+     "pos": [
+      -1,
+      1
+     ],
+     "to": [
+      -1,
+      7
+     ],
+     "action": "walk"
+    },
+    {
+     "id": "spy",
+     "pos": [
+      1,
+      1
+     ],
+     "to": [
+      1,
+      7
+     ],
+     "action": "walk",
+     "look": {
+      "visor": "up"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "spy",
+    "move": "pull",
+    "angle": 200
+   },
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "So why did a lifted visor matter so much?",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "tom",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "tom",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Because a visor down means you could be anybody.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "k2",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "k2",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Lifting it shows your face and proves your hand isn't holding a weapon.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "tom",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "wave"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "tom",
+    "move": "push"
+   },
+   "punch": [
+    "proves"
+   ]
+  },
+  {
+   "line": "That night, the king made a new rule.",
+   "set": "kingdom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": {
+    "shot": "low",
+    "target": "king",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Every knight lifts his visor when he meets the king.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "k1",
+     "pos": [
+      -3,
+      0
+     ],
+     "action": "wave",
+     "look": {
+      "visor": "up"
+     }
+    },
+    {
+     "id": "k2",
+     "pos": [
+      0,
+      0.4
+     ],
+     "action": "wave",
+     "look": {
+      "visor": "up"
+     }
+    },
+    {
+     "id": "k3",
+     "pos": [
+      3,
+      0
+     ],
+     "action": "wave",
+     "look": {
+      "visor": "up"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "k2",
+    "move": "pan"
+   },
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Years later, the helmets went away.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly"
+   }
+  },
+  {
+   "line": "But the move stayed. Hand to the forehead.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "g1",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "wave"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "g1",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Today we call it a salute.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "tom",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "wave"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "tom",
+    "move": "push"
+   },
+   "text": "THE SALUTE",
+   "punch": [
+    "salute"
+   ]
+  },
+  {
+   "line": "And it all started because one knight lifting his visor saved a king.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "tom",
+     "pos": [
+      -1.5,
+      0
+     ],
+     "action": "smile",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      2,
+      0.5
+     ],
+     "action": "happy",
+     "face": "tom"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "tom",
+     "target2": "king",
+     "move": "pull"
+    },
+    {
+     "shot": "close",
+     "target": "tom",
+     "move": "push"
+    }
+   ]
+  }
+ ]
+}

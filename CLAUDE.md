@@ -66,8 +66,11 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 ## Story format now: half-true history legends (Charlie prefers these, like @RicksClips3000)
 A "kind of real" legend about an invention or why something exists (lighthouse lens, sidewalk cracks, bridges).
 Arc: underdog has an idea → everyone mocks it (king, town) → disaster → idea saves the day → quick "here's how it
-actually works" payoff shot → loop ending back into the first line. ~70–110s, ~250–330 words, 30–38 scenes.
-Narrator = warm, punchy storyteller (e.g. Chris, voice_speed ~1.08), one voice per main character. Smooth camera,
+actually works" payoff shot → loop ending back into the first line. **~65–80s, ~270–300 words, 28–34 scenes.**
+**Pace (Charlie asked: more engaging voice, talk faster, shorter but not cut):** narrator = the liveliest, most
+excited voices (Liam, Laura, Charlie, Jessica), chatty and reacting ("bro.", "no way."). Leave `voice_speed` unset so
+config applies (ElevenLabs speed 1.2, style 0.78, stability 0.26) plus `tempo` 1.05 (ffmpeg speed-up after TTS, ≈3.9
+words/s; 1.12 was too fast). One voice per main character. Smooth camera,
 fewer stickers/fx than brainrot (save them for the 2–3 biggest beats). The brainrot rules below still apply to the
 hook, mid-hooks, pacing and loop ending.
 
@@ -156,7 +159,7 @@ Default `look` = **cartoon** (`config/channel.json` → `look`; a story can set 
 Charlie loved the cartoon look (2D drawn characters in the 3D world) — keep it.
 - **cartoon:** the toon world below, but characters are flat 2D drawn cartoons (`pipeline/scene/cartoon2d.js`) on
   camera-facing cards with ink outline + blob shadow: big round heads, expressive eyes/mouths, lip sync, every action
-  posed. Extra look keys: `crown` (true), `patch` ('left'/'right' eye patch), `sword` (true, right hand), plus all the usual ones. Characters turn left/right with their facing.
+  posed. Extra look keys: `crown` (true), `patch` ('left'/'right' eye patch), `sword` (true, right hand), `helmet` (steel color), `visor` ('down' hides the face, 'up'), `plume` (color), plus all the usual ones. Characters turn left/right with their facing.
 Charlie asked for "cool art like @RicksClips3000 but more engaging" (see `memory/research-ricks-clips.md`).
 - **toon:** 540×960 render, smooth round Mini3D models (LOWPOLY off), 3-band cel shading, ink outlines from depth
   edges, punchy saturated grade, brighter light, chibi heads (`headScale` 1.35, override per cast). Cartoon emotions:

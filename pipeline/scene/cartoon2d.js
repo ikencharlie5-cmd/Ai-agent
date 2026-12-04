@@ -133,6 +133,16 @@ function drawCharacter(g, L, p) {
   eyes(g, L, hx + fx, hy - 6, p);
   brows(g, L, hx + fx, hy - 44 + (p.browY || 0), p);
   mouth(g, hx + fx * 1.1, hy + 36, p);
+  if (L.helmet) {                                   // knight helmet: helmet: '#9aa3ad' (steel colour), visor: 'down' hides the face, 'up' shows it; plume: colour
+    const steel = typeof L.helmet === 'string' ? L.helmet : '#9aa3ad';
+    if (L.plume) shape(g, L.plume, () => { g.moveTo(hx - 8, hy - R * 0.95); g.quadraticCurveTo(hx + 40, hy - R * 1.7, hx + 70, hy - R * 1.05); g.quadraticCurveTo(hx + 30, hy - R * 1.2, hx + 10, hy - R * 0.9); g.closePath(); }, 5);
+    shape(g, steel, () => { g.arc(hx, hy - 4, R * 1.04, Math.PI * 1.02, Math.PI * 1.98); g.closePath(); }, 6);
+    shape(g, steel, () => { g.rect(hx - R * 1.04, hy - 8, 26, R * 0.95); g.rect(hx + R * 1.04 - 26, hy - 8, 26, R * 0.95); }, 6);
+    if (L.visor === 'down') { shape(g, steel, () => roundRect(g, hx - R * 0.86, hy - 34, R * 1.72, R * 1.25, 30), 6);
+      g.lineWidth = 8; g.strokeStyle = INK; for (const e of [-1, 1]) { g.beginPath(); g.moveTo(hx + fx + e * 28 - 20, hy - 6); g.lineTo(hx + fx + e * 28 + 20, hy - 6); g.stroke(); }
+      for (let k = 0; k < 4; k++) { g.beginPath(); g.arc(hx + fx - 27 + k * 18, hy + 34, 3.5, 0, Math.PI * 2); g.fillStyle = INK; g.fill(); } }
+    else shape(g, steel, () => roundRect(g, hx - R * 0.86, hy - R * 1.02, R * 1.72, 34, 14), 6);
+  }
   if (L.patch) { const e = L.patch === 'right' ? 1 : -1, ex = hx + fx + e * 28, ey = hy - 6;   // pirate eye patch (patch: true | 'left' | 'right')
     g.lineWidth = 7; g.strokeStyle = INK; g.beginPath(); g.moveTo(hx - R * 0.95, hy - 40 - e * 6); g.lineTo(hx + R * 0.95, hy - 22 + e * 6); g.stroke();
     shape(g, '#1c1c22', () => g.ellipse(ex, ey, 24, 27, 0, 0, Math.PI * 2), 6); }
