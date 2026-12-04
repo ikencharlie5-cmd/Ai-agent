@@ -1,0 +1,1 @@
+Check stats only: for every posted video, pull current stats with the Composio YouTube tools, update each meta.json, update memory/learnings.md (with evidence), rebuild the dashboard, commit and push. Then give me a 3-line summary: best video, worst video, and what to try next. $ARGUMENTS

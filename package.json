@@ -1,0 +1,16 @@
+{
+  "name": "content-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "make": "node pipeline/make.mjs",
+    "voice": "node pipeline/voice.mjs",
+    "render": "node pipeline/render.mjs"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0",
+    "three": "^0.170.0",
+    "undici": "^6.0.0"
+  }
+}

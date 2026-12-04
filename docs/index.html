@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Content Agent</title>
+<style>
+:root{color-scheme:dark;--bg:#111214;--panel:#1b1c20;--line:#2c2e34;--ink:#ececee;--mut:#9a9ca4;--acc:#ffd83b;--ok:#5fd38a;--run:#5aa9ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 18px 60px}
+header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}
+h1{margin:0;font-size:26px;letter-spacing:-.01em}h1 span{color:var(--acc)}
+.upd{color:var(--mut);font-size:13px}
+h2{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:30px 0 10px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.now{display:flex;flex-direction:column;gap:14px}
+.now .msg{font-size:18px;font-weight:600}.now .msg small{display:block;font-size:13px;font-weight:400;color:var(--mut)}
+.steps{display:flex;gap:6px;flex-wrap:wrap}
+.step{flex:1 1 90px;padding:9px 10px;border-radius:10px;background:#141518;border:1px solid var(--line);font-size:13px;text-align:center;color:var(--mut)}
+.step.done{color:var(--ok);border-color:#2b4a36}.step.active{color:#0e1a2a;background:var(--run);border-color:var(--run);font-weight:700;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.75}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stat b{display:block;font-size:26px;font-variant-numeric:tabular-nums}.stat small{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.vid{padding:0;overflow:hidden;cursor:pointer;text-align:left;color:inherit;font:inherit}
+.vid img,.vid .ph{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#0c0c0e}
+.vid .ph{display:grid;place-items:center;color:var(--mut);font-size:13px}
+.vid .b{padding:10px 12px}.vid .t{font-weight:600;font-size:14px;line-height:1.3}
+.chip{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;margin-top:6px;border:1px solid var(--line);color:var(--mut)}
+.chip.posted{color:var(--ok);border-color:#2b4a36}.chip.rendered{color:var(--acc);border-color:#4d4420}
+.views{float:right;margin-top:6px;font-size:12px;color:var(--mut)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:760px){.two{grid-template-columns:1fr}}
+ul.list{margin:0;padding-left:18px}ul.list li{margin:5px 0}
+.log{max-height:360px;overflow:auto;font-size:13.5px}.log div{padding:6px 0;border-bottom:1px solid var(--line)}.log time{color:var(--mut);margin-right:8px;font-variant-numeric:tabular-nums}
+dialog{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:16px;max-width:920px;width:calc(100% - 24px);padding:0}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+.dlg{display:grid;grid-template-columns:300px 1fr;gap:18px;padding:18px}@media(max-width:700px){.dlg{grid-template-columns:1fr}}
+.dlg video{width:100%;border-radius:10px;background:#000}
+.dlg h3{margin:0 0 6px}.dlg p{margin:6px 0;color:#cfd1d6}
+.strip{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}.strip img{height:150px;border-radius:6px}
+.x{position:absolute;right:12px;top:10px;background:none;border:0;color:var(--ink);font-size:26px;cursor:pointer}
+.empty{color:var(--mut)}
+a{color:var(--run)}
+</style></head><body><div class="wrap">
+<header><h1>Content <span>Agent</span></h1><div class="upd" id="upd">Loading…</div></header>
+
+<h2>Right now</h2>
+<div class="card now"><div class="msg" id="nowMsg">…</div><div class="steps" id="steps"></div></div>
+
+<h2>Channel</h2>
+<div class="stats" id="stats"></div>
+
+<h2>Videos</h2>
+<div class="grid" id="videos"></div>
+
+<div class="two">
+  <div><h2>What the agent learned</h2><div class="card"><ul class="list" id="learn"></ul></div></div>
+  <div><h2>Up next (ideas)</h2><div class="card"><ul class="list" id="ideas"></ul></div></div>
+</div>
+
+<h2>Activity</h2>
+<div class="card log" id="log"></div>
+</div>
+
+<dialog id="dlg"><button class="x" onclick="dlg.close()" aria-label="Close">×</button><div class="dlg" id="dlgBody"></div></dialog>
+
+<script>
+const STEPS = [['idea','Idea'],['script','Script'],['voice','Voice'],['scenes','Scenes'],['render','Render'],['post','Post'],['stats','Stats']];
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ago = iso => { if (!iso) return ''; const s = (Date.now() - new Date(iso)) / 1000;
+  return s < 60 ? 'just now' : s < 3600 ? Math.floor(s/60) + 'm ago' : s < 86400 ? Math.floor(s/3600) + 'h ago' : Math.floor(s/86400) + 'd ago'; };
+const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1) + 'M' : n >= 1e3 ? (n/1e3).toFixed(1) + 'K' : String(n || 0);
+let DATA;
+async function load() {
+  try { DATA = await (await fetch('data/status.json?' + Date.now())).json(); } catch { document.getElementById('upd').textContent = 'No data yet'; return; }
+  const d = DATA, cur = d.current || {};
+  document.getElementById('upd').textContent = 'Updated ' + ago(d.updated) + (d.channel?.niche ? ' · ' + d.channel.niche : '');
+  document.getElementById('nowMsg').innerHTML = esc(cur.step && cur.step !== 'idle' ? cur.msg : 'Idle, waiting for the next run') +
+    '<small>' + esc((cur.video ? cur.video + ' · ' : '') + ago(cur.time)) + '</small>';
+  const ai = STEPS.findIndex(s => s[0] === cur.step);
+  document.getElementById('steps').innerHTML = STEPS.map(([k,l], i) => `<div class="step ${ai < 0 ? '' : i < ai ? 'done' : i === ai ? 'active' : ''}">${l}</div>`).join('');
+  const posted = d.videos.filter(v => v.status === 'posted'), best = posted.slice().sort((a,b) => (b.stats?.views||0) - (a.stats?.views||0))[0];
+  document.getElementById('stats').innerHTML = [
+    ['Videos made', d.videos.length], ['Posted', d.totals.posted], ['Total views', fmt(d.totals.views)], ['Total likes', fmt(d.totals.likes)],
+    ['Best video', best ? fmt(best.stats?.views) + ' views' : '–'],
+  ].map(([l,v]) => `<div class="card stat"><b>${esc(v)}</b><small>${l}</small></div>`).join('');
+  document.getElementById('videos').innerHTML = d.videos.length ? d.videos.map((v, i) => `<button class="card vid" onclick="openVid(${i})">
+    ${v.thumb ? `<img src="${esc(v.thumb)}" alt="" loading="lazy">` : `<div class="ph">${esc(v.status)}…</div>`}
+    <div class="b"><div class="t">${esc(v.title)}</div><span class="chip ${esc(v.status)}">${esc(v.status)}</span>
+    ${v.stats ? `<span class="views">${fmt(v.stats.views)} views</span>` : ''}</div></button>`).join('') : '<p class="empty">No videos yet.</p>';
+  document.getElementById('learn').innerHTML = d.learnings.length ? d.learnings.map(l => `<li>${esc(l)}</li>`).join('') : '<li class="empty">Nothing yet. Needs a few posted videos with stats.</li>';
+  document.getElementById('ideas').innerHTML = d.ideas.length ? d.ideas.slice(0, 10).map(l => `<li>${esc(l)}</li>`).join('') : '<li class="empty">Idea bank is empty.</li>';
+  document.getElementById('log').innerHTML = d.log.length ? d.log.map(e => `<div><time>${esc(ago(e.time))}</time>${esc(e.msg)}</div>`).join('') : '<p class="empty">No activity yet.</p>';
+}
+function openVid(i) {
+  const v = DATA.videos[i], s = v.stats;
+  document.getElementById('dlgBody').innerHTML = `
+    <div>${v.video ? `<video src="${esc(v.video)}" controls playsinline></video>` : '<div class="ph">Not rendered yet</div>'}</div>
+    <div><h3>${esc(v.title)}</h3><span class="chip ${esc(v.status)}">${esc(v.status)}</span>
+      ${v.url ? ` <a href="${esc(v.url)}" target="_blank" rel="noopener">Open on YouTube ↗</a>` : ''}
+      ${s ? `<p><b>${fmt(s.views)}</b> views · <b>${fmt(s.likes)}</b> likes · <b>${fmt(s.comments)}</b> comments${s.avg_view_pct ? ` · <b>${Math.round(s.avg_view_pct)}%</b> avg watched` : ''}<br><small style="color:var(--mut)">checked ${ago(s.checked_at)}</small></p>` : ''}
+      ${v.hook ? `<p><b>Hook:</b> ${esc(v.hook)}</p>` : ''}${v.moral ? `<p><b>Moral:</b> ${esc(v.moral)}</p>` : ''}
+      <p><b>Script:</b> ${esc(v.script)}</p>
+      ${v.notes ? `<p><b>Agent notes:</b> ${esc(v.notes)}</p>` : ''}
+      ${v.stills?.length ? `<div class="strip">${v.stills.map(s => `<img src="${esc(s)}" alt="">`).join('')}</div>` : ''}
+    </div>`;
+  document.getElementById('dlg').showModal();
+}
+load(); setInterval(load, 30000);
+</script></body></html>

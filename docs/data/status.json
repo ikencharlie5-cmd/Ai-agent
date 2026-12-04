@@ -1,0 +1,69 @@
+{
+  "updated": "2026-12-04T00:05:28.448Z",
+  "channel": {
+    "name": "TBD",
+    "niche": "Low-poly 3D story shorts: short moral / emotional stories with a twist"
+  },
+  "current": {
+    "step": "idle",
+    "msg": "Agent set up, waiting for ElevenLabs + Composio",
+    "time": "2026-12-04T00:05:11.730Z"
+  },
+  "totals": {
+    "views": 0,
+    "likes": 0,
+    "posted": 0
+  },
+  "videos": [
+    {
+      "slug": "001-the-last-apple",
+      "title": "He gave away his last apple… then this happened",
+      "hook": "He gave away the only food he had",
+      "moral": "Kindness comes back around",
+      "status": "rendered",
+      "scenes": 9,
+      "script": "Leo had one apple. That was his lunch, his dinner, everything. On the way home, he saw an old man sitting alone by the road. The man hadn't eaten in two days. Leo didn't think twice. He handed him the apple. That night, Leo went to bed hungry. Years later, Leo's family lost everything. Then a stranger knocked on their door. It was the old man. He'd built a business, and he never forgot the boy with the apple. He gave them a home. All for one apple.",
+      "thumb": "videos/001-the-last-apple/thumb.jpg",
+      "video": "videos/001-the-last-apple/video.mp4",
+      "stills": [
+        "videos/001-the-last-apple/scene01.jpg",
+        "videos/001-the-last-apple/scene02.jpg",
+        "videos/001-the-last-apple/scene03.jpg",
+        "videos/001-the-last-apple/scene04.jpg",
+        "videos/001-the-last-apple/scene05.jpg",
+        "videos/001-the-last-apple/scene06.jpg",
+        "videos/001-the-last-apple/scene07.jpg",
+        "videos/001-the-last-apple/scene08.jpg",
+        "videos/001-the-last-apple/scene09.jpg"
+      ],
+      "notes": "Test video made while building the agent. Rendered without voice — re-run make.mjs once ElevenLabs is set up, then it can be posted.",
+      "status_label": "rendered"
+    }
+  ],
+  "ideas": [
+    "The rich kid who mocked the janitor finds out who paid for his school",
+    "A girl returns a lost wallet with $2,000 in it; the owner's reaction changes her life",
+    "A dog waits at the bus stop every day for an owner who isn't coming back",
+    "A boy lies about his grades to his dad, then finds his dad's old report card",
+    "Two brothers fight over the last slice of cake; 20 years later one remembers",
+    "A new kid sits alone at lunch every day until one person sits down",
+    "A grandpa keeps fixing the same old bike; nobody knows why until the end",
+    "A girl saves every coin for a year; everyone thinks it's for her, it isn't",
+    "A bully gets bullied and the kid he picked on is the only one who helps"
+  ],
+  "learnings": [],
+  "log": [
+    {
+      "time": "2026-12-04T00:05:11.730Z",
+      "step": null,
+      "video": null,
+      "msg": "Agent set up, waiting for ElevenLabs + Composio"
+    },
+    {
+      "time": "2026-12-04T00:05:11.696Z",
+      "step": "render",
+      "video": "001-the-last-apple",
+      "msg": "Rendered test video with Mini3D graphics (no voice yet)"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+// All characters and props, modeled with Mini3D scripts.
+// To add a new prop: add a function to PROPS that calls Mini3D's API (m.box, m.sphere, m.cyl, ...).
+import * as THREE from 'three';
+import { build, toThree, model, rng } from './mini3d.js';
+
+// ---------------- props ----------------
+const leafCols = ['#5fae4a', '#4f9e3f', '#6dbb55', '#7cc35a'];
+export const PROPS = {
+  tree: (v = 0) => model('tree' + v, (m) => {
+    const r = rng(11 + v * 7);
+    m.mat('bark').cyl({ h: 1.6, rBot: 0.24, rTop: 0.14, seg: 7, pos: [0, 0.8, 0], color: '#7a5230', jitter: 0.02 });
+    m.cyl({ h: 0.7, rBot: 0.07, rTop: 0.04, seg: 5, pos: [0.25, 1.5, 0], rot: [0, 0, -40], color: '#7a5230' });
+    const c = leafCols[v % 4];
+    m.mat('plastic');
+    const clumps = [[0, 2.3, 0, 1.05], [0.6, 2.0, 0.2, 0.72], [-0.55, 2.05, -0.15, 0.75], [0.1, 2.9, -0.1, 0.78], [0.2, 2.2, 0.6, 0.6]];
+    clumps.forEach(([x, y, z, s], i) => m.sphere({ r: s * (0.9 + r() * 0.2), seg: 7, rings: 5, pos: [x, y, z], color: i % 2 ? c : shade(c, 0.9), jitter: 0.07, seed: v * 10 + i, smooth: false }));
+  }),
+  pine: (v = 0) => model('pine' + v, (m) => {
+    m.mat('bark').cyl({ h: 1, rBot: 0.16, rTop: 0.1, seg: 6, pos: [0, 0.5, 0], color: '#6b4527' });
+    m.mat('plastic');
+    [[1.25, 1.5, 1.4], [1.0, 1.3, 2.2], [0.7, 1.1, 2.9], [0.4, 0.8, 3.5]].forEach(([r, h, y], i) =>
+      m.cone({ r, h, seg: 8, pos: [0, y, 0], color: i % 2 ? '#2f7a45' : '#378a50', jitter: 0.05, seed: v + i, smooth: false }));
+  }),
+  bush: (v = 0) => model('bush' + v, (m) => {
+    [[0, 0.35, 0, 0.5], [0.4, 0.3, 0.1, 0.38], [-0.35, 0.28, 0.05, 0.36]].forEach(([x, y, z, s], i) =>
+      m.sphere({ r: s, seg: 7, rings: 5, pos: [x, y, z], color: i ? '#4f9e3f' : '#5fae4a', jitter: 0.05, seed: v + i, smooth: false }));
+  }),
+  rock: (v = 0) => model('rock' + v, (m) => {
+    m.mat('stone').sphere({ r: 0.55, seg: 7, rings: 5, scale: [1.2, 0.7, 1], pos: [0, 0.25, 0], color: '#8f9097', jitter: 0.12, seed: v, smooth: false });
+  }),
+  grass: (v = 0) => model('grass' + v, (m) => {
+    m.radial(5, (a) => a.cone({ r: 0.05, h: 0.35, seg: 3, pos: [0.08, 0.17, 0], rot: [0, 0, -12], color: '#6cb84e' }));
+  }),
+  flower: (v = 0) => model('flower' + v, (m) => {
+    const c = ['#ff6b9a', '#ffd34d', '#ffffff', '#b07bff'][v % 4];
+    m.cyl({ h: 0.35, r: 0.02, seg: 4, pos: [0, 0.17, 0], color: '#3f8f3a' });
+    m.radial(5, (a) => a.sphere({ r: 0.07, seg: 5, rings: 3, pos: [0.08, 0.36, 0], scale: [1, 0.5, 1], color: c }));
+    m.sphere({ r: 0.05, seg: 5, rings: 3, pos: [0, 0.37, 0], color: '#ffb02e' });
+  }),
+  house: (v = 0) => model('house' + v, (m) => {
+    const wall = ['#f2dcb8', '#e8c39e', '#f5e9d0', '#dcc0a0'][v % 4], roof = ['#b5453a', '#8a4b2f', '#5d6d8a', '#a35a3a'][v % 4];
+    m.mat('planks').box({ size: [3.4, 2.4, 3], bevel: 0.04, pos: [0, 1.2, 0], color: wall });
+    m.mat('wood').box({ size: [3.5, 0.25, 3.1], bevel: 0.03, pos: [0, 0.12, 0], color: '#9a8a78' });
+    m.mat('shingles');
+    m.box({ size: [3.9, 0.14, 2.05], bevel: 0.03, pos: [0, 3.05, 0.78], rot: [32, 0, 0], color: roof });
+    m.box({ size: [3.9, 0.14, 2.05], bevel: 0.03, pos: [0, 3.05, -0.78], rot: [-32, 0, 0], color: roof });
+    m.mat('planks').extrude({ points: [[-1.7, 0], [1.7, 0], [0, 1.05]], depth: 2.9, pos: [0, 2.4, 0], rot: [0, 90, 0], color: wall });
+    m.mat('brick').box({ size: [0.45, 1.1, 0.45], pos: [1, 3.5, -0.5], color: '#9b5a48' });
+    m.mat('wood').box({ size: [0.85, 1.45, 0.08], bevel: 0.02, pos: [0, 0.97, 1.52], color: '#6b4527' });
+    m.mat('metal').sphere({ r: 0.04, seg: 6, pos: [0.28, 0.95, 1.58], color: '#d9b24a' });
+    for (const x of [-1.05, 1.05]) {
+      m.mat('wood').box({ size: [0.8, 0.8, 0.06], bevel: 0.02, pos: [x, 1.45, 1.52], color: '#ffffff' });
+      m.mat('glass').box({ size: [0.62, 0.62, 0.05], pos: [x, 1.45, 1.55], color: '#9fd3f0' });
+      m.mat('wood').box({ size: [0.9, 0.08, 0.16], pos: [x, 1.02, 1.57], color: '#ffffff' });
+    }
+    m.mat('wood').box({ size: [1.4, 0.15, 0.6], bevel: 0.02, pos: [0, 0.2, 1.8], color: '#8a6a4a' });
+  }),
+  building: (v = 0) => model('building' + v, (m) => {
+    const r = rng(v + 3), h = 7 + Math.floor(r() * 5) * 2.4, c = ['#b7c0cc', '#d6cfc2', '#9aa6b5', '#c9b8a6'][v % 4];
+    m.mat('concrete').box({ size: [5, h, 5], bevel: 0.05, pos: [0, h / 2, 0], color: c });
+    m.box({ size: [5.3, 0.3, 5.3], pos: [0, h + 0.15, 0], color: shade(c, 0.8) });
+    m.mat('neon');
+    for (let y = 1.8; y < h - 1; y += 2.4) for (const x of [-1.5, 0, 1.5]) {
+      const lit = r() > 0.45;
+      m.box({ size: [0.9, 1.2, 0.05], pos: [x, y, 2.52], color: lit ? '#ffd890' : '#33404f' });
+      m.box({ size: [0.05, 1.2, 0.9], pos: [2.52, y, x], color: r() > 0.5 ? '#ffd890' : '#33404f' });
+    }
+    m.mat('glass').box({ size: [2, 2.2, 0.06], pos: [0, 1.1, 2.53], color: '#7fb0d0' });
+  }),
+  bench: () => model('bench', (m) => {
+    m.mat('wood');
+    for (const z of [-0.12, 0.05, 0.22]) m.box({ size: [1.9, 0.06, 0.15], bevel: 0.02, pos: [0, 0.5, z], color: '#a0693b' });
+    for (const y of [0.75, 0.92]) m.box({ size: [1.9, 0.13, 0.05], bevel: 0.02, pos: [0, y, -0.25], rot: [-10, 0, 0], color: '#a0693b' });
+    m.mat('metal'); m.mirror('x', (a) => a.box({ size: [0.08, 0.5, 0.55], bevel: 0.02, pos: [0.8, 0.25, 0], color: '#3a3a3f' }));
+  }),
+  lamp: () => model('lamp', (m) => {
+    m.mat('metal').cyl({ h: 3.2, rBot: 0.09, rTop: 0.06, seg: 8, pos: [0, 1.6, 0], color: '#2e3035' });
+    m.cyl({ h: 0.2, r: 0.2, seg: 8, pos: [0, 0.1, 0], color: '#2e3035' });
+    m.mat('neon').sphere({ r: 0.24, seg: 10, pos: [0, 3.35, 0], color: '#ffe3a1' });
+    m.mat('metal').cone({ r: 0.32, h: 0.25, seg: 8, pos: [0, 3.62, 0], color: '#2e3035' });
+  }),
+  table: () => model('table', (m) => {
+    m.mat('wood').box({ size: [1.7, 0.1, 1.05], bevel: 0.03, pos: [0, 0.82, 0], color: '#a0693b' });
+    for (const [x, z] of [[-0.72, -0.42], [0.72, -0.42], [-0.72, 0.42], [0.72, 0.42]]) m.box({ size: [0.09, 0.8, 0.09], bevel: 0.02, pos: [x, 0.4, z], color: '#7a5230' });
+  }),
+  chair: () => model('chair', (m) => {
+    m.mat('wood').box({ size: [0.55, 0.07, 0.55], bevel: 0.02, pos: [0, 0.5, 0], color: '#a0693b' });
+    m.box({ size: [0.55, 0.6, 0.06], bevel: 0.02, pos: [0, 0.82, -0.25], color: '#a0693b' });
+    for (const [x, z] of [[-0.23, -0.23], [0.23, -0.23], [-0.23, 0.23], [0.23, 0.23]]) m.box({ size: [0.06, 0.5, 0.06], pos: [x, 0.25, z], color: '#7a5230' });
+  }),
+  car: (v = 0) => model('car' + v, (m) => {
+    const c = ['#d6453d', '#3d7dd6', '#f0c23b', '#ececec'][v % 4];
+    m.mat('metal').box({ size: [2.2, 0.6, 1.1], bevel: 0.15, pos: [0, 0.6, 0], color: c });
+    m.box({ size: [1.25, 0.55, 1.0], bevel: 0.15, pos: [-0.1, 1.05, 0], color: c });
+    m.mat('glass').box({ size: [1.15, 0.42, 1.03], bevel: 0.1, pos: [-0.1, 1.07, 0], color: '#2c3e50' });
+    m.mat('rubber');
+    for (const [x, z] of [[-0.7, 0.52], [0.7, 0.52], [-0.7, -0.52], [0.7, -0.52]]) m.cyl({ h: 0.2, r: 0.28, seg: 12, bevel: 0.05, pos: [x, 0.3, z], rot: [90, 0, 0], color: '#222' });
+    m.mat('neon'); m.mirror('z', (a) => a.box({ size: [0.05, 0.12, 0.22], pos: [1.1, 0.7, 0.35], color: '#fff6d0' }));
+  }),
+  fence: () => model('fence', (m) => {
+    m.mat('wood');
+    for (let x = -1.5; x <= 1.51; x += 0.5) m.extrude({ points: [[-0.07, 0], [0.07, 0], [0.07, 0.8], [0, 0.9], [-0.07, 0.8]], depth: 0.05, pos: [x, 0, 0], color: '#e9dcc5' });
+    for (const y of [0.3, 0.62]) m.box({ size: [3.2, 0.09, 0.04], pos: [0, y, -0.05], color: '#e9dcc5' });
+  }),
+  campfire: () => model('campfire', (m) => {
+    m.mat('bark'); m.radial(5, (a) => a.cyl({ h: 0.9, r: 0.07, seg: 6, pos: [0.2, 0.12, 0], rot: [0, 0, 70], color: '#6b4527' }));
+    m.mat('stone'); m.radial(9, (a) => a.sphere({ r: 0.13, seg: 5, rings: 3, pos: [0.55, 0.06, 0], color: '#8a8a90', jitter: 0.03 }));
+    m.mat('neon'); m.cone({ r: 0.28, h: 0.75, seg: 6, pos: [0, 0.45, 0], color: '#ff8a2a', jitter: 0.04 }); m.cone({ r: 0.15, h: 0.45, seg: 5, pos: [0.05, 0.35, 0.05], color: '#ffd84a' });
+  }),
+  crate: () => model('crate', (m) => {
+    m.mat('wood').box({ size: 0.8, bevel: 0.04, pos: [0, 0.4, 0], color: '#b78a4f' });
+    m.box({ size: [0.84, 0.1, 0.84], pos: [0, 0.4, 0], color: '#8a6232' });
+  }),
+  bed: () => model('bed', (m) => {
+    m.mat('wood').box({ size: [1.3, 0.4, 2.3], bevel: 0.04, pos: [0, 0.3, 0], color: '#8a5a32' });
+    m.box({ size: [1.3, 1, 0.12], bevel: 0.04, pos: [0, 0.6, -1.12], color: '#8a5a32' });
+    m.mat('fabric').box({ size: [1.2, 0.2, 2.1], bevel: 0.08, pos: [0, 0.58, 0.05], color: '#e8eef7' });
+    m.box({ size: [1.22, 0.22, 1.3], bevel: 0.08, pos: [0, 0.62, 0.45], color: '#5b7fc7' });
+    m.box({ size: [0.8, 0.18, 0.4], bevel: 0.08, pos: [0, 0.75, -0.8], color: '#ffffff' });
+  }),
+  door: () => model('door', (m) => {
+    m.mat('planks').box({ size: [3, 2.8, 0.4], bevel: 0.03, pos: [0, 1.4, -0.25], color: '#efdcc0' });
+    m.mat('wood').box({ size: [1.25, 2.25, 0.12], bevel: 0.03, pos: [0, 1.12, 0], color: '#ffffff' });
+    m.box({ size: [1.05, 2.1, 0.08], bevel: 0.02, pos: [0, 1.05, 0.04], color: '#6b4527' });
+    m.mat('metal').sphere({ r: 0.05, seg: 6, pos: [0.38, 1.05, 0.1], color: '#d9b24a' });
+  }),
+  cloud: (v = 0) => model('cloud' + v, (m) => {
+    [[0, 0, 0, 1.6], [1.5, -0.2, 0.2, 1.1], [-1.4, -0.25, 0, 1.15], [0.6, 0.6, -0.2, 1.0]].forEach(([x, y, z, s], i) =>
+      m.sphere({ r: s, seg: 8, rings: 5, pos: [x, y, z], color: '#ffffff', jitter: 0.08, seed: v + i, smooth: false }));
+  }),
+};
+
+// ---------------- characters ----------------
+// Rigged out of separate Mini3D parts so limbs/head/brows/mouth can animate.
+const HAIR = {
+  short: (m, c) => { m.sphere({ r: 0.47, seg: 14, rings: 8, scale: [1, 0.62, 1], pos: [0, 0.2, -0.03], color: c, mat: 'hair' });
+    m.sphere({ r: 0.3, seg: 12, rings: 6, scale: [1.3, 0.38, 0.7], pos: [0.08, 0.33, 0.26], rot: [20, 0, -10], color: c, mat: 'hair' }); },
+  spiky: (m, c) => { m.sphere({ r: 0.46, seg: 14, rings: 8, scale: [1, 0.55, 1], pos: [0, 0.22, -0.03], color: c, mat: 'hair' });
+    for (let i = 0; i < 6; i++) m.cone({ r: 0.12, h: 0.3, seg: 5, pos: [-0.3 + i * 0.12, 0.45, 0.1 - (i % 2) * 0.2], rot: [20 - (i % 2) * 40, 0, 25 - i * 10], color: c, mat: 'hair' }); },
+  long: (m, c) => { m.sphere({ r: 0.48, seg: 14, rings: 8, scale: [1.02, 0.66, 1.02], pos: [0, 0.18, -0.04], color: c, mat: 'hair' });
+    m.box({ size: [0.9, 0.85, 0.3], bevel: 0.14, pos: [0, -0.22, -0.26], color: c, mat: 'hair' });
+    m.mirror('x', (a) => a.box({ size: [0.16, 0.7, 0.3], bevel: 0.07, pos: [0.4, -0.15, 0.02], color: c, mat: 'hair' })); },
+  bun: (m, c) => { m.sphere({ r: 0.47, seg: 14, rings: 8, scale: [1, 0.62, 1], pos: [0, 0.2, -0.04], color: c, mat: 'hair' });
+    m.sphere({ r: 0.2, seg: 10, pos: [0, 0.5, -0.3], color: c, mat: 'hair' }); },
+  bald: (m, c) => { m.mirror('x', (a) => a.sphere({ r: 0.16, seg: 8, scale: [0.6, 1, 1], pos: [0.42, 0.02, -0.12], color: c, mat: 'hair' })); },
+  cap: (m, c, L) => { m.sphere({ r: 0.48, seg: 14, rings: 8, scale: [1, 0.6, 1], pos: [0, 0.22, -0.03], color: L.capColor || '#d6453d', mat: 'fabric' });
+    m.box({ size: [0.5, 0.05, 0.35], bevel: 0.02, pos: [0, 0.27, 0.42], rot: [-8, 0, 0], color: L.capColor || '#d6453d', mat: 'fabric' }); },
+};
+
+export function makeCharacter(look = {}) {
+  const L = { skin: '#f2c9a0', shirt: '#4a90e2', pants: '#2f3b52', hair: '#3b2a1e', shoes: '#2a2a2e', eyes: '#3a2a1e', hairStyle: 'short', height: 1, ...look };
+  const s = L.height, root = new THREE.Group(), body = new THREE.Group(); root.add(body);
+  const mk = (fn) => toThree(build(fn));
+  const hipY = 0.72 * s;
+  // legs
+  const leg = () => mk((m) => {
+    m.cyl({ h: 0.55 * s, r: 0.13, seg: 10, bevel: 0.05, pos: [0, -0.3 * s, 0], color: L.pants, mat: 'fabric' });
+    m.box({ size: [0.24, 0.14, 0.36], bevel: 0.06, pos: [0, -0.62 * s, 0.06], color: L.shoes, mat: 'rubber' });
+  });
+  const legL = new THREE.Group(), legR = new THREE.Group();
+  legL.add(leg()); legR.add(leg()); legL.position.set(-0.15, hipY, 0); legR.position.set(0.15, hipY, 0); body.add(legL, legR);
+  // torso
+  const torso = mk((m) => {
+    m.lathe({ points: [[0, -0.02], [0.3, 0], [0.34, 0.2], [0.33, 0.45], [0.26, 0.62], [0.1, 0.68], [0, 0.68]], seg: 14, scale: [1, s, 0.78], color: L.shirt, mat: 'fabric', smooth: 70 });
+    m.cyl({ h: 0.12, r: 0.32, seg: 14, scale: [1, 1, 0.8], pos: [0, 0.02, 0], color: L.pants, mat: 'fabric' });
+    m.cyl({ h: 0.12, r: 0.1, seg: 8, pos: [0, 0.7 * s, 0], color: L.skin, mat: 'skin' });
+    if (L.jacket) m.mirror('x', (a) => a.box({ size: [0.12, 0.55 * s, 0.05], bevel: 0.02, pos: [0.1, 0.33 * s, 0.25], rot: [0, 0, 8], color: L.jacket, mat: 'fabric' }));
+  }); torso.position.set(0, hipY - 0.04, 0); body.add(torso);
+  // arms
+  const arm = () => mk((m) => {
+    m.cyl({ h: 0.48 * s, rTop: 0.1, rBot: 0.085, seg: 8, bevel: 0.04, pos: [0, -0.22 * s, 0], color: L.shirt, mat: 'fabric' });
+    m.sphere({ r: 0.1, seg: 8, pos: [0, -0.5 * s, 0], color: L.skin, mat: 'skin' });
+  });
+  const armL = new THREE.Group(), armR = new THREE.Group();
+  armL.add(arm()); armR.add(arm()); armL.position.set(-0.4, hipY + 0.55 * s, 0); armR.position.set(0.4, hipY + 0.55 * s, 0); body.add(armL, armR);
+  // head
+  const head = new THREE.Group(); head.position.set(0, hipY + 0.68 * s + 0.4, 0); body.add(head);
+  head.add(mk((m) => {
+    m.sphere({ r: 0.44, seg: 18, rings: 12, scale: [1, 0.96, 0.95], color: L.skin, mat: 'skin' });
+    m.mirror('x', (a) => a.sphere({ r: 0.09, seg: 8, scale: [0.6, 1, 1], pos: [0.43, 0, 0], color: L.skin, mat: 'skin' }));
+    m.sphere({ r: 0.06, seg: 8, scale: [1, 0.85, 1], pos: [0, -0.06, 0.42], color: shade(L.skin, 0.92), mat: 'skin' });
+    if (L.blush !== false) m.mirror('x', (a) => a.sphere({ r: 0.07, seg: 8, scale: [1, 0.6, 0.3], pos: [0.24, -0.1, 0.36], color: '#f0a090', mat: 'skin' }));
+    (HAIR[L.hairStyle] || HAIR.short)(m, L.hair, L);
+    if (L.beard) m.sphere({ r: 0.3, seg: 12, rings: 8, scale: [1.2, 0.8, 0.8], pos: [0, -0.3, 0.18], color: L.beard, mat: 'hair' });
+    if (L.glasses) { m.mat('metal'); m.mirror('x', (a) => a.torus({ R: 0.11, r: 0.015, seg: 14, tube: 4, pos: [0.15, 0.04, 0.42], rot: [90, 0, 0], color: '#222' })); m.box({ size: [0.1, 0.02, 0.02], pos: [0, 0.06, 0.44], color: '#222' }); }
+  }));
+  // eyes (separate so they can blink)
+  const eyes = new THREE.Group(); head.add(eyes);
+  eyes.add(mk((m) => m.mirror('x', (a) => {
+    a.sphere({ r: 0.085, seg: 10, scale: [0.9, 1.1, 0.5], pos: [0.15, 0.04, 0.38], color: '#ffffff', mat: 'plastic' });
+    a.sphere({ r: 0.055, seg: 10, scale: [0.9, 1.1, 0.5], pos: [0.15, 0.03, 0.41], color: L.eyes, mat: 'plastic' });
+    a.sphere({ r: 0.018, seg: 6, pos: [0.13, 0.06, 0.44], color: '#ffffff', mat: 'plastic' });
+  })));
+  eyes.position.y = 0.04; eyes.children[0].position.y = -0.04;
+  const brow = () => mk((m) => m.box({ size: [0.14, 0.035, 0.04], bevel: 0.015, color: shade(L.hair, 0.8), mat: 'hair' }));
+  const browL = brow(), browR = brow(); browL.position.set(-0.15, 0.17, 0.4); browR.position.set(0.15, 0.17, 0.4); head.add(browL, browR);
+  // mouths
+  const smileArc = mk((m) => m.tube({ path: [[-0.09, 0.02, 0], [-0.05, -0.03, 0], [0, -0.045, 0], [0.05, -0.03, 0], [0.09, 0.02, 0]], r: 0.017, seg: 5, color: '#7a3b2e', mat: 'skin' }));
+  smileArc.position.set(0, -0.17, 0.41); head.add(smileArc);
+  const open = mk((m) => m.sphere({ r: 0.07, seg: 10, scale: [1, 0.7, 0.4], color: '#4a1f1a', mat: 'skin' }));
+  open.position.set(0, -0.19, 0.39); head.add(open);
+  const line = mk((m) => m.box({ size: [0.12, 0.025, 0.02], bevel: 0.01, color: '#7a3b2e', mat: 'skin' }));
+  line.position.set(0, -0.19, 0.42); head.add(line);
+  root.userData = { body, legL, legR, armL, armR, head, eyes, browL, browR, smile: smileArc, open, line, s };
+  return root;
+}
+
+export function shade(hex, k) {
+  const c = new THREE.Color(hex); c.multiplyScalar(k); return '#' + c.getHexString();
+}

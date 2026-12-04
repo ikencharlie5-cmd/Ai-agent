@@ -1,0 +1,1 @@
+Make the next video: do a full run exactly as described in CLAUDE.md (stats check if due → idea → script → voice → stills check → render → post → stats → learnings → dashboard → commit + push). $ARGUMENTS

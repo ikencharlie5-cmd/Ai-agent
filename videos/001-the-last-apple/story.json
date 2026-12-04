@@ -1,0 +1,63 @@
+{
+  "slug": "001-the-last-apple",
+  "title": "He gave away his last apple… then this happened",
+  "hook": "He gave away the only food he had",
+  "moral": "Kindness comes back around",
+  "cast": {
+    "leo": { "shirt": "#e0503a", "pants": "#2f3b52", "hair": "#3b2a1e", "skin": "#f2c9a0" },
+    "old": { "shirt": "#7a6a55", "pants": "#4a4a4a", "hair": "#d9d9d9", "skin": "#e3b48c", "height": 0.92 },
+    "mom": { "shirt": "#5aa86b", "pants": "#3a3a5a", "hair": "#5a3a22", "skin": "#c98e62", "height": 1.05 }
+  },
+  "scenes": [
+    { "line": "Leo had one apple. That was his lunch, his dinner, everything.",
+      "set": "village", "time": "day",
+      "actors": [{ "id": "leo", "pos": [-3, 2], "to": [0, 0], "action": "walk", "then": "idle" }],
+      "camera": { "shot": "medium", "target": "leo", "move": "push" } },
+    { "line": "On the way home, he saw an old man sitting alone by the road.",
+      "set": "village", "time": "day",
+      "actors": [{ "id": "old", "pos": [0, 0], "action": "sit_sad", "yaw": 0.4 }],
+      "props": [{ "type": "bench", "pos": [0, -0.35] }],
+      "camera": { "shot": "wide", "target": "old", "move": "pan" } },
+    { "line": "The man hadn't eaten in two days.",
+      "set": "village", "time": "day",
+      "actors": [{ "id": "old", "pos": [0, 0], "action": "sit_sad" }],
+      "props": [{ "type": "bench", "pos": [0, -0.35] }],
+      "camera": { "shot": "close", "target": "old", "move": "push" } },
+    { "line": "Leo didn't think twice. He handed him the apple.",
+      "set": "village", "time": "day",
+      "actors": [
+        { "id": "leo", "pos": [1.4, 0.6], "action": "point", "face": "old" },
+        { "id": "old", "pos": [0, 0], "action": "sit", "face": "leo" }],
+      "props": [{ "type": "bench", "pos": [0, -0.35] }],
+      "camera": { "shot": "medium", "target": "leo", "move": "orbit" } },
+    { "line": "That night, Leo went to bed hungry.",
+      "set": "room", "time": "night",
+      "actors": [{ "id": "leo", "pos": [0, 0], "action": "sit_sad" }],
+      "props": [{ "type": "bed", "pos": [-2, -2] }],
+      "camera": { "shot": "medium", "target": "leo", "move": "pull" } },
+    { "line": "Years later, Leo's family lost everything.",
+      "set": "night_city", "time": "night",
+      "actors": [
+        { "id": "leo", "pos": [0, 0], "action": "sad", "look": { "height": 1.15 } },
+        { "id": "mom", "pos": [1.2, 0.3], "action": "cry" }],
+      "camera": { "shot": "wide", "target": "leo", "move": "rise" } },
+    { "line": "Then a stranger knocked on their door.",
+      "set": "village", "time": "sunset",
+      "actors": [{ "id": "old", "pos": [0, 4], "to": [0, 1.2], "action": "walk", "then": "idle", "look": { "shirt": "#2b3f6b" } }],
+      "props": [{ "type": "door", "pos": [0, -0.2] }],
+      "camera": { "shot": "medium", "target": "old", "move": "push" } },
+    { "line": "It was the old man. He'd built a business, and he never forgot the boy with the apple.",
+      "set": "village", "time": "sunset",
+      "actors": [
+        { "id": "old", "pos": [0, 1.2], "action": "talk", "face": "leo", "look": { "shirt": "#2b3f6b" } },
+        { "id": "leo", "pos": [0, -0.2], "action": "shock", "face": "old", "look": { "height": 1.15 } }],
+      "camera": { "shot": "close", "target": "leo", "move": "push" } },
+    { "line": "He gave them a home. All for one apple.",
+      "set": "village", "time": "day",
+      "actors": [
+        { "id": "leo", "pos": [-0.6, 0], "action": "hug", "face": "old", "look": { "height": 1.15 } },
+        { "id": "old", "pos": [0.6, 0], "action": "hug", "face": "leo", "look": { "shirt": "#2b3f6b" } },
+        { "id": "mom", "pos": [1.6, 1.2], "action": "happy" }],
+      "camera": { "shot": "medium", "target": "leo", "move": "orbit" } }
+  ]
+}

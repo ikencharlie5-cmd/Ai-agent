@@ -1,0 +1,17 @@
+{
+  "name": "TBD",
+  "niche": "Low-poly 3D story shorts: short moral / emotional stories with a twist",
+  "platforms": ["youtube_shorts"],
+  "auto_post": true,
+  "videos_per_run": 1,
+  "target_length_sec": [35, 55],
+  "voice": {
+    "voice_id": "",
+    "model_id": "eleven_multilingual_v2",
+    "settings": { "stability": 0.45, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": true }
+  },
+  "youtube": {
+    "default_tags": ["shorts", "story", "animation", "moral story", "lowpoly"],
+    "description_footer": "#shorts #story #animation"
+  }
+}
