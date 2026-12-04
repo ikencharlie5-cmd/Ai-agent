@@ -1,6 +1,6 @@
 {
-  "step": "scenes",
+  "step": "render",
   "video": "002-the-janitor",
-  "msg": "Rendering stills to check every scene",
-  "time": "2026-12-04T00:32:47.800Z"
+  "msg": "Rendering final video (~2 min)",
+  "time": "2026-12-04T00:33:50.804Z"
 }

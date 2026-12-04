@@ -3,7 +3,7 @@ Unchecked = not made yet. The agent picks from the top, adds new ones, and check
 Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 
 - [x] The last apple: a kid gives away his only food, years later the stranger saves his family
-- [ ] The rich kid who mocked the janitor finds out who paid for his school
+- [x] The rich kid who mocked the janitor finds out who paid for his school
 - [ ] A girl returns a lost wallet with $2,000 in it; the owner's reaction changes her life
 - [ ] A dog waits at the bus stop every day for an owner who isn't coming back
 - [ ] A boy lies about his grades to his dad, then finds his dad's old report card
@@ -12,3 +12,6 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [ ] A grandpa keeps fixing the same old bike; nobody knows why until the end
 - [ ] A girl saves every coin for a year; everyone thinks it's for her, it isn't
 - [ ] A bully gets bullied and the kid he picked on is the only one who helps
+- [ ] A boy laughs at his mom's old phone; he finds out what she sold to buy his
+- [ ] A waiter is fired for feeding a hungry kid for free; the kid comes back years later
+- [ ] A girl draws the same lighthouse every day; the last drawing explains why
