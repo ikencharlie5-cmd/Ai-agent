@@ -87,17 +87,36 @@ async function upload(dir) {
   const file = uploadCopy(dir);
   console.log(`uploading ${story.slug} (${(fs.statSync(file).size / 1e6).toFixed(1)}MB)`);
   const s3key = await sendFile(file, `${story.slug}.mp4`);
+  // YOUTUBE_UPLOAD_VIDEO handed YouTube a broken file ("Processing abandoned" on 002/003), so use the multipart tool
   const args = { title, description: desc, tags, categoryId: '24', privacyStatus: 'public',
-    videoFilePath: { name: `${story.slug}.mp4`, mimetype: 'video/mp4', s3key } };
-  const r = await app('YOUTUBE_UPLOAD_VIDEO', args);
+    videoFile: { name: `${story.slug}.mp4`, mimetype: 'video/mp4', s3key } };
+  const r = await app('YOUTUBE_MULTIPART_UPLOAD_VIDEO', args);
   const d = r.data || r;
   const id = d.id || d.response_data?.id || d.video?.id || d.videoId;
   if (!id) throw new Error(`no video id in response: ${JSON.stringify(r).slice(0, 800)}`);
   Object.assign(meta, { status: 'posted', youtube_id: id, url: `https://youtube.com/shorts/${id}`,
-    posted_at: new Date().toISOString(), title_posted: title,
-    privacy_posted: d.status?.privacyStatus || d.response_data?.status?.privacyStatus || 'public' });
+    posted_at: new Date().toISOString(), title_posted: title });
   fs.writeFileSync(metaPath, JSON.stringify(meta, null, 1));
-  console.log(`posted: ${meta.url} (privacy ${meta.privacy_posted})`);
+  // don't call it posted until YouTube has actually processed it
+  const st = await waitProcessed(id);
+  meta.upload_status = st;
+  if (st !== 'processed') { meta.status = 'upload_failed'; fs.writeFileSync(metaPath, JSON.stringify(meta, null, 1));
+    throw new Error(`YouTube could not process ${id} (status ${st})`); }
+  fs.writeFileSync(metaPath, JSON.stringify(meta, null, 1));
+  console.log(`posted + processed: ${meta.url}`);
+}
+
+async function waitProcessed(id) {
+  for (let i = 0; i < 40; i++) {
+    await new Promise((r) => setTimeout(r, 15000));
+    const r = await app('YOUTUBE_GET_VIDEO_DETAILS_BATCH', { id: [id], parts: ['status', 'processingDetails'] });
+    const it = (r.data?.items || [])[0];
+    const st = it?.status?.uploadStatus, ps = it?.processingDetails?.processingStatus;
+    process.stdout.write(`\r  YouTube: ${st} / ${ps || '-'}   `);
+    if (st === 'processed' || ps === 'succeeded') { process.stdout.write('\n'); return 'processed'; }
+    if (['failed', 'rejected', 'deleted'].includes(st) || ps === 'failed' || ps === 'terminated') { process.stdout.write('\n'); return `${st}/${ps}`; }
+  }
+  return 'timeout';
 }
 
 async function stats() {
