@@ -1,0 +1,2966 @@
+{
+ "slug": "012-the-first-toast",
+ "title": "Why Do We Clink Glasses?",
+ "hook": "HE SPILLED THE KING'S DRINK",
+ "description": "Pip's job was to taste the king's drink first. His weird habit of smashing cups together got him laughed out of the feast. Then the duke handed the king a golden cup.",
+ "moral": "Cheers.",
+ "narrator": "Laura",
+ "look": "cartoon",
+ "music": "beat_sneaky.mp3",
+ "tags": [
+  "medieval",
+  "history",
+  "cheers"
+ ],
+ "thumb": {
+  "scene": 22,
+  "shot": 0,
+  "at": 0.5,
+  "text": "WHY WE CLINK GLASSES"
+ },
+ "cast": {
+  "pip": {
+   "skin": "#e8b48c",
+   "shirt": "#3d7dd6",
+   "jacket": "#c0392b",
+   "pants": "#2f3b52",
+   "hairStyle": "short",
+   "hair": "#7a3e18",
+   "height": 0.86
+  },
+  "king": {
+   "skin": "#f2c9a0",
+   "shirt": "#7a2a8a",
+   "jacket": "#d9b24a",
+   "pants": "#3a1f4a",
+   "hair": "#9a9a9a",
+   "hairStyle": "bald",
+   "beard": "#e4e4e4",
+   "crown": true,
+   "height": 1.08
+  },
+  "duke": {
+   "skin": "#d9a77a",
+   "shirt": "#1f1f2a",
+   "jacket": "#2f7a4a",
+   "pants": "#1f1f2a",
+   "hairStyle": "short",
+   "hair": "#3a2414",
+   "beard": "#6a4426",
+   "height": 1.1
+  },
+  "n1": {
+   "shirt": "#e05aa0",
+   "hairStyle": "bun",
+   "hair": "#5a3a1a",
+   "skin": "#f2c9a0"
+  },
+  "n2": {
+   "shirt": "#e0a030",
+   "hairStyle": "long",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  },
+  "g1": {
+   "skin": "#c98e62",
+   "shirt": "#7d8691",
+   "jacket": "#9aa3ad",
+   "pants": "#5a626c",
+   "hair": "#3a2616",
+   "helmet": "#aab3be",
+   "visor": "down",
+   "plume": "#c0392b"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This kid got laughed out of a royal feast for spilling the king's drink.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      1.6,
+      0.3
+     ],
+     "action": "give",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      -1,
+      0.2
+     ],
+     "action": "shock",
+     "face": "pip"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "pip",
+     "move": "push",
+     "target2": "king"
+    },
+    {
+     "shot": "close",
+     "target": "king",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "spilling"
+   ]
+  },
+  {
+   "line": "And it's the reason you clink glasses today.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "pip",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "line": "Ok so. Pip was the king's taster.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      1.4,
+      0.2
+     ],
+     "action": "wave",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      -1.4,
+      0
+     ],
+     "action": "idle",
+     "face": "pip"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "pip",
+    "move": "pan",
+    "target2": "king"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "line": "His whole job? Sip the king's drink first. Just in case.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "pip",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "line": "Bro had the scariest job in the castle.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "pip",
+    "move": "crash"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "text": "WORST JOB EVER"
+  },
+  {
+   "line": "But Pip had one weird habit.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "pip",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Before every toast, he smashed his cup into the king's cup. Clink!",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      0.9,
+      0.2
+     ],
+     "action": "give",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      -0.9,
+      0
+     ],
+     "action": "shock",
+     "face": "pip"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "pip",
+     "move": "push",
+     "target2": "king"
+    },
+    {
+     "shot": "close",
+     "target": "pip",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "punch": [
+    "Clink"
+   ]
+  },
+  {
+   "line": "So hard that drink splashed from one cup right into the other.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      0.9,
+      0.2
+     ],
+     "action": "cheer",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      -0.9,
+      0
+     ],
+     "action": "angry",
+     "face": "pip"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "king",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "line": "The whole court lost it.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.2,
+      0.5
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      0,
+      0.8
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "duke",
+     "pos": [
+      2.2,
+      0.4
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "n2",
+    "move": "pan",
+    "zoom": 1.6
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "text": "HAHAHA"
+  },
+  {
+   "line": "And the duke laughed the loudest.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "duke",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "duke",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "line": "A taster who can't even hold a cup. Pathetic.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "duke",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "duke",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "voice": "Victor"
+  },
+  {
+   "line": "Even the king told him to knock it off.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "king",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "line": "If my cup is safe, your cup is safe.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "pip",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "voice": "Will"
+  },
+  {
+   "line": "Nobody got what he meant. Yet.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "pip",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "Then came the biggest feast of the year.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      1
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "establishing",
+    "target": "king",
+    "move": "fly"
+   }
+  },
+  {
+   "line": "A hundred guests, a mountain of food, and a duke smiling way too much.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "duke",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "duke",
+     "move": "pan"
+    },
+    {
+     "shot": "extreme",
+     "target": "duke",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "line": "Wait for it.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "duke",
+     "pos": [
+      1.5,
+      0
+     ],
+     "action": "think",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      -1.5,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "duke",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "The duke handed the king a golden cup. Personally.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "duke",
+     "pos": [
+      1,
+      0.2
+     ],
+     "action": "give",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      -1,
+      0.2
+     ],
+     "action": "happy",
+     "face": "duke"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "duke",
+    "move": "push",
+    "target2": "king"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "line": "And he kept his own cup very, very close.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "duke",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "duke",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "text": "SUS"
+  },
+  {
+   "line": "Pip stood up. Cup in the air.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "wave"
+    }
+   ],
+   "camera": {
+    "shot": "low",
+    "target": "pip",
+    "move": "rise"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "line": "And clinked. Hard.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      0.9,
+      0.2
+     ],
+     "action": "give",
+     "face": "duke"
+    },
+    {
+     "id": "duke",
+     "pos": [
+      -0.9,
+      0.2
+     ],
+     "action": "shock",
+     "face": "pip"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "pip",
+     "move": "push",
+     "target2": "duke"
+    },
+    {
+     "shot": "close",
+     "target": "duke",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "fx": [
+    "boom",
+    "flash"
+   ],
+   "punch": [
+    "clinked"
+   ]
+  },
+  {
+   "line": "The king's drink splashed straight into the duke's cup.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "duke",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "duke",
+    "move": "shake"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "line": "And the duke went pale.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "duke",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "duke",
+    "move": "crash"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "text": "HE KNEW",
+   "fx": [
+    "mono"
+   ]
+  },
+  {
+   "line": "Your turn, my lord. Drink.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "pip",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "voice": "Will"
+  },
+  {
+   "line": "The duke would not drink.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "duke",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "duke",
+    "move": "pull"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "line": "Because he had put a sleeping potion in the king's cup.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "duke",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "duke",
+    "move": "crash"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "fx": [
+    "flash",
+    "red"
+   ],
+   "punch": [
+    "potion"
+   ]
+  },
+  {
+   "line": "His plan? Steal the throne while the king snored.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "duke",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "duke",
+     "move": "push"
+    },
+    {
+     "shot": "extreme",
+     "target": "duke",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ],
+   "text": "NO WAY"
+  },
+  {
+   "line": "The guards dragged him out before dessert.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "g1",
+     "pos": [
+      -1,
+      0
+     ],
+     "action": "run",
+     "to": [
+      3,
+      0.5
+     ]
+    },
+    {
+     "id": "duke",
+     "pos": [
+      0.5,
+      0
+     ],
+     "action": "run",
+     "to": [
+      4.5,
+      0.6
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "duke",
+    "move": "whip",
+    "zoom": 1.2
+   }
+  },
+  {
+   "line": "From that day on, every toast in the kingdom started with a clink.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.5,
+      0.5
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "pip",
+     "pos": [
+      2.5,
+      0.5
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "king",
+    "move": "crane",
+    "zoom": 1.5
+   }
+  },
+  {
+   "line": "Splash the drinks together, and nobody dares to poison yours.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0,
+     -1.5
+    ],
+    "lookY": 0.9,
+    "move": "push",
+    "zoom": 0.7
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.18,
+      -1.45
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "So next time you clink glasses, remember the kid who got laughed out of a royal feast for spilling the king's drink.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      1.2,
+      0.3
+     ],
+     "action": "smile",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      -1.2,
+      0.2
+     ],
+     "action": "happy",
+     "face": "pip"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "pip",
+     "move": "pull",
+     "target2": "king"
+    },
+    {
+     "shot": "close",
+     "target": "pip",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.4,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 0
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.5,
+      -1.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -2.6,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      2.2,
+      -1.5
+     ],
+     "y": 0.78,
+     "variant": 2
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -2.0,
+      -1.7
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      2.8,
+      -1.7
+     ],
+     "y": 0.78
+    }
+   ]
+  }
+ ]
+}

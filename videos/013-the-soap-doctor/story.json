@@ -1,0 +1,1910 @@
+{
+ "slug": "013-the-soap-doctor",
+ "title": "Why Do Doctors Wash Their Hands?",
+ "hook": "LAUGHED AT FOR USING SOAP",
+ "description": "Two hundred years ago, doctors didn't wash their hands. Ada did, every single time, and the whole hospital laughed at her. Then the winter fever came.",
+ "moral": "Wash your hands.",
+ "narrator": "Charlie",
+ "look": "cartoon",
+ "music": "beat_bounce.mp3",
+ "tags": [
+  "doctor",
+  "history",
+  "germs"
+ ],
+ "thumb": {
+  "text": "WHY DOCTORS WASH HANDS"
+ },
+ "cast": {
+  "ada": {
+   "skin": "#f2c9a0",
+   "shirt": "#ffffff",
+   "jacket": "#3b9a8e",
+   "pants": "#2f3b52",
+   "hairStyle": "bun",
+   "hair": "#5a2e16",
+   "glasses": true
+  },
+  "chief": {
+   "skin": "#e8b48c",
+   "shirt": "#ffffff",
+   "jacket": "#1f2a3a",
+   "pants": "#1f2a3a",
+   "hairStyle": "bald",
+   "hair": "#bdbdbd",
+   "beard": "#cfcfcf",
+   "height": 1.12
+  },
+  "d1": {
+   "skin": "#a86e4a",
+   "shirt": "#ffffff",
+   "jacket": "#2a3550",
+   "pants": "#2a2f3a",
+   "hairStyle": "short",
+   "hair": "#1e1a16"
+  },
+  "d2": {
+   "skin": "#f2c9a0",
+   "shirt": "#ffffff",
+   "jacket": "#4a2a5a",
+   "pants": "#2a2f3a",
+   "hairStyle": "spiky",
+   "hair": "#c8a050"
+  },
+  "p1": {
+   "skin": "#d9a77a",
+   "shirt": "#d8d0bc",
+   "pants": "#9a9080",
+   "hairStyle": "short",
+   "hair": "#3a2616"
+  },
+  "p2": {
+   "skin": "#f2c9a0",
+   "shirt": "#d8d0bc",
+   "pants": "#9a9080",
+   "hairStyle": "long",
+   "hair": "#c8742a"
+  },
+  "p3": {
+   "skin": "#a86e4a",
+   "shirt": "#d8d0bc",
+   "pants": "#9a9080",
+   "hairStyle": "bald",
+   "hair": "#1e1a16"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This doctor got laughed out of a hospital for washing her hands.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      -1.2,
+      0.2
+     ],
+     "action": "smile",
+     "face": "chief"
+    },
+    {
+     "id": "chief",
+     "pos": [
+      1.6,
+      0.2
+     ],
+     "action": "cheer",
+     "face": "ada"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ada",
+     "move": "push",
+     "target2": "chief"
+    },
+    {
+     "shot": "close",
+     "target": "chief",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "laughed"
+   ]
+  },
+  {
+   "line": "And today it's the number one rule in every hospital on Earth.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "ada",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Ok so. Two hundred years ago, doctors did not wash their hands. At all.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "d1",
+     "pos": [
+      -2.5,
+      0.3
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "chief",
+     "pos": [
+      0,
+      0.5
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "d2",
+     "pos": [
+      2.5,
+      0.3
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "chief",
+    "move": "pan",
+    "zoom": 1.4
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Patient to patient to patient. Same hands.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "chief",
+     "pos": [
+      -3,
+      0.6
+     ],
+     "action": "walk",
+     "to": [
+      3,
+      0.6
+     ]
+    },
+    {
+     "id": "p1",
+     "pos": [
+      -3.2,
+      -1.3
+     ],
+     "action": "sit_sad"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      0,
+      -1.3
+     ],
+     "action": "sit_sad"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      3.2,
+      -1.3
+     ],
+     "action": "sit_sad"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "chief",
+    "move": "pan",
+    "zoom": 1.6
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Bro.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "p2",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "p2",
+    "move": "crash"
+   },
+   "props": [],
+   "text": "BRO"
+  },
+  {
+   "line": "Then a new doctor showed up. Ada.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      -4,
+      1
+     ],
+     "action": "walk",
+     "to": [
+      0,
+      0.5
+     ],
+     "then": "wave"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "ada",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "And Ada washed her hands before every single patient.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      1.6,
+      -0.1
+     ],
+     "action": "give"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "ada",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Soap. Water. Every. Time.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "ada",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ],
+   "punch": [
+    "Time"
+   ]
+  },
+  {
+   "line": "The other doctors thought it was hilarious.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "d1",
+     "pos": [
+      -2,
+      0.3
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "d2",
+     "pos": [
+      2,
+      0.3
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "d1",
+    "move": "pan",
+    "target2": "d2"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ],
+   "text": "HAHAHA"
+  },
+  {
+   "line": "And the chief doctor laughed the loudest.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "chief",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "chief",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Soap is for laundry, girl. Not for medicine.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "chief",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "chief",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ],
+   "voice": "Bill"
+  },
+  {
+   "line": "They called her the washerwoman.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "ada",
+    "move": "pull"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ],
+   "text": "WASHERWOMAN"
+  },
+  {
+   "line": "Ada didn't care. She just kept washing.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      1.6,
+      -0.1
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "ada",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "line": "The chief even hid her soap. She just made more.",
+   "set": "room",
+   "time": "indoor",
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "chief",
+     "pos": [
+      1.2,
+      0.3
+     ],
+     "action": "angry",
+     "face": "ada"
+    },
+    {
+     "id": "ada",
+     "pos": [
+      -1.4,
+      0.3
+     ],
+     "action": "smile",
+     "face": "chief"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "chief",
+     "target2": "ada",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "ada",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "ada",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "That winter, a fever swept through the whole city.",
+   "set": "city",
+   "time": "snow",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly"
+   },
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "Ward after ward filled up with sick people.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "p1",
+     "pos": [
+      -3.2,
+      -1.3
+     ],
+     "action": "sit_sad"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      0,
+      -1.3
+     ],
+     "action": "sit_sad"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      3.2,
+      -1.3
+     ],
+     "action": "sit_sad"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "p2",
+    "move": "pan",
+    "zoom": 1.7
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -0.2
+     ]
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "line": "The chief's ward? Packed.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "chief",
+     "pos": [
+      0,
+      1
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "p1",
+     "pos": [
+      -3.2,
+      -1.3
+     ],
+     "action": "sit_sad"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      0,
+      -1.3
+     ],
+     "action": "sit_sad"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      3.2,
+      -1.3
+     ],
+     "action": "sit_sad"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "chief",
+    "move": "crash"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -0.2
+     ]
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Ada's ward?",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      0,
+      0.5
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "ada",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "Almost nobody.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      0,
+      0.5
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ada",
+     "move": "push",
+     "zoom": 1.1
+    },
+    {
+     "shot": "close",
+     "target": "ada",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "nobody"
+   ]
+  },
+  {
+   "line": "A whole hospital full of fever, except the washerwoman's ward.",
+   "set": "room",
+   "time": "indoor",
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "d1",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "d1",
+    "move": "crash"
+   },
+   "text": "NO WAY"
+  },
+  {
+   "line": "The chief stormed in, ready to yell.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "chief",
+     "pos": [
+      -4,
+      1
+     ],
+     "action": "walk",
+     "to": [
+      -1,
+      0.6
+     ],
+     "then": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "chief",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Then he saw it. Empty beds. Healthy people going home.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "p1",
+     "pos": [
+      -3,
+      0.5
+     ],
+     "action": "walk",
+     "to": [
+      2,
+      0.8
+     ]
+    },
+    {
+     "id": "p3",
+     "pos": [
+      -4,
+      0.9
+     ],
+     "action": "walk",
+     "to": [
+      1,
+      1.2
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "p1",
+    "move": "pan",
+    "zoom": 1.5
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "line": "He looked down at his own hands.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "chief",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "chief",
+    "move": "crash"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ],
+   "fx": [
+    "mono"
+   ],
+   "text": "WAIT"
+  },
+  {
+   "line": "And for the first time in his life, he picked up the soap.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "chief",
+     "pos": [
+      1.6,
+      -0.1
+     ],
+     "action": "give"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "chief",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Show me how.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "chief",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "chief",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ],
+   "voice": "Bill"
+  },
+  {
+   "line": "Here's what nobody could see back then.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "ada",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Germs. Tiny bugs riding on your hands, way too small to see.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     1.6,
+     -0.8
+    ],
+    "lookY": 0.9,
+    "move": "push",
+    "zoom": 0.6
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ],
+   "text": "GERMS",
+   "textColor": "#7CFF6B",
+   "fx": [
+    "blue"
+   ]
+  },
+  {
+   "line": "Soap grabs them, and the water washes them away.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     1.6,
+     -0.8
+    ],
+    "lookY": 0.9,
+    "move": "orbit",
+    "zoom": 0.6
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "One bowl of soapy water saved more lives than any medicine in that hospital.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      -1,
+      0.3
+     ],
+     "action": "happy",
+     "face": "chief"
+    },
+    {
+     "id": "chief",
+     "pos": [
+      1.4,
+      0.3
+     ],
+     "action": "smile",
+     "face": "ada"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "ada",
+    "move": "pull",
+    "target2": "chief"
+   },
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Today every doctor scrubs in before they ever touch you.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "d1",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "wave"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "d1",
+    "move": "push"
+   }
+  },
+  {
+   "line": "All because one doctor got laughed out of a hospital for washing her hands.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      -1.2,
+      0.2
+     ],
+     "action": "smile",
+     "face": "chief"
+    },
+    {
+     "id": "chief",
+     "pos": [
+      1.6,
+      0.2
+     ],
+     "action": "happy",
+     "face": "ada"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ada",
+     "move": "pull",
+     "target2": "chief"
+    },
+    {
+     "shot": "close",
+     "target": "ada",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "pos": [
+      -3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      0,
+      -3.2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "bed",
+     "pos": [
+      3.2,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "basin",
+     "pos": [
+      1.6,
+      -0.8
+     ]
+    }
+   ]
+  }
+ ]
+}

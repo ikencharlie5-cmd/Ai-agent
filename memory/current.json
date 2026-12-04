@@ -1,5 +1,6 @@
 {
-  "step": "idle",
-  "msg": "011 The First Salute rendered (73s, faster Liam narration)",
-  "time": "2026-12-04T04:25:31.995Z"
+  "step": "voice",
+  "video": "012-the-first-toast",
+  "msg": "Laura narrates the clinking-glasses legend",
+  "time": "2026-12-04T04:39:46.760Z"
 }

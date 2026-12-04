@@ -255,6 +255,44 @@ export const PROPS = {
     m.cyl({ h: 0.03, r: 0.27, seg: 12, pos: [0, 0.48, 0], color: '#c0392b' });
     m.mat('metal').box({ size: [0.04, 0.04, 0.62], pos: [0, 0.62, 0], color: '#3a3a44' });
   }),
+  sheep: (v = 0) => model('sheep' + v, (m) => {   // fluffy sheep ~1.1 long, head toward +z; v1 = little lamb
+    const k = v === 1 ? 0.62 : 1;
+    m.mat('stone'); [[0, 0.62, 0, 0.36], [0.17, 0.66, 0.2, 0.26], [-0.17, 0.66, 0.2, 0.26], [0.17, 0.66, -0.22, 0.26], [-0.17, 0.66, -0.22, 0.26], [0, 0.8, 0, 0.27], [0, 0.6, -0.36, 0.24]]
+      .forEach(([x, y, z, r], i) => m.sphere({ r: r * k, seg: 8, rings: 6, pos: [x * k, y * k, z * k], color: i % 2 ? '#f4f1ea' : '#ffffff' }));
+    m.mat('plastic').sphere({ r: 0.19 * k, seg: 8, rings: 6, scale: [0.85, 1, 1.2], pos: [0, 0.74 * k, 0.5 * k], color: '#2e2a2a' });
+    [-1, 1].forEach((e) => { m.sphere({ r: 0.07 * k, seg: 6, rings: 4, scale: [1.6, 0.6, 1], pos: [e * 0.18 * k, 0.8 * k, 0.45 * k], color: '#2e2a2a' });
+      m.sphere({ r: 0.035 * k, seg: 6, rings: 4, pos: [e * 0.08 * k, 0.8 * k, 0.66 * k], color: '#ffffff' }); });
+    [[0.16, 0.24], [-0.16, 0.24], [0.16, -0.26], [-0.16, -0.26]].forEach(([x, z]) => m.cyl({ h: 0.42 * k, r: 0.055 * k, seg: 6, pos: [x * k, 0.21 * k, z * k], color: '#2e2a2a' }));
+  }),
+  goblet: (v = 0) => model('goblet' + v, (m) => {  // drinking cup ~0.35 tall; v0 gold, v1 pewter, v2 wooden mug
+    if (v === 2) { m.mat('wood').cyl({ h: 0.3, r: 0.12, seg: 10, pos: [0, 0.15, 0], color: '#8a5a32' });
+      m.sphere({ r: 0.07, seg: 6, rings: 4, scale: [0.5, 1, 0.3], pos: [0.15, 0.16, 0], color: '#6e4526' });
+      m.cyl({ h: 0.02, r: 0.11, seg: 10, pos: [0, 0.29, 0], color: '#e8c27a' }); return; }
+    const c = v === 1 ? '#a7adb6' : '#f0b92c';
+    m.mat('metal').cyl({ h: 0.03, r: 0.1, seg: 10, pos: [0, 0.015, 0], color: c });
+    m.cyl({ h: 0.17, r: 0.025, seg: 8, pos: [0, 0.1, 0], color: c });
+    m.cyl({ h: 0.15, rTop: 0.11, rBot: 0.05, seg: 12, pos: [0, 0.25, 0], color: c });
+    m.mat('plastic').cyl({ h: 0.01, r: 0.1, seg: 12, pos: [0, 0.32, 0], color: '#8b1e3a' });
+  }),
+  bell: () => model('bell', (m) => {               // ship/fog bell hanging in a wooden frame, ~1.7 tall
+    m.mat('wood').box({ size: [0.12, 1.6, 0.12], pos: [-0.55, 0.8, 0], color: '#6e4a2c' });
+    m.box({ size: [0.12, 1.6, 0.12], pos: [0.55, 0.8, 0], color: '#6e4a2c' });
+    m.box({ size: [1.3, 0.14, 0.16], pos: [0, 1.62, 0], color: '#7a5232' });
+    m.mat('metal').cyl({ h: 0.55, rTop: 0.2, rBot: 0.36, seg: 14, pos: [0, 1.22, 0], color: '#d4a23a' });
+    m.cyl({ h: 0.07, r: 0.38, seg: 14, pos: [0, 0.94, 0], color: '#b8862a' });
+    m.sphere({ r: 0.07, seg: 6, rings: 4, pos: [0, 0.86, 0], color: '#5a4a3a' });
+  }),
+  basin: () => model('basin', (m) => {             // wash basin on a stand with soapy water, ~0.9 tall
+    m.mat('wood').cyl({ h: 0.7, r: 0.06, seg: 6, pos: [0, 0.35, 0], color: '#6e4a2c' });
+    m.cyl({ h: 0.06, r: 0.3, seg: 10, pos: [0, 0.03, 0], color: '#6e4a2c' });
+    m.mat('metal').cyl({ h: 0.18, rTop: 0.42, rBot: 0.28, seg: 14, pos: [0, 0.8, 0], color: '#c9ced6' });
+    m.mat('glass').cyl({ h: 0.02, r: 0.38, seg: 14, pos: [0, 0.88, 0], color: '#bfe6ff' });
+    [[0.12, 0.05], [-0.1, 0.12], [0.02, -0.14]].forEach(([x, z], i) => m.mat('plastic').sphere({ r: 0.06 + i * 0.015, seg: 6, rings: 4, pos: [x, 0.92, z], color: '#ffffff' }));
+  }),
+  pebbles: () => model('pebbles', (m) => {          // a little pile of counting pebbles ~0.6 wide
+    for (let i = 0; i < 9; i++) { const a = i * 2.4, r = 0.06 + (i % 3) * 0.08;
+      m.mat('stone').sphere({ r: 0.07, seg: 6, rings: 4, scale: [1.2, 0.7, 1], pos: [Math.cos(a) * r, 0.05 + (i > 6 ? 0.08 : 0), Math.sin(a) * r], color: i % 2 ? '#a9a49a' : '#d8d2c4' }); }
+  }),
   oven: () => model('oven', (m) => {              // brick bread oven, ~2.6 tall, opening faces +z, glows inside
     m.mat('stone').box({ size: [3.2, 1.0, 2.8], pos: [0, 0.5, 0], color: '#9a5a3a' });
     m.sphere({ r: 1.4, seg: 14, rings: 8, scale: [1, 0.85, 0.95], pos: [0, 1.0, 0], color: '#b0674a' });
