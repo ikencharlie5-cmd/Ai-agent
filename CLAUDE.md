@@ -71,6 +71,9 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 - **Fake-out mid-hooks** every ~15s ("but that's not even the crazy part") so nobody swipes. Twist at 70–80%,
   then a bigger second twist or a loop ending that leads back into the first line. The "moral" is optional and
   should land as a punchline, not a lecture.
+- **Cold open:** scene 1 may flash-forward to the craziest moment (the army, the explosion) with the hook text, then cut
+  to "ok so let me explain" and start from the beginning. **Loop ending:** the last line should flow back into the first
+  so a rewatch feels seamless (rewatches count as views).
 - **Grand scale:** go big — epic sets (`mountains`, `desert`, `kingdom`, `city`), establishing/epic/drone shots
   of the world, characters standing far apart (3–8 units) so the world feels huge. Stakes escalate absurdly.
 - **Fast cuts:** use camera arrays (2–3 shots per line), `crash` zooms and `whip` pans, `fx` `boom`/`flash`/`shake`
