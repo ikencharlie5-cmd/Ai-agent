@@ -13,6 +13,5 @@ text(b, name, 190, 1280, 790, '#ffd83b', 18)
 text(b, cfg.get('banner_tagline', ''), 58, 1280, 905, 'white', 10)
 b.save('branding/banner.png')
 p = Image.open('branding/pfp_raw.png').convert('RGB'); p = p.resize((p.width * 4, p.height * 4), Image.NEAREST)
-words = name.split()
-text(p, words[-1], 190, 400, 690, '#ffd83b', 14)
+# no text on the pfp: the face reads better at small sizes
 p.save('branding/pfp.png')
