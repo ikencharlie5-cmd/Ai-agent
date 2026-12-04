@@ -128,7 +128,10 @@ hook, mid-hooks, pacing and loop ending.
   campfire, crate, bed, door, cloud, broom, and giant pieces: mountain (`scale` 20–80; `variant` 0 green/snow, 1 grey,
   2 green, 3 desert), tower (skyscraper), castle (`scale` 1–3) (`variant` 0–3 changes colors), lighthouse, ship (`variant`), lens, firetower,
   bigfire (glows), beam (light cone: `len`, `width`, `opacity`, `tilt`), carriage (`variant`), sack (salt/grain),
-  road (16 long strip along z; `variant` 0 dirt, 1 ice, 2 salted), bridge (26 long along x, deck top y 2.1), river (along z).
+  road (16 long strip along z; `variant` 0 dirt, 1 ice, 2 salted), bridge (26 long along x, deck top y 2.1), river (along z), spiral (spiral staircase: step k at angle k·30°,
+  x=1.3cos, z=-1.3sin, top y=0.25k+0.3; aim stair shots from outside the spiral), barn (`variant` 0 red, 1 weathered,
+  2 broken), bucket, oven (glowing brick oven), loaf (`variant` 1 = cut open, raw), ring (bagel/donut). Tables are ~0.78 high.
+  Vertical frames are narrow: a 6-wide building needs a wide shot with zoom ≥1.4 to fit.
   `bob` (+`bobHz`, `grow`) makes a prop bounce (a dancing bridge). Actors take `y` to stand on things (deck y 2.1,
   a 2.5× ship's deck y 2.75) and `bob: true` to ride a bouncing prop; the camera follows their height. Any prop takes `y` (height). Story props
   are never auto-hidden as blockers — place the camera so they don't block faces. The ground is flat
@@ -153,7 +156,7 @@ Default `look` = **cartoon** (`config/channel.json` → `look`; a story can set 
 Charlie loved the cartoon look (2D drawn characters in the 3D world) — keep it.
 - **cartoon:** the toon world below, but characters are flat 2D drawn cartoons (`pipeline/scene/cartoon2d.js`) on
   camera-facing cards with ink outline + blob shadow: big round heads, expressive eyes/mouths, lip sync, every action
-  posed. Extra look keys: `crown` (true), `patch` ('left'/'right' eye patch), plus all the usual ones. Characters turn left/right with their facing.
+  posed. Extra look keys: `crown` (true), `patch` ('left'/'right' eye patch), `sword` (true, right hand), plus all the usual ones. Characters turn left/right with their facing.
 Charlie asked for "cool art like @RicksClips3000 but more engaging" (see `memory/research-ricks-clips.md`).
 - **toon:** 540×960 render, smooth round Mini3D models (LOWPOLY off), 3-band cel shading, ink outlines from depth
   edges, punchy saturated grade, brighter light, chibi heads (`headScale` 1.35, override per cast). Cartoon emotions:
