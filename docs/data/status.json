@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-04T00:58:08.232Z",
+  "updated": "2026-12-04T01:04:39.967Z",
   "channel": {
     "name": "TBD",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
     "step": "idle",
-    "msg": "New brainrot + epic style live. 003-the-sandwich rendered (78s). Not posted: needs Composio.",
-    "time": "2026-12-04T00:57:53.011Z"
+    "msg": "003-the-sandwich re-rendered with overlap fixes (78s). Not posted: needs Composio.",
+    "time": "2026-12-04T01:04:25.464Z"
   },
   "totals": {
     "views": 0,
@@ -148,6 +148,18 @@
   ],
   "learnings": [],
   "log": [
+    {
+      "time": "2026-12-04T01:04:25.464Z",
+      "step": null,
+      "video": null,
+      "msg": "003-the-sandwich re-rendered with overlap fixes (78s). Not posted: needs Composio."
+    },
+    {
+      "time": "2026-12-04T01:02:25.000Z",
+      "step": "render",
+      "video": "003-the-sandwich",
+      "msg": "Fixed overlapping scenery; re-rendering 003"
+    },
     {
       "time": "2026-12-04T00:57:53.011Z",
       "step": null,
