@@ -1,5 +1,5 @@
 {
-  "name": "PolyTwist",
+  "name": "LowPoly Twist",
   "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds",
   "platforms": [
     "youtube_shorts"
@@ -31,5 +31,6 @@
     ],
     "description_footer": "#shorts #story #animation"
   },
-  "banner_tagline": "unhinged stories. tiny polygons. huge plot twists."
+  "banner_tagline": "unhinged stories. tiny polygons. huge plot twists.",
+  "handle": "@lowpolytwist"
 }
