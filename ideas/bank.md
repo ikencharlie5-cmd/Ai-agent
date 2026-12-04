@@ -21,4 +21,7 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 ## Invention/underdog format (from @RicksClips3000 research)
 - [ ] **The Bridge That Sang** — engineer warned the bridge would shake itself apart in wind; everyone laughed; payoff = cutaway of resonance. Title: "The Bridge That Was Too Perfect"
 - [ ] **Why Sidewalks Have Cracks On Purpose** — a kid cuts lines in fresh concrete, gets yelled at; next summer every smooth sidewalk in town splits except his. Cutaway: heat expansion.
-- [ ] **The Lighthouse With No Fire** — keeper uses a giant glass lens instead of a bigger fire, the town calls it a toy, then the storm. Cutaway: how the lens bends light.
+- [x] **The Lighthouse With No Fire** — keeper uses a giant glass lens instead of a bigger fire, the town calls it a toy, then the storm. Cutaway: how the lens bends light.
+- [ ] **The Fool Who Salted the Roads** — a village boy throws salt on the icy hill road, the baker calls it a waste of good salt; then the royal carriage slides toward the cliff and only his road holds. Cutaway: salt lowers the freezing point.
+- [ ] **The Chimney That Pulled Smoke Up** — a smoky castle everyone coughs in; a mason builds a tall narrow chimney, the court laughs at the "tower for smoke"; the feast is saved. Cutaway: hot air rises, the draft.
+- [ ] **The Map With a Blank Spot** — a mapmaker refuses to draw land he hasn't seen and leaves it blank; the king wants it filled; the explorers who trust the blank survive. Cutaway: why maps once had "here be dragons".

@@ -241,7 +241,7 @@ function terrain(color, r, room, texKind, road) {
 
 // Footprint radius of each prop (at scale 1), so scattered scenery never overlaps.
 const FOOT = { house: 2.8, building: 4, tower: 4.8, castle: 9, mountain: 1, tree: 1.1, pine: 1.4, bush: 0.7, rock: 0.7,
-  bench: 1.1, lamp: 0.4, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
+  bench: 1.1, lamp: 0.4, lighthouse: 2.8, ship: 3, lens: 0.8, firetower: 2.3, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
 let taken = [];
 // Is there room for a prop of radius rad at x,z? Mountains may overlap each other a little (ranges), nothing else may.
 function free(type, x, z, rad) {
@@ -340,9 +340,21 @@ function buildScene(i) {
     }
   }
   for (const pr of sc.props || []) {
-    if (!PROPS[pr.type]) continue;
     const x = pr.pos?.[0] ?? 0, z = pr.pos?.[1] ?? 0;
-    place(PROPS[pr.type](pr.variant || 0), x, z, pr.rot ?? 0, pr.scale ?? 1);
+    if (pr.type === 'beam') { // glowing light beam: apex at pos (height y), pointing along rot (radians), length len
+      const L = pr.len ?? 60, geo = new THREE.ConeGeometry(pr.width ?? 4, L, 24, 1, true);
+      geo.translate(0, -L / 2, 0); geo.rotateX(-Math.PI / 2);
+      const b = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: pr.color || '#fff3b0', transparent: true, opacity: pr.opacity ?? 0.3,
+        blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false }));
+      b.position.set(x, pr.y ?? 12, z); b.rotation.y = pr.rot ?? 0; b.rotation.x = pr.tilt ?? 0.04; scene.add(b);
+      addPointLight(x, pr.y ?? 12, z, '#fff1a0', 30); continue;
+    }
+    if (!PROPS[pr.type]) continue;
+    const o = place(PROPS[pr.type](pr.variant || 0), x, z, pr.rot ?? 0, pr.scale ?? 1);
+    o.userData.blocker = false; // props the story asked for are the point of the shot: never auto-hide them
+    if (pr.y) o.position.y = pr.y;
+    if (pr.type === 'ship' && pr.y == null) o.position.y = 0.45; // float on the sea (water level 0.6)
+    if (pr.type === 'bigfire') addPointLight(x, (pr.y ?? 0) + 2, z, '#ff9a40', 40);
     if (pr.type === 'campfire') addPointLight(x, 0.8, z, '#ff9a40', 18);
     if (pr.type === 'lamp' && T.night) addPointLight(x, 3.3, z);
   }
@@ -445,7 +457,7 @@ function updateScene(i, t, p, probe = false) {
   const cam = cams[ci], cp = Math.min(1, (p - acc / wsum) / (wts[ci] / wsum));
   const sceneDur = Math.max(0.3, (timing.scenes[i].end - timing.scenes[i].start) * wts[ci] / wsum);
   const shotT = cp * sceneDur;                         // seconds since this shot started
-  const tgtId = cam.target || Object.keys(actors)[0];
+  const tgtId = cam.target || (cam.at ? null : Object.keys(actors)[0]);
   const tgt = actors[tgtId] ? actors[tgtId].obj.position.clone() : new THREE.Vector3(cam.at?.[0] ?? 0, 0, cam.at?.[1] ?? 0);
   let spread = 0;
   if (cam.target2 && actors[cam.target2]) { spread = tgt.distanceTo(actors[cam.target2].obj.position); tgt.lerp(actors[cam.target2].obj.position, 0.5); }
@@ -454,6 +466,7 @@ function updateScene(i, t, p, probe = false) {
   if (CARTOON) Object.assign(SHOTS, { medium: [5.4, 1.7, 1.2], close: [3.3, 1.55, 1.5], extreme: [2.3, 1.55, 1.55], low: [4.5, 0.5, 1.4] });
   else if (TOON) Object.assign(SHOTS, { medium: [6.2, 2.3, 1.5], close: [4.0, 2.05, 1.95], extreme: [2.9, 2.1, 2.05], low: [5, 0.5, 1.8] }); // big heads
   let [dist, h, look] = SHOTS[cam.shot || 'medium'] || SHOTS.medium;
+  if (cam.lookY != null) { h += cam.lookY - look; look = cam.lookY; } // aim higher/lower (tall props like a lighthouse)
   let fov = { epic: 62, establishing: 55, extreme: 40, close: 44 }[cam.shot] || 48;
   // two-shot of actors standing far apart: back off until both fit
   if (spread && !['epic', 'aerial', 'drone', 'establishing'].includes(cam.shot)) dist = Math.max(dist, spread * (CARTOON ? 2.6 : 2.1) + 2);
@@ -630,7 +643,7 @@ window.qaFrame = (t) => {
 // Channel art: render only the 3D picture at a custom low-res size (any aspect), same PS1 look.
 window.renderArt = (t, lw, lh) => {
   window.__qa = true; // no camera shake
-  gl.width = lw; gl.height = lh; renderer.setSize(lw, lh, false); rt.setSize(lw, lh);
+  gl.width = lw; gl.height = lh; renderer.setSize(lw, lh, false); rt.setSize(lw, lh); postMat.uniforms.texel.value.set(1 / lw, 1 / lh);
   camera.aspect = lw / lh; camera.updateProjectionMatrix();
   let i = timing.scenes.findIndex((sc) => t >= sc.start && t < sc.end);
   if (i < 0) i = timing.scenes.length - 1;

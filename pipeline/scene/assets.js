@@ -157,6 +157,42 @@ export const PROPS = {
     m.mat('wood').box({ size: [2.4, 3.6, 0.2], pos: [0, 1.8, 3.55], color: '#5a3a22' });
     m.mat('neon'); for (const x of [-3, 3]) m.box({ size: [0.8, 1.2, 0.1], pos: [x, 5, 3.55], color: '#ffd890' });
   }),
+  // ---- story props: coast / inventions ----
+  lighthouse: () => model('lighthouse', (m) => {   // ~13 units tall; lamp room at y≈11
+    m.mat('stone').cyl({ h: 1.2, r: 2.6, seg: 10, pos: [0, 0.6, 0], color: '#8f8a80' });
+    for (let i = 0; i < 5; i++) m.mat('concrete').cyl({ h: 1.9, rTop: 1.75 - (i + 1) * 0.12, rBot: 1.75 - i * 0.12, seg: 12, pos: [0, 2.15 + i * 1.9, 0], color: i % 2 ? '#d8453b' : '#f4f1ea' });
+    m.mat('metal').cyl({ h: 0.25, r: 1.6, seg: 12, pos: [0, 11.3, 0], color: '#2e2e36' });
+    m.mat('glass').cyl({ h: 1.5, r: 1.05, seg: 10, pos: [0, 12.15, 0], color: '#fff4c0' });
+    m.mat('metal').cone({ r: 1.3, h: 1.1, seg: 10, pos: [0, 13.45, 0], color: '#2e2e36' });
+    m.mat('neon').sphere({ r: 0.55, seg: 8, pos: [0, 12.1, 0], color: '#fff1a0' });
+    m.mat('wood').box({ size: [0.9, 1.5, 0.1], pos: [0, 1.95, 1.62], color: '#5a3a22' });
+  }),
+  ship: (v = 0) => model('ship' + v, (m) => {      // ~6 long, sails up to ~6
+    const hull = ['#6b4527', '#3d3f4a', '#7a2f2a'][v % 3];
+    m.mat('wood').extrude({ points: [[-3, 0.9], [3, 0.9], [2.4, 0], [-2.2, 0]], depth: 1.6, pos: [0, 0, -0.8], color: hull });
+    m.box({ size: [5.6, 0.12, 1.5], pos: [0, 0.92, 0], color: '#b08a5a' });
+    m.cyl({ h: 5.2, r: 0.09, seg: 6, pos: [0.3, 3.4, 0], color: '#5a3a22' });
+    m.mat('fabric').box({ size: [0.06, 2.4, 2.6], pos: [0.3, 3.6, 0], rot: [0, 90, 0], color: '#f2ecdc' });
+    m.box({ size: [0.06, 1.4, 1.8], pos: [0.3, 5.4, 0], rot: [0, 90, 0], color: '#f2ecdc' });
+    m.mat('fabric').box({ size: [0.6, 0.35, 0.03], pos: [0.3, 6.2, 0], color: '#d8453b' });
+  }),
+  lens: () => model('lens', (m) => {               // the beehive of glass rings (~1.6 tall)
+    m.mat('metal').cyl({ h: 0.12, r: 0.75, seg: 12, pos: [0, 0.06, 0], color: '#8a6a2a' });
+    for (let i = 0; i < 7; i++) {
+      const y = 0.22 + i * 0.2, r = 0.62 - Math.abs(i - 3) * 0.06;
+      m.mat('glass').cyl({ h: 0.16, rTop: r - 0.05, rBot: r, seg: 14, pos: [0, y, 0], color: '#cdeefa' });
+      m.mat('metal').cyl({ h: 0.03, r: r + 0.02, seg: 14, pos: [0, y + 0.09, 0], color: '#b8923a' });
+    }
+    m.mat('neon').sphere({ r: 0.16, seg: 8, pos: [0, 0.82, 0], color: '#fff1a0' });
+  }),
+  firetower: () => model('firetower', (m) => {     // the king's giant bonfire tower (~11 tall)
+    m.mat('stone').cyl({ h: 9, rTop: 1.6, rBot: 2.2, seg: 8, pos: [0, 4.5, 0], color: '#8a847a' });
+    m.mat('metal').cyl({ h: 0.8, rTop: 2.0, rBot: 1.4, seg: 10, pos: [0, 9.4, 0], color: '#3a3a40' });
+  }),
+  bigfire: () => model('bigfire', (m) => {         // flames to sit on the firetower (place at y via 'y')
+    m.mat('neon'); m.cone({ r: 1.5, h: 3.2, seg: 7, pos: [0, 1.6, 0], color: '#ff7a1a', jitter: 0.1 });
+    m.cone({ r: 0.9, h: 2.2, seg: 6, pos: [0.3, 1.2, 0.2], color: '#ffd84a', jitter: 0.08 });
+  }),
   cloud: (v = 0) => model('cloud' + v, (m) => {
     [[0, 0, 0, 1.6], [1.5, -0.2, 0.2, 1.1], [-1.4, -0.25, 0, 1.15], [0.6, 0.6, -0.2, 1.0]].forEach(([x, y, z, s], i) =>
       m.sphere({ r: s, seg: 8, rings: 5, pos: [x, y, z], color: '#ffffff', jitter: 0.08, seed: v + i, smooth: false }));

@@ -7,7 +7,7 @@ import { openScene } from './render.mjs';
 const story = JSON.parse(fs.readFileSync('branding/scene.json', 'utf8'));
 const timing = { scenes: story.scenes.map((_, i) => ({ start: i * 4, end: i * 4 + 4, wordCount: 0 })), words: [], duration: story.scenes.length * 4 };
 const { page, close } = await openScene(story, timing);
-const shots = [['banner', 0, 640, 360], ['pfp', 4, 200, 200]];
+const shots = [['banner', 0, 1280, 720], ['pfp', 4, 400, 400]]; // rendered at half size, upscaled 2× smoothly
 for (const [name, t, w, h] of shots) {
   const url = await page.evaluate((t, w, h) => window.renderArt(t + 2.4, w, h), t, w, h);
   const raw = `branding/${name}_raw.png`;

@@ -76,7 +76,7 @@ function limb(g, x0, y0, x1, y1, w, color) {
 
 function drawCharacter(g, L, p) {
   g.clearRect(0, 0, CW, CH);
-  g.save();
+  g.save(); g.lineJoin = 'round'; // miter joins make spikes at sharp corners
   const s = L.height, cx = CW / 2, feet = CH - 12;
   // everything is laid out for height 1 around the feet, then scaled
   g.translate(cx, feet); if (p.rot) { g.translate(0, -40); g.rotate(p.rot); g.translate(0, 40); }
@@ -119,6 +119,8 @@ function drawCharacter(g, L, p) {
   // ears
   if (Math.abs(turn) < 0.7) [-1, 1].forEach((e) => shape(g, face, () => g.ellipse(hx + e * (R - 2) - turn * 10, hy + 4, 12, 17, 0, 0, Math.PI * 2), 5));
   hair(g, L, hx, hy, R, turn);
+  if (L.crown) shape(g, '#f2c230', () => { const by = hy - R * 0.78, w = 58; g.moveTo(hx - w, by); g.lineTo(hx - w, by - 34); g.lineTo(hx - w / 2, by - 14);
+    g.lineTo(hx, by - 44); g.lineTo(hx + w / 2, by - 14); g.lineTo(hx + w, by - 34); g.lineTo(hx + w, by); g.closePath(); }, 6);
   if (L.beard) shape(g, L.beard, () => { g.ellipse(hx + fx * 0.5, hy + 40, R * 0.78, 46, 0, 0, Math.PI); });
   // blush
   g.fillStyle = 'rgba(255,120,120,0.45)'; [-1, 1].forEach((e) => { g.beginPath(); g.ellipse(hx + fx + e * 44, hy + 22, 15, 9, 0, 0, Math.PI * 2); g.fill(); });

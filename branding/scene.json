@@ -3,131 +3,143 @@
  "title": "",
  "hook": "",
  "narrator": "",
+ "look": "cartoon",
  "cast": {
-  "gus": {
-   "shirt": "#f2f2f2",
-   "pants": "#3a3a44",
-   "hair": "#4a3020",
+  "elias": {
+   "skin": "#e8b48c",
+   "shirt": "#efe3c8",
+   "jacket": "#7a5232",
+   "pants": "#4a3b2e",
+   "hair": "#5a3a22",
    "hairStyle": "short",
-   "skin": "#e3b48c",
-   "jacket": "#c0392b",
-   "height": 1.1
-  },
-  "boss": {
-   "shirt": "#2a2a33",
-   "pants": "#1e1e24",
-   "hair": "#1e1a16",
-   "hairStyle": "bald",
-   "beard": "#1e1a16",
-   "skin": "#f2c9a0",
-   "height": 1.15,
-   "jacket": "#7a1a1a"
-  },
-  "pip": {
-   "shirt": "#7a8a99",
-   "pants": "#4a4a55",
-   "hair": "#e0b050",
-   "hairStyle": "spiky",
-   "skin": "#c98e62",
-   "height": 0.8
+   "beard": "#5a3a22",
+   "height": 1.0
   },
   "king": {
+   "skin": "#f2c9a0",
    "shirt": "#7a2a8a",
-   "pants": "#2a1a3a",
-   "hair": "#e0b050",
-   "hairStyle": "spiky",
-   "skin": "#c98e62",
-   "height": 1.15,
-   "jacket": "#d9b24a"
+   "jacket": "#d9b24a",
+   "pants": "#3a1f4a",
+   "hair": "#9a9a9a",
+   "hairStyle": "bald",
+   "beard": "#cfcfcf",
+   "crown": true,
+   "height": 1.08
   },
-  "c1": {
-   "shirt": "#3bb36f",
-   "hairStyle": "long",
-   "hair": "#2a1a10"
-  },
-  "c2": {
-   "shirt": "#e0a030",
+  "g1": {
+   "shirt": "#3d5a8a",
+   "pants": "#2a2f3a",
    "hairStyle": "cap",
-   "capColor": "#3d7dd6"
+   "capColor": "#2a3550",
+   "skin": "#c98e62"
   },
-  "c3": {
-   "shirt": "#d63d8a",
+  "g2": {
+   "shirt": "#8a3d3d",
+   "pants": "#2a2f3a",
+   "hairStyle": "cap",
+   "capColor": "#5a2a2a",
+   "skin": "#f2c9a0"
+  },
+  "n1": {
+   "shirt": "#3bb36f",
    "hairStyle": "bun",
-   "height": 0.85
+   "hair": "#2a1a10",
+   "skin": "#f2c9a0"
   },
-  "hermit": {
-   "shirt": "#8a7a5a",
-   "pants": "#5a4a3a",
-   "hair": "#e8e8e8",
+  "n2": {
+   "shirt": "#e0a030",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  },
+  "f1": {
+   "shirt": "#2f6f9a",
+   "pants": "#3a3a44",
+   "hairStyle": "cap",
+   "capColor": "#e8d24a",
+   "beard": "#7a5a3a",
+   "skin": "#d9a77a"
+  },
+  "f2": {
+   "shirt": "#c0392b",
+   "pants": "#3a3a44",
    "hairStyle": "long",
+   "hair": "#6b3a1e",
+   "skin": "#f2c9a0",
+   "height": 0.95
+  },
+  "cap": {
+   "shirt": "#1f2a44",
+   "jacket": "#1f2a44",
+   "pants": "#1f2a44",
+   "hairStyle": "cap",
+   "capColor": "#1f2a44",
    "beard": "#f0f0f0",
-   "skin": "#d9a77a",
-   "height": 1.0
+   "skin": "#e3b48c",
+   "height": 1.05
   }
  },
  "scenes": [
   {
    "line": "banner",
-   "set": "kingdom",
+   "set": "beach",
    "time": "day",
    "actors": [
     {
-     "id": "gus",
-     "pos": [
-      0,
-      0
-     ],
-     "action": "cheer"
-    },
-    {
      "id": "king",
      "pos": [
-      -3.2,
-      0.8
-     ],
-     "action": "point",
-     "face": "gus"
-    },
-    {
-     "id": "pip",
-     "pos": [
-      2.6,
-      0.6
-     ],
-     "action": "jump"
-    },
-    {
-     "id": "boss",
-     "pos": [
-      5.2,
-      1.6
+      -3.6,
+      0.5
      ],
      "action": "shock",
-     "face": "gus"
+     "face": "elias"
     },
     {
-     "id": "hermit",
+     "id": "elias",
      "pos": [
-      -5.8,
-      1.8
+      3.6,
+      0.5
      ],
-     "action": "wave"
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      0,
+      -14
+     ]
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -9,
+      -30
+     ],
+     "scale": 1.5,
+     "rot": 0.3
     }
    ],
    "camera": {
-    "shot": "low",
-    "target": "gus",
+    "shot": "medium",
+    "at": [
+     0,
+     0
+    ],
     "move": "push",
-    "zoom": 1.5
+    "zoom": 1.5,
+    "angle": 0,
+    "lookY": 1.6
    }
   },
   {
    "line": "pfp",
-   "set": "kingdom",
+   "set": "beach",
    "time": "day",
    "actors": [
     {
-     "id": "gus",
+     "id": "king",
      "pos": [
       0,
       0
@@ -135,10 +147,20 @@
      "action": "shock"
     }
    ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      4,
+      -14
+     ]
+    }
+   ],
    "camera": {
     "shot": "extreme",
-    "target": "gus",
-    "move": "push"
+    "target": "king",
+    "move": "push",
+    "zoom": 1.35
    }
   }
  ]

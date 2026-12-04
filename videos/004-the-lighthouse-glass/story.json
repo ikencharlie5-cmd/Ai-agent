@@ -1,0 +1,1738 @@
+{
+ "slug": "004-the-lighthouse-glass",
+ "title": "The Glass That Beat a Bonfire",
+ "hook": "THEY LAUGHED AT HIS GLASS",
+ "description": "A glassmaker told the king he didn't need a bigger fire. The whole court laughed.",
+ "moral": "You don't need a bigger fire. You need better glass.",
+ "narrator": "Chris",
+ "voice_speed": 1.08,
+ "look": "cartoon",
+ "music": "beat_sneaky.mp3",
+ "tags": [
+  "lighthouse",
+  "history",
+  "invention"
+ ],
+ "cast": {
+  "elias": {
+   "skin": "#e8b48c",
+   "shirt": "#efe3c8",
+   "jacket": "#7a5232",
+   "pants": "#4a3b2e",
+   "hair": "#5a3a22",
+   "hairStyle": "short",
+   "beard": "#5a3a22",
+   "height": 1.0
+  },
+  "king": {
+   "skin": "#f2c9a0",
+   "shirt": "#7a2a8a",
+   "jacket": "#d9b24a",
+   "pants": "#3a1f4a",
+   "hair": "#9a9a9a",
+   "hairStyle": "bald",
+   "beard": "#cfcfcf",
+   "crown": true,
+   "height": 1.08
+  },
+  "g1": {
+   "shirt": "#3d5a8a",
+   "pants": "#2a2f3a",
+   "hairStyle": "cap",
+   "capColor": "#2a3550",
+   "skin": "#c98e62"
+  },
+  "g2": {
+   "shirt": "#8a3d3d",
+   "pants": "#2a2f3a",
+   "hairStyle": "cap",
+   "capColor": "#5a2a2a",
+   "skin": "#f2c9a0"
+  },
+  "n1": {
+   "shirt": "#3bb36f",
+   "hairStyle": "bun",
+   "hair": "#2a1a10",
+   "skin": "#f2c9a0"
+  },
+  "n2": {
+   "shirt": "#e0a030",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  },
+  "f1": {
+   "shirt": "#2f6f9a",
+   "pants": "#3a3a44",
+   "hairStyle": "cap",
+   "capColor": "#e8d24a",
+   "beard": "#7a5a3a",
+   "skin": "#d9a77a"
+  },
+  "f2": {
+   "shirt": "#c0392b",
+   "pants": "#3a3a44",
+   "hairStyle": "long",
+   "hair": "#6b3a1e",
+   "skin": "#f2c9a0",
+   "height": 0.95
+  },
+  "cap": {
+   "shirt": "#1f2a44",
+   "jacket": "#1f2a44",
+   "pants": "#1f2a44",
+   "hairStyle": "cap",
+   "capColor": "#1f2a44",
+   "beard": "#f0f0f0",
+   "skin": "#e3b48c",
+   "height": 1.05
+  }
+ },
+ "scenes": [
+  {
+   "line": "In 1822, every lighthouse on the coast burned a giant fire.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "establishing",
+     "at": [
+      7,
+      -9
+     ],
+     "move": "fly",
+     "lookY": 6
+    },
+    {
+     "shot": "low",
+     "at": [
+      7,
+      -9
+     ],
+     "move": "rise",
+     "lookY": 8,
+     "zoom": 4.5
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ]
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      7,
+      -9
+     ],
+     "y": 11.2,
+     "scale": 0.5
+    },
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    }
+   ]
+  },
+  {
+   "line": "And every winter, ships still smashed into the rocks.",
+   "set": "beach",
+   "time": "rain",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      -2.5,
+      -30
+     ],
+     "move": "push",
+     "lookY": 3.5,
+     "zoom": 4.2,
+     "angle": 15
+    }
+   ],
+   "props": [
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -2.5,
+      -30
+     ],
+     "rot": 0.2,
+     "scale": 1.5
+    },
+    {
+     "type": "ship",
+     "pos": [
+      3,
+      -46
+     ],
+     "variant": 1,
+     "rot": -0.25,
+     "scale": 1.6
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -1,
+      -64
+     ],
+     "variant": 2,
+     "rot": 0.3,
+     "scale": 1.6
+    }
+   ],
+   "fx": [
+    "shake",
+    "whoosh"
+   ]
+  },
+  {
+   "line": "So the king had a simple plan. Build a bigger fire.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "king",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "king",
+     "move": "crash"
+    }
+   ],
+   "punch": [
+    "bigger"
+   ]
+  },
+  {
+   "line": "Then a quiet glassmaker named Elias raised his hand.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "elias",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "wave",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      -5,
+      1
+     ],
+     "action": "idle",
+     "face": "elias"
+    },
+    {
+     "id": "g1",
+     "pos": [
+      3.5,
+      1.5
+     ],
+     "action": "idle",
+     "face": "elias"
+    },
+    {
+     "id": "n1",
+     "pos": [
+      -2.5,
+      2.5
+     ],
+     "action": "idle",
+     "face": "elias"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "elias",
+     "move": "pan"
+    },
+    {
+     "shot": "medium",
+     "target": "elias",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "You don't need a bigger fire. You need better glass.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "elias",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      -4,
+      1
+     ],
+     "action": "think",
+     "face": "elias"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "elias",
+     "move": "push"
+    }
+   ],
+   "voice": "Eric",
+   "speaker": "elias"
+  },
+  {
+   "line": "The whole court burst out laughing.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "g1",
+     "pos": [
+      -3,
+      1
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "g2",
+     "pos": [
+      3,
+      1
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "n1",
+     "pos": [
+      -5.5,
+      2.5
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      5.5,
+      2.5
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "king",
+     "move": "orbit",
+     "zoom": 1.4
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Glass? A pretty window for a candle!",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "face": "elias"
+    },
+    {
+     "id": "elias",
+     "pos": [
+      3,
+      0.5
+     ],
+     "action": "sad",
+     "face": "king"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "king",
+     "move": "push"
+    }
+   ],
+   "voice": "Callum",
+   "speaker": "king"
+  },
+  {
+   "line": "So Elias went home and built it anyway.",
+   "set": "village",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "elias",
+     "pos": [
+      -3,
+      2
+     ],
+     "action": "walk",
+     "to": [
+      2,
+      0
+     ],
+     "then": "idle"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "elias",
+     "move": "pan"
+    }
+   ]
+  },
+  {
+   "line": "Hundreds of glass rings, stacked like a beehive.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "elias",
+     "pos": [
+      1.4,
+      0.4
+     ],
+     "action": "think",
+     "face": "x"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "at": [
+      0,
+      0
+     ],
+     "move": "orbit"
+    },
+    {
+     "shot": "medium",
+     "target": "elias",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "lens",
+     "pos": [
+      0,
+      0
+     ],
+     "y": 0.8
+    }
+   ]
+  },
+  {
+   "line": "It took him three years and every coin he had.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "elias",
+     "pos": [
+      0,
+      0.6
+     ],
+     "action": "sit_sad"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "elias",
+     "move": "pull"
+    }
+   ],
+   "props": [
+    {
+     "type": "lens",
+     "pos": [
+      -1.6,
+      0
+     ],
+     "y": 0
+    },
+    {
+     "type": "crate",
+     "pos": [
+      1.8,
+      -0.6
+     ]
+    }
+   ],
+   "fx": [
+    "mono"
+   ]
+  },
+  {
+   "line": "His neighbors said he had lost his mind.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.5,
+      0
+     ],
+     "action": "point",
+     "face": "elias"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.5,
+      0
+     ],
+     "action": "happy",
+     "face": "elias"
+    },
+    {
+     "id": "elias",
+     "pos": [
+      0,
+      -3
+     ],
+     "action": "sad"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "n1",
+     "target2": "n2",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "elias",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "But he carried it up the oldest lighthouse on the coast.",
+   "set": "beach",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "elias",
+     "pos": [
+      -3,
+      2
+     ],
+     "action": "walk",
+     "to": [
+      4,
+      -5
+     ],
+     "then": "idle"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "target": "elias",
+     "move": "crane"
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ]
+    },
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    }
+   ]
+  },
+  {
+   "line": "One tiny lamp inside. Barely bigger than a candle.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "elias",
+     "pos": [
+      1.6,
+      0.6
+     ],
+     "action": "idle",
+     "face": "x"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "extreme",
+     "at": [
+      0,
+      0
+     ],
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "lens",
+     "pos": [
+      0,
+      0
+     ],
+     "y": 0.8
+    }
+   ]
+  },
+  {
+   "line": "And that night, the beam reached twenty miles out to sea.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      7,
+      -9
+     ],
+     "move": "rise",
+     "lookY": 8,
+     "zoom": 4.5
+    },
+    {
+     "shot": "wide",
+     "at": [
+      7,
+      -22
+     ],
+     "move": "fly",
+     "lookY": 7,
+     "zoom": 1.7,
+     "angle": 75
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ]
+    },
+    {
+     "type": "beam",
+     "pos": [
+      7,
+      -9
+     ],
+     "y": 12.1,
+     "rot": 3.4,
+     "len": 90,
+     "width": 6,
+     "opacity": 0.45
+    },
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    }
+   ],
+   "fx": [
+    "flash",
+    "boom"
+   ],
+   "punch": [
+    "twenty"
+   ]
+  },
+  {
+   "line": "Fishermen thought the moon had fallen into the water.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "f1",
+     "pos": [
+      -2,
+      1
+     ],
+     "action": "shock",
+     "face": "x"
+    },
+    {
+     "id": "f2",
+     "pos": [
+      2,
+      1.5
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "f1",
+     "target2": "f2",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "f1",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "beam",
+     "pos": [
+      7,
+      -9
+     ],
+     "y": 12.1,
+     "rot": 3.4,
+     "len": 90,
+     "width": 6,
+     "opacity": 0.45
+    },
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ]
+    }
+   ]
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "elias",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "elias",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ]
+    },
+    {
+     "type": "beam",
+     "pos": [
+      7,
+      -9
+     ],
+     "y": 12.1,
+     "rot": 3.4,
+     "len": 90,
+     "width": 6,
+     "opacity": 0.45
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "That winter, the worst storm in a hundred years hit the coast.",
+   "set": "beach",
+   "time": "rain",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "establishing",
+     "at": [
+      0,
+      -20
+     ],
+     "move": "fly"
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ]
+    },
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -2.5,
+      -30
+     ],
+     "rot": 0.2,
+     "scale": 1.5
+    },
+    {
+     "type": "ship",
+     "pos": [
+      3,
+      -46
+     ],
+     "variant": 1,
+     "rot": -0.25,
+     "scale": 1.6
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -1,
+      -64
+     ],
+     "variant": 2,
+     "rot": 0.3,
+     "scale": 1.6
+    }
+   ],
+   "fx": [
+    "boom",
+    "shake"
+   ],
+   "punch": [
+    "worst"
+   ]
+  },
+  {
+   "line": "The king's giant fire tower roared into the sky.",
+   "set": "beach",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      2
+     ],
+     "action": "cheer",
+     "face": "x"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "at": [
+      -6,
+      -10
+     ],
+     "move": "crane",
+     "lookY": 6,
+     "zoom": 0.6
+    },
+    {
+     "shot": "medium",
+     "target": "king",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "firetower",
+     "pos": [
+      -6,
+      -10
+     ]
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      -6,
+      -10
+     ],
+     "y": 9.7
+    }
+   ]
+  },
+  {
+   "line": "The rain put it out in four minutes.",
+   "set": "beach",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      2
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      -6,
+      -10
+     ],
+     "move": "push",
+     "lookY": 6,
+     "zoom": 4.2
+    },
+    {
+     "shot": "close",
+     "target": "king",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "firetower",
+     "pos": [
+      -6,
+      -10
+     ]
+    }
+   ],
+   "punch": [
+    "four"
+   ],
+   "text": "FOUR MINUTES"
+  },
+  {
+   "line": "Forty ships were out there in total darkness.",
+   "set": "beach",
+   "time": "rain",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      -2.5,
+      -30
+     ],
+     "move": "pan",
+     "lookY": 3.5,
+     "zoom": 4.2,
+     "angle": 15
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -2.5,
+      -30
+     ],
+     "rot": 0.2,
+     "scale": 1.5
+    },
+    {
+     "type": "ship",
+     "pos": [
+      3,
+      -46
+     ],
+     "variant": 1,
+     "rot": -0.25,
+     "scale": 1.6
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -1,
+      -64
+     ],
+     "variant": 2,
+     "rot": 0.3,
+     "scale": 1.6
+    }
+   ],
+   "fx": [
+    "blue"
+   ]
+  },
+  {
+   "line": "Every captain was searching for one thing. A light.",
+   "set": "beach",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "cap",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ]
+  },
+  {
+   "line": "And there it was. One beam, cutting straight through the storm.",
+   "set": "beach",
+   "time": "rain",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "epic",
+     "at": [
+      7,
+      -9
+     ],
+     "move": "crane",
+     "lookY": 8
+    },
+    {
+     "shot": "wide",
+     "at": [
+      7,
+      -20
+     ],
+     "move": "push",
+     "lookY": 4
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ]
+    },
+    {
+     "type": "beam",
+     "pos": [
+      7,
+      -9
+     ],
+     "y": 12.1,
+     "rot": 3.4,
+     "len": 90,
+     "width": 6,
+     "opacity": 0.45
+    },
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    }
+   ],
+   "fx": [
+    "flash"
+   ],
+   "punch": [
+    "beam"
+   ]
+  },
+  {
+   "line": "Every single ship made it home.",
+   "set": "beach",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "f1",
+     "pos": [
+      -3,
+      1
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "f2",
+     "pos": [
+      0,
+      2
+     ],
+     "action": "jump"
+    },
+    {
+     "id": "cap",
+     "pos": [
+      3,
+      1
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "f2",
+     "move": "crane"
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ]
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -2.5,
+      -30
+     ],
+     "rot": 0.2,
+     "scale": 1.5
+    },
+    {
+     "type": "ship",
+     "pos": [
+      3,
+      -46
+     ],
+     "variant": 1,
+     "rot": -0.25,
+     "scale": 1.6
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "So how did a candle beat a bonfire?",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "elias",
+     "pos": [
+      1.5,
+      0.5
+     ],
+     "action": "think",
+     "face": "x"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      0
+     ],
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "lens",
+     "pos": [
+      0,
+      0
+     ],
+     "y": 0.8
+    }
+   ],
+   "text": "HOW?"
+  },
+  {
+   "line": "A normal fire throws light everywhere. Up, down, into the ground.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      0
+     ],
+     "move": "orbit"
+    }
+   ],
+   "props": [
+    {
+     "type": "campfire",
+     "pos": [
+      0,
+      0
+     ],
+     "scale": 2
+    }
+   ]
+  },
+  {
+   "line": "Most of it is wasted before it ever reaches a ship.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "drone",
+     "at": [
+      0,
+      0
+     ],
+     "move": "pull"
+    }
+   ],
+   "props": [
+    {
+     "type": "campfire",
+     "pos": [
+      0,
+      0
+     ],
+     "scale": 2
+    }
+   ]
+  },
+  {
+   "line": "Elias's rings caught that wasted light and bent it.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "extreme",
+     "at": [
+      0,
+      0
+     ],
+     "move": "orbit"
+    }
+   ],
+   "props": [
+    {
+     "type": "lens",
+     "pos": [
+      0,
+      0
+     ],
+     "y": 0.0,
+     "scale": 1.6
+    }
+   ]
+  },
+  {
+   "line": "Each ring tilted it a little, until every ray pointed the same way.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      7,
+      -9
+     ],
+     "move": "push",
+     "lookY": 8,
+     "zoom": 4.5
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ]
+    },
+    {
+     "type": "beam",
+     "pos": [
+      7,
+      -9
+     ],
+     "y": 12.1,
+     "rot": 3.4,
+     "len": 90,
+     "width": 6,
+     "opacity": 0.45
+    }
+   ]
+  },
+  {
+   "line": "One straight beam. A whole bonfire, squeezed into a laser.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      7,
+      -22
+     ],
+     "move": "fly",
+     "lookY": 7,
+     "zoom": 1.7,
+     "angle": -70
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ]
+    },
+    {
+     "type": "beam",
+     "pos": [
+      7,
+      -9
+     ],
+     "y": 12.1,
+     "rot": 3.4,
+     "len": 90,
+     "width": 6,
+     "opacity": 0.45
+    },
+    {
+     "type": "beam",
+     "pos": [
+      7,
+      -9
+     ],
+     "y": 12.1,
+     "rot": 2.9,
+     "len": 90,
+     "width": 5,
+     "opacity": 0.25
+    }
+   ],
+   "punch": [
+    "laser"
+   ]
+  },
+  {
+   "line": "The next morning, the king knocked on his door.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      -3,
+      1
+     ],
+     "action": "walk",
+     "to": [
+      -0.8,
+      0
+     ],
+     "then": "idle",
+     "face": "elias"
+    },
+    {
+     "id": "elias",
+     "pos": [
+      1.5,
+      0
+     ],
+     "action": "shock",
+     "face": "king"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "king",
+     "target2": "elias",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "He wasn't laughing this time.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad",
+     "face": "elias"
+    },
+    {
+     "id": "elias",
+     "pos": [
+      3,
+      0
+     ],
+     "action": "idle",
+     "face": "king"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "king",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "He ordered one for every lighthouse in the kingdom.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    },
+    {
+     "id": "elias",
+     "pos": [
+      3,
+      0.5
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "g1",
+     "pos": [
+      -3,
+      1
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "n1",
+     "pos": [
+      5.5,
+      2
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "king",
+     "move": "crane"
+    }
+   ],
+   "fx": [
+    "boom"
+   ]
+  },
+  {
+   "line": "And those rings are still out there today, bending light the same way.",
+   "set": "beach",
+   "time": "sunset",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "establishing",
+     "at": [
+      7,
+      -9
+     ],
+     "move": "fly",
+     "lookY": 6
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ]
+    },
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -2.5,
+      -30
+     ],
+     "rot": 0.2,
+     "scale": 1.5
+    }
+   ]
+  },
+  {
+   "line": "Because you don't need a bigger fire.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "elias",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "elias",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ]
+    },
+    {
+     "type": "beam",
+     "pos": [
+      7,
+      -9
+     ],
+     "y": 12.1,
+     "rot": 3.4,
+     "len": 90,
+     "width": 6,
+     "opacity": 0.45
+    }
+   ]
+  },
+  {
+   "line": "You need better glass.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "elias",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "elias",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ]
+    },
+    {
+     "type": "beam",
+     "pos": [
+      7,
+      -9
+     ],
+     "y": 12.1,
+     "rot": 3.4,
+     "len": 90,
+     "width": 6,
+     "opacity": 0.45
+    }
+   ]
+  }
+ ]
+}

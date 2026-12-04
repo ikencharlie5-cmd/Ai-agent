@@ -59,6 +59,14 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
   "notes": "why you made the choices you made / what to try differently" }
 ```
 
+## Story format now: half-true history legends (Charlie prefers these, like @RicksClips3000)
+A "kind of real" legend about an invention or why something exists (lighthouse lens, sidewalk cracks, bridges).
+Arc: underdog has an idea → everyone mocks it (king, town) → disaster → idea saves the day → quick "here's how it
+actually works" payoff shot → loop ending back into the first line. ~70–110s, ~250–330 words, 30–38 scenes.
+Narrator = warm, punchy storyteller (e.g. Chris, voice_speed ~1.08), one voice per main character. Smooth camera,
+fewer stickers/fx than brainrot (save them for the 2–3 biggest beats). The brainrot rules below still apply to the
+hook, mid-hooks, pacing and loop ending.
+
 ## Writing stories that hold attention (brainrot style — NOT a gentle kids' drama)
 - **Hook in the first second.** `hook` = big on-screen text over scene 1, and the first line must be an absurd/shocking
   claim that makes you need the ending ("This man got fired for eating ONE sandwich").
@@ -113,7 +121,9 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 - facing: `face: "<actorId>"`, or `yaw` in radians; walking actors face where they go
 - **props:** tree, pine, bush, rock, grass, flower, house, building, bench, lamp, table, chair, car, fence,
   campfire, crate, bed, door, cloud, broom, and giant pieces: mountain (`scale` 20–80; `variant` 0 green/snow, 1 grey,
-  2 green, 3 desert), tower (skyscraper), castle (`scale` 1–3) (`variant` 0–3 changes colors). The ground is flat
+  2 green, 3 desert), tower (skyscraper), castle (`scale` 1–3) (`variant` 0–3 changes colors), lighthouse, ship (`variant`), lens, firetower,
+  bigfire (glows), beam (light cone: `len`, `width`, `opacity`, `tilt`). Any prop takes `y` (height). Story props
+  are never auto-hidden as blockers — place the camera so they don't block faces. The ground is flat
   within ~30 units and sets scatter scenery from ~7 units out, so keep the action within about 8 units of 0,0 —
   and spread characters out (3–8 units apart) for scale. Scenery is auto-spaced so nothing overlaps, and any scenery
   between the camera and the subject (or right next to the camera) is hidden for that shot.
@@ -121,7 +131,7 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
   drone (high, far) | establishing (very far, whole landscape); `move` push | pull | orbit | spin | pan | rise | crane
   (big rise + pull-back reveal) | fly (drone flying in) | crash (fast crash-zoom in) | whip (whip pan) | dolly (dolly zoom) | shake;
   `target` actor id, optional `target2` for a two-shot (auto backs off so both fit); `angle` in degrees only if needed
-  (default = in front of the target, so faces show); `zoom` multiplies distance.
+  (default = in front of the target, so faces show); `zoom` multiplies distance; `at: [x,z]` aims at a spot instead of an actor; `lookY` sets aim height (use for tall props).
   `camera` can be an **array** of shots → hard jump-cuts inside one line (optional `dur` weight per shot).
 - **fx** (per scene, string or array): boom (zoom punch + shake + bass boom), flash (white flash + hit), shake, zoom (slow
   creeping zoom), whoosh (sfx), ding (sfx), mono (black & white), red / blue (tint). `punch: ["word"]` = zoom punch + boom
@@ -131,7 +141,11 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
   `pipeline/scene/world.js`, test with `--stills`, and list them here.
 
 ## Look (don't change without Charlie asking)
-Default `look` = **toon** (`config/channel.json` → `look`; a story can set `"look": "ps1"` for the old style).
+Default `look` = **cartoon** (`config/channel.json` → `look`; a story can set `"look": "toon"` or `"ps1"`).
+Charlie loved the cartoon look (2D drawn characters in the 3D world) — keep it.
+- **cartoon:** the toon world below, but characters are flat 2D drawn cartoons (`pipeline/scene/cartoon2d.js`) on
+  camera-facing cards with ink outline + blob shadow: big round heads, expressive eyes/mouths, lip sync, every action
+  posed. Extra look keys: `crown` (true), plus all the usual ones. Characters turn left/right with their facing.
 Charlie asked for "cool art like @RicksClips3000 but more engaging" (see `memory/research-ricks-clips.md`).
 - **toon:** 540×960 render, smooth round Mini3D models (LOWPOLY off), 3-band cel shading, ink outlines from depth
   edges, punchy saturated grade, brighter light, chibi heads (`headScale` 1.35, override per cast). Cartoon emotions:
