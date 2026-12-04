@@ -29,7 +29,7 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 5. **Scenes:** `node pipeline/render.mjs videos/<slug> --stills` then **look at every still** in
    `videos/<slug>/stills/`. Fix anything bad in story.json and re-run stills: faces hidden, camera in a wall,
    characters overlapping or off screen, night too dark, captions covering a face. Do at least one fix pass.
-6. **Render:** `node pipeline/render.mjs videos/<slug>`. It takes **~10 min**, so run it in the background and
+6. **Render:** `node pipeline/render.mjs videos/<slug>`. It takes **~2 min** (longer for long videos), so run it in the background and
    wait for it, never with a short timeout. Then check 3–4 frames
    (`ffmpeg -ss <t> -i final.mp4 -frames:v 1 /tmp/f.jpg`), and play the start to confirm audio is there.
 7. **Post** (if `config/channel.json` → `auto_post` is true) with the **Composio YouTube tools**: upload `final.mp4`
@@ -88,6 +88,11 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
   (default = in front of the target, so faces show).
 - New props or actions: add them in `pipeline/scene/assets.js` (Mini3D modeling scripts) or
   `pipeline/scene/world.js`, test with `--stills`, and list them here.
+
+## Look (don't change without Charlie asking)
+PS1 style, same settings as Charlie's construction explainer: 270×480 internal render scaled 4× with no smoothing,
+vertices snapped to a 2px grid, 6 colour levels with Bayer dithering, flat shading, low-poly Mini3D models
+(`LOWPOLY` in mini3d.js caps segments), 64px code-painted textures. Captions stay crisp at full res.
 
 ## Files
 - `pipeline/` voice, render (three.js + Mini3D in headless Chrome → ffmpeg), dashboard, log

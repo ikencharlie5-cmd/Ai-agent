@@ -177,12 +177,16 @@ function csg(op, A, B) { const a = new Node(A), b = new Node(B);
   return a.all(); }
 
 // ---------- builder (the Mini3D scripting API) ----------
+export const LOWPOLY = { on: true, maxSeg: 7, maxRings: 4 };
 export function build(fn) {
   let parts = []; const stack = [ident()];
   let cur = '#cccccc', curMat = 'plastic';
   const top = () => stack[stack.length-1];
   const push = (m, f) => { stack.push(mul(top(), m)); try { f(); } finally { stack.pop(); } };
   function add(kind, o = {}) {
+    if (LOWPOLY.on) { o = { ...o, bevel: 0, subdiv: 0, smooth: false };
+      if (o.seg) o.seg = Math.min(o.seg, kind === 'torus' ? 8 : LOWPOLY.maxSeg); else if (kind !== 'box') o.seg = Math.min(6, LOWPOLY.maxSeg);
+      if (o.rings) o.rings = Math.min(o.rings, LOWPOLY.maxRings); if (o.tube) o.tube = Math.min(o.tube, 3); }
     let tris = P[kind](o);
     if (o.subdiv) tris = subdivide(tris, Math.min(o.subdiv, 4));
     if (o.jitter) { const s = o.seed||7, j = o.jitter;
@@ -237,6 +241,12 @@ const MAT_PROPS = {
 const matCache = {};
 function threeMat(name) {
   if (matCache[name]) return matCache[name];
+  if (LOWPOLY.on) {
+    const p = MAT_PROPS[name] || {};
+    const m = new THREE.MeshLambertMaterial({ vertexColors: true, flatShading: true, transparent: !!p.transparent, opacity: p.opacity ?? 1 });
+    if (p.emissive) { m.emissive = new THREE.Color('#ffffff'); m.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace('vec3 totalEmissiveRadiance = emissive;', 'vec3 totalEmissiveRadiance = emissive * vColor.rgb * 0.9;'); }; }
+    return (matCache[name] = m);
+  }
   const p = MAT_PROPS[name] || MAT_PROPS.plastic;
   const m = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: p.roughness ?? 0.7, metalness: p.metalness ?? 0, transparent: !!p.transparent, opacity: p.opacity ?? 1 });
   if (p.emissive) { m.emissive = new THREE.Color('#ffffff'); m.emissiveIntensity = 0.9; m.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace('vec3 totalEmissiveRadiance = emissive;', 'vec3 totalEmissiveRadiance = emissive * vColor.rgb;'); }; }
@@ -251,9 +261,9 @@ export function toThree(parts, { shadows = true } = {}) {
     let n = 0; for (const p of list) n += p.tris.length * 3;
     const pos = new Float32Array(n * 3), nor = new Float32Array(n * 3), col = new Float32Array(n * 3);
     let i = 0;
-    for (const p of list) { const c = toLinear(p.color);
-      p.tris.forEach((t, ti) => t.forEach((v, k) => { const nn = p.norms[ti][k];
-        pos.set(v, i * 3); nor.set(nn, i * 3); col.set(c, i * 3); i++; })); }
+    for (const p of list) { const base = toLinear(p.color);
+      p.tris.forEach((t, ti) => { const w = LOWPOLY.on ? 0.9 + ((ti * 2654435761 >>> 0) % 1000) / 1000 * 0.18 : 1, c = base.map((x) => x * w);
+        t.forEach((v, k) => { pos.set(v, i * 3); nor.set(p.norms[ti][k], i * 3); col.set(c, i * 3); i++; }); }); }
     const geo = new THREE.BufferGeometry();
     geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
     geo.setAttribute('normal', new THREE.BufferAttribute(nor, 3));

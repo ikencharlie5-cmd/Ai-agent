@@ -43,9 +43,9 @@
       "camera": { "shot": "wide", "target": "leo", "move": "rise" } },
     { "line": "Then a stranger knocked on their door.",
       "set": "village", "time": "sunset",
-      "actors": [{ "id": "old", "pos": [0, 4], "to": [0, 1.2], "action": "walk", "then": "idle", "look": { "shirt": "#2b3f6b" } }],
+      "actors": [{ "id": "old", "pos": [3.5, 1.4], "to": [0.4, 0.9], "action": "walk", "then": "idle", "look": { "shirt": "#2b3f6b" } }],
       "props": [{ "type": "door", "pos": [0, -0.2] }],
-      "camera": { "shot": "medium", "target": "old", "move": "push" } },
+      "camera": { "shot": "medium", "target": "old", "angle": 10, "move": "push" } },
     { "line": "It was the old man. He'd built a business, and he never forgot the boy with the apple.",
       "set": "village", "time": "sunset",
       "actors": [
