@@ -85,7 +85,7 @@ async function postText(dir) {
   const desc = [story.description || story.hook, story.moral, '', cfg.youtube.description_footer].filter((x) => x !== undefined).join('\n');
   const tags = [...new Set([...cfg.youtube.default_tags, ...(story.tags || [])])];
   const thumbText = await thumbnail(dir);
-  const txt = `THUMBNAIL\nthumbnail.jpg (text: ${thumbText})\n\nTITLE\n${title}\n\nDESCRIPTION\n${desc}\n\nTAGS\n${tags.join(', ')}\n`;
+  const txt = `THUMBNAIL\nthumbnail.jpg (text: ${thumbText})\n\nTITLE\n${title}\n\nDESCRIPTION\n${desc}\n\nTAGS\n${tags.join(', ')}\n\nAUDIENCE\nNo, it's not made for kids (general audience)\n`;
   fs.writeFileSync(path.join(dir, 'post.txt'), txt);
   console.log(txt);
 }

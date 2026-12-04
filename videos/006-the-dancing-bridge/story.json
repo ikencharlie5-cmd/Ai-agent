@@ -1,0 +1,2318 @@
+{
+ "slug": "006-the-dancing-bridge",
+ "title": "Why Soldiers Never March Across Bridges",
+ "hook": "THE BRIDGE STARTED DANCING",
+ "description": "An engineer warned the army not to march across her bridge in step. The general laughed. Then the bridge started to bounce.",
+ "moral": "Sometimes the smallest push, at the right moment, is the biggest one.",
+ "narrator": "Brian",
+ "voice_speed": 1.1,
+ "look": "cartoon",
+ "music": "beat_bounce.mp3",
+ "tags": [
+  "bridge",
+  "history",
+  "physics"
+ ],
+ "thumb": {
+  "scene": 21,
+  "shot": 1,
+  "text": "THE BRIDGE STARTED DANCING"
+ },
+ "cast": {
+  "edith": {
+   "skin": "#f2c9a0",
+   "shirt": "#f2ecdc",
+   "jacket": "#2f6f5a",
+   "pants": "#4a3b2e",
+   "hair": "#b0502a",
+   "hairStyle": "long",
+   "height": 0.98
+  },
+  "king": {
+   "skin": "#f2c9a0",
+   "shirt": "#7a2a8a",
+   "jacket": "#d9b24a",
+   "pants": "#3a1f4a",
+   "hair": "#9a9a9a",
+   "hairStyle": "bald",
+   "beard": "#cfcfcf",
+   "crown": true,
+   "height": 1.08
+  },
+  "general": {
+   "skin": "#e0a878",
+   "shirt": "#c0392b",
+   "jacket": "#9a2018",
+   "pants": "#f2f2f2",
+   "hairStyle": "cap",
+   "capColor": "#1f2330",
+   "beard": "#e8e8e8",
+   "height": 1.12
+  },
+  "s1": {
+   "shirt": "#c0392b",
+   "jacket": "#b02a20",
+   "pants": "#f2f2f2",
+   "hairStyle": "cap",
+   "capColor": "#1f2330",
+   "skin": "#f2c9a0",
+   "hair": "#2a1a10"
+  },
+  "s2": {
+   "shirt": "#c0392b",
+   "jacket": "#b02a20",
+   "pants": "#f2f2f2",
+   "hairStyle": "cap",
+   "capColor": "#1f2330",
+   "skin": "#c98e62",
+   "hair": "#2a1a10"
+  },
+  "s3": {
+   "shirt": "#c0392b",
+   "jacket": "#b02a20",
+   "pants": "#f2f2f2",
+   "hairStyle": "cap",
+   "capColor": "#1f2330",
+   "skin": "#a86e4a",
+   "hair": "#2a1a10"
+  },
+  "s4": {
+   "shirt": "#c0392b",
+   "jacket": "#b02a20",
+   "pants": "#f2f2f2",
+   "hairStyle": "cap",
+   "capColor": "#1f2330",
+   "skin": "#e8b48c",
+   "hair": "#2a1a10"
+  },
+  "s5": {
+   "shirt": "#c0392b",
+   "jacket": "#b02a20",
+   "pants": "#f2f2f2",
+   "hairStyle": "cap",
+   "capColor": "#1f2330",
+   "skin": "#d9a77a",
+   "hair": "#2a1a10"
+  },
+  "s6": {
+   "shirt": "#c0392b",
+   "jacket": "#b02a20",
+   "pants": "#f2f2f2",
+   "hairStyle": "cap",
+   "capColor": "#1f2330",
+   "skin": "#8a5a3a",
+   "hair": "#2a1a10"
+  },
+  "n1": {
+   "shirt": "#3bb36f",
+   "hairStyle": "bun",
+   "hair": "#2a1a10",
+   "skin": "#f2c9a0"
+  },
+  "n2": {
+   "shirt": "#e0a030",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "Two hundred years ago, an army marched onto a brand new bridge, and the bridge started to dance.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "s1",
+     "pos": [
+      -4.0,
+      -0.8
+     ],
+     "to": [
+      3.0,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s2",
+     "pos": [
+      -4.0,
+      0.8
+     ],
+     "to": [
+      3.0,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s3",
+     "pos": [
+      -5.6,
+      -0.8
+     ],
+     "to": [
+      1.4,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s4",
+     "pos": [
+      -5.6,
+      0.8
+     ],
+     "to": [
+      1.4,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s5",
+     "pos": [
+      -7.2,
+      -0.8
+     ],
+     "to": [
+      -0.20000000000000018,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s6",
+     "pos": [
+      -7.2,
+      0.8
+     ],
+     "to": [
+      -0.20000000000000018,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ],
+     "bob": 0.35,
+     "grow": false
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "at": [
+      0,
+      0
+     ],
+     "move": "crane",
+     "lookY": 3,
+     "zoom": 0.7
+    },
+    {
+     "shot": "medium",
+     "target": "s1",
+     "move": "shake"
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "punch": [
+    "dance"
+   ]
+  },
+  {
+   "line": "And the only person who saw it coming got laughed out of the castle.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "edith",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "edith",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Her name was Edith, and she built bridges for the king.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "edith",
+     "pos": [
+      -1.8,
+      0
+     ],
+     "action": "happy",
+     "face": "king"
+    },
+    {
+     "id": "king",
+     "pos": [
+      1.8,
+      0
+     ],
+     "action": "idle",
+     "face": "edith"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "edith",
+    "target2": "king",
+    "move": "push"
+   }
+  },
+  {
+   "line": "And the king wanted the biggest bridge the world had ever seen.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "low",
+     "target": "king",
+     "move": "push"
+    }
+   ],
+   "punch": [
+    "biggest"
+   ]
+  },
+  {
+   "line": "Two stone towers. Iron chains. Three hundred feet across.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      0,
+      0
+     ],
+     "move": "rise",
+     "lookY": 4,
+     "zoom": 4,
+     "angle": 20
+    },
+    {
+     "shot": "drone",
+     "at": [
+      0,
+      0
+     ],
+     "move": "fly"
+    }
+   ]
+  },
+  {
+   "line": "Edith built it in one single year.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "edith",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cheer",
+     "y": 2.1
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "edith",
+    "move": "push",
+    "angle": 20
+   }
+  },
+  {
+   "line": "But she had one weird rule.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "edith",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "edith",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "Never let soldiers march across it in step.",
+   "set": "kingdom",
+   "time": "day",
+   "voice": "Lily",
+   "speaker": "edith",
+   "actors": [
+    {
+     "id": "edith",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "face": "general"
+    },
+    {
+     "id": "general",
+     "pos": [
+      3.2,
+      0.5
+     ],
+     "action": "idle",
+     "face": "edith"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "edith",
+    "move": "push"
+   }
+  },
+  {
+   "line": "The general thought that was the funniest thing he had ever heard.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "general",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "general",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "general",
+     "move": "crash"
+    }
+   ],
+   "text": "HAHAHA"
+  },
+  {
+   "line": "My men have marched through deserts and blizzards.",
+   "set": "kingdom",
+   "time": "day",
+   "voice": "Harry",
+   "speaker": "general",
+   "actors": [
+    {
+     "id": "general",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "face": "edith"
+    },
+    {
+     "id": "edith",
+     "pos": [
+      -3.2,
+      0.5
+     ],
+     "action": "sad",
+     "face": "general"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "general",
+    "move": "push"
+   }
+  },
+  {
+   "line": "And you think a bridge is going to stop them?",
+   "set": "kingdom",
+   "time": "day",
+   "voice": "Harry",
+   "speaker": "general",
+   "actors": [
+    {
+     "id": "general",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    },
+    {
+     "id": "s1",
+     "pos": [
+      -3,
+      -1.5
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "s2",
+     "pos": [
+      3,
+      -1.5
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "general",
+    "move": "pull"
+   }
+  },
+  {
+   "line": "The whole court laughed. Even the king.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "n1",
+     "pos": [
+      -3.4,
+      -1
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      3.4,
+      -1
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "king",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "king",
+     "move": "push"
+    }
+   ],
+   "punch": [
+    "king"
+   ]
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "edith",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "edith",
+    "move": "push"
+   }
+  },
+  {
+   "line": "On opening day, the general lined up sixty soldiers.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "general",
+     "pos": [
+      -14,
+      7
+     ],
+     "action": "point",
+     "face": "s1"
+    },
+    {
+     "id": "s1",
+     "pos": [
+      -17.0,
+      3.7
+     ],
+     "action": "idle",
+     "yaw": 1.57
+    },
+    {
+     "id": "s2",
+     "pos": [
+      -17.0,
+      5.3
+     ],
+     "action": "idle",
+     "yaw": 1.57
+    },
+    {
+     "id": "s3",
+     "pos": [
+      -18.5,
+      3.7
+     ],
+     "action": "idle",
+     "yaw": 1.57
+    },
+    {
+     "id": "s4",
+     "pos": [
+      -18.5,
+      5.3
+     ],
+     "action": "idle",
+     "yaw": 1.57
+    },
+    {
+     "id": "s5",
+     "pos": [
+      -20.0,
+      3.7
+     ],
+     "action": "idle",
+     "yaw": 1.57
+    },
+    {
+     "id": "s6",
+     "pos": [
+      -20.0,
+      5.3
+     ],
+     "action": "idle",
+     "yaw": 1.57
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "s3",
+    "move": "pan",
+    "angle": 30
+   },
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Left. Right. Left. Right. Perfectly in step.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "s1",
+     "pos": [
+      -10.0,
+      -0.8
+     ],
+     "to": [
+      -5.0,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s2",
+     "pos": [
+      -10.0,
+      0.8
+     ],
+     "to": [
+      -5.0,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s3",
+     "pos": [
+      -11.6,
+      -0.8
+     ],
+     "to": [
+      -6.6,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s4",
+     "pos": [
+      -11.6,
+      0.8
+     ],
+     "to": [
+      -6.6,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s5",
+     "pos": [
+      -13.2,
+      -0.8
+     ],
+     "to": [
+      -8.2,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s6",
+     "pos": [
+      -13.2,
+      0.8
+     ],
+     "to": [
+      -8.2,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "low",
+     "target": "s1",
+     "move": "push",
+     "angle": 60
+    },
+    {
+     "shot": "medium",
+     "target": "s3",
+     "move": "pan",
+     "angle": 90
+    }
+   ],
+   "punch": [
+    "left",
+    "right"
+   ]
+  },
+  {
+   "line": "They marched onto the bridge, and at first, nothing happened.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "s1",
+     "pos": [
+      -6.0,
+      -0.8
+     ],
+     "to": [
+      0.0,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s2",
+     "pos": [
+      -6.0,
+      0.8
+     ],
+     "to": [
+      0.0,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s3",
+     "pos": [
+      -7.6,
+      -0.8
+     ],
+     "to": [
+      -1.6,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s4",
+     "pos": [
+      -7.6,
+      0.8
+     ],
+     "to": [
+      -1.6,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s5",
+     "pos": [
+      -9.2,
+      -0.8
+     ],
+     "to": [
+      -3.2,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s6",
+     "pos": [
+      -9.2,
+      0.8
+     ],
+     "to": [
+      -3.2,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "s2",
+    "move": "pan",
+    "angle": 25
+   }
+  },
+  {
+   "line": "Then the bridge started to move. Just a little.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "s1",
+     "pos": [
+      0.0,
+      -0.8
+     ],
+     "to": [
+      3.0,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s2",
+     "pos": [
+      0.0,
+      0.8
+     ],
+     "to": [
+      3.0,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s3",
+     "pos": [
+      -1.6,
+      -0.8
+     ],
+     "to": [
+      1.4,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s4",
+     "pos": [
+      -1.6,
+      0.8
+     ],
+     "to": [
+      1.4,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s5",
+     "pos": [
+      -3.2,
+      -0.8
+     ],
+     "to": [
+      -0.20000000000000018,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s6",
+     "pos": [
+      -3.2,
+      0.8
+     ],
+     "to": [
+      -0.20000000000000018,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "edith",
+     "pos": [
+      -16,
+      6
+     ],
+     "action": "shock"
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ],
+     "bob": 0.12,
+     "grow": true
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "s1",
+     "move": "push",
+     "angle": 30
+    },
+    {
+     "shot": "close",
+     "target": "edith",
+     "move": "crash"
+    }
+   ]
+  },
+  {
+   "line": "Up and down. Up and down. Right in time with their boots.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "s1",
+     "pos": [
+      3.0,
+      -0.8
+     ],
+     "to": [
+      6.0,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s2",
+     "pos": [
+      3.0,
+      0.8
+     ],
+     "to": [
+      6.0,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s3",
+     "pos": [
+      1.4,
+      -0.8
+     ],
+     "to": [
+      4.4,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s4",
+     "pos": [
+      1.4,
+      0.8
+     ],
+     "to": [
+      4.4,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s5",
+     "pos": [
+      -0.20000000000000018,
+      -0.8
+     ],
+     "to": [
+      2.8,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s6",
+     "pos": [
+      -0.20000000000000018,
+      0.8
+     ],
+     "to": [
+      2.8,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ],
+     "bob": 0.3,
+     "grow": false
+    }
+   ],
+   "camera": {
+    "shot": "low",
+    "target": "s3",
+    "move": "shake",
+    "angle": 20
+   },
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": "Every step made it bounce higher.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "s1",
+     "pos": [
+      5.0,
+      -0.8
+     ],
+     "to": [
+      8.0,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s2",
+     "pos": [
+      5.0,
+      0.8
+     ],
+     "to": [
+      8.0,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s3",
+     "pos": [
+      3.4,
+      -0.8
+     ],
+     "to": [
+      6.4,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s4",
+     "pos": [
+      3.4,
+      0.8
+     ],
+     "to": [
+      6.4,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s5",
+     "pos": [
+      1.7999999999999998,
+      -0.8
+     ],
+     "to": [
+      4.8,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s6",
+     "pos": [
+      1.7999999999999998,
+      0.8
+     ],
+     "to": [
+      4.8,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ],
+     "bob": 0.6,
+     "grow": false
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "move": "shake",
+    "lookY": 2.5,
+    "zoom": 1.1
+   },
+   "fx": [
+    "boom",
+    "shake"
+   ],
+   "punch": [
+    "higher"
+   ],
+   "text": "IT'S BOUNCING"
+  },
+  {
+   "line": "The chains started screaming. Stones fell into the river.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ],
+     "bob": 0.6,
+     "grow": false
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -2,
+      6
+     ],
+     "scale": 0.6
+    }
+   ],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      0,
+      0
+     ],
+     "move": "shake",
+     "lookY": 5,
+     "zoom": 3.2,
+     "angle": 35
+    },
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      0
+     ],
+     "y": 2.1,
+     "move": "crash",
+     "zoom": 2,
+     "angle": 25
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "punch": [
+    "screaming"
+   ]
+  },
+  {
+   "line": "The soldiers froze. The king froze. The general froze.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "s1",
+     "pos": [
+      -3,
+      0
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "king",
+     "pos": [
+      0,
+      4
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "general",
+     "pos": [
+      3,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "s1",
+     "move": "crash"
+    },
+    {
+     "shot": "close",
+     "target": "king",
+     "move": "crash"
+    },
+    {
+     "shot": "close",
+     "target": "general",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": "And Edith ran onto the bridge, screaming one word.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "edith",
+     "pos": [
+      -12,
+      0
+     ],
+     "to": [
+      -6,
+      0
+     ],
+     "action": "run",
+     "y": 2.1,
+     "bob": true
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ],
+     "bob": 0.5,
+     "grow": false
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "edith",
+    "move": "pan",
+    "angle": 50
+   }
+  },
+  {
+   "line": "Scatter!",
+   "set": "kingdom",
+   "time": "day",
+   "voice": "Lily",
+   "speaker": "edith",
+   "actors": [
+    {
+     "id": "edith",
+     "pos": [
+      -6,
+      0
+     ],
+     "action": "talk",
+     "y": 2.1,
+     "bob": true,
+     "yaw": 1.57
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ],
+     "bob": 0.5,
+     "grow": false
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "edith",
+    "move": "crash",
+    "angle": 70
+   },
+   "fx": [
+    "flash",
+    "boom"
+   ],
+   "punch": [
+    "scatter"
+   ]
+  },
+  {
+   "line": "Every soldier started walking at their own pace. Out of step.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "s1",
+     "pos": [
+      8.0,
+      -0.5
+     ],
+     "to": [
+      11.0,
+      -0.5
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s2",
+     "pos": [
+      8.0,
+      0.4
+     ],
+     "to": [
+      11.6,
+      0.4
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s3",
+     "pos": [
+      6.4,
+      -0.6000000000000001
+     ],
+     "to": [
+      10.6,
+      -0.6000000000000001
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s4",
+     "pos": [
+      6.4,
+      0.6000000000000001
+     ],
+     "to": [
+      11.2,
+      0.6000000000000001
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s5",
+     "pos": [
+      4.8,
+      -0.30000000000000004
+     ],
+     "to": [
+      10.2,
+      -0.30000000000000004
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s6",
+     "pos": [
+      4.8,
+      0.30000000000000004
+     ],
+     "to": [
+      10.8,
+      0.30000000000000004
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ],
+     "bob": 0.25,
+     "grow": false
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "s3",
+    "move": "pan",
+    "angle": 30
+   }
+  },
+  {
+   "line": "And just like that, the bridge went still.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "s1",
+     "pos": [
+      11.0,
+      -0.5
+     ],
+     "to": [
+      13.0,
+      -0.5
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s2",
+     "pos": [
+      11.0,
+      0.4
+     ],
+     "to": [
+      13.6,
+      0.4
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s3",
+     "pos": [
+      9.4,
+      -0.6000000000000001
+     ],
+     "to": [
+      12.6,
+      -0.6000000000000001
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s4",
+     "pos": [
+      9.4,
+      0.6000000000000001
+     ],
+     "to": [
+      13.2,
+      0.6000000000000001
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s5",
+     "pos": [
+      7.8,
+      -0.30000000000000004
+     ],
+     "to": [
+      12.200000000000001,
+      -0.30000000000000004
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s6",
+     "pos": [
+      7.8,
+      0.30000000000000004
+     ],
+     "to": [
+      12.8,
+      0.30000000000000004
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "epic",
+    "at": [
+     0,
+     0
+    ],
+    "move": "pull",
+    "lookY": 3,
+    "zoom": 0.8
+   }
+  },
+  {
+   "line": "So how can marching break a bridge?",
+   "set": "room",
+   "actors": [
+    {
+     "id": "edith",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -1.6,
+      -0.6
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "edith",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Every bridge has a natural bounce, kind of like a swing.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ],
+     "bob": 0.15,
+     "grow": false
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     0,
+     0
+    ],
+    "move": "pan",
+    "lookY": 2.4,
+    "zoom": 1.6,
+    "angle": 15
+   }
+  },
+  {
+   "line": "Push a swing at just the right moment, and it goes higher every time.",
+   "set": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "edith",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "jump"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "edith",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Sixty soldiers stepping together were pushing at exactly that moment.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "s1",
+     "pos": [
+      -2.0,
+      -0.8
+     ],
+     "to": [
+      2.0,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s2",
+     "pos": [
+      -2.0,
+      0.8
+     ],
+     "to": [
+      2.0,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s3",
+     "pos": [
+      -3.6,
+      -0.8
+     ],
+     "to": [
+      0.3999999999999999,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s4",
+     "pos": [
+      -3.6,
+      0.8
+     ],
+     "to": [
+      0.3999999999999999,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s5",
+     "pos": [
+      -5.2,
+      -0.8
+     ],
+     "to": [
+      -1.2000000000000002,
+      -0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    },
+    {
+     "id": "s6",
+     "pos": [
+      -5.2,
+      0.8
+     ],
+     "to": [
+      -1.2000000000000002,
+      0.8
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": true
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ],
+     "bob": 0.4,
+     "grow": false
+    }
+   ],
+   "camera": {
+    "shot": "low",
+    "target": "s2",
+    "move": "push",
+    "angle": 45
+   },
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": "Break the rhythm, and all those pushes cancel each other out.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "s1",
+     "pos": [
+      -2.0,
+      -0.5
+     ],
+     "to": [
+      2.0,
+      -0.5
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s2",
+     "pos": [
+      -2.0,
+      0.4
+     ],
+     "to": [
+      2.6,
+      0.4
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s3",
+     "pos": [
+      -3.6,
+      -0.6000000000000001
+     ],
+     "to": [
+      1.5999999999999999,
+      -0.6000000000000001
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s4",
+     "pos": [
+      -3.6,
+      0.6000000000000001
+     ],
+     "to": [
+      2.1999999999999997,
+      0.6000000000000001
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s5",
+     "pos": [
+      -5.2,
+      -0.30000000000000004
+     ],
+     "to": [
+      1.1999999999999997,
+      -0.30000000000000004
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s6",
+     "pos": [
+      -5.2,
+      0.30000000000000004
+     ],
+     "to": [
+      1.7999999999999998,
+      0.30000000000000004
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "s2",
+    "move": "pan",
+    "angle": 25
+   }
+  },
+  {
+   "line": "The next morning, the general showed up at Edith's door.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "general",
+     "pos": [
+      -4,
+      1
+     ],
+     "to": [
+      -1.8,
+      0
+     ],
+     "action": "walk",
+     "then": "sad",
+     "face": "edith"
+    },
+    {
+     "id": "edith",
+     "pos": [
+      1.8,
+      0
+     ],
+     "action": "idle",
+     "face": "general"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "general",
+    "target2": "edith",
+    "move": "push"
+   }
+  },
+  {
+   "line": "He wasn't laughing this time.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "general",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "general",
+    "move": "push"
+   }
+  },
+  {
+   "line": "From that day on, every army in the kingdom broke step on bridges.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "s1",
+     "pos": [
+      -6.0,
+      -0.5
+     ],
+     "to": [
+      2.0,
+      -0.5
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s2",
+     "pos": [
+      -6.0,
+      0.4
+     ],
+     "to": [
+      2.6,
+      0.4
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s3",
+     "pos": [
+      -7.6,
+      -0.6000000000000001
+     ],
+     "to": [
+      1.5999999999999999,
+      -0.6000000000000001
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s4",
+     "pos": [
+      -7.6,
+      0.6000000000000001
+     ],
+     "to": [
+      2.1999999999999997,
+      0.6000000000000001
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s5",
+     "pos": [
+      -9.2,
+      -0.30000000000000004
+     ],
+     "to": [
+      1.1999999999999997,
+      -0.30000000000000004
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    },
+    {
+     "id": "s6",
+     "pos": [
+      -9.2,
+      0.30000000000000004
+     ],
+     "to": [
+      1.7999999999999998,
+      0.30000000000000004
+     ],
+     "action": "walk",
+     "y": 2.1,
+     "bob": false
+    }
+   ],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly"
+   }
+  },
+  {
+   "line": "And soldiers still do it today.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "edith",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "edith",
+    "move": "push"
+   },
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "All because of one bridge that started to dance.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [],
+   "props": [
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "bridge",
+     "pos": [
+      0,
+      0
+     ],
+     "bob": 0.2,
+     "grow": false
+    }
+   ],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "pull"
+   }
+  }
+ ]
+}

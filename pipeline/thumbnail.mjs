@@ -1,6 +1,6 @@
 // Thumbnail for a video: a clean reaction frame (no captions) + big outlined text.
 //   node pipeline/thumbnail.mjs videos/<slug>   → videos/<slug>/thumbnail.jpg (1080x1920)
-// story.json "thumb": { "scene": <1-based scene>, "at": 0.6, "text": "BIG WORDS" } — all optional.
+// story.json "thumb": { "scene": <1-based scene>, "shot": <0-based camera in that scene>, "at": 0.6, "text": "BIG WORDS" } — all optional.
 // Default scene = first close-up on a main character's shock/angry/cry/cheer face; default text = story.hook.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -23,7 +23,7 @@ export async function thumbnail(dir) {
   const timing = buildTiming(dir, story, { silent: !fs.existsSync(path.join(dir, 'alignment.json')) });
   const i = pickScene(story), sc = timing.scenes[i];
   const cams = [].concat(story.scenes[i].camera || {});
-  const k = Math.max(0, cams.findIndex((c) => ['close', 'extreme'].includes(c.shot)));
+  const k = story.thumb?.shot ?? Math.max(0, cams.findIndex((c) => ['close', 'extreme'].includes(c.shot)));
   const t = sc.start + (sc.end - sc.start) * ((k + (story.thumb?.at ?? 0.6)) / cams.length);
   const { page, close } = await openScene(story, timing);
   const url = await page.evaluate((t) => window.renderArt(t, 540, 960), t);

@@ -1,0 +1,1711 @@
+{
+ "slug": "005-the-salt-road",
+ "title": "The Boy Who Got Fined for Salting a Road",
+ "hook": "FINED FOR SALTING A ROAD",
+ "description": "A ten year old threw his dad's salt on an icy mountain road. The king fined him for it. Then came the blizzard.",
+ "moral": "Sometimes the crazy kid is just early.",
+ "narrator": "George",
+ "voice_speed": 1.08,
+ "look": "cartoon",
+ "music": "beat_chase.mp3",
+ "tags": [
+  "salt",
+  "history",
+  "winter"
+ ],
+ "thumb": {
+  "scene": 25,
+  "text": "FINED FOR SALTING A ROAD"
+ },
+ "cast": {
+  "tomas": {
+   "skin": "#f0c29a",
+   "shirt": "#3d7dd6",
+   "jacket": "#c0392b",
+   "pants": "#3a3f55",
+   "hair": "#6b3a1e",
+   "hairStyle": "spiky",
+   "height": 0.82
+  },
+  "king": {
+   "skin": "#f2c9a0",
+   "shirt": "#7a2a8a",
+   "jacket": "#d9b24a",
+   "pants": "#3a1f4a",
+   "hair": "#9a9a9a",
+   "hairStyle": "bald",
+   "beard": "#cfcfcf",
+   "crown": true,
+   "height": 1.08
+  },
+  "dad": {
+   "skin": "#e0a878",
+   "shirt": "#efe3c8",
+   "jacket": "#5a6b3a",
+   "pants": "#4a3b2e",
+   "hair": "#3a2616",
+   "hairStyle": "short",
+   "beard": "#3a2616",
+   "height": 1.05
+  },
+  "baker": {
+   "shirt": "#f2f2f2",
+   "jacket": "#d98a3a",
+   "pants": "#5a4030",
+   "hair": "#2a1a10",
+   "hairStyle": "bun",
+   "skin": "#f2c9a0"
+  },
+  "driver": {
+   "shirt": "#2a2f3a",
+   "jacket": "#24407a",
+   "pants": "#1f2330",
+   "hairStyle": "cap",
+   "capColor": "#1f2a44",
+   "beard": "#7a7a7a",
+   "skin": "#d9a77a"
+  },
+  "g1": {
+   "shirt": "#3d5a8a",
+   "pants": "#2a2f3a",
+   "hairStyle": "cap",
+   "capColor": "#2a3550",
+   "skin": "#c98e62"
+  },
+  "g2": {
+   "shirt": "#8a3d3d",
+   "pants": "#2a2f3a",
+   "hairStyle": "cap",
+   "capColor": "#5a2a2a",
+   "skin": "#f2c9a0"
+  },
+  "n1": {
+   "shirt": "#3bb36f",
+   "hairStyle": "bun",
+   "hair": "#2a1a10",
+   "skin": "#f2c9a0"
+  },
+  "n2": {
+   "shirt": "#e0a030",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "Three hundred years ago, a boy got fined for putting salt on a road.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "tomas",
+     "pos": [
+      0,
+      1
+     ],
+     "action": "give"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "variant": 2,
+     "pos": [
+      0,
+      -2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "sack",
+     "pos": [
+      1.2,
+      1.4
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "establishing",
+     "target": "tomas",
+     "move": "fly"
+    },
+    {
+     "shot": "close",
+     "target": "tomas",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "And back then, that was basically a crime.",
+   "set": "kingdom",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "king",
+    "move": "crash"
+   },
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "crime"
+   ]
+  },
+  {
+   "line": "Because salt was worth almost as much as gold.",
+   "set": "village",
+   "time": "snow",
+   "actors": [],
+   "props": [
+    {
+     "type": "sack",
+     "pos": [
+      -1,
+      0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0,
+      0.4
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      1,
+      0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -0.5,
+      1.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.6,
+      1.3
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.5
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     0,
+     0.5
+    ],
+    "move": "push",
+    "lookY": 0.6,
+    "zoom": 0.8
+   },
+   "text": "WORTH ALMOST GOLD"
+  },
+  {
+   "line": "Soldiers got paid in it. That's where the word salary comes from.",
+   "set": "kingdom",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "g1",
+     "pos": [
+      -2,
+      0
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "g2",
+     "pos": [
+      2,
+      0.5
+     ],
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "sack",
+     "pos": [
+      0,
+      1
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "g1",
+     "target2": "g2",
+     "move": "push",
+     "zoom": 0.85
+    }
+   ],
+   "punch": [
+    "salary"
+   ]
+  },
+  {
+   "line": "Every winter, the mountain road to the castle turned to solid ice.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [],
+   "props": [
+    {
+     "type": "road",
+     "variant": 1,
+     "pos": [
+      0,
+      -4
+     ],
+     "rot": 0
+    },
+    {
+     "type": "road",
+     "variant": 1,
+     "pos": [
+      0,
+      -20
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "drone",
+     "at": [
+      0,
+      -6
+     ],
+     "move": "fly"
+    }
+   ]
+  },
+  {
+   "line": "Carts slid. Horses fell. Nobody could get bread up to the castle.",
+   "set": "village",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "baker",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      1.4,
+      0.6
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      1.5,
+      -0.3
+     ],
+     "rot": 0.4
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "baker",
+     "move": "pan"
+    },
+    {
+     "shot": "close",
+     "target": "baker",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "Tomas was ten, and his dad sold salt in the village.",
+   "set": "village",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "tomas",
+     "pos": [
+      -1.6,
+      0.5
+     ],
+     "action": "happy",
+     "face": "dad"
+    },
+    {
+     "id": "dad",
+     "pos": [
+      1.6,
+      0
+     ],
+     "action": "talk",
+     "face": "tomas"
+    }
+   ],
+   "props": [
+    {
+     "type": "sack",
+     "pos": [
+      0,
+      -1.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.8,
+      -1.4
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -0.8,
+      -1.3
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "tomas",
+    "target2": "dad",
+    "move": "push"
+   }
+  },
+  {
+   "line": "And he noticed something weird.",
+   "set": "village",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "tomas",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "tomas",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "Wherever his dad spilled salt, the ice just disappeared.",
+   "set": "village",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "tomas",
+     "pos": [
+      2.5,
+      1
+     ],
+     "action": "shock"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "variant": 1,
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0
+    },
+    {
+     "type": "road",
+     "variant": 2,
+     "pos": [
+      0,
+      -1.5
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      -1.5
+     ],
+     "move": "push",
+     "lookY": 0.2,
+     "zoom": 0.9,
+     "angle": 25
+    },
+    {
+     "shot": "close",
+     "target": "tomas",
+     "move": "crash"
+    }
+   ],
+   "punch": [
+    "disappeared"
+   ]
+  },
+  {
+   "line": "So one evening, he grabbed a sack and walked up the mountain road.",
+   "set": "mountains",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "tomas",
+     "pos": [
+      0,
+      4
+     ],
+     "to": [
+      0,
+      -3
+     ],
+     "action": "walk"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "variant": 1,
+     "pos": [
+      0,
+      -2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.3,
+      3.4
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "epic",
+    "target": "tomas",
+    "move": "crane"
+   },
+   "snow": true
+  },
+  {
+   "line": "And he salted the whole thing. Every single step.",
+   "set": "mountains",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "tomas",
+     "pos": [
+      0,
+      3
+     ],
+     "to": [
+      0,
+      -2
+     ],
+     "action": "walk"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "variant": 2,
+     "pos": [
+      0,
+      -2
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "tomas",
+     "move": "pan",
+     "angle": 40
+    },
+    {
+     "shot": "low",
+     "target": "tomas",
+     "move": "push"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "mountains",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "tomas",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "tomas",
+    "move": "push"
+   },
+   "snow": true
+  },
+  {
+   "line": "The next morning, the road wasn't icy. It was just wet.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [],
+   "props": [
+    {
+     "type": "road",
+     "variant": 2,
+     "pos": [
+      0,
+      -3
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     0,
+     -3
+    ],
+    "move": "push",
+    "lookY": 0.2,
+    "zoom": 1.1,
+    "angle": 20
+   }
+  },
+  {
+   "line": "The baker drove straight up to the castle for the first time in weeks.",
+   "set": "kingdom",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "baker",
+     "pos": [
+      -2,
+      2
+     ],
+     "to": [
+      1,
+      -1
+     ],
+     "action": "run",
+     "then": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "variant": 2,
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0.3
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "baker",
+    "move": "pan"
+   },
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Then the king found out where the salt went.",
+   "set": "kingdom",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "king",
+     "move": "push"
+    },
+    {
+     "shot": "extreme",
+     "target": "king",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "boom",
+    "red"
+   ],
+   "punch": [
+    "king"
+   ],
+   "text": "UH OH"
+  },
+  {
+   "line": "You threw the royal salt on the dirt?",
+   "set": "kingdom",
+   "time": "snow",
+   "voice": "Callum",
+   "speaker": "king",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "face": "dad"
+    },
+    {
+     "id": "dad",
+     "pos": [
+      3.4,
+      0.6
+     ],
+     "action": "shock",
+     "face": "king"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "king",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "Tomas's dad had to pay a fine of three whole sacks.",
+   "set": "village",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "dad",
+     "pos": [
+      -1,
+      0
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "g1",
+     "pos": [
+      2.2,
+      0.4
+     ],
+     "action": "point",
+     "face": "dad"
+    }
+   ],
+   "props": [
+    {
+     "type": "sack",
+     "pos": [
+      0.6,
+      -0.6
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      1.1,
+      -0.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.4,
+      0.3
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "dad",
+    "target2": "g1",
+    "move": "push"
+   }
+  },
+  {
+   "line": "And the whole village laughed at the boy who seasons roads.",
+   "set": "village",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "tomas",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sit_sad"
+    },
+    {
+     "id": "n1",
+     "pos": [
+      -3,
+      -1.5
+     ],
+     "action": "happy",
+     "face": "tomas"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      3,
+      -1.2
+     ],
+     "action": "cheer",
+     "face": "tomas"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "tomas",
+     "move": "pull"
+    },
+    {
+     "shot": "close",
+     "target": "tomas",
+     "move": "push"
+    }
+   ],
+   "text": "ROAD SEASONING"
+  },
+  {
+   "line": "The king made a new rule. No salt on the road. Ever.",
+   "set": "kingdom",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    },
+    {
+     "id": "g1",
+     "pos": [
+      -3,
+      1
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "g2",
+     "pos": [
+      3,
+      1
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "low",
+    "target": "king",
+    "move": "push"
+   },
+   "punch": [
+    "ever"
+   ]
+  },
+  {
+   "line": "Then the blizzard hit.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [],
+   "props": [
+    {
+     "type": "road",
+     "variant": 1,
+     "pos": [
+      0,
+      -4
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -6
+    ],
+    "move": "shake"
+   },
+   "fx": [
+    "boom",
+    "shake",
+    "blue"
+   ],
+   "punch": [
+    "blizzard"
+   ]
+  },
+  {
+   "line": "The road froze harder than ever.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [],
+   "props": [
+    {
+     "type": "road",
+     "variant": 1,
+     "pos": [
+      0,
+      -3
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "epic",
+    "at": [
+     0,
+     -3
+    ],
+    "move": "crane"
+   },
+   "fx": [
+    "blue"
+   ]
+  },
+  {
+   "line": "And that night, the king's carriage had to come down that mountain.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      2.4,
+      1.2
+     ],
+     "action": "idle",
+     "face": "driver"
+    },
+    {
+     "id": "driver",
+     "pos": [
+      -2.4,
+      1.2
+     ],
+     "action": "talk",
+     "face": "king"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "variant": 1,
+     "pos": [
+      0,
+      -4
+     ],
+     "rot": 0
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0,
+      -3.5
+     ],
+     "rot": 0,
+     "variant": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "king",
+     "target2": "driver",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "blue"
+   ]
+  },
+  {
+   "line": "Halfway down, the wheels hit the ice.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [],
+   "props": [
+    {
+     "type": "road",
+     "variant": 1,
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -4.5,
+      -2
+     ],
+     "scale": 3
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -4.8,
+      3
+     ],
+     "scale": 2.6
+    },
+    {
+     "type": "mountain",
+     "pos": [
+      9,
+      -14
+     ],
+     "scale": 9,
+     "variant": 0
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0.3,
+     "variant": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      0
+     ],
+     "move": "crash",
+     "lookY": 1.2,
+     "zoom": 1.4
+    }
+   ],
+   "fx": [
+    "shake",
+    "blue"
+   ],
+   "text": "NO GRIP"
+  },
+  {
+   "line": "The carriage started sliding. Straight toward the cliff.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [],
+   "props": [
+    {
+     "type": "road",
+     "variant": 1,
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -4.5,
+      -2
+     ],
+     "scale": 3
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -4.8,
+      3
+     ],
+     "scale": 2.6
+    },
+    {
+     "type": "mountain",
+     "pos": [
+      9,
+      -14
+     ],
+     "scale": 9,
+     "variant": 0
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -1.6,
+      0
+     ],
+     "rot": 0.9,
+     "variant": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      -2,
+      0
+     ],
+     "move": "push",
+     "lookY": 1,
+     "zoom": 1.6,
+     "angle": 30
+    },
+    {
+     "shot": "drone",
+     "at": [
+      -2,
+      0
+     ],
+     "move": "fly"
+    }
+   ],
+   "fx": [
+    "whoosh",
+    "blue"
+   ],
+   "punch": [
+    "cliff"
+   ]
+  },
+  {
+   "line": "The driver screamed. The king screamed. Everybody screamed.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "driver",
+     "pos": [
+      -2.5,
+      0
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "king",
+     "pos": [
+      2.5,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "driver",
+     "move": "crash"
+    },
+    {
+     "shot": "close",
+     "target": "king",
+     "move": "crash"
+    },
+    {
+     "shot": "medium",
+     "target": "driver",
+     "target2": "king",
+     "move": "shake"
+    }
+   ],
+   "fx": [
+    "shake",
+    "blue"
+   ],
+   "punch": [
+    "everybody"
+   ]
+  },
+  {
+   "line": "And then, it just stopped.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [],
+   "props": [
+    {
+     "type": "road",
+     "variant": 2,
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -4.5,
+      -2
+     ],
+     "scale": 3
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -4.8,
+      3
+     ],
+     "scale": 2.6
+    },
+    {
+     "type": "mountain",
+     "pos": [
+      9,
+      -14
+     ],
+     "scale": 9,
+     "variant": 0
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -2.6,
+      0
+     ],
+     "rot": 1.2,
+     "variant": 0
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     -2.6,
+     0
+    ],
+    "move": "pull",
+    "lookY": 1.2,
+    "zoom": 1.5
+   },
+   "fx": [
+    "mono"
+   ]
+  },
+  {
+   "line": "Right at the edge. On one single wet patch of road.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [],
+   "props": [
+    {
+     "type": "road",
+     "variant": 2,
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -4.5,
+      -2
+     ],
+     "scale": 3
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -4.8,
+      3
+     ],
+     "scale": 2.6
+    },
+    {
+     "type": "mountain",
+     "pos": [
+      9,
+      -14
+     ],
+     "scale": 9,
+     "variant": 0
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -2.6,
+      0
+     ],
+     "rot": 1.2,
+     "variant": 0
+    }
+   ],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     -2,
+     0
+    ],
+    "move": "rise"
+   }
+  },
+  {
+   "line": "Tomas had snuck out and salted it again.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "tomas",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "sack",
+     "pos": [
+      0.8,
+      0.3
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "tomas",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "tomas",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "flash"
+   ],
+   "text": "HE DID IT AGAIN"
+  },
+  {
+   "line": "So how does a pinch of salt beat a mountain of ice?",
+   "set": "room",
+   "actors": [
+    {
+     "id": "tomas",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "props": [
+    {
+     "type": "sack",
+     "pos": [
+      1.2,
+      -0.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -1.6,
+      -0.6
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "tomas",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Ice always has a super thin layer of water on top.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [],
+   "props": [
+    {
+     "type": "road",
+     "variant": 1,
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "lookY": 0.05,
+    "zoom": 0.6
+   }
+  },
+  {
+   "line": "Salt dissolves into that water and turns it into salt water.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [],
+   "props": [
+    {
+     "type": "road",
+     "variant": 2,
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0
+    },
+    {
+     "type": "sack",
+     "pos": [
+      1.9,
+      0.4
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "lookY": 0.1,
+    "zoom": 0.8
+   }
+  },
+  {
+   "line": "And salt water won't freeze until it gets way colder.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "tomas",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "variant": 2,
+     "pos": [
+      0,
+      -2.5
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "tomas",
+    "move": "push"
+   },
+   "punch": [
+    "colder"
+   ]
+  },
+  {
+   "line": "So the ice melts from the top down, and wheels can grip again.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [],
+   "props": [
+    {
+     "type": "road",
+     "variant": 2,
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0,
+      -1
+     ],
+     "rot": 0,
+     "variant": 0
+    }
+   ],
+   "camera": {
+    "shot": "low",
+    "at": [
+     0,
+     -1
+    ],
+    "move": "pan",
+    "lookY": 0.9,
+    "zoom": 1.5,
+    "angle": -35
+   }
+  },
+  {
+   "line": "The next morning, the king knocked on the salt shop door.",
+   "set": "village",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      -3,
+      1.5
+     ],
+     "to": [
+      -1.6,
+      0.5
+     ],
+     "action": "walk",
+     "then": "sad",
+     "face": "tomas"
+    },
+    {
+     "id": "tomas",
+     "pos": [
+      1.8,
+      0
+     ],
+     "action": "shock",
+     "face": "king"
+    }
+   ],
+   "props": [
+    {
+     "type": "sack",
+     "pos": [
+      3,
+      -1
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "king",
+    "target2": "tomas",
+    "move": "push"
+   }
+  },
+  {
+   "line": "He cancelled the fine. Then he ordered a hundred more sacks.",
+   "set": "village",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      -2,
+      0
+     ],
+     "action": "happy",
+     "face": "tomas"
+    },
+    {
+     "id": "tomas",
+     "pos": [
+      1.5,
+      0
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "dad",
+     "pos": [
+      4,
+      -1
+     ],
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "sack",
+     "pos": [
+      0,
+      -2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -0.8,
+      -2.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.8,
+      -2.3
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0,
+      -3
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -1.4,
+      -3
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      1.4,
+      -3.1
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "tomas",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "tomas",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "ding"
+   ],
+   "punch": [
+    "hundred"
+   ]
+  },
+  {
+   "line": "And today, trucks dump millions of tons of it on winter roads.",
+   "set": "city",
+   "time": "snow",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     -6,
+     0
+    ],
+    "move": "fly"
+   },
+   "punch": [
+    "millions"
+   ]
+  },
+  {
+   "line": "All because of a ten year old who got fined for seasoning a road.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "tomas",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "variant": 2,
+     "pos": [
+      0,
+      -2.5
+     ],
+     "rot": 0
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      0.3
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "tomas",
+     "move": "pull"
+    },
+    {
+     "shot": "close",
+     "target": "tomas",
+     "move": "push"
+    }
+   ]
+  }
+ ]
+}

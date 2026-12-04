@@ -1,16 +1,16 @@
 {
- "status": "rendered",
- "created": "2026-12-04T00:00:00Z",
- "youtube_id": "",
- "url": "",
- "posted_at": "",
- "title_posted": "",
- "stats": {
-  "views": 0,
-  "likes": 0,
-  "comments": 0,
-  "avg_view_pct": null,
-  "checked_at": ""
- },
- "notes": "First video in the new style Charlie asked for: grander scenes, characters spread out, much longer, brainrot energy instead of a gentle kids' drama. Took the 'waiter fired for feeding a kid' idea and escalated it absurdly (desert exile, an army, the kid is a king, karma for the boss), with a loop ending back to 'one sandwich'. 25 scenes, 223 words, narrator Adam (brash, opinionated) at speed 1.12 \u2014 a contrast to George in 002 so we can compare. Callum voices the boss, Liam the grown-up king. Uses the city skyline, desert mesas and kingdom castle sets, epic/establishing/drone shots, jump-cut camera arrays, booms, flashes, stickers. Rendered 78.2s. Not posted: Composio YouTube isn't connected. Compare vs 002 (gentle, 41s, George) once both are up: retention and avg view % will tell us if the brainrot style holds people longer. v2: Charlie wanted ~2 min, so I extended it to 39 scenes / 362 words (126.8s): desert years (sandstorm, Kevin the rock), the boss's no-free-food empire, the kid-and-hermit origin with a second twist, and the boss's empty restaurants. Also fixed flicker: one-piece mountains, no overlapping scenery, decals with depth offset, blockers hidden once per shot, snapped shadows. First upload attempt (_uBcXQlbfy0) came out 'Processing abandoned' on YouTube: Composio's YOUTUBE_UPLOAD_VIDEO broke the file (the stored copy was byte-identical to ours). Re-uploading with YOUTUBE_MULTIPART_UPLOAD_VIDEO + a processing check."
+  "status": "shelved",
+  "created": "2026-12-04T00:00:00Z",
+  "youtube_id": "",
+  "url": "",
+  "posted_at": "",
+  "title_posted": "",
+  "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "avg_view_pct": null,
+    "checked_at": ""
+  },
+  "notes": "First video in the new style Charlie asked for: grander scenes, characters spread out, much longer, brainrot energy instead of a gentle kids' drama. Took the 'waiter fired for feeding a kid' idea and escalated it absurdly (desert exile, an army, the kid is a king, karma for the boss), with a loop ending back to 'one sandwich'. 25 scenes, 223 words, narrator Adam (brash, opinionated) at speed 1.12 \u2014 a contrast to George in 002 so we can compare. Callum voices the boss, Liam the grown-up king. Uses the city skyline, desert mesas and kingdom castle sets, epic/establishing/drone shots, jump-cut camera arrays, booms, flashes, stickers. Rendered 78.2s. Not posted: Composio YouTube isn't connected. Compare vs 002 (gentle, 41s, George) once both are up: retention and avg view % will tell us if the brainrot style holds people longer. v2: Charlie wanted ~2 min, so I extended it to 39 scenes / 362 words (126.8s): desert years (sandstorm, Kevin the rock), the boss's no-free-food empire, the kid-and-hermit origin with a second twist, and the boss's empty restaurants. Also fixed flicker: one-piece mountains, no overlapping scenery, decals with depth offset, blockers hidden once per shot, snapped shadows. First upload attempt (_uBcXQlbfy0) came out 'Processing abandoned' on YouTube: Composio's YOUTUBE_UPLOAD_VIDEO broke the file (the stored copy was byte-identical to ours). Re-uploading with YOUTUBE_MULTIPART_UPLOAD_VIDEO + a processing check. | SHELVED: Charlie decided not to post 001-003 (old look/format); the channel starts at 004."
 }

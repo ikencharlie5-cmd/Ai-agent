@@ -1,1 +1,4 @@
-{ "status": "rendered", "notes": "Test video made while building the agent. Rendered without voice — re-run make.mjs once ElevenLabs is set up, then it can be posted." }
+{
+  "status": "shelved",
+  "notes": "Test video made while building the agent. Rendered without voice \u2014 re-run make.mjs once ElevenLabs is set up, then it can be posted. | SHELVED: Charlie decided not to post 001-003 (old look/format); the channel starts at 004."
+}

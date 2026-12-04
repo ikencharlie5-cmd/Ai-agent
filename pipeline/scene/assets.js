@@ -193,6 +193,42 @@ export const PROPS = {
     m.mat('neon'); m.cone({ r: 1.5, h: 3.2, seg: 7, pos: [0, 1.6, 0], color: '#ff7a1a', jitter: 0.1 });
     m.cone({ r: 0.9, h: 2.2, seg: 6, pos: [0.3, 1.2, 0.2], color: '#ffd84a', jitter: 0.08 });
   }),
+  carriage: (v = 0) => model('carriage' + v, (m) => { // royal carriage, ~3.4 long, faces +z
+    const body = ['#7a1f3d', '#24407a', '#2f5a34'][v % 3];
+    m.mat('wood').box({ size: [1.7, 1.5, 3.0], pos: [0, 1.55, 0], color: body });
+    m.box({ size: [1.85, 0.18, 3.2], pos: [0, 2.38, 0], color: '#e8c050' });
+    m.mat('glass').box({ size: [1.74, 0.6, 1.1], pos: [0, 1.75, 0], color: '#cfe8ff' });
+    m.mat('metal').sphere({ r: 0.22, seg: 8, pos: [0, 2.6, 0], color: '#f2c230' });
+    for (const x of [-0.95, 0.95]) for (const z of [-1.05, 1.05]) m.mat('wood').cyl({ h: 0.14, r: 0.55, seg: 12, pos: [x, 0.55, z], rot: [0, 0, 90], color: '#e8c050' });
+    m.mat('wood').box({ size: [0.12, 0.12, 1.6], pos: [0, 0.75, 2.3], color: '#5a3a22' });
+  }),
+  sack: () => model('sack', (m) => {               // salt sack, ~0.9 tall
+    m.mat('fabric').sphere({ r: 0.45, seg: 10, rings: 7, scale: [1, 1.1, 0.85], pos: [0, 0.45, 0], color: '#d8c49a' });
+    m.cyl({ h: 0.16, rTop: 0.12, rBot: 0.2, seg: 8, pos: [0, 0.98, 0], color: '#c2ab7e' });
+    m.mat('concrete').sphere({ r: 0.22, seg: 8, scale: [1, 0.4, 1], pos: [0, 1.0, 0], color: '#ffffff' });
+  }),
+  road: (v = 0) => model('road' + v, (m) => {      // flat strip 3 wide x 16 long; v0 dirt, v1 ice, v2 salted (wet + white grains)
+    const col = ['#8a6a4a', '#a9dcf5', '#6f7b86'][v % 3];
+    m.mat(v === 1 ? 'glass' : 'concrete').box({ size: [3, 0.04, 16], pos: [0, 0.02 + v * 0.025, 0], color: col }); // own height per kind: overlapping strips never z-fight
+    if (v === 2) for (let i = 0; i < 40; i++) m.box({ size: [0.12, 0.03, 0.12], pos: [Math.sin(i * 7.3) * 1.3, 0.1, Math.cos(i * 3.1) * 7.6], color: '#ffffff' });
+  }),
+  bridge: () => model('bridge', (m) => {           // suspension bridge along x, 26 long; deck top at y=2.1 (stand actors at y 2.1)
+    m.mat('wood').box({ size: [26, 0.3, 3.2], pos: [0, 1.95, 0], color: '#8a6440' });
+    for (let x = -12.5; x <= 12.5; x += 1.25) for (const z of [-1.5, 1.5]) m.box({ size: [0.12, 0.9, 0.12], pos: [x, 2.5, z], color: '#5a3a22' });
+    for (const z of [-1.5, 1.5]) m.box({ size: [26, 0.1, 0.1], pos: [0, 2.95, z], color: '#5a3a22' });
+    for (const x of [-9, 9]) for (const z of [-1.8, 1.8]) m.mat('stone').box({ size: [1.1, 8.5, 1.1], pos: [x, 4.25, z], color: '#9a948a' });
+    for (const x of [-9, 9]) m.mat('stone').box({ size: [1.2, 0.8, 4.6], pos: [x, 8.2, 0], color: '#8a847a' });
+    for (const z of [-1.7, 1.7]) {                  // iron chains: sag from tower tops to mid-deck
+      const pts = []; for (let k = 0; k <= 12; k++) { const x = -9 + k * 1.5, y = 2.6 + 5.6 * Math.pow((x / 9), 2); pts.push([x, y]); }
+      for (let k = 0; k < 12; k++) { const [x0, y0] = pts[k], [x1, y1] = pts[k + 1], L = Math.hypot(x1 - x0, y1 - y0);
+        m.mat('metal').box({ size: [L, 0.12, 0.12], pos: [(x0 + x1) / 2, (y0 + y1) / 2, z], rot: [0, 0, Math.atan2(y1 - y0, x1 - x0) * 180 / Math.PI], color: '#3a3a44' }); }
+    }
+    for (const x of [-13, 13]) m.mat('stone').box({ size: [2.4, 2.1, 4], pos: [x + Math.sign(x) * 0.6, 1.05, 0], color: '#8f8a80' });
+  }),
+  river: () => model('river', (m) => {             // flat river along z, 9 wide x 80 long
+    m.mat('glass').box({ size: [9, 0.05, 80], pos: [0, 0.05, 0], color: '#3fa7d6' });
+    for (const x of [-4.8, 4.8]) m.mat('stone').box({ size: [0.8, 0.25, 80], pos: [x, 0.1, 0], color: '#8a8478' });
+  }),
   cloud: (v = 0) => model('cloud' + v, (m) => {
     [[0, 0, 0, 1.6], [1.5, -0.2, 0.2, 1.1], [-1.4, -0.25, 0, 1.15], [0.6, 0.6, -0.2, 1.0]].forEach(([x, y, z, s], i) =>
       m.sphere({ r: s, seg: 8, rings: 5, pos: [x, y, z], color: '#ffffff', jitter: 0.08, seed: v + i, smooth: false }));

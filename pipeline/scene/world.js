@@ -128,6 +128,7 @@ const TIMES = {
   sunset: { top: '#5a5aa8', bot: '#ffb27a', fog: '#f2b08a', sun: '#ffb06a', sunI: 2.4, hemiS: '#ffc9a0', hemiG: '#5a4a5a', hemiI: 1.0, warm: 0.035, sunPos: [-18, 7, -6], night: false },
   night:  { top: '#0d1430', bot: '#2a3a6a', fog: '#1e2a4e', sun: '#9fb6ff', sunI: 0.7, hemiS: '#3a4f8a', hemiG: '#1a1a2a', hemiI: 0.8, warm: -0.01, sunPos: [-10, 18, 8], night: true },
   rain:   { top: '#6c7684', bot: '#b0b8c2', fog: '#a9b1bb', sun: '#e6ecf2', sunI: 1.0, hemiS: '#c9d2dc', hemiG: '#4a4f45', hemiI: 1.2, warm: -0.01, sunPos: [6, 20, 6], night: false },
+  snow:   { top: '#8ea4bf', bot: '#e4ebf3', fog: '#dfe6ee', sun: '#f4f8ff', sunI: 1.5, hemiS: '#e2ecf8', hemiG: '#8a96a6', hemiI: 1.35, warm: -0.015, sunPos: [8, 20, 8], night: false },
   indoor: { top: '#2a2a2a', bot: '#2a2a2a', fog: '#2a2420', sun: '#ffe2b8', sunI: 2.0, hemiS: '#ffe9cc', hemiG: '#6a5040', hemiI: 1.3, warm: 0.02, sunPos: [6, 12, 9], night: false },
 };
 // scatter: [prop, count, rMin, rMax]  — the near ring of scenery around the action
@@ -241,8 +242,8 @@ function terrain(color, r, room, texKind, road) {
 
 // Footprint radius of each prop (at scale 1), so scattered scenery never overlaps.
 const FOOT = { house: 2.8, building: 4, tower: 4.8, castle: 9, mountain: 1, tree: 1.1, pine: 1.4, bush: 0.7, rock: 0.7,
-  bench: 1.1, lamp: 0.4, lighthouse: 2.8, ship: 3, lens: 0.8, firetower: 2.3, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
-let taken = [];
+  bench: 1.1, lamp: 0.4, lighthouse: 2.8, ship: 3, lens: 0.8, firetower: 2.3, carriage: 2, sack: 0.4, bridge: 13, river: 4.5, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
+let taken = [], bobbers = []; // bobbers: props that bounce (pr.bob), e.g. a dancing bridge
 // Is there room for a prop of radius rad at x,z? Mountains may overlap each other a little (ranges), nothing else may.
 function free(type, x, z, rad) {
   for (const o of taken) {
@@ -264,7 +265,7 @@ const timeOf = (sc) => sc.time || (sc.set === 'room' ? 'indoor' : 'day');
 function buildScene(i) {
   const sc = story.scenes[i];
   const r = rng(hash(story.slug + ':' + (sc.set || 'village')));
-  scene = new THREE.Scene(); lights = []; taken = []; shotKey = ''; hidden.length = 0;
+  scene = new THREE.Scene(); lights = []; taken = []; bobbers = []; shotKey = ''; hidden.length = 0;
   const time = timeOf(sc), T = TIMES[time] || TIMES.day;
   scene.fog = new THREE.Fog(T.fog, 70, set0(sc).room ? 120 : 420);
   scene.add(skyDome(T.top, T.bot));
@@ -276,7 +277,8 @@ function buildScene(i) {
   scene.add(sun, sun.target); scene.userData.sun = sun; scene.userData.sunPos = T.sunPos;
 
   const set = SETS[sc.set] || SETS.village;
-  scene.add(terrain(set.ground, r, set.room, set.tex, set.road));
+  const snowy = (time === 'snow' || sc.snow) && !set.room;
+  scene.add(terrain(snowy ? '#eef2f7' : set.ground, r, set.room, snowy ? 'grass' : set.tex, set.road));
   if (set.road) {
     const road = new THREE.Mesh(new THREE.PlaneGeometry(7, 600, 2, 150), decal({ color: '#3a3d44', map: paint('road', 1) }, 2));
     road.rotation.x = -Math.PI / 2; road.position.set(-6, 0.04, 0); road.receiveShadow = true; scene.add(road);
@@ -316,12 +318,13 @@ function buildScene(i) {
       }
       if (!ok) continue;
       taken.push({ type, x, z, rad: FOOT[type] * sc });
-      const o = place(PROPS[type](variant ?? k % 4), x, z, type === 'mountain' ? r() * 6.3 : Math.atan2(-x, -z), sc);
+      const o = place(PROPS[type](snowy && type === 'mountain' ? 0 : variant ?? k % 4), x, z, type === 'mountain' ? r() * 6.3 : Math.atan2(-x, -z), sc);
       if (type !== 'mountain') o.userData.foot = FOOT[type] * sc;
       o.traverse((m) => { m.castShadow = false; });
     }
   }
   for (const [type, n, rMin, rMax] of set.scatter) {
+    if (snowy && (type === 'grass' || type === 'flower')) continue; // buried under the snow
     for (let k = 0; k < n; k++) {
       const big = type === 'house' || type === 'building', cs = set.scatterScale?.[type], solid = FOOT[type] != null;
       let x, z, sc, ok = false;
@@ -353,6 +356,7 @@ function buildScene(i) {
     const o = place(PROPS[pr.type](pr.variant || 0), x, z, pr.rot ?? 0, pr.scale ?? 1);
     o.userData.blocker = false; // props the story asked for are the point of the shot: never auto-hide them
     if (pr.y) o.position.y = pr.y;
+    if (pr.bob) bobbers.push({ o, base: o.position.y, amp: pr.bob, hz: pr.bobHz ?? 1.3, grow: pr.grow });
     if (pr.type === 'ship' && pr.y == null) o.position.y = 0.45; // float on the sea (water level 0.6)
     if (pr.type === 'bigfire') addPointLight(x, (pr.y ?? 0) + 2, z, '#ff9a40', 40);
     if (pr.type === 'campfire') addPointLight(x, 0.8, z, '#ff9a40', 18);
@@ -372,7 +376,7 @@ function buildScene(i) {
   const pts = (sc.actors || []).flatMap((ac) => [ac.pos || [0, 0], ac.to || ac.pos || [0, 0]]);
   const cx = pts.length ? pts.reduce((a, p) => a + p[0], 0) / pts.length : 0, cz = pts.length ? pts.reduce((a, p) => a + p[1], 0) / pts.length : 0;
   sun.position.set(cx + T.sunPos[0], T.sunPos[1], cz + T.sunPos[2]); sun.target.position.set(cx, 0, cz);
-  if (CARTOON) { const tint = { night: '#7d8cc0', sunset: '#ffe2cc', rain: '#cfd6de', indoor: '#fff1e2' }[time] || '#ffffff';
+  if (CARTOON) { const tint = { night: '#7d8cc0', sunset: '#ffe2cc', rain: '#cfd6de', snow: '#e6edf6', indoor: '#fff1e2' }[time] || '#ffffff';
     for (const id in actors) actors[id].obj.userData.mat?.color.set(tint); }
   toonAll(scene); snapAll(scene);
   // own copies of each head's materials, so one character's anger flush doesn't tint everyone sharing a material
@@ -434,10 +438,13 @@ function lipSync(obj, t) {
 }
 function updateScene(i, t, p, probe = false) {
   const sc = story.scenes[i];
+  // bouncing props (pr.bob = height in units, bobHz, grow: amplitude ramps up over the scene); actors with bob:true ride along
+  let bobOff = 0;
+  for (const b of bobbers) { bobOff = b.amp * (b.grow ? p : 1) * Math.sin(t * b.hz * Math.PI * 2); b.o.position.y = b.base + bobOff; }
   for (const id in actors) {
     const { obj, spec, seed } = actors[id];
     const [x, z] = actorPos(spec, p);
-    obj.position.x = x; obj.position.z = z;
+    obj.position.x = x; obj.position.z = z; obj.position.y = (spec.y ?? 0) + (spec.bob ? bobOff : 0);
     let action = spec.action || 'idle';
     const moving = spec.to && p < 1 && (action === 'walk' || action === 'run');
     if (spec.to && p >= 1 && (action === 'walk' || action === 'run')) action = spec.then || 'idle';
@@ -488,6 +495,9 @@ function updateScene(i, t, p, probe = false) {
     case 'dolly': dist *= 0.7 + 0.8 * k; fov = 2 * Math.atan(Math.tan(fov * Math.PI / 360) * 0.7 / (0.7 + 0.8 * k)) * 180 / Math.PI; break;
     default: dist *= 1 - 0.05 * k;
   }
+  // actors standing up on something (spec.y, e.g. a bridge deck) or cam.y for 'at' shots: lift the whole shot
+  const baseY = actors[tgtId] ? (actors[tgtId].spec.y ?? 0) : (cam.y ?? 0);
+  h += baseY; look += baseY;
   if (actors[tgtId]?.obj.userData.head && (cam.shot === 'close' || cam.shot === 'extreme')) {
     const hp = new THREE.Vector3(); actors[tgtId].obj.userData.head.getWorldPosition(hp);
     h += hp.y - look; look = hp.y - 0.05;
