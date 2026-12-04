@@ -47,7 +47,7 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
    upload tool broke files). Make sure story.json has a `title` ≤ 70 chars with a curiosity gap (not clickbait lies) and
    `tags` (3 story-specific; config tags are added), run `node pipeline/youtube.mjs post-text videos/<slug>` (writes
    `post.txt` and `thumbnail.jpg`: a clean close-up of a main character's reaction + big hook text). **Look at the
-   thumbnail**; if it's weak, set `"thumb": {"scene": N, "text": "..."}` in story.json and re-run. Then send Charlie
+   thumbnail**; if it's weak, set `"thumb": {"scene": N, "shot": k, "text": "..."}` in story.json and re-run. Then send Charlie
    `final.mp4` + `thumbnail.jpg` and write the **title, description and thumbnail** in the chat every time. `youtube.mjs upload` still exists if `auto_post` is turned back on.
 8. **Stats** (for every posted video): `node pipeline/youtube.mjs stats` finds Charlie's uploads by title, then saves views, likes, comments in each
    `meta.json` → `stats` with `checked_at`.
@@ -113,7 +113,8 @@ hook, mid-hooks, pacing and loop ending.
 ```
 - **sets:** village, forest, field, park, city, night_city, school, beach, room, and the epic ones: mountains (snowy peaks
   close by), desert (giant mesas), kingdom (huge castle behind the action). Every outdoor set has giant mountains or a skyline far away.
-- **time:** day, sunset, night, rain, indoor (room defaults to indoor)
+- **time:** day, sunset, night, rain, snow (white ground, snowy peaks), indoor (room defaults to indoor). `"snow": true` on a
+  scene keeps the snowy ground at sunset/night.
 - **look** (in `cast`, or per-actor `look` to override, e.g. older = `height: 1.15`):
   skin, shirt, pants, shoes, hair, eyes, `hairStyle` (short, spiky, long, bun, bald, cap), `capColor`, `beard` (color),
   `glasses` (true), `jacket` (color), `height` (0.8 kid … 1.15 adult)
@@ -126,7 +127,10 @@ hook, mid-hooks, pacing and loop ending.
 - **props:** tree, pine, bush, rock, grass, flower, house, building, bench, lamp, table, chair, car, fence,
   campfire, crate, bed, door, cloud, broom, and giant pieces: mountain (`scale` 20–80; `variant` 0 green/snow, 1 grey,
   2 green, 3 desert), tower (skyscraper), castle (`scale` 1–3) (`variant` 0–3 changes colors), lighthouse, ship (`variant`), lens, firetower,
-  bigfire (glows), beam (light cone: `len`, `width`, `opacity`, `tilt`). Any prop takes `y` (height). Story props
+  bigfire (glows), beam (light cone: `len`, `width`, `opacity`, `tilt`), carriage (`variant`), sack (salt/grain),
+  road (16 long strip along z; `variant` 0 dirt, 1 ice, 2 salted), bridge (26 long along x, deck top y 2.1), river (along z).
+  `bob` (+`bobHz`, `grow`) makes a prop bounce (a dancing bridge). Actors take `y` to stand on things (deck y 2.1,
+  a 2.5× ship's deck y 2.75) and `bob: true` to ride a bouncing prop; the camera follows their height. Any prop takes `y` (height). Story props
   are never auto-hidden as blockers — place the camera so they don't block faces. The ground is flat
   within ~30 units and sets scatter scenery from ~7 units out, so keep the action within about 8 units of 0,0 —
   and spread characters out (3–8 units apart) for scale. Scenery is auto-spaced so nothing overlaps, and any scenery
@@ -135,7 +139,7 @@ hook, mid-hooks, pacing and loop ending.
   drone (high, far) | establishing (very far, whole landscape); `move` push | pull | orbit | spin | pan | rise | crane
   (big rise + pull-back reveal) | fly (drone flying in) | crash (fast crash-zoom in) | whip (whip pan) | dolly (dolly zoom) | shake;
   `target` actor id, optional `target2` for a two-shot (auto backs off so both fit); `angle` in degrees only if needed
-  (default = in front of the target, so faces show); `zoom` multiplies distance; `at: [x,z]` aims at a spot instead of an actor; `lookY` sets aim height (use for tall props).
+  (default = in front of the target, so faces show); `zoom` multiplies distance; `at: [x,z]` aims at a spot instead of an actor; `lookY` sets aim height (use for tall props); `y` lifts an `at` shot.
   `camera` can be an **array** of shots → hard jump-cuts inside one line (optional `dur` weight per shot).
 - **fx** (per scene, string or array): boom (zoom punch + shake + bass boom), flash (white flash + hit), shake, zoom (slow
   creeping zoom), whoosh (sfx), ding (sfx), mono (black & white), red / blue (tint). `punch: ["word"]` = zoom punch + boom
@@ -149,7 +153,7 @@ Default `look` = **cartoon** (`config/channel.json` → `look`; a story can set 
 Charlie loved the cartoon look (2D drawn characters in the 3D world) — keep it.
 - **cartoon:** the toon world below, but characters are flat 2D drawn cartoons (`pipeline/scene/cartoon2d.js`) on
   camera-facing cards with ink outline + blob shadow: big round heads, expressive eyes/mouths, lip sync, every action
-  posed. Extra look keys: `crown` (true), plus all the usual ones. Characters turn left/right with their facing.
+  posed. Extra look keys: `crown` (true), `patch` ('left'/'right' eye patch), plus all the usual ones. Characters turn left/right with their facing.
 Charlie asked for "cool art like @RicksClips3000 but more engaging" (see `memory/research-ricks-clips.md`).
 - **toon:** 540×960 render, smooth round Mini3D models (LOWPOLY off), 3-band cel shading, ink outlines from depth
   edges, punchy saturated grade, brighter light, chibi heads (`headScale` 1.35, override per cast). Cartoon emotions:
