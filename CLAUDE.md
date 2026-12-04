@@ -106,7 +106,8 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
   campfire, crate, bed, door, cloud, broom, and giant pieces: mountain (`scale` 20–80; `variant` 0 green/snow, 1 grey,
   2 green, 3 desert), tower (skyscraper), castle (`scale` 1–3) (`variant` 0–3 changes colors). The ground is flat
   within ~30 units and sets scatter scenery from ~7 units out, so keep the action within about 8 units of 0,0 —
-  and spread characters out (3–8 units apart) for scale.
+  and spread characters out (3–8 units apart) for scale. Scenery is auto-spaced so nothing overlaps, and any scenery
+  between the camera and the subject (or right next to the camera) is hidden for that shot.
 - **camera:** `shot` wide | medium | close | extreme | aerial | low | epic (far, low, looking up: tiny people, huge world) |
   drone (high, far) | establishing (very far, whole landscape); `move` push | pull | orbit | spin | pan | rise | crane
   (big rise + pull-back reveal) | fly (drone flying in) | crash (fast crash-zoom in) | whip (whip pan) | dolly (dolly zoom) | shake;

@@ -23,7 +23,7 @@ renderer.outputColorSpace = THREE.SRGBColorSpace;
 
 const out = document.createElement('canvas'); out.width = W; out.height = H;
 const ctx = out.getContext('2d'); ctx.imageSmoothingEnabled = false; document.body.appendChild(out);
-const camera = new THREE.PerspectiveCamera(48, LW / LH, 0.1, 1200);
+const camera = new THREE.PerspectiveCamera(48, LW / LH, 0.3, 1200);
 
 const rt = new THREE.WebGLRenderTarget(LW, LH, { minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter, type: THREE.HalfFloatType });
 const postScene = new THREE.Scene(), postCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
@@ -195,6 +195,18 @@ function terrain(color, r, room, texKind) {
   m.receiveShadow = true; return m;
 }
 
+// Footprint radius of each prop (at scale 1), so scattered scenery never overlaps.
+const FOOT = { house: 2.8, building: 4, tower: 4.8, castle: 9, mountain: 1, tree: 1.1, pine: 1.4, bush: 0.7, rock: 0.7,
+  bench: 1.1, lamp: 0.4, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
+let taken = [];
+// Is there room for a prop of radius rad at x,z? Mountains may overlap each other a little (ranges), nothing else may.
+function free(type, x, z, rad) {
+  for (const o of taken) {
+    const k = type === 'mountain' && o.type === 'mountain' ? 0.6 : 1;
+    if (Math.hypot(x - o.x, z - o.z) < (rad + o.rad) * k) return false;
+  }
+  return true;
+}
 function place(obj, x, z, rot = 0, scale = 1) { obj.userData.blocker = true; obj.position.set(x, 0, z); obj.rotation.y = rot; obj.scale.setScalar(scale); scene.add(obj); return obj; }
 function addPointLight(x, y, z, color = '#ffd28a', power = 12) {
   if (lights.length >= 6) return;
@@ -206,7 +218,7 @@ const timeOf = (sc) => sc.time || (sc.set === 'room' ? 'indoor' : 'day');
 function buildScene(i) {
   const sc = story.scenes[i];
   const r = rng(hash(story.slug + ':' + (sc.set || 'village')));
-  scene = new THREE.Scene(); lights = [];
+  scene = new THREE.Scene(); lights = []; taken = [];
   const time = timeOf(sc), T = TIMES[time] || TIMES.day;
   scene.fog = new THREE.Fog(T.fog, 70, set0(sc).room ? 120 : 420);
   scene.add(skyDome(T.top, T.bot));
@@ -245,23 +257,40 @@ function buildScene(i) {
     cl.position.set(Math.cos(a) * d, 45 + r() * 40, Math.sin(a) * d); cl.scale.setScalar(5 + r() * 5);
     cl.traverse((o) => (o.castShadow = false)); scene.add(cl);
   }
-  for (const [type, n, rMin, rMax] of set.scatter) {
-    for (let k = 0; k < n; k++) {
-      const ang = r() * Math.PI * 2, d = rMin + r() * (rMax - rMin), x = Math.cos(ang) * d, z = Math.sin(ang) * d;
-      if (set.road && x < -1.5 && x > -10.5) continue;
-      const big = type === 'house' || type === 'building', cs = set.scatterScale?.[type];
-      place(PROPS[type](cs ? cs[2] : k % 4), x, z, big ? Math.atan2(-x, -z) : r() * Math.PI * 2, cs ? cs[0] + r() * (cs[1] - cs[0]) : type === 'grass' || type === 'flower' ? 0.8 + r() * 0.6 : 0.85 + r() * 0.3);
-      if (T.night && type === 'lamp') addPointLight(x, 3.3, z);
-    }
-  }
+  // the story's own props go first so scenery keeps clear of them
+  for (const pr of sc.props || []) if (FOOT[pr.type]) taken.push({ type: pr.type, x: pr.pos?.[0] ?? 0, z: pr.pos?.[1] ?? 0, rad: FOOT[pr.type] * (pr.scale ?? 1) });
   for (const [type, n, rMin, rMax, s0, s1, variant, arc] of set.backdrop || []) {
     for (let k = 0; k < n; k++) {
-      const deg = arc ? arc[0] + (n > 1 ? (k / (n - 1)) : 0.5) * (arc[1] - arc[0]) + (r() - 0.5) * 10 * (arc[1] !== arc[0]) : r() * 360;
-      const a = deg * Math.PI / 180, d = rMin + r() * (rMax - rMin);
-      const x = Math.sin(a) * d, z = -Math.cos(a) * d;
-      if (set.road && Math.abs(x + 6) < 8 && type !== 'mountain') continue;
-      const o = place(PROPS[type](variant ?? k % 4), x, z, type === 'mountain' ? r() * 6.3 : Math.atan2(-x, -z), s0 + r() * (s1 - s0));
+      let x, z, sc, ok = false;
+      for (let tries = 0; tries < 14 && !ok; tries++) {
+        const deg = arc ? arc[0] + (n > 1 ? (k / (n - 1)) : 0.5) * (arc[1] - arc[0]) + (r() - 0.5) * 10 * (arc[1] !== arc[0]) : r() * 360;
+        const a = deg * Math.PI / 180, d = rMin + r() * (rMax - rMin);
+        x = Math.sin(a) * d; z = -Math.cos(a) * d; sc = s0 + r() * (s1 - s0);
+        ok = !(set.road && Math.abs(x + 6) < 8 && type !== 'mountain') && free(type, x, z, FOOT[type] * sc);
+      }
+      if (!ok) continue;
+      taken.push({ type, x, z, rad: FOOT[type] * sc });
+      const o = place(PROPS[type](variant ?? k % 4), x, z, type === 'mountain' ? r() * 6.3 : Math.atan2(-x, -z), sc);
+      if (type !== 'mountain') o.userData.foot = FOOT[type] * sc;
       o.traverse((m) => { m.castShadow = false; });
+    }
+  }
+  for (const [type, n, rMin, rMax] of set.scatter) {
+    for (let k = 0; k < n; k++) {
+      const big = type === 'house' || type === 'building', cs = set.scatterScale?.[type], solid = FOOT[type] != null;
+      let x, z, sc, ok = false;
+      for (let tries = 0; tries < (solid ? 14 : 1) && !ok; tries++) {
+        const ang = r() * Math.PI * 2, d = rMin + r() * (rMax - rMin); x = Math.cos(ang) * d; z = Math.sin(ang) * d;
+        sc = cs ? cs[0] + r() * (cs[1] - cs[0]) : type === 'grass' || type === 'flower' ? 0.8 + r() * 0.6 : 0.85 + r() * 0.3;
+        // big pieces keep their whole footprint off the road and out of the action area
+        const rad = solid ? FOOT[type] * sc : 0;
+        ok = !(set.road && x < -1.5 + rad && x > -10.5 - rad) && (!solid || (d - rad > 5 && free(type, x, z, rad)));
+      }
+      if (!ok) continue;
+      if (solid) taken.push({ type, x, z, rad: FOOT[type] * sc });
+      const o = place(PROPS[type](cs ? cs[2] : k % 4), x, z, big ? Math.atan2(-x, -z) : r() * Math.PI * 2, sc);
+      if (solid && type !== 'mountain') o.userData.foot = FOOT[type] * sc;
+      if (T.night && type === 'lamp') addPointLight(x, 3.3, z);
     }
   }
   for (const pr of sc.props || []) {
@@ -287,6 +316,15 @@ function buildScene(i) {
 const ray = new THREE.Raycaster(), hidden = [];
 function hideBlockers(from, to) {
   for (const o of hidden) o.visible = true; hidden.length = 0; scene.updateMatrixWorld();
+  // anything standing right next to the camera would fill the frame: hide it too
+  // ...and so would any building/tree standing in front of the subject inside the view (horizontal fov ~ ±20°)
+  const vx = to.x - from.x, vz = to.z - from.z, D = Math.hypot(vx, vz) || 1, ux = vx / D, uz = vz / D;
+  for (const o of scene.children) {
+    const f = o.userData.foot; if (!f || !o.visible) continue;
+    const wx = o.position.x - from.x, wz = o.position.z - from.z, along = wx * ux + wz * uz, lat = Math.abs(wx * uz - wz * ux);
+    const near = Math.hypot(wx, wz) < f + 5, inFront = along > 0 && along < D - f * 0.5 && lat - f < along * 0.37 + 1;
+    if (near || inFront) { o.visible = false; hidden.push(o); }
+  }
   const dir = to.clone().sub(from), len = dir.length(); dir.normalize();
   for (const y of [0, 0.8]) {
     ray.set(from, dir.clone().add(new THREE.Vector3(0, y / Math.max(1, len), 0)).normalize()); ray.far = len - 0.5;
