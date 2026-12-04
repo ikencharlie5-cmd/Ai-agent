@@ -131,9 +131,14 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
   `pipeline/scene/world.js`, test with `--stills`, and list them here.
 
 ## Look (don't change without Charlie asking)
-PS1 style, same settings as Charlie's construction explainer: 270×480 internal render scaled 4× with no smoothing,
-vertices snapped to a 2px grid, 6 colour levels with Bayer dithering, flat shading, low-poly Mini3D models
-(`LOWPOLY` in mini3d.js caps segments), 64px code-painted textures. Captions stay crisp at full res.
+Default `look` = **toon** (`config/channel.json` → `look`; a story can set `"look": "ps1"` for the old style).
+Charlie asked for "cool art like @RicksClips3000 but more engaging" (see `memory/research-ricks-clips.md`).
+- **toon:** 540×960 render, smooth round Mini3D models (LOWPOLY off), 3-band cel shading, ink outlines from depth
+  edges, punchy saturated grade, brighter light, chibi heads (`headScale` 1.35, override per cast). Cartoon emotions:
+  `angry` = face flushes purple + steam puffs, `shock` = eyes pop + sweat drop, `cry` = tear streams.
+  Use close-ups on these reactions — faces carry the story.
+- **ps1:** 270×480 scaled 4× with no smoothing, 2px vertex snap, 6 colour levels + Bayer dither, low-poly.
+Captions stay crisp at full res in both.
 
 ## Files
 - `pipeline/youtube.mjs` upload/stats/banner via `pipeline/composio.mjs` (Composio Connect MCP; key is injected by the proxy)

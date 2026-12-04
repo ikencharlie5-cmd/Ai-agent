@@ -268,7 +268,7 @@ export function toThree(parts, { shadows = true } = {}) {
     geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
     geo.setAttribute('normal', new THREE.BufferAttribute(nor, 3));
     geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
-    const mesh = new THREE.Mesh(geo, threeMat(mat));
+    const mesh = new THREE.Mesh(geo, threeMat(mat)); mesh.userData.mat = mat;
     mesh.castShadow = shadows && mat !== 'glass'; mesh.receiveShadow = true;
     g.add(mesh);
   }

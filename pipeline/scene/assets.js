@@ -234,7 +234,19 @@ export function makeCharacter(look = {}) {
   open.position.set(0, -0.19, 0.39); head.add(open);
   const line = mk((m) => m.box({ size: [0.12, 0.025, 0.02], bevel: 0.01, color: '#7a3b2e', mat: 'skin' }));
   line.position.set(0, -0.19, 0.42); head.add(line);
-  root.userData = { body, legL, legR, armL, armR, head, eyes, browL, browR, smile: smileArc, open, line, s };
+  // cartoon emotion extras (hidden until an action shows them): steam puffs, sweat drop, tears
+  const fx = new THREE.Group(); head.add(fx);
+  const steam = [0, 1, 2].map((k) => { const p = mk((m) => m.sphere({ r: 0.1, seg: 10, color: '#ffffff', mat: 'plastic' }));
+    p.position.set(k === 0 ? -0.42 : k === 1 ? 0.42 : 0, 0.42, 0); fx.add(p); return p; });
+  const sweat = mk((m) => { m.sphere({ r: 0.07, seg: 10, scale: [1, 1.3, 0.6], color: '#45b8ff', mat: 'plastic' });
+    m.cone({ r: 0.06, h: 0.1, seg: 10, pos: [0, 0.1, 0], color: '#45b8ff', mat: 'plastic' }); });
+  sweat.position.set(0.36, 0.22, 0.26); fx.add(sweat);
+  const tears = [-1, 1].map((sx) => { const tr = mk((m) => m.box({ size: [0.05, 0.3, 0.03], color: '#45b8ff', mat: 'plastic' }));
+    tr.position.set(sx * 0.15, -0.08, 0.41); fx.add(tr); return tr; });
+  fx.traverse((o) => (o.userData.noTint = true));
+  // big-head (chibi) option: grow the head upward from the neck
+  const hs = L.headScale || 1; head.scale.setScalar(hs); head.position.y += 0.42 * (hs - 1);
+  root.userData = { body, legL, legR, armL, armR, head, eyes, browL, browR, smile: smileArc, open, line, s, steam, sweat, tears };
   return root;
 }
 

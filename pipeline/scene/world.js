@@ -3,7 +3,7 @@
 // Models come from Mini3D (assets.js); this file handles sets, lighting, animation, camera and captions.
 import * as THREE from 'three';
 import { PROPS, makeCharacter } from './assets.js';
-import { rng } from './mini3d.js';
+import { rng, LOWPOLY } from './mini3d.js';
 
 const hash = (str) => [...str].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 
@@ -26,11 +26,15 @@ const ctx = out.getContext('2d'); ctx.imageSmoothingEnabled = false; document.bo
 const camera = new THREE.PerspectiveCamera(48, LW / LH, 0.3, 1200);
 
 const rt = new THREE.WebGLRenderTarget(LW, LH, { minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter, type: THREE.HalfFloatType });
+rt.depthTexture = new THREE.DepthTexture(LW, LH);
+// Looks: 'ps1' (270x480, vertex snap, 6 colours + dither) or 'toon' (540x960 cel shading, ink outlines, rich colour).
+let TOON = false;
 const postScene = new THREE.Scene(), postCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
 const postMat = new THREE.ShaderMaterial({
-  uniforms: { tex: { value: rt.texture }, levels: { value: COLOR_LEVELS }, warm: { value: 0 }, mono: { value: 0 }, tint: { value: new THREE.Vector3(0, 0, 0) } },
+  uniforms: { toon: { value: 0 }, dtex: { value: rt.depthTexture }, texel: { value: new THREE.Vector2(1 / LW, 1 / LH) }, tex: { value: rt.texture }, levels: { value: COLOR_LEVELS }, warm: { value: 0 }, mono: { value: 0 }, tint: { value: new THREE.Vector3(0, 0, 0) } },
   vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
-  fragmentShader: `uniform sampler2D tex; uniform float levels, warm, mono; uniform vec3 tint; varying vec2 vUv;
+  fragmentShader: `uniform sampler2D tex, dtex; uniform float levels, warm, mono, toon; uniform vec2 texel; uniform vec3 tint; varying vec2 vUv;
+    float lin(vec2 uv){ float z = texture2D(dtex, uv).r; return 0.3 * 1200.0 / (1200.0 - z * (1200.0 - 0.3)); }
     float bayer(vec2 p){ int x = int(mod(p.x, 4.0)), y = int(mod(p.y, 4.0));
       float m[16] = float[16](0.,8.,2.,10.,12.,4.,14.,6.,3.,11.,1.,9.,15.,7.,13.,5.); return m[y*4+x] / 16.0 - 0.5; }
     vec3 toSRGB(vec3 c){ return mix(c * 12.92, 1.055 * pow(c, vec3(1.0/2.4)) - 0.055, step(0.0031308, c)); }
@@ -38,6 +42,15 @@ const postMat = new THREE.ShaderMaterial({
       c += vec3(warm, warm * 0.4, -warm * 0.6);
       c = mix(c, vec3(dot(c, vec3(0.3, 0.59, 0.11))), mono); c = mix(c, tint, length(tint) > 0.0 ? 0.35 : 0.0);
       vec2 d = vUv - 0.5; c *= 1.0 - 0.28 * smoothstep(0.3, 0.8, length(d * vec2(0.5625, 1.0)) * 1.5);
+      if (toon > 0.5) {
+        // ink outlines where depth jumps (relative, so far scenery gets lines too), then punchier colour
+        float d0 = lin(vUv), e = 0.0;
+        for (int k = 0; k < 4; k++) { vec2 o = 1.5 * (k == 0 ? vec2(texel.x, 0.) : k == 1 ? vec2(-texel.x, 0.) : k == 2 ? vec2(0., texel.y) : vec2(0., -texel.y));
+          e = max(e, abs(lin(vUv + o) - d0) / d0); }
+        float ink = smoothstep(0.05, 0.22, e) * (d0 < 600.0 ? 1.0 : 0.0);
+        float l = dot(c, vec3(0.3, 0.59, 0.11)); c = mix(vec3(l), c, 1.45); c = (c - 0.5) * 1.1 + 0.55;
+        c = mix(c, c * 0.18 + vec3(0.03, 0.02, 0.05), ink);
+      } else
       c = floor(c * (levels - 1.0) + 0.5 + bayer(gl_FragCoord.xy)) / (levels - 1.0);
       gl_FragColor = vec4(clamp(c, 0.0, 1.0), 1.0); }`,
 });
@@ -48,6 +61,7 @@ const snapGLSL = `#include <project_vertex>
   if (gl_Position.w > 0.3) gl_Position.xy = floor(gl_Position.xy / gl_Position.w * ${SNAP} + 0.5) / ${SNAP} * gl_Position.w;`;
 const snapped = new WeakSet();
 function snapAll(root) {
+  if (TOON) return;
   root.traverse((o) => { if (!o.material) return; [].concat(o.material).forEach((m) => {
     if (snapped.has(m) || m.isShaderMaterial) return; snapped.add(m);
     const prev = m.onBeforeCompile;
@@ -60,6 +74,23 @@ function renderFrame() {
 }
 
 // ---------- 64px code-painted textures ----------
+// toon: swap every lit material for a 3-band cel-shaded one (same colours/textures)
+const grad = (() => { const t = new THREE.DataTexture(new Uint8Array([95, 95, 95, 255, 175, 175, 175, 255, 255, 255, 255, 255]), 3, 1);
+  t.minFilter = t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t; })();
+const toonCache = new WeakMap();
+function toonAll(root) {
+  if (!TOON) return;
+  root.traverse((o) => { if (!o.material) return;
+    o.material = Array.isArray(o.material) ? o.material.map(toonOf) : toonOf(o.material); });
+}
+function toonOf(m) {
+  if (!(m.isMeshLambertMaterial || m.isMeshStandardMaterial)) return m;
+  if (toonCache.has(m)) return toonCache.get(m);
+  const t = new THREE.MeshToonMaterial({ color: m.color, map: m.map, vertexColors: m.vertexColors, gradientMap: grad,
+    transparent: m.transparent, opacity: m.opacity, side: m.side, emissive: m.emissive, polygonOffset: m.polygonOffset,
+    polygonOffsetFactor: m.polygonOffsetFactor, polygonOffsetUnits: m.polygonOffsetUnits });
+  toonCache.set(m, t); return t;
+}
 const texCache = {};
 function paint(kind, repeat = 1) {
   const key = kind + repeat; if (texCache[key]) return texCache[key];
@@ -120,7 +151,9 @@ const SETS = {
 // ---------- actors ----------
 const ease = (x) => x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
 function animate(a, action, t, local, seed) {
-  const { body, legL, legR, armL, armR, head, eyes, browL, browR, smile, open, line, s } = a.userData;
+  const { body, legL, legR, armL, armR, head, eyes, browL, browR, smile, open, line, s, steam, sweat, tears } = a.userData;
+  let rage = 0; steam.forEach((p) => (p.visible = false)); sweat.visible = false; tears.forEach((x) => (x.visible = false));
+  eyes.scale.set(1, 1, 1);
   for (const p of [legL, legR, armL, armR, head, browL, browR]) p.rotation.set(0, 0, 0);
   body.position.set(0, 0, 0); body.rotation.set(0, 0, 0);
   browL.position.y = browR.position.y = 0.17;
@@ -144,6 +177,7 @@ function animate(a, action, t, local, seed) {
       head.rotation.x = 0.4; body.rotation.x = 0.06; armL.rotation.z = -0.04; armR.rotation.z = 0.04;
       browL.rotation.z = 0.35; browR.rotation.z = -0.35; mouth = 'frown'; body.position.y = breath * 0.5; break;
     case 'cry':
+      tears.forEach((x) => { x.visible = true; x.scale.y = 0.6 + Math.abs(Math.sin(t * 3)) * 0.6; });
       head.rotation.x = 0.35; armL.rotation.x = -2.2; armR.rotation.x = -2.2; armL.rotation.z = -0.45; armR.rotation.z = 0.45;
       browL.rotation.z = 0.4; browR.rotation.z = -0.4; mouth = 'frown'; body.position.y = Math.abs(Math.sin(t * 9)) * 0.02; break;
     case 'happy': case 'cheer':
@@ -162,10 +196,13 @@ function animate(a, action, t, local, seed) {
     case 'think': armR.rotation.x = -2.3; armR.rotation.z = 0.55; head.rotation.z = 0.15; browL.position.y = 0.2; body.position.y = breath; break;
     case 'shock':
       armL.rotation.z = -0.9; armR.rotation.z = 0.9; head.rotation.x = -0.12; mouth = 'open'; mouthOpen = 1.3;
-      browL.position.y = browR.position.y = 0.23; body.position.y = local < 0.15 ? Math.sin(local * 40) * 0.05 : 0; break;
+      browL.position.y = browR.position.y = 0.23; body.position.y = local < 0.15 ? Math.sin(local * 40) * 0.05 : 0;
+      eyes.scale.set(1.3, 1.3, 1); sweat.visible = true; sweat.position.y = 0.22 - (t * 0.25 % 0.3); break;
     case 'angry':
       browL.rotation.z = -0.4; browR.rotation.z = 0.4; mouth = 'frown'; armL.rotation.z = -0.5; armR.rotation.z = 0.5;
-      body.position.y = Math.sin(t * 14) * 0.01; break;
+      body.position.y = Math.sin(t * 14) * 0.01; rage = Math.min(1, local * 3);
+      steam.forEach((p, k) => { const ph = (t * 1.6 + k * 0.33) % 1; p.visible = true; p.position.y = 0.42 + ph * 0.5;
+        p.scale.setScalar(0.6 + ph * 1.2); }); break;
     case 'fall': body.rotation.x = -Math.min(1, local * 2.5) * (Math.PI / 2); body.position.y = Math.min(1, local * 2.5) * 0.25; mouth = 'open'; break;
     default: body.position.y = breath; head.rotation.y = Math.sin(t * 0.7 + seed) * 0.15;
   }
@@ -174,7 +211,9 @@ function animate(a, action, t, local, seed) {
   open.visible = mouth === 'open'; open.scale.y = mouthOpen;
   line.visible = mouth === 'line';
   const bt = (t + seed * 1.7) % 3.6;
-  eyes.scale.y = bt < 0.12 ? 0.15 : 1;
+  if (bt < 0.12) eyes.scale.y = 0.15;
+  // rage = the face flushes red-purple (cartoon anger): skin colour multiplied toward magenta
+  head.traverse((o) => { if (o.userData.mat === 'skin' && o.material?.color) o.material.color.setRGB(1 - 0.35 * rage, 1 - 0.8 * rage, 1 - 0.12 * rage); });
 }
 
 // ---------- scene build ----------
@@ -228,8 +267,8 @@ function buildScene(i) {
   const time = timeOf(sc), T = TIMES[time] || TIMES.day;
   scene.fog = new THREE.Fog(T.fog, 70, set0(sc).room ? 120 : 420);
   scene.add(skyDome(T.top, T.bot));
-  const hemi = new THREE.HemisphereLight(T.hemiS, T.hemiG, T.hemiI); scene.add(hemi);
-  const sun = new THREE.DirectionalLight(T.sun, T.sunI);
+  const hemi = new THREE.HemisphereLight(T.hemiS, T.hemiG, T.hemiI * (TOON ? 1.25 : 1)); scene.add(hemi);
+  const sun = new THREE.DirectionalLight(T.sun, T.sunI * (TOON ? 1.2 : 1));
   sun.castShadow = true;
   sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.06;
   Object.assign(sun.shadow.camera, { left: -26, right: 26, top: 26, bottom: -26, near: 1, far: 120 });
@@ -308,7 +347,7 @@ function buildScene(i) {
   }
   actors = {};
   for (const ac of sc.actors || []) {
-    const a = makeCharacter({ ...(story.cast?.[ac.id] || {}), ...(ac.look || {}) });
+    const a = makeCharacter({ ...(TOON ? { headScale: 1.35 } : {}), ...(story.cast?.[ac.id] || {}), ...(ac.look || {}) });
     a.position.set(ac.pos?.[0] ?? 0, 0, ac.pos?.[1] ?? 0);
     // characters cast shadows on the world but never shadow themselves (animated self-shadow = blotchy flicker)
     a.traverse((o) => { if (o.isMesh) o.receiveShadow = false; });
@@ -319,7 +358,9 @@ function buildScene(i) {
   const pts = (sc.actors || []).flatMap((ac) => [ac.pos || [0, 0], ac.to || ac.pos || [0, 0]]);
   const cx = pts.length ? pts.reduce((a, p) => a + p[0], 0) / pts.length : 0, cz = pts.length ? pts.reduce((a, p) => a + p[1], 0) / pts.length : 0;
   sun.position.set(cx + T.sunPos[0], T.sunPos[1], cz + T.sunPos[2]); sun.target.position.set(cx, 0, cz);
-  snapAll(scene);
+  toonAll(scene); snapAll(scene);
+  // own copies of each head's materials, so one character's anger flush doesn't tint everyone sharing a material
+  for (const id in actors) actors[id].obj.userData.head.traverse((o) => { if (o.material && !o.userData.noTint) o.material = o.material.clone(); });
   postMat.uniforms.warm.value = T.warm;
   built = i;
 }
@@ -402,6 +443,7 @@ function updateScene(i, t, p, probe = false) {
   if (cam.target2 && actors[cam.target2]) { spread = tgt.distanceTo(actors[cam.target2].obj.position); tgt.lerp(actors[cam.target2].obj.position, 0.5); }
   const SHOTS = { wide: [18, 5, 1.4], medium: [5.6, 2.2, 1.35], close: [3.3, 1.9, 1.75], extreme: [2.3, 1.95, 1.9],
     aerial: [16, 26, 0.5], low: [4.5, 0.5, 1.6], epic: [20, 1.0, 3.5], drone: [22, 13, 1], establishing: [40, 12, 3] };
+  if (TOON) Object.assign(SHOTS, { medium: [6.2, 2.3, 1.5], close: [4.0, 2.05, 1.95], extreme: [2.9, 2.1, 2.05], low: [5, 0.5, 1.8] }); // big heads
   let [dist, h, look] = SHOTS[cam.shot || 'medium'] || SHOTS.medium;
   let fov = { epic: 62, establishing: 55, extreme: 40, close: 44 }[cam.shot] || 48;
   // two-shot of actors standing far apart: back off until both fit
@@ -530,7 +572,16 @@ function wrap(text, max) {
 }
 
 // ---------- public API ----------
-window.setup = (s, tm) => { story = s; timing = tm; built = -1; return true; };
+window.setup = (s, tm) => {
+  story = s; timing = tm; built = -1;
+  TOON = s.look === 'toon'; LOWPOLY.on = !TOON; // toon = smooth round models
+  const lw = TOON ? 540 : LW, lh = TOON ? 960 : LH;
+  gl.width = lw; gl.height = lh; renderer.setSize(lw, lh, false); rt.setSize(lw, lh);
+  postMat.uniforms.texel.value.set(1 / lw, 1 / lh); postMat.uniforms.toon.value = TOON ? 1 : 0;
+  ctx.imageSmoothingEnabled = TOON;
+  if (TOON) { renderer.shadowMap.type = THREE.PCFSoftShadowMap; }
+  return true;
+};
 window.renderAt = (t, opts = {}) => {
   let i = timing.scenes.findIndex((sc) => t >= sc.start && t < sc.end);
   if (i < 0) i = t < timing.scenes[0].start ? 0 : timing.scenes.length - 1;

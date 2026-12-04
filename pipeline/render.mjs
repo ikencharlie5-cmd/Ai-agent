@@ -44,7 +44,7 @@ export async function render(dir, { silent = false, preview = false } = {}) {
   page.on('pageerror', (e) => console.error('page error:', e.message));
   await page.goto(`http://localhost:${srv.address().port}/pipeline/scene/index.html`);
   await page.waitForFunction('window.ready === true', { timeout: 30000 });
-  await page.evaluate((s, t) => window.setup(s, t), story, timing);
+  await page.evaluate((s, t) => window.setup(s, t), withLook(story), timing);
 
   // optional background music: music/*.mp3 (or story.music)
   const musicDir = 'music';
@@ -91,7 +91,10 @@ export async function render(dir, { silent = false, preview = false } = {}) {
 }
 
 // Open the scene page in headless Chrome (used by stills and QA).
+// Default look comes from config/channel.json → look ('toon' or 'ps1'); a story can override with "look".
+const withLook = (story) => ({ look: JSON.parse(fs.readFileSync('config/channel.json', 'utf8')).look || 'ps1', ...story });
 export async function openScene(story, timing) {
+  story = withLook(story);
   const srv = await serve(process.cwd());
   const exe = process.env.CHROME_PATH || CHROME_PATHS.find((p) => fs.existsSync(p));
   const browser = await puppeteer.launch({ headless: true, executablePath: exe, args: ['--no-sandbox', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
@@ -99,7 +102,7 @@ export async function openScene(story, timing) {
   page.on('pageerror', (e) => console.error('page error:', e.message));
   await page.goto(`http://localhost:${srv.address().port}/pipeline/scene/index.html`);
   await page.waitForFunction('window.ready === true');
-  await page.evaluate((s, t) => window.setup(s, t), story, timing);
+  await page.evaluate((s, t) => window.setup(s, t), withLook(story), timing);
   return { page, close: async () => { await browser.close(); srv.close(); } };
 }
 
@@ -134,7 +137,7 @@ export async function stills(dir) {
   page.on('pageerror', (e) => console.error('page error:', e.message));
   await page.goto(`http://localhost:${srv.address().port}/pipeline/scene/index.html`);
   await page.waitForFunction('window.ready === true');
-  await page.evaluate((s, t) => window.setup(s, t), story, timing);
+  await page.evaluate((s, t) => window.setup(s, t), withLook(story), timing);
   fs.mkdirSync(path.join(dir, 'stills'), { recursive: true });
   for (const f of fs.readdirSync(path.join(dir, 'stills'))) fs.rmSync(path.join(dir, 'stills', f));
   for (const [i, sc] of timing.scenes.entries()) {
