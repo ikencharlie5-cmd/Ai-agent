@@ -13,5 +13,7 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [ ] A girl saves every coin for a year; everyone thinks it's for her, it isn't
 - [ ] A bully gets bullied and the kid he picked on is the only one who helps
 - [ ] A boy laughs at his mom's old phone; he finds out what she sold to buy his
-- [ ] A waiter is fired for feeding a hungry kid for free; the kid comes back years later
+- [x] A waiter is fired for feeding a hungry kid for free; the kid comes back years later
 - [ ] A girl draws the same lighthouse every day; the last drawing explains why
+- [ ] A kid trades his skateboard for a "magic" rock; it turns out to be a dragon egg that hatches during a city exam
+- [ ] A lazy guard sleeps through his whole shift; the one night he stays awake, the entire kingdom owes him

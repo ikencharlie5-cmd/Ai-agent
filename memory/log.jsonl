@@ -11,3 +11,5 @@
 {"time":"2026-12-04T00:53:26.361Z","step":"script","video":"003-the-sandwich","msg":"Writing 003 in the new brainrot / epic style"}
 {"time":"2026-12-04T00:55:28.150Z","step":"voice","video":"003-the-sandwich","msg":"Recording voice: Adam narrates (fast), Callum boss, Liam king"}
 {"time":"2026-12-04T00:55:47.335Z","step":"render","video":"003-the-sandwich","msg":"Rendering 003 (~3 min)"}
+{"time":"2026-12-04T00:57:52.986Z","step":"post","video":"003-the-sandwich","msg":"needs Composio: video left as rendered"}
+{"time":"2026-12-04T00:57:53.011Z","step":null,"video":null,"msg":"New brainrot + epic style live. 003-the-sandwich rendered (78s). Not posted: needs Composio."}

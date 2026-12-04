@@ -1,14 +1,13 @@
 {
-  "updated": "2026-12-04T00:55:44.386Z",
+  "updated": "2026-12-04T00:58:08.232Z",
   "channel": {
     "name": "TBD",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "voice",
-    "video": "003-the-sandwich",
-    "msg": "Recording voice: Adam narrates (fast), Callum boss, Liam king",
-    "time": "2026-12-04T00:55:28.150Z"
+    "step": "idle",
+    "msg": "New brainrot + epic style live. 003-the-sandwich rendered (78s). Not posted: needs Composio.",
+    "time": "2026-12-04T00:57:53.011Z"
   },
   "totals": {
     "views": 0,
@@ -21,11 +20,11 @@
       "title": "He got fired for ONE free sandwich… 20 years later an army showed up",
       "hook": "FIRED FOR ONE SANDWICH",
       "moral": "Feed the hungry kid. He might be a king.",
-      "status": "voiced",
+      "status": "rendered",
       "scenes": 25,
       "script": "This man got fired for giving away ONE sandwich. Meet Gus. Best sandwich maker in the entire city. People flew in from three countries just to take one bite. Then one rainy night, a tiny kid shows up. No money. Just vibes. Bro was so hungry his stomach was doing beatbox. Gus looks left. Gus looks right. And slides him the biggest sandwich ever made. But guess who was watching from the kitchen. You're fired! Get out of my restaurant! Gus loses everything. His job. His apron. His dignity. So he sells sandwiches off a crate in the middle of the desert. For twenty years. Zero customers. Just rocks. But that's not even the crazy part. One morning, a giant army marches over the hill. Gus thinks, this is it. Sandwich man is done. Then the leader steps forward. It's the kid from the rainy night. Except now, he's a KING. You fed me when nobody else would. That sandwich powered twenty years of pure grinding. Now Gus is the Royal Sandwich Chef of the entire kingdom. His kitchen is literally the size of a stadium. And the old boss? He shows up begging for a job. Gus just smiles. Sorry. We only hire people who share. Feed the hungry kid. He might be a king. And it all started with one sandwich.",
-      "thumb": null,
-      "video": null,
+      "thumb": "videos/003-the-sandwich/thumb.jpg",
+      "video": "videos/003-the-sandwich/video.mp4",
       "stills": [
         "videos/003-the-sandwich/scene01a.jpg",
         "videos/003-the-sandwich/scene01b.jpg",
@@ -76,8 +75,8 @@
         "avg_view_pct": null,
         "checked_at": ""
       },
-      "notes": "First video in the new style Charlie asked for: grander scenes, characters spread out, much longer, brainrot energy instead of a gentle kids' drama. Took the 'waiter fired for feeding a kid' idea and escalated it absurdly (desert exile, an army, the kid is a king, karma for the boss), with a loop ending back to 'one sandwich'. 25 scenes, 223 words, narrator Adam (brash, opinionated) at speed 1.12 — a contrast to George in 002 so we can compare. Callum voices the boss, Liam the grown-up king. Uses the city skyline, desert mesas and kingdom castle sets, epic/establishing/drone shots, jump-cut camera arrays, booms, flashes, stickers.",
-      "status_label": "voiced"
+      "notes": "First video in the new style Charlie asked for: grander scenes, characters spread out, much longer, brainrot energy instead of a gentle kids' drama. Took the 'waiter fired for feeding a kid' idea and escalated it absurdly (desert exile, an army, the kid is a king, karma for the boss), with a loop ending back to 'one sandwich'. 25 scenes, 223 words, narrator Adam (brash, opinionated) at speed 1.12 — a contrast to George in 002 so we can compare. Callum voices the boss, Liam the grown-up king. Uses the city skyline, desert mesas and kingdom castle sets, epic/establishing/drone shots, jump-cut camera arrays, booms, flashes, stickers. Rendered 78.2s. Not posted: Composio YouTube isn't connected. Compare vs 002 (gentle, 41s, George) once both are up: retention and avg view % will tell us if the brainrot style holds people longer.",
+      "status_label": "rendered"
     },
     {
       "slug": "002-the-janitor",
@@ -143,11 +142,30 @@
     "A girl saves every coin for a year; everyone thinks it's for her, it isn't",
     "A bully gets bullied and the kid he picked on is the only one who helps",
     "A boy laughs at his mom's old phone; he finds out what she sold to buy his",
-    "A waiter is fired for feeding a hungry kid for free; the kid comes back years later",
-    "A girl draws the same lighthouse every day; the last drawing explains why"
+    "A girl draws the same lighthouse every day; the last drawing explains why",
+    "A kid trades his skateboard for a \"magic\" rock; it turns out to be a dragon egg that hatches during a city exam",
+    "A lazy guard sleeps through his whole shift; the one night he stays awake, the entire kingdom owes him"
   ],
   "learnings": [],
   "log": [
+    {
+      "time": "2026-12-04T00:57:53.011Z",
+      "step": null,
+      "video": null,
+      "msg": "New brainrot + epic style live. 003-the-sandwich rendered (78s). Not posted: needs Composio."
+    },
+    {
+      "time": "2026-12-04T00:57:52.986Z",
+      "step": "post",
+      "video": "003-the-sandwich",
+      "msg": "needs Composio: video left as rendered"
+    },
+    {
+      "time": "2026-12-04T00:55:47.335Z",
+      "step": "render",
+      "video": "003-the-sandwich",
+      "msg": "Rendering 003 (~3 min)"
+    },
     {
       "time": "2026-12-04T00:55:28.150Z",
       "step": "voice",
