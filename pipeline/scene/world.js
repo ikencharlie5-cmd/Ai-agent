@@ -3,6 +3,7 @@
 // Models come from Mini3D (assets.js); this file handles sets, lighting, animation, camera and captions.
 import * as THREE from 'three';
 import { PROPS, makeCharacter } from './assets.js';
+import { makeCartoon, poseFor } from './cartoon2d.js';
 import { rng, LOWPOLY } from './mini3d.js';
 
 const hash = (str) => [...str].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
@@ -28,7 +29,7 @@ const camera = new THREE.PerspectiveCamera(48, LW / LH, 0.3, 1200);
 const rt = new THREE.WebGLRenderTarget(LW, LH, { minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter, type: THREE.HalfFloatType });
 rt.depthTexture = new THREE.DepthTexture(LW, LH);
 // Looks: 'ps1' (270x480, vertex snap, 6 colours + dither) or 'toon' (540x960 cel shading, ink outlines, rich colour).
-let TOON = false;
+let TOON = false, CARTOON = false; // cartoon = toon world + flat drawn 2D characters
 const postScene = new THREE.Scene(), postCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
 const postMat = new THREE.ShaderMaterial({
   uniforms: { toon: { value: 0 }, dtex: { value: rt.depthTexture }, texel: { value: new THREE.Vector2(1 / LW, 1 / LH) }, tex: { value: rt.texture }, levels: { value: COLOR_LEVELS }, warm: { value: 0 }, mono: { value: 0 }, tint: { value: new THREE.Vector3(0, 0, 0) } },
@@ -347,7 +348,8 @@ function buildScene(i) {
   }
   actors = {};
   for (const ac of sc.actors || []) {
-    const a = makeCharacter({ ...(TOON ? { headScale: 1.35 } : {}), ...(story.cast?.[ac.id] || {}), ...(ac.look || {}) });
+    const lk = { ...(story.cast?.[ac.id] || {}), ...(ac.look || {}) };
+    const a = CARTOON ? makeCartoon(lk) : makeCharacter({ ...(TOON ? { headScale: 1.35 } : {}), ...lk });
     a.position.set(ac.pos?.[0] ?? 0, 0, ac.pos?.[1] ?? 0);
     // characters cast shadows on the world but never shadow themselves (animated self-shadow = blotchy flicker)
     a.traverse((o) => { if (o.isMesh) o.receiveShadow = false; });
@@ -358,9 +360,11 @@ function buildScene(i) {
   const pts = (sc.actors || []).flatMap((ac) => [ac.pos || [0, 0], ac.to || ac.pos || [0, 0]]);
   const cx = pts.length ? pts.reduce((a, p) => a + p[0], 0) / pts.length : 0, cz = pts.length ? pts.reduce((a, p) => a + p[1], 0) / pts.length : 0;
   sun.position.set(cx + T.sunPos[0], T.sunPos[1], cz + T.sunPos[2]); sun.target.position.set(cx, 0, cz);
+  if (CARTOON) { const tint = { night: '#7d8cc0', sunset: '#ffe2cc', rain: '#cfd6de', indoor: '#fff1e2' }[time] || '#ffffff';
+    for (const id in actors) actors[id].obj.userData.mat?.color.set(tint); }
   toonAll(scene); snapAll(scene);
   // own copies of each head's materials, so one character's anger flush doesn't tint everyone sharing a material
-  for (const id in actors) actors[id].obj.userData.head.traverse((o) => { if (o.material && !o.userData.noTint) o.material = o.material.clone(); });
+  for (const id in actors) if (actors[id].obj.userData.head) actors[id].obj.userData.head.traverse((o) => { if (o.material && !o.userData.noTint) o.material = o.material.clone(); });
   postMat.uniforms.warm.value = T.warm;
   built = i;
 }
@@ -404,11 +408,14 @@ function speakerOf(sc) {
   return a ? a.id : null;
 }
 const syllables = (w) => Math.max(1, (w.toLowerCase().match(/[aeiouy]+/g) || []).length);
+function talkLevel(t) {
+  const w = timing.words.find((x) => t >= x.start && t < x.end);
+  if (!w) return 0;
+  const k = (t - w.start) / Math.max(0.05, w.end - w.start); return Math.abs(Math.sin(Math.PI * syllables(w.word.replace(/[^a-z]/gi, '')) * k));
+}
 function lipSync(obj, t) {
   const { smile, open, line } = obj.userData;
-  const w = timing.words.find((x) => t >= x.start && t < x.end);
-  let lvl = 0;
-  if (w) { const k = (t - w.start) / Math.max(0.05, w.end - w.start); lvl = Math.abs(Math.sin(Math.PI * syllables(w.word.replace(/[^a-z]/gi, '')) * k)); }
+  const lvl = talkLevel(t);
   const isOpen = lvl > 0.12;
   smile.visible = false; open.visible = isOpen; line.visible = !isOpen;
   if (isOpen) open.scale.y = 0.35 + lvl * 1.0;
@@ -426,6 +433,7 @@ function updateScene(i, t, p, probe = false) {
     if (moving) yaw = Math.atan2(spec.to[0] - spec.pos[0], spec.to[1] - spec.pos[1]);
     else if (spec.face && actors[spec.face]) { const o = actors[spec.face].obj.position; yaw = Math.atan2(o.x - x, o.z - z); }
     else yaw = spec.yaw ?? 0;
+    if (obj.userData.is2d) { obj.userData.pending = { action, t, p, seed, yaw, talk: id === speakerOf(sc) ? talkLevel(t) : null }; continue; }
     obj.rotation.y = yaw;
     animate(obj, action, t, p, seed);
     if (id === speakerOf(sc)) lipSync(obj, t);
@@ -443,11 +451,12 @@ function updateScene(i, t, p, probe = false) {
   if (cam.target2 && actors[cam.target2]) { spread = tgt.distanceTo(actors[cam.target2].obj.position); tgt.lerp(actors[cam.target2].obj.position, 0.5); }
   const SHOTS = { wide: [18, 5, 1.4], medium: [5.6, 2.2, 1.35], close: [3.3, 1.9, 1.75], extreme: [2.3, 1.95, 1.9],
     aerial: [16, 26, 0.5], low: [4.5, 0.5, 1.6], epic: [20, 1.0, 3.5], drone: [22, 13, 1], establishing: [40, 12, 3] };
-  if (TOON) Object.assign(SHOTS, { medium: [6.2, 2.3, 1.5], close: [4.0, 2.05, 1.95], extreme: [2.9, 2.1, 2.05], low: [5, 0.5, 1.8] }); // big heads
+  if (CARTOON) Object.assign(SHOTS, { medium: [5.4, 1.7, 1.2], close: [3.3, 1.55, 1.5], extreme: [2.3, 1.55, 1.55], low: [4.5, 0.5, 1.4] });
+  else if (TOON) Object.assign(SHOTS, { medium: [6.2, 2.3, 1.5], close: [4.0, 2.05, 1.95], extreme: [2.9, 2.1, 2.05], low: [5, 0.5, 1.8] }); // big heads
   let [dist, h, look] = SHOTS[cam.shot || 'medium'] || SHOTS.medium;
   let fov = { epic: 62, establishing: 55, extreme: 40, close: 44 }[cam.shot] || 48;
   // two-shot of actors standing far apart: back off until both fit
-  if (spread && !['epic', 'aerial', 'drone', 'establishing'].includes(cam.shot)) dist = Math.max(dist, spread * 2.1 + 2);
+  if (spread && !['epic', 'aerial', 'drone', 'establishing'].includes(cam.shot)) dist = Math.max(dist, spread * (CARTOON ? 2.6 : 2.1) + 2);
   if (cam.zoom) dist *= cam.zoom;
   // default: camera sits in front of whoever it's following (slightly to the side), so we see faces
   let ang = cam.angle != null ? cam.angle * Math.PI / 180 : (actors[tgtId] ? actors[tgtId].obj.rotation.y : 0) + 0.4;
@@ -466,7 +475,7 @@ function updateScene(i, t, p, probe = false) {
     case 'dolly': dist *= 0.7 + 0.8 * k; fov = 2 * Math.atan(Math.tan(fov * Math.PI / 360) * 0.7 / (0.7 + 0.8 * k)) * 180 / Math.PI; break;
     default: dist *= 1 - 0.05 * k;
   }
-  if (actors[tgtId] && (cam.shot === 'close' || cam.shot === 'extreme')) {
+  if (actors[tgtId]?.obj.userData.head && (cam.shot === 'close' || cam.shot === 'extreme')) {
     const hp = new THREE.Vector3(); actors[tgtId].obj.userData.head.getWorldPosition(hp);
     h += hp.y - look; look = hp.y - 0.05;
   }
@@ -500,6 +509,12 @@ function updateScene(i, t, p, probe = false) {
     return updateScene(i, t, p);
   }
   if (shake) camera.rotation.z += Math.sin(t * 31) * shake * 0.25;
+  // 2D cartoon actors: turn the card to the camera, then draw them looking the way they face
+  for (const id in actors) { const { obj } = actors[id], q = obj.userData.pending; if (!q) continue;
+    const cy = Math.atan2(camera.position.x - obj.position.x, camera.position.z - obj.position.z);
+    obj.userData.spin.rotation.y = cy;
+    const turn = Math.max(-1, Math.min(1, Math.sin(q.yaw - cy) * 1.2));
+    obj.userData.draw(poseFor(q.action, q.t, q.p, q.seed, turn, q.talk)); }
   postMat.uniforms.mono.value = fx.includes('mono') ? 1 : 0;
   postMat.uniforms.tint.value.set(...(fx.includes('red') ? [1, 0.05, 0.05] : fx.includes('blue') ? [0.1, 0.3, 1] : [0, 0, 0]));
 
@@ -574,7 +589,7 @@ function wrap(text, max) {
 // ---------- public API ----------
 window.setup = (s, tm) => {
   story = s; timing = tm; built = -1;
-  TOON = s.look === 'toon'; LOWPOLY.on = !TOON; // toon = smooth round models
+  CARTOON = s.look === 'cartoon'; TOON = s.look === 'toon' || CARTOON; LOWPOLY.on = !TOON; // toon = smooth round models
   const lw = TOON ? 540 : LW, lh = TOON ? 960 : LH;
   gl.width = lw; gl.height = lh; renderer.setSize(lw, lh, false); rt.setSize(lw, lh);
   postMat.uniforms.texel.value.set(1 / lw, 1 / lh); postMat.uniforms.toon.value = TOON ? 1 : 0;
