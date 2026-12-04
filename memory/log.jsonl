@@ -3,3 +3,4 @@
 {"time":"2026-12-04T00:14:20.660Z","step":null,"video":null,"msg":"Switched to PS1 look (explainer settings), re-rendered test video"}
 {"time":"2026-12-04T00:31:37.956Z","step":"idea","video":"002-the-janitor","msg":"Picking idea: the rich kid who mocked the janitor"}
 {"time":"2026-12-04T00:32:26.975Z","step":"script","video":"002-the-janitor","msg":"Writing the script"}
+{"time":"2026-12-04T00:32:32.034Z","step":"voice","video":"002-the-janitor","msg":"Recording voice: George narrates, Liam as Ethan, Bill as Sam"}
