@@ -1,0 +1,1764 @@
+{
+ "slug": "007-the-eye-patch",
+ "title": "Why Pirates Really Wore Eye Patches",
+ "hook": "HIS EYE WAS FINE",
+ "description": "A young sailor wore an eye patch over a perfectly good eye. The crew laughed at him. Then the fight moved into the dark.",
+ "moral": "Keep one eye ready for the dark.",
+ "narrator": "Daniel",
+ "voice_speed": 1.1,
+ "look": "cartoon",
+ "music": "beat_sneaky.mp3",
+ "tags": [
+  "pirates",
+  "history",
+  "eye patch"
+ ],
+ "thumb": {
+  "scene": 19,
+  "text": "WHY PIRATES WORE EYE PATCHES"
+ },
+ "cast": {
+  "finn": {
+   "skin": "#f0c29a",
+   "shirt": "#f2ecdc",
+   "jacket": "#2f5a8a",
+   "pants": "#4a3b2e",
+   "hair": "#e0a030",
+   "hairStyle": "spiky",
+   "patch": "left",
+   "height": 0.9
+  },
+  "captain": {
+   "skin": "#d9a77a",
+   "shirt": "#f2ecdc",
+   "jacket": "#5a1f2a",
+   "pants": "#2a2230",
+   "hairStyle": "cap",
+   "capColor": "#1c1c22",
+   "beard": "#2a1a10",
+   "height": 1.14
+  },
+  "c1": {
+   "skin": "#c98e62",
+   "shirt": "#c0392b",
+   "pants": "#3a3a44",
+   "hairStyle": "bald",
+   "hair": "#2a1a10",
+   "beard": "#2a1a10"
+  },
+  "c2": {
+   "skin": "#f2c9a0",
+   "shirt": "#e8d24a",
+   "pants": "#3a3a44",
+   "hairStyle": "long",
+   "hair": "#6b3a1e"
+  },
+  "r1": {
+   "skin": "#a86e4a",
+   "shirt": "#2a2a30",
+   "jacket": "#3a2a3a",
+   "pants": "#1f1f24",
+   "hairStyle": "cap",
+   "capColor": "#7a1f1f",
+   "beard": "#1e1a16"
+  },
+  "r2": {
+   "skin": "#e8b48c",
+   "shirt": "#2a2a30",
+   "jacket": "#2a3a2a",
+   "pants": "#1f1f24",
+   "hairStyle": "cap",
+   "capColor": "#1f3a7a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "In 1720, a sailor wore an eye patch over a perfectly good eye.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      -3,
+      -30
+     ],
+     "action": "smile",
+     "y": 2.75
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "at": [
+      0,
+      -30
+     ],
+     "move": "crane",
+     "lookY": 3,
+     "zoom": 0.8
+    },
+    {
+     "shot": "close",
+     "target": "finn",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "And that patch ended up saving his whole ship.",
+   "set": "beach",
+   "time": "sunset",
+   "actors": [],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     -30
+    ],
+    "move": "fly"
+   },
+   "punch": [
+    "saving"
+   ]
+  },
+  {
+   "line": "His name was Finn, the youngest sailor on board.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      -3,
+      -30
+     ],
+     "action": "happy",
+     "y": 2.75
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "finn",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Every single day, he wore that patch. Left eye. Never took it off.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      -3,
+      -30
+     ],
+     "action": "idle",
+     "y": 2.75
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "finn",
+     "move": "pan"
+    },
+    {
+     "shot": "extreme",
+     "target": "finn",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "The crew thought he was just pretending to be a pirate.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "c1",
+     "pos": [
+      -4.5,
+      -30
+     ],
+     "action": "happy",
+     "y": 2.75,
+     "face": "finn"
+    },
+    {
+     "id": "finn",
+     "pos": [
+      -1,
+      -30
+     ],
+     "action": "sad",
+     "y": 2.75
+    },
+    {
+     "id": "c2",
+     "pos": [
+      4,
+      -30
+     ],
+     "action": "cheer",
+     "y": 2.75,
+     "face": "finn"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "c1",
+    "target2": "finn",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Nice patch, kid. Lose a fight with a seagull?",
+   "set": "beach",
+   "time": "day",
+   "voice": "Will",
+   "speaker": "c1",
+   "actors": [
+    {
+     "id": "c1",
+     "pos": [
+      -4.5,
+      -30
+     ],
+     "action": "talk",
+     "y": 2.75,
+     "face": "finn"
+    },
+    {
+     "id": "finn",
+     "pos": [
+      -1,
+      -30
+     ],
+     "action": "sad",
+     "y": 2.75,
+     "face": "c1"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "c1",
+    "move": "push"
+   },
+   "text": "SEAGULL?"
+  },
+  {
+   "line": "Even the captain rolled his eyes.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "captain",
+     "pos": [
+      3,
+      -30
+     ],
+     "action": "think",
+     "y": 2.75
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "captain",
+    "move": "push"
+   }
+  },
+  {
+   "line": "But Finn had a secret.",
+   "set": "beach",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      -3,
+      -30
+     ],
+     "action": "smile",
+     "y": 2.75
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "finn",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "Every time he went below deck, he flipped the patch to the other eye.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "walk",
+     "to": [
+      0,
+      1
+     ],
+     "look": {
+      "patch": "right"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2.5,
+      -1.5
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -2.1,
+      -2.4
+     ],
+     "rot": 0.5
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.6,
+      -2
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.8,
+      1.5
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "finn",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "finn",
+     "move": "push"
+    }
+   ],
+   "punch": [
+    "flipped"
+   ]
+  },
+  {
+   "line": "And somehow, down there, he could see just fine.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy",
+     "look": {
+      "patch": "right"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2.5,
+      -1.5
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -2.1,
+      -2.4
+     ],
+     "rot": 0.5
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.6,
+      -2
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.8,
+      1.5
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "finn",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Nobody knew why. And honestly, nobody cared.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "c1",
+     "pos": [
+      -4,
+      -30
+     ],
+     "action": "idle",
+     "y": 2.75
+    },
+    {
+     "id": "c2",
+     "pos": [
+      4,
+      -30
+     ],
+     "action": "idle",
+     "y": 2.75
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "c1",
+    "target2": "c2",
+    "move": "push"
+   }
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "beach",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      -3,
+      -30
+     ],
+     "action": "idle",
+     "y": 2.75
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "finn",
+    "move": "push"
+   }
+  },
+  {
+   "line": "One night, another ship crept up beside them. No lights. No sound.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -9,
+      -46
+     ],
+     "variant": 1,
+     "scale": 2.5,
+     "rot": 0.25
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -4,
+     -38
+    ],
+    "move": "pan",
+    "lookY": 3,
+    "zoom": 1.5
+   },
+   "fx": [
+    "blue"
+   ]
+  },
+  {
+   "line": "Pirates.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "r1",
+     "pos": [
+      -3,
+      -30
+     ],
+     "action": "angry",
+     "y": 2.75
+    },
+    {
+     "id": "r2",
+     "pos": [
+      3,
+      -30
+     ],
+     "action": "angry",
+     "y": 2.75
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "r1",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "boom",
+    "flash"
+   ],
+   "punch": [
+    "pirates"
+   ],
+   "text": "PIRATES"
+  },
+  {
+   "line": "They jumped on board, and the whole fight moved below deck.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "r1",
+     "pos": [
+      -6,
+      -30
+     ],
+     "action": "run",
+     "y": 2.75,
+     "to": [
+      -2,
+      -30
+     ]
+    },
+    {
+     "id": "c1",
+     "pos": [
+      3,
+      -30
+     ],
+     "action": "shock",
+     "y": 2.75
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "c1",
+    "move": "whip"
+   },
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "And down there, it was pitch black.",
+   "set": "room",
+   "time": "night",
+   "actors": [],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2.5,
+      -1.5
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -2.1,
+      -2.4
+     ],
+     "rot": 0.5
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.6,
+      -2
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.8,
+      1.5
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "lookY": 1.2
+   },
+   "fx": [
+    "mono"
+   ]
+  },
+  {
+   "line": "The crew came stumbling in from the moonlight. They couldn't see a thing.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "c1",
+     "pos": [
+      -2,
+      0.5
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "c2",
+     "pos": [
+      2,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2.5,
+      -1.5
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -2.1,
+      -2.4
+     ],
+     "rot": 0.5
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.6,
+      -2
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.8,
+      1.5
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "c1",
+     "target2": "c2",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "c2",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "mono"
+   ]
+  },
+  {
+   "line": "Everyone tripping over barrels. Bumping into walls.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "c1",
+     "pos": [
+      -2,
+      0
+     ],
+     "action": "fall"
+    },
+    {
+     "id": "r1",
+     "pos": [
+      2,
+      -0.5
+     ],
+     "action": "shock"
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2.5,
+      -1.5
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -2.1,
+      -2.4
+     ],
+     "rot": 0.5
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.6,
+      -2
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.8,
+      1.5
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "c1",
+    "target2": "r1",
+    "move": "shake"
+   },
+   "fx": [
+    "shake",
+    "mono"
+   ]
+  },
+  {
+   "line": "Then Finn flipped his patch.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle",
+     "look": {
+      "patch": "right"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2.5,
+      -1.5
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -2.1,
+      -2.4
+     ],
+     "rot": 0.5
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.6,
+      -2
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.8,
+      1.5
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "finn",
+    "move": "crash"
+   },
+   "fx": [
+    "flash",
+    "boom"
+   ],
+   "punch": [
+    "flipped"
+   ],
+   "text": "FLIP"
+  },
+  {
+   "line": "And he could see everything.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile",
+     "look": {
+      "patch": "right"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2.5,
+      -1.5
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -2.1,
+      -2.4
+     ],
+     "rot": 0.5
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.6,
+      -2
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.8,
+      1.5
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "finn",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "He ran straight to the lanterns and lit every single one.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      -1,
+      1
+     ],
+     "to": [
+      2,
+      -1.5
+     ],
+     "action": "run",
+     "then": "point",
+     "look": {
+      "patch": "right"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2.5,
+      -1.5
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -2.1,
+      -2.4
+     ],
+     "rot": 0.5
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.6,
+      -2
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.8,
+      1.5
+     ]
+    },
+    {
+     "type": "lamp",
+     "pos": [
+      -3,
+      -3
+     ]
+    },
+    {
+     "type": "lamp",
+     "pos": [
+      3,
+      -3
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "finn",
+    "move": "pan"
+   },
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Suddenly the pirates were the ones blinking in the light.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "r1",
+     "pos": [
+      -1.8,
+      0
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "r2",
+     "pos": [
+      1.8,
+      0.3
+     ],
+     "action": "shock"
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2.5,
+      -1.5
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -2.1,
+      -2.4
+     ],
+     "rot": 0.5
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.6,
+      -2
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.8,
+      1.5
+     ]
+    },
+    {
+     "type": "lamp",
+     "pos": [
+      -3,
+      -3
+     ]
+    },
+    {
+     "type": "lamp",
+     "pos": [
+      3,
+      -3
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "r1",
+     "target2": "r2",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "r2",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "And the crew chased them right off the ship.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "r1",
+     "pos": [
+      -1,
+      -30
+     ],
+     "action": "run",
+     "y": 2.75,
+     "to": [
+      -7,
+      -30
+     ]
+    },
+    {
+     "id": "r2",
+     "pos": [
+      1,
+      -30
+     ],
+     "action": "run",
+     "y": 2.75,
+     "to": [
+      -6,
+      -29.2
+     ]
+    },
+    {
+     "id": "c1",
+     "pos": [
+      5,
+      -30
+     ],
+     "action": "run",
+     "y": 2.75,
+     "to": [
+      0,
+      -30
+     ]
+    },
+    {
+     "id": "c2",
+     "pos": [
+      6,
+      -30
+     ],
+     "action": "run",
+     "y": 2.75,
+     "to": [
+      1.5,
+      -29.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "c1",
+    "move": "pan",
+    "angle": 20
+   },
+   "fx": [
+    "whoosh"
+   ],
+   "text": "BYE"
+  },
+  {
+   "line": "The captain just stared at the kid with the fake pirate patch.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "captain",
+     "pos": [
+      -2,
+      -30
+     ],
+     "action": "shock",
+     "y": 2.75,
+     "face": "finn"
+    },
+    {
+     "id": "finn",
+     "pos": [
+      2.2,
+      -30
+     ],
+     "action": "smile",
+     "y": 2.75,
+     "face": "captain"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "captain",
+     "target2": "finn",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "captain",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "So how does a patch help you see in the dark?",
+   "set": "room",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2.5,
+      -1.5
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -2.1,
+      -2.4
+     ],
+     "rot": 0.5
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.6,
+      -2
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.8,
+      1.5
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "finn",
+    "move": "push"
+   }
+  },
+  {
+   "line": "When you walk from bright light into darkness, your eyes need time to adjust.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "c2",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2.5,
+      -1.5
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -2.1,
+      -2.4
+     ],
+     "rot": 0.5
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.6,
+      -2
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.8,
+      1.5
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "c2",
+    "move": "push"
+   },
+   "fx": [
+    "mono"
+   ]
+  },
+  {
+   "line": "Sometimes up to twenty minutes before you can really see.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "c2",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2.5,
+      -1.5
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -2.1,
+      -2.4
+     ],
+     "rot": 0.5
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.6,
+      -2
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.8,
+      1.5
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "c2",
+    "move": "pull"
+   },
+   "text": "20 MINUTES",
+   "punch": [
+    "twenty"
+   ]
+  },
+  {
+   "line": "But Finn kept one eye in the dark all day long.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      -3,
+      -30
+     ],
+     "action": "smile",
+     "y": 2.75
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "finn",
+    "move": "push"
+   }
+  },
+  {
+   "line": "So that eye was always ready. Flip the patch, and you can see instantly.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy",
+     "look": {
+      "patch": "right"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      -2.5,
+      -1.5
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -2.1,
+      -2.4
+     ],
+     "rot": 0.5
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.6,
+      -2
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.8,
+      1.5
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "finn",
+    "move": "push"
+   },
+   "punch": [
+    "instantly"
+   ]
+  },
+  {
+   "line": "The next morning, the captain called the whole crew up on deck.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "captain",
+     "pos": [
+      -4,
+      -30
+     ],
+     "action": "point",
+     "y": 2.75
+    },
+    {
+     "id": "c1",
+     "pos": [
+      2,
+      -30
+     ],
+     "action": "idle",
+     "y": 2.75,
+     "face": "captain"
+    },
+    {
+     "id": "c2",
+     "pos": [
+      4.5,
+      -30
+     ],
+     "action": "idle",
+     "y": 2.75,
+     "face": "captain"
+    },
+    {
+     "id": "finn",
+     "pos": [
+      -1.5,
+      -30
+     ],
+     "action": "idle",
+     "y": 2.75,
+     "face": "captain"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "finn",
+    "move": "push"
+   }
+  },
+  {
+   "line": "And he handed out eye patches. To everyone.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "c1",
+     "pos": [
+      -3,
+      -30
+     ],
+     "action": "cheer",
+     "y": 2.75,
+     "look": {
+      "patch": "left"
+     }
+    },
+    {
+     "id": "captain",
+     "pos": [
+      0.2,
+      -30
+     ],
+     "action": "happy",
+     "y": 2.75,
+     "look": {
+      "patch": "left"
+     }
+    },
+    {
+     "id": "c2",
+     "pos": [
+      3.5,
+      -30
+     ],
+     "action": "cheer",
+     "y": 2.75,
+     "look": {
+      "patch": "left"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "captain",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "captain",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "ding"
+   ],
+   "punch": [
+    "everyone"
+   ],
+   "text": "PATCHES FOR ALL"
+  },
+  {
+   "line": "Some historians think that's why so many pirates wore them.",
+   "set": "beach",
+   "time": "sunset",
+   "actors": [],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -30
+    ],
+    "move": "pull"
+   }
+  },
+  {
+   "line": "Not because they lost an eye.",
+   "set": "beach",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      -3,
+      -30
+     ],
+     "action": "smile",
+     "y": 2.75
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "finn",
+    "move": "push"
+   }
+  },
+  {
+   "line": "But because a sailor wore an eye patch over a perfectly good eye.",
+   "set": "beach",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "finn",
+     "pos": [
+      -3,
+      -30
+     ],
+     "action": "happy",
+     "y": 2.75
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "finn",
+    "move": "push"
+   }
+  }
+ ]
+}

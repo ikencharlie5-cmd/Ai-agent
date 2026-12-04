@@ -34,3 +34,4 @@
 {"time":"2026-12-04T03:15:08.723Z","step":"scenes","video":"005-the-salt-road","msg":"Stills pass 1"}
 {"time":"2026-12-04T03:15:57.523Z","step":"voice","video":"005-the-salt-road","msg":"Recording voice (George narrator, Callum king)"}
 {"time":"2026-12-04T03:18:13.182Z","step":"render","video":"005-the-salt-road","msg":"Rendering (118s)"}
+{"time":"2026-12-04T03:24:04.517Z","step":"render","video":"006-the-dancing-bridge","msg":"Rendering (107s)"}

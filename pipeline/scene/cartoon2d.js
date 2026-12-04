@@ -127,6 +127,9 @@ function drawCharacter(g, L, p) {
   eyes(g, L, hx + fx, hy - 6, p);
   brows(g, L, hx + fx, hy - 44 + (p.browY || 0), p);
   mouth(g, hx + fx * 1.1, hy + 36, p);
+  if (L.patch) { const e = L.patch === 'right' ? 1 : -1, ex = hx + fx + e * 28, ey = hy - 6;   // pirate eye patch (patch: true | 'left' | 'right')
+    g.lineWidth = 7; g.strokeStyle = INK; g.beginPath(); g.moveTo(hx - R * 0.95, hy - 40 - e * 6); g.lineTo(hx + R * 0.95, hy - 22 + e * 6); g.stroke();
+    shape(g, '#1c1c22', () => g.ellipse(ex, ey, 24, 27, 0, 0, Math.PI * 2), 6); }
   if (L.glasses) { g.lineWidth = 6; g.strokeStyle = INK; [-1, 1].forEach((e) => { g.beginPath(); g.arc(hx + fx + e * 28, hy - 6, 23, 0, Math.PI * 2); g.stroke(); });
     g.beginPath(); g.moveTo(hx + fx - 5, hy - 8); g.lineTo(hx + fx + 5, hy - 8); g.stroke(); }
 
