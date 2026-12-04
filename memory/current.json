@@ -1,5 +1,6 @@
 {
-  "step": "idle",
-  "msg": "012-015 rendered: clink glasses, soap doctor, pebble count, fog bell; shaded accessories locked to head",
-  "time": "2026-12-04T04:56:25.870Z"
+  "step": "voice",
+  "video": "016-the-sidewalk-lines",
+  "msg": "Laura narrates the sidewalk lines legend",
+  "time": "2026-12-04T05:14:55.924Z"
 }

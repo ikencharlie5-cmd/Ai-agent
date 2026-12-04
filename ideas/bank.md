@@ -20,10 +20,10 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 
 ## Invention/underdog format (from @RicksClips3000 research)
 - [x] **The Bridge That Sang** — engineer warned the bridge would shake itself apart in wind; everyone laughed; payoff = cutaway of resonance. Title: "The Bridge That Was Too Perfect"
-- [ ] **Why Sidewalks Have Cracks On Purpose** — a kid cuts lines in fresh concrete, gets yelled at; next summer every smooth sidewalk in town splits except his. Cutaway: heat expansion.
+- [x] **Why Sidewalks Have Cracks On Purpose** (016) — a kid cuts lines in fresh concrete, gets yelled at; next summer every smooth sidewalk in town splits except his. Cutaway: heat expansion.
 - [x] **The Lighthouse With No Fire** — keeper uses a giant glass lens instead of a bigger fire, the town calls it a toy, then the storm. Cutaway: how the lens bends light.
 - [x] **The Fool Who Salted the Roads** — a village boy throws salt on the icy hill road, the baker calls it a waste of good salt; then the royal carriage slides toward the cliff and only his road holds. Cutaway: salt lowers the freezing point.
-- [ ] **The Chimney That Pulled Smoke Up** — a smoky castle everyone coughs in; a mason builds a tall narrow chimney, the court laughs at the "tower for smoke"; the feast is saved. Cutaway: hot air rises, the draft.
+- [x] **The Chimney That Pulled Smoke Up** (017) — a smoky castle everyone coughs in; a mason builds a tall narrow chimney, the court laughs at the "tower for smoke"; the feast is saved. Cutaway: hot air rises, the draft.
 - [ ] **The Map With a Blank Spot** — a mapmaker refuses to draw land he hasn't seen and leaves it blank; the king wants it filled; the explorers who trust the blank survive. Cutaway: why maps once had "here be dragons".
 - [x] **Why Pirates Wore Eye Patches** — a kid keeps one eye dark-ready; the fight below deck in pitch black. Cutaway: dark adaptation.
 - [x] **Why Ships Ring a Bell in Fog** (015) — a deckhand rings the bell all night and everyone wants to throw it overboard; then the fog and two ships. Cutaway: sound carries where light can't.
@@ -39,4 +39,7 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [x] **Why We Clink Glasses** (012) — a royal taster splashes drinks together at a feast; the court calls it rude; the poisoned cup gets caught. Cutaway: legend of sloshing drinks to share.
 - [ ] **Why Pencils Are Yellow** — a pencil maker paints his pencils loud yellow; the guild calls it gaudy; then the kingdom's scribes can't find any other pencil on a cluttered desk. Cutaway: bright colours = easy to spot (legend: yellow meant the best graphite).
 - [ ] **Why Ships Have Round Windows** — a shipwright insists on round portholes; the captain wants square ones like a house; the storm cracks every square corner. Cutaway: stress gathers at corners.
-- [ ] **Why Brides Have Bridesmaids** — the legend of friends dressed the same so the bandits couldn't tell who the bride was. Cutaway: decoys.
+- [x] **Why Brides Have Bridesmaids** (018) — the legend of friends dressed the same so the bandits couldn't tell who the bride was. Cutaway: decoys.
+- [ ] **Why Roads Are Painted With a Middle Line** — a cart driver paints a white stripe down the king's road; the guards call it vandalism; then two royal carriages meet head-on in the fog. Cutaway: one side each.
+- [ ] **Why Barns Are Painted Red** — a farm girl mixes rust into her paint and the village mocks her 'ugly' barn; a hard winter rots every white barn but hers. Cutaway: rust (iron oxide) protects wood.
+- [ ] **Why Bells Hang in Church Towers** — a bell maker hauls a giant bell up a tower and the town calls him mad; a flood comes at night and only the tower bell wakes the valley. Cutaway: height = sound travels farther.

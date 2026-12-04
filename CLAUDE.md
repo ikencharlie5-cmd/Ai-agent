@@ -133,7 +133,7 @@ hook, mid-hooks, pacing and loop ending.
   bigfire (glows), beam (light cone: `len`, `width`, `opacity`, `tilt`), carriage (`variant`), sack (salt/grain),
   road (16 long strip along z; `variant` 0 dirt, 1 ice, 2 salted), bridge (26 long along x, deck top y 2.1), river (along z), spiral (spiral staircase: step k at angle k·30°,
   x=1.3cos, z=-1.3sin, top y=0.25k+0.3; aim stair shots from outside the spiral), barn (`variant` 0 red, 1 weathered,
-  2 broken), bucket, oven (glowing brick oven), loaf (`variant` 1 = cut open, raw), ring (bagel/donut), goblet (`variant` 0 gold, 1 pewter, 2 mug), bell (ship bell in a frame, ~1.7 tall), basin (wash basin), pebbles, sheep (`variant` 1 = lamb, head toward +z). Tables are ~0.78 high.
+  2 broken), bucket, oven (glowing brick oven), loaf (`variant` 1 = cut open, raw), ring (bagel/donut), chest (treasure chest of gold), sidewalk (`variant` 0 smooth, 1 cut lines, 2 heat-cracked, 3 wet; 2.4×9.6 along z), chimney (`variant` 1 short), smoke (`variant` 1 thick dark; use `bob`), fireplace, goblet (`variant` 0 gold, 1 pewter, 2 mug), bell (ship bell in a frame, ~1.7 tall), basin (wash basin), pebbles, sheep (`variant` 1 = lamb, head toward +z). Tables are ~0.78 high.
   Vertical frames are narrow: a 6-wide building needs a wide shot with zoom ≥1.4 to fit.
   `bob` (+`bobHz`, `grow`) makes a prop bounce (a dancing bridge). Actors take `y` to stand on things (deck y 2.1,
   a 2.5× ship's deck y 2.75) and `bob: true` to ride a bouncing prop; the camera follows their height. Any prop takes `y` (height). Story props
@@ -142,7 +142,7 @@ hook, mid-hooks, pacing and loop ending.
   and spread characters out (3–8 units apart) for scale. Scenery is auto-spaced so nothing overlaps, and any scenery
   between the camera and the subject (or right next to the camera) is hidden for that shot.
 - **camera:** `shot` wide | medium | close | extreme | aerial | low | epic (far, low, looking up: tiny people, huge world) |
-  drone (high, far) | establishing (very far, whole landscape); `move` push | pull | orbit | spin | pan | rise | crane
+  drone (high, far) | establishing (very far, whole landscape) | top (straight down from ~8 up: close-ups of things on the ground; `zoom` also lowers aerial/top shots); `move` push | pull | orbit | spin | pan | rise | crane
   (big rise + pull-back reveal) | fly (drone flying in) | crash (fast crash-zoom in) | whip (whip pan) | dolly (dolly zoom) | shake;
   `target` actor id, optional `target2` for a two-shot (auto backs off so both fit); `angle` in degrees only if needed
   (default = in front of the target, so faces show); `zoom` multiplies distance; `at: [x,z]` aims at a spot instead of an actor; `lookY` sets aim height (use for tall props); `y` lifts an `at` shot.
@@ -159,7 +159,7 @@ Default `look` = **cartoon** (`config/channel.json` → `look`; a story can set 
 Charlie loved the cartoon look (2D drawn characters in the 3D world) — keep it.
 - **cartoon:** the toon world below, but characters are flat 2D drawn cartoons (`pipeline/scene/cartoon2d.js`) on
   camera-facing cards with ink outline + blob shadow: big round heads, expressive eyes/mouths, lip sync, every action
-  posed. Accessories are shaded (gloss) and locked to the head/face so they move with the character, never on their own. Extra look keys: `crown` (true), `patch` ('left'/'right' eye patch), `sword` (true, right hand), `helmet` (steel color), `visor` ('down' hides the face, 'up'), `plume` (color), plus all the usual ones. Characters turn left/right with their facing.
+  posed. Accessories are shaded (gloss) and locked to the head/face so they move with the character, never on their own. Extra look keys: `crown` (true), `patch` ('left'/'right' eye patch), `sword` (true, right hand), `helmet` (steel color), `visor` ('down' hides the face, 'up'), `plume` (color), `dress` (color: skirt instead of trousers), `veil` (true or color: bridal veil + flower band), `mask` (color: bandit bandana over nose+mouth), plus all the usual ones. Characters turn left/right with their facing.
 Charlie asked for "cool art like @RicksClips3000 but more engaging" (see `memory/research-ricks-clips.md`).
 - **toon:** 540×960 render, smooth round Mini3D models (LOWPOLY off), 3-band cel shading, ink outlines from depth
   edges, punchy saturated grade, brighter light, chibi heads (`headScale` 1.35, override per cast). Cartoon emotions:

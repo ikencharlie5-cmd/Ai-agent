@@ -17,7 +17,7 @@ export function makeCartoon(look = {}) {
   const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.45 * L.height, 20),
     new THREE.MeshBasicMaterial({ color: '#000', transparent: true, opacity: 0.28, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -16 }));
   shadow.rotation.x = -Math.PI / 2; shadow.position.y = 0.03; shadow.scale.set(1, 0.6, 1); root.add(shadow);
-  root.userData = { is2d: true, spin, mat, draw: (st) => { drawCharacter(canvas.getContext('2d'), L, st); tex.needsUpdate = true; } };
+  root.userData = { is2d: true, headH: ((285 - 12) / PX) * L.height, spin, mat, draw: (st) => { drawCharacter(canvas.getContext('2d'), L, st); tex.needsUpdate = true; } };
   return root;
 }
 
@@ -97,6 +97,10 @@ function drawCharacter(g, L, p) {
   // long hair goes behind the body/head
   if (L.hairStyle === 'long') shape(g, L.hair, () => roundRect(g, -R - 8 + tx, headY - R * 0.6, 2 * R + 16, R * 2.1, 40));
 
+  if (L.veil) { const vx = tx * 1.4, vy = headY, w = R * 1.18;      // bridal veil hangs BEHIND the head and body
+    gloss(g, typeof L.veil === 'string' ? L.veil : '#ffffff', () => { g.moveTo(vx - R * 0.6, vy - R * 0.85); g.bezierCurveTo(vx - w * 1.2, vy - R * 0.2, vx - w, vy + R * 1.2, vx - w * 1.05, vy + R * 2.3);
+      g.quadraticCurveTo(vx, vy + R * 2.45, vx + w * 1.05, vy + R * 2.3); g.bezierCurveTo(vx + w, vy + R * 1.2, vx + w * 1.2, vy - R * 0.2, vx + R * 0.6, vy - R * 0.85); g.closePath(); }, vx - w, vy - R, 2 * w, R * 3.3, 6, 0.14); }
+
   // arms behind? (drawn after torso so hands read)
   const arm = (sx, a, hand) => {
     const x0 = sx * 52, y0 = shY + 14;
@@ -115,7 +119,12 @@ function drawCharacter(g, L, p) {
   // torso
   shape(g, L.jacket || L.shirt, () => roundRect(g, -56, shY, 112, hipY - shY + 14, 30));
   if (L.jacket) shape(g, L.shirt, () => { g.moveTo(-18 + tx, shY + 3); g.lineTo(18 + tx, shY + 3); g.lineTo(10 + tx, hipY + 6); g.lineTo(-10 + tx, hipY + 6); g.closePath(); }, 4);
-  shape(g, L.pants, () => roundRect(g, -56, hipY - 8, 112, 26, 10), 5);
+  if (L.dress) {                                     // dress: a flared skirt (gloss + folds) that sways a little with the legs
+    const sw = ((p.legL || 0) - (p.legR || 0)) * 10, hem = p.sit ? hipY + 30 : hipY + 62;
+    const skirt = () => { g.moveTo(-54, hipY - 14); g.lineTo(54, hipY - 14); g.quadraticCurveTo(70, hipY + 20, 84 + sw, hem); g.quadraticCurveTo(0, hem + 16, -84 + sw, hem); g.quadraticCurveTo(-70, hipY + 20, -54, hipY - 14); g.closePath(); };
+    gloss(g, L.dress, skirt, -84, hipY - 14, 168, hem - hipY + 30, 6, 0.22);
+    g.strokeStyle = mix(L.dress, '#1b1b22', 0.3); g.lineWidth = 3; for (const e of [-1, 0, 1]) { g.beginPath(); g.moveTo(e * 22, hipY + 4); g.lineTo(e * 40 + sw * 0.6, hem + 4); g.stroke(); }
+  } else shape(g, L.pants, () => roundRect(g, -56, hipY - 8, 112, 26, 10), 5);
   armL(); armR();
 
   // head
@@ -133,6 +142,13 @@ function drawCharacter(g, L, p) {
   eyes(g, L, hx + fx, hy - 6, p);
   brows(g, L, hx + fx, hy - 44 + (p.browY || 0), p);
   mouth(g, hx + fx * 1.1, hy + 36, p);
+  if (L.veil) for (let k = -2; k <= 2; k++) { const fxk = hx + k * 26, fy = hy - R * 0.86 + Math.abs(k) * 7;   // flower band on the veil
+    shape(g, k % 2 ? '#ffd0e0' : '#ffffff', () => g.arc(fxk, fy, 11, 0, Math.PI * 2), 4); g.fillStyle = '#f2c230'; g.beginPath(); g.arc(fxk, fy, 4, 0, Math.PI * 2); g.fill(); }
+  if (L.mask) { const mx = hx + fx, mc = typeof L.mask === 'string' ? L.mask : '#2b2b33';            // bandit bandana over nose + mouth, locked to the face
+    gloss(g, mc, () => { g.moveTo(mx - R * 0.96, hy + 2); g.quadraticCurveTo(mx, hy - 8, mx + R * 0.96, hy + 2);
+      g.quadraticCurveTo(mx + R * 0.82, hy + R * 0.62, mx, hy + R * 1.12); g.quadraticCurveTo(mx - R * 0.82, hy + R * 0.62, mx - R * 0.96, hy + 2); g.closePath(); }, mx - R, hy, 2 * R, R * 1.1, 6, 0.25);
+    g.strokeStyle = mix(mc, '#1b1b22', 0.35); g.lineWidth = 3; for (const e of [-1, 1]) { g.beginPath(); g.moveTo(mx + e * 40, hy + 14); g.quadraticCurveTo(mx + e * 22, hy + 50, mx, hy + R * 1.05); g.stroke(); }
+    if (new THREE.Color(mc).getHSL({}).l > 0.35) { g.fillStyle = mix(mc, '#ffffff', 0.35); } else g.fillStyle = 'rgba(0,0,0,0)'; for (const [dx, dy] of [[-30, 30], [10, 44], [34, 22], [-8, 62]]) { g.beginPath(); g.arc(mx + dx, hy + dy, 5, 0, Math.PI * 2); g.fill(); } }
   if (L.helmet) helmet(g, L, hx, hy, R, fx);
   if (L.patch) { const e = L.patch === 'right' ? 1 : -1, ex = hx + fx + e * 28, ey = hy - 6;   // pirate eye patch (patch: true | 'left' | 'right')
     g.lineWidth = 7; g.strokeStyle = INK; g.beginPath(); g.moveTo(hx - R * 0.95, hy - 40 - e * 6); g.lineTo(hx + R * 0.95, hy - 22 + e * 6); g.stroke();
@@ -156,9 +172,9 @@ function hair(g, L, x, y, R, turn) {
   if (st === 'bald') { [-1, 1].forEach((e) => shape(g, c, () => g.ellipse(x + e * (R - 10), y - 22, 8, 14, e * 0.3, 0, Math.PI * 2), 4)); return; }
   if (st === 'cap') {
     const cc = L.capColor || '#d6453d';
-    gloss(g, cc, () => { g.arc(x, y - 6, R + 4, Math.PI * 1.02, Math.PI * 1.98); g.closePath(); }, x - R, y - R - 10, 2 * R, R);
-    shape(g, mix(cc, '#ffffff', 0.25), () => g.arc(x, y - R - 9, 9, 0, Math.PI * 2), 5);
-    shape(g, mix(cc, '#1b1b22', 0.25), () => g.ellipse(x + (turn >= 0 ? 1 : -1) * 40 + turn * 20, y - 10, 58, 13, 0, 0, Math.PI * 2), 6);
+    gloss(g, cc, () => { g.arc(x, y - 30, R + 2, Math.PI * 1.02, Math.PI * 1.98); g.closePath(); }, x - R, y - R - 34, 2 * R, R);
+    shape(g, mix(cc, '#ffffff', 0.25), () => g.arc(x, y - R - 33, 9, 0, Math.PI * 2), 5);
+    shape(g, mix(cc, '#1b1b22', 0.25), () => g.ellipse(x + (turn >= 0 ? 1 : -1) * 40 + turn * 20, y - 38, 58, 12, 0, 0, Math.PI * 2), 6);   // brim sits above the eyes
     return;
   }
   // top hair: a cap of hair over the top of the head with a wavy fringe

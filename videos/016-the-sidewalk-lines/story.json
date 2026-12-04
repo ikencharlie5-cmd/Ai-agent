@@ -1,0 +1,1167 @@
+{
+ "slug": "016-the-sidewalk-lines",
+ "title": "Why Do Sidewalks Have Lines in Them?",
+ "hook": "HE RUINED THE NEW SIDEWALK",
+ "description": "The city poured perfect smooth sidewalks for the summer parade. Milo scratched lines into his street with a stick and got fined in front of everyone. Then came the hottest summer anyone could remember.",
+ "moral": "Plan where it breaks.",
+ "narrator": "Laura",
+ "look": "cartoon",
+ "music": "beat_bounce.mp3",
+ "tags": [
+  "sidewalk",
+  "history",
+  "engineering"
+ ],
+ "thumb": {
+  "text": "WHY SIDEWALKS HAVE LINES"
+ },
+ "cast": {
+  "milo": {
+   "skin": "#c98e62",
+   "shirt": "#f2b51d",
+   "pants": "#2f5a9a",
+   "hairStyle": "cap",
+   "capColor": "#d6453d",
+   "height": 0.82
+  },
+  "gus": {
+   "skin": "#e8b48c",
+   "shirt": "#e07a2a",
+   "jacket": "#3a5a8a",
+   "pants": "#3a3f4a",
+   "hairStyle": "cap",
+   "capColor": "#f2c230",
+   "beard": "#7a4a2a",
+   "height": 1.12
+  },
+  "mayor": {
+   "skin": "#f2c9a0",
+   "shirt": "#ffffff",
+   "jacket": "#6a2a7a",
+   "pants": "#2a2030",
+   "hairStyle": "short",
+   "hair": "#9a9a9a",
+   "glasses": true,
+   "height": 1.12
+  },
+  "n1": {
+   "shirt": "#3bb36f",
+   "hairStyle": "bun",
+   "hair": "#2a1a10",
+   "skin": "#f2c9a0",
+   "dress": "#3bb36f"
+  },
+  "n2": {
+   "shirt": "#3d7dd6",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This kid got fined by the mayor for scratching lines into a brand new sidewalk.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      -0.4,
+      1.2
+     ],
+     "action": "shock",
+     "y": 0.12,
+     "face": "mayor"
+    },
+    {
+     "id": "mayor",
+     "pos": [
+      0.5,
+      -1.8
+     ],
+     "action": "angry",
+     "y": 0.12,
+     "face": "milo"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "mayor",
+     "move": "push",
+     "target2": "milo"
+    },
+    {
+     "shot": "close",
+     "target": "mayor",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "fined"
+   ]
+  },
+  {
+   "line": "And now every sidewalk on Earth has them.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     0,
+     0
+    ],
+    "move": "pull",
+    "zoom": 0.75
+   },
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      -1.4,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "sidewalk",
+     "pos": [
+      1.4,
+      0
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "Ok so. The city just poured brand new sidewalks for the big summer parade.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    }
+   ]
+  },
+  {
+   "line": "Perfectly smooth. Not one line. And the mayor was so proud.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mayor",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy",
+     "y": 0.12
+    }
+   ],
+   "camera": [
+    {
+     "shot": "top",
+     "at": [
+      0,
+      3
+     ],
+     "move": "push",
+     "zoom": 1
+    },
+    {
+     "shot": "close",
+     "target": "mayor",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    }
+   ]
+  },
+  {
+   "line": "Milo's dad was the guy pouring the concrete.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      -0.3,
+      0.5
+     ],
+     "action": "give",
+     "y": 0.12
+    },
+    {
+     "id": "milo",
+     "pos": [
+      1.9,
+      1.2
+     ],
+     "action": "wave",
+     "y": 0
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "gus",
+    "move": "push",
+    "target2": "milo"
+   },
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    }
+   ]
+  },
+  {
+   "line": "And Milo noticed something weird.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think",
+     "y": 0
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "milo",
+    "move": "push"
+   },
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Every old sidewalk in town was cracked to pieces.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     0,
+     0
+    ],
+    "move": "pan",
+    "zoom": 0.45
+   },
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 2
+    }
+   ]
+  },
+  {
+   "line": "Big ugly cracks. Everywhere.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      1.9,
+      0.6
+     ],
+     "action": "shock",
+     "y": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "top",
+     "at": [
+      0,
+      0
+     ],
+     "move": "crash",
+     "zoom": 1
+    },
+    {
+     "shot": "close",
+     "target": "milo",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 2
+    }
+   ],
+   "text": "CRACKS"
+  },
+  {
+   "line": "So that night, Milo grabbed a stick.",
+   "set": "city",
+   "time": "night",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile",
+     "y": 0
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "milo",
+    "move": "push"
+   }
+  },
+  {
+   "line": "And dragged it across the wet concrete, every few steps.",
+   "set": "city",
+   "time": "night",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      0.2,
+      -3
+     ],
+     "action": "walk",
+     "y": 0.12,
+     "to": [
+      0.2,
+      3
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "milo",
+     "move": "pan"
+    },
+    {
+     "shot": "top",
+     "at": [
+      0,
+      -2.5
+     ],
+     "move": "push",
+     "zoom": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    }
+   ],
+   "punch": [
+    "dragged"
+   ]
+  },
+  {
+   "line": "Line. Line. Line. All the way down the street.",
+   "set": "city",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "zoom": 0.45
+   },
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "Next morning, the mayor saw it.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mayor",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock",
+     "y": 0.12
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "mayor",
+     "move": "push"
+    },
+    {
+     "shot": "extreme",
+     "target": "mayor",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "text": "BRO WHAT"
+  },
+  {
+   "line": "Who scratched up my beautiful sidewalk?",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mayor",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "y": 0.12
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "mayor",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ],
+   "voice": "Adam"
+  },
+  {
+   "line": "And everyone pointed at Milo.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.6,
+      0.6
+     ],
+     "action": "point",
+     "y": 0,
+     "face": "milo"
+    },
+    {
+     "id": "milo",
+     "pos": [
+      0,
+      1.4
+     ],
+     "action": "shock",
+     "y": 0
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.6,
+      0.6
+     ],
+     "action": "point",
+     "y": 0,
+     "face": "milo"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "milo",
+    "move": "push",
+    "zoom": 1.3
+   }
+  },
+  {
+   "line": "Fined. In front of the whole city.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cry",
+     "y": 0
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "milo",
+    "move": "pull"
+   },
+   "text": "FINED",
+   "fx": [
+    "mono"
+   ]
+  },
+  {
+   "line": "His dad had to pay it with a whole month of wages.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad",
+     "y": 0
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "gus",
+    "move": "push"
+   }
+  },
+  {
+   "line": "People called it the scratched street. And they laughed.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -1.8,
+      0.4
+     ],
+     "action": "cheer",
+     "y": 0
+    },
+    {
+     "id": "n2",
+     "pos": [
+      1.8,
+      0.4
+     ],
+     "action": "cheer",
+     "y": 0
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "n1",
+    "move": "pan",
+    "target2": "n2"
+   },
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ],
+   "text": "HAHAHA"
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think",
+     "y": 0
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "milo",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "That summer was the hottest one anybody could remember.",
+   "set": "city",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "mayor",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad",
+     "y": 0.12
+    }
+   ],
+   "camera": [
+    {
+     "shot": "establishing",
+     "at": [
+      0,
+      0
+     ],
+     "move": "fly"
+    },
+    {
+     "shot": "close",
+     "target": "mayor",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    }
+   ]
+  },
+  {
+   "line": "And the concrete started making noises.",
+   "set": "city",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -0.6,
+      1.2
+     ],
+     "action": "shock",
+     "y": 0.12,
+     "face": "n2"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      0.6,
+      -1.2
+     ],
+     "action": "think",
+     "y": 0.12,
+     "face": "n1"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "n1",
+     "target2": "n2",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "n1",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Crack.",
+   "set": "city",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "top",
+    "at": [
+     0,
+     0.5
+    ],
+    "move": "shake",
+    "zoom": 1
+   },
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 2
+    }
+   ],
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "punch": [
+    "Crack"
+   ]
+  },
+  {
+   "line": "Every smooth sidewalk in the city split wide open.",
+   "set": "city",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     0,
+     0
+    ],
+    "move": "crane",
+    "zoom": 0.75
+   },
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      -1.4,
+      0
+     ],
+     "variant": 2
+    },
+    {
+     "type": "sidewalk",
+     "pos": [
+      1.4,
+      0
+     ],
+     "variant": 2
+    }
+   ]
+  },
+  {
+   "line": "On parade day, the band tripped. The horses tripped. Even the mayor tripped.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mayor",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "fall",
+     "y": 0.12
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "mayor",
+     "move": "push",
+     "zoom": 0.9
+    },
+    {
+     "shot": "medium",
+     "target": "mayor",
+     "move": "crash",
+     "zoom": 0.8
+    }
+   ],
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 2
+    }
+   ],
+   "text": "NO WAY",
+   "punch": [
+    "mayor"
+   ]
+  },
+  {
+   "line": "Every street in town was wrecked. Except one.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile",
+     "y": 0
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "milo",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "The scratched street.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     0,
+     0
+    ],
+    "move": "crane",
+    "zoom": 0.55
+   },
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "scratched"
+   ]
+  },
+  {
+   "line": "Not one ugly crack. Just the straight lines.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "top",
+    "at": [
+     0,
+     0.3
+    ],
+    "move": "orbit",
+    "zoom": 1
+   },
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "Here's why. Concrete grows in the heat and shrinks in the cold.",
+   "set": "city",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "top",
+    "at": [
+     0,
+     0.3
+    ],
+    "move": "push",
+    "zoom": 1
+   },
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    }
+   ],
+   "text": "HOT = GROWS"
+  },
+  {
+   "line": "So it has to crack somewhere. Milo's lines just told it where.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point",
+     "y": 0.12
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "milo",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "The mayor gave Milo's dad his money back. Times ten.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mayor",
+     "pos": [
+      -1.2,
+      0.2
+     ],
+     "action": "give",
+     "y": 0.12,
+     "face": "milo"
+    },
+    {
+     "id": "milo",
+     "pos": [
+      1.6,
+      0.5
+     ],
+     "action": "cheer",
+     "y": 0,
+     "face": "mayor"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "mayor",
+     "move": "push",
+     "target2": "milo"
+    },
+    {
+     "shot": "close",
+     "target": "milo",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ],
+   "punch": [
+    "ten"
+   ]
+  },
+  {
+   "line": "Now every sidewalk gets those lines on purpose. They're called control joints.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -1.6,
+      0.5
+     ],
+     "action": "walk",
+     "y": 0.12,
+     "to": [
+      -1.6,
+      -3
+     ]
+    },
+    {
+     "id": "n2",
+     "pos": [
+      1.4,
+      2
+     ],
+     "action": "walk",
+     "y": 0.12,
+     "to": [
+      1.4,
+      -1
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "n2",
+    "move": "pan",
+    "zoom": 1.2
+   },
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ],
+   "text": "CONTROL JOINTS"
+  },
+  {
+   "line": "All because one kid got fined for scratching lines into a brand new sidewalk.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      -0.4,
+      1.2
+     ],
+     "action": "smile",
+     "y": 0.12,
+     "face": "mayor"
+    },
+    {
+     "id": "mayor",
+     "pos": [
+      0.5,
+      -1.8
+     ],
+     "action": "happy",
+     "y": 0.12,
+     "face": "milo"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "mayor",
+     "move": "pull",
+     "target2": "milo"
+    },
+    {
+     "shot": "close",
+     "target": "milo",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "sidewalk",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ]
+  }
+ ]
+}

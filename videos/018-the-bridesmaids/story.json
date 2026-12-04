@@ -1,0 +1,1320 @@
+{
+ "slug": "018-the-bridesmaids",
+ "title": "Why Do Brides Have Bridesmaids?",
+ "hook": "SIX BRIDES??",
+ "description": "Rosa had to carry a chest of gold through the bandit pass to her own wedding. So she dressed five friends exactly like her, and the whole village laughed. Then the bandits showed up.",
+ "moral": "Decoys win.",
+ "narrator": "Jessica",
+ "look": "cartoon",
+ "music": "beat_chase.mp3",
+ "tags": [
+  "wedding",
+  "history",
+  "bridesmaids"
+ ],
+ "thumb": {
+  "text": "WHY BRIDESMAIDS EXIST"
+ },
+ "cast": {
+  "rosa": {
+   "dress": "#ffffff",
+   "shirt": "#ffffff",
+   "veil": true,
+   "skin": "#e8b48c",
+   "hairStyle": "long",
+   "hair": "#4a2a16"
+  },
+  "m1": {
+   "dress": "#ffffff",
+   "shirt": "#ffffff",
+   "veil": true,
+   "skin": "#a86e4a",
+   "hairStyle": "bun",
+   "hair": "#1e1a16"
+  },
+  "m2": {
+   "dress": "#ffffff",
+   "shirt": "#ffffff",
+   "veil": true,
+   "skin": "#f2c9a0",
+   "hairStyle": "long",
+   "hair": "#c89a50"
+  },
+  "m3": {
+   "dress": "#ffffff",
+   "shirt": "#ffffff",
+   "veil": true,
+   "skin": "#c98e62",
+   "hairStyle": "bun",
+   "hair": "#5a2e16"
+  },
+  "m4": {
+   "dress": "#ffffff",
+   "shirt": "#ffffff",
+   "veil": true,
+   "skin": "#f2d0b0",
+   "hairStyle": "long",
+   "hair": "#8a3a1a"
+  },
+  "m5": {
+   "dress": "#ffffff",
+   "shirt": "#ffffff",
+   "veil": true,
+   "skin": "#7a4a2e",
+   "hairStyle": "bun",
+   "hair": "#1e1a16"
+  },
+  "mom": {
+   "skin": "#e8b48c",
+   "dress": "#7a3a8a",
+   "shirt": "#7a3a8a",
+   "hairStyle": "bun",
+   "hair": "#b8b8b8",
+   "glasses": true,
+   "height": 1.02
+  },
+  "lily": {
+   "skin": "#e8b48c",
+   "dress": "#f29bb8",
+   "shirt": "#f29bb8",
+   "hairStyle": "bun",
+   "hair": "#4a2a16",
+   "height": 0.74
+  },
+  "boss": {
+   "skin": "#d9a77a",
+   "shirt": "#3a3a44",
+   "jacket": "#6a4a2a",
+   "pants": "#2a2a30",
+   "hairStyle": "short",
+   "hair": "#1e1a16",
+   "mask": "#26262e",
+   "height": 1.12
+  },
+  "b1": {
+   "skin": "#a86e4a",
+   "shirt": "#3a3a44",
+   "jacket": "#5a5a3a",
+   "pants": "#2a2a30",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "mask": "#2a3550"
+  },
+  "b2": {
+   "skin": "#f2c9a0",
+   "shirt": "#3a3a44",
+   "jacket": "#4a3a5a",
+   "pants": "#2a2a30",
+   "hairStyle": "cap",
+   "capColor": "#3a3a44",
+   "mask": "#3a2a2a"
+  },
+  "g1": {
+   "skin": "#c98e62",
+   "shirt": "#7d8691",
+   "jacket": "#9aa3ad",
+   "pants": "#5a626c",
+   "hair": "#3a2616",
+   "helmet": "#aab3be",
+   "visor": "down",
+   "plume": "#c0392b"
+  },
+  "g2": {
+   "skin": "#e8b48c",
+   "shirt": "#7d8691",
+   "jacket": "#9aa3ad",
+   "pants": "#5a626c",
+   "hair": "#3a2616",
+   "helmet": "#aab3be",
+   "visor": "down",
+   "plume": "#2f7de1"
+  },
+  "n1": {
+   "shirt": "#3bb36f",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  },
+  "n2": {
+   "shirt": "#e0a030",
+   "dress": "#e0a030",
+   "hairStyle": "bun",
+   "hair": "#5a3a1a",
+   "skin": "#f2c9a0"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This bride made five of her friends wear the exact same dress as her.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -3.75,
+      0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "m1",
+     "pos": [
+      -2.25,
+      0.95
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "m2",
+     "pos": [
+      -0.75,
+      0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "m3",
+     "pos": [
+      0.75,
+      0.95
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "m4",
+     "pos": [
+      2.25,
+      0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "m5",
+     "pos": [
+      3.75,
+      0.95
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      0.7
+     ],
+     "move": "pull",
+     "zoom": 1.9
+    },
+    {
+     "shot": "close",
+     "target": "rosa",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "exact"
+   ]
+  },
+  {
+   "line": "And that's the reason bridesmaids exist.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "rosa",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Ok so. Rosa was getting married in the next kingdom over.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly"
+   }
+  },
+  {
+   "line": "To get there, she had to cross the bandit pass.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      0,
+      2
+     ],
+     "action": "walk",
+     "to": [
+      0,
+      -1
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "at": [
+      0,
+      0
+     ],
+     "lookY": 4,
+     "move": "crane"
+    },
+    {
+     "shot": "medium",
+     "target": "rosa",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "Carrying a whole chest of gold for the wedding.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -1,
+      0.4
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "at": [
+      0.6,
+      -0.3
+     ],
+     "lookY": 0.5,
+     "move": "push",
+     "zoom": 1.0
+    },
+    {
+     "shot": "medium",
+     "target": "rosa",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "chest",
+     "pos": [
+      0.6,
+      -0.3
+     ]
+    }
+   ],
+   "text": "GOLD",
+   "textColor": "#ffd84a"
+  },
+  {
+   "line": "And bandits love a bride with a chest of gold.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "boss",
+     "move": "push"
+    },
+    {
+     "shot": "extreme",
+     "target": "boss",
+     "move": "crash"
+    }
+   ]
+  },
+  {
+   "line": "So Rosa came up with a plan.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "rosa",
+    "move": "push"
+   },
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "She dressed all her friends exactly like her. Same dress. Same veil.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -3.75,
+      0.6
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "m1",
+     "pos": [
+      -2.25,
+      0.95
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "m2",
+     "pos": [
+      -0.75,
+      0.6
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "m3",
+     "pos": [
+      0.75,
+      0.95
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "m4",
+     "pos": [
+      2.25,
+      0.6
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "m5",
+     "pos": [
+      3.75,
+      0.95
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      0.7
+     ],
+     "move": "pan",
+     "zoom": 1.9
+    },
+    {
+     "shot": "close",
+     "target": "m3",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "Rosa's mom thought she had lost her mind.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mom",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "mom",
+    "move": "crash"
+   }
+  },
+  {
+   "line": "Six brides? The whole kingdom will laugh at us.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mom",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "mom",
+    "move": "push"
+   },
+   "voice": "Sarah"
+  },
+  {
+   "line": "And they did. The whole village laughed.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2,
+      0.4
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "mom",
+     "pos": [
+      0,
+      0.2
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2,
+      0.4
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "mom",
+    "move": "pan",
+    "zoom": 1.4
+   },
+   "text": "HAHAHA"
+  },
+  {
+   "line": "Rosa didn't care. She just packed the wagons.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -0.8,
+      0.6
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "rosa",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "carriage",
+     "pos": [
+      1.8,
+      -1
+     ],
+     "rot": 1.57
+    }
+   ]
+  },
+  {
+   "line": "Halfway through the pass, it happened.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -3.25,
+      0.6
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "m1",
+     "pos": [
+      -1.9500000000000002,
+      0.95
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "m2",
+     "pos": [
+      -0.65,
+      0.6
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "m3",
+     "pos": [
+      0.65,
+      0.95
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "m4",
+     "pos": [
+      1.9500000000000002,
+      0.6
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "m5",
+     "pos": [
+      3.25,
+      0.95
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "epic",
+    "at": [
+     0,
+     0
+    ],
+    "lookY": 3,
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "Bandits. Everywhere.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "b1",
+     "pos": [
+      -2.6,
+      -1
+     ],
+     "action": "angry"
+    },
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      -1.4
+     ],
+     "action": "angry"
+    },
+    {
+     "id": "b2",
+     "pos": [
+      2.6,
+      -1
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      -1
+     ],
+     "move": "crash",
+     "zoom": 1.6
+    },
+    {
+     "shot": "extreme",
+     "target": "boss",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "boom",
+    "shake"
+   ],
+   "punch": [
+    "Bandits"
+   ],
+   "text": "BRO WHAT"
+  },
+  {
+   "line": "Which one of you is the bride?",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "boss",
+    "move": "push"
+   },
+   "voice": "Harry"
+  },
+  {
+   "line": "And all six brides pointed at each other.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -3.25,
+      0.6
+     ],
+     "action": "point"
+    },
+    {
+     "id": "m1",
+     "pos": [
+      -1.9500000000000002,
+      0.95
+     ],
+     "action": "point"
+    },
+    {
+     "id": "m2",
+     "pos": [
+      -0.65,
+      0.6
+     ],
+     "action": "point"
+    },
+    {
+     "id": "m3",
+     "pos": [
+      0.65,
+      0.95
+     ],
+     "action": "point"
+    },
+    {
+     "id": "m4",
+     "pos": [
+      1.9500000000000002,
+      0.6
+     ],
+     "action": "point"
+    },
+    {
+     "id": "m5",
+     "pos": [
+      3.25,
+      0.95
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      0.7
+     ],
+     "move": "push",
+     "zoom": 1.8
+    },
+    {
+     "shot": "close",
+     "target": "m2",
+     "move": "crash"
+    }
+   ],
+   "text": "SHE IS"
+  },
+  {
+   "line": "The bandit looked left. Then right. Then left again.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think",
+     "yaw": -1
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "boss",
+     "move": "whip"
+    },
+    {
+     "shot": "close",
+     "target": "boss",
+     "move": "whip",
+     "angle": -30
+    }
+   ]
+  },
+  {
+   "line": "Bro could not tell them apart.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "boss",
+    "move": "crash"
+   },
+   "text": "BRO"
+  },
+  {
+   "line": "So he grabbed the closest bride and dumped out her bag.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      -1,
+      0.2
+     ],
+     "action": "give",
+     "face": "m4"
+    },
+    {
+     "id": "m4",
+     "pos": [
+      1.2,
+      0.4
+     ],
+     "action": "smile",
+     "face": "boss"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "boss",
+    "move": "push",
+    "target2": "m4"
+   }
+  },
+  {
+   "line": "Empty.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "m4",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "m4",
+    "move": "crash"
+   },
+   "punch": [
+    "Empty"
+   ]
+  },
+  {
+   "line": "Next bride. Empty.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "m1",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "m1",
+    "move": "crash"
+   }
+  },
+  {
+   "line": "Next bride. A bag of rocks.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "m5",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "m5",
+     "move": "crash"
+    },
+    {
+     "shot": "top",
+     "at": [
+      2.4,
+      1.6
+     ],
+     "move": "push",
+     "zoom": 0.4
+    }
+   ],
+   "props": [
+    {
+     "type": "pebbles",
+     "pos": [
+      2.4,
+      1.6
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      2.0,
+      1.3
+     ],
+     "rot": 1
+    }
+   ],
+   "text": "LOL"
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "rosa",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "The gold was never with the brides at all.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "boss",
+    "move": "push"
+   }
+  },
+  {
+   "line": "It was with Rosa's little sister. The flower girl.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "lily",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "lily",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "lily",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "chest",
+     "pos": [
+      0.9,
+      -0.4
+     ]
+    }
+   ],
+   "text": "PLOT TWIST",
+   "fx": [
+    "flash"
+   ],
+   "punch": [
+    "flower"
+   ]
+  },
+  {
+   "line": "While the bandits searched every bride, she just strolled through the pass.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "lily",
+     "pos": [
+      -4,
+      1
+     ],
+     "action": "walk",
+     "to": [
+      3,
+      0.2
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "lily",
+    "move": "pan",
+    "zoom": 1.2
+   }
+  },
+  {
+   "line": "And by the time they figured it out, the royal guards showed up.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "g1",
+     "pos": [
+      -5,
+      0.5
+     ],
+     "action": "run",
+     "to": [
+      -1.2,
+      0.4
+     ],
+     "then": "angry"
+    },
+    {
+     "id": "g2",
+     "pos": [
+      -6,
+      1.4
+     ],
+     "action": "run",
+     "to": [
+      0.8,
+      1
+     ],
+     "then": "angry"
+    },
+    {
+     "id": "boss",
+     "pos": [
+      3,
+      -0.5
+     ],
+     "action": "shock",
+     "face": "g1"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "g1",
+     "move": "whip",
+     "zoom": 1.3
+    },
+    {
+     "shot": "close",
+     "target": "boss",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "boom"
+   ]
+  },
+  {
+   "line": "Rosa got married that night. With every single coin.",
+   "set": "kingdom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -1,
+      0.4
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "lily",
+     "pos": [
+      1.2,
+      0.8
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "at": [
+      0,
+      0
+     ],
+     "lookY": 4,
+     "move": "crane"
+    },
+    {
+     "shot": "medium",
+     "target": "rosa",
+     "move": "push",
+     "target2": "lily"
+    }
+   ]
+  },
+  {
+   "line": "Here's the trick. If you can't hide the target, make five more of it.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -3.5,
+      0.6
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "m1",
+     "pos": [
+      -2.0999999999999996,
+      0.95
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "m2",
+     "pos": [
+      -0.7,
+      0.6
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "m3",
+     "pos": [
+      0.7,
+      0.95
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "m4",
+     "pos": [
+      2.0999999999999996,
+      0.6
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "m5",
+     "pos": [
+      3.5,
+      0.95
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     0,
+     0.7
+    ],
+    "move": "pull",
+    "zoom": 1.9
+   },
+   "text": "DECOYS"
+  },
+  {
+   "line": "That's where bridesmaids come from.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "m2",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "wave"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "m2",
+    "move": "push"
+   }
+  },
+  {
+   "line": "All because one bride made five of her friends wear the exact same dress as her.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -3.75,
+      0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "m1",
+     "pos": [
+      -2.25,
+      0.95
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "m2",
+     "pos": [
+      -0.75,
+      0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "m3",
+     "pos": [
+      0.75,
+      0.95
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "m4",
+     "pos": [
+      2.25,
+      0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "m5",
+     "pos": [
+      3.75,
+      0.95
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      0.7
+     ],
+     "move": "pull",
+     "zoom": 1.9
+    },
+    {
+     "shot": "close",
+     "target": "rosa",
+     "move": "push"
+    }
+   ]
+  }
+ ]
+}

@@ -264,6 +264,43 @@ export const PROPS = {
       m.sphere({ r: 0.035 * k, seg: 6, rings: 4, pos: [e * 0.08 * k, 0.8 * k, 0.66 * k], color: '#ffffff' }); });
     [[0.16, 0.24], [-0.16, 0.24], [0.16, -0.26], [-0.16, -0.26]].forEach(([x, z]) => m.cyl({ h: 0.42 * k, r: 0.055 * k, seg: 6, pos: [x * k, 0.21 * k, z * k], color: '#2e2a2a' }));
   }),
+  sidewalk: (v = 0) => model('sidewalk' + v, (m) => {   // concrete path 2.4 wide x 9.6 long along z, top y 0.12
+    // v0 smooth new, v1 neat cut lines every 1.2 (no cracks), v2 smooth + jagged heat cracks, v3 wet & fresh (darker)
+    m.mat('concrete').box({ size: [2.4, 0.12, 9.6], pos: [0, 0.06, 0], color: v === 3 ? '#9da3a8' : '#c9c6bf' });
+    m.box({ size: [0.14, 0.16, 9.6], pos: [-1.27, 0.08, 0], color: '#8f8b82' }); m.box({ size: [0.14, 0.16, 9.6], pos: [1.27, 0.08, 0], color: '#8f8b82' });
+    if (v === 1) for (let k = -3; k <= 3; k++) m.mat('stone').box({ size: [2.4, 0.02, 0.05], pos: [0, 0.125, k * 1.2], color: '#6e6a63' });
+    if (v === 2) { const r = (i) => ((Math.sin(i * 91.7) * 43758.5) % 1 + 1) % 1;
+      for (let c = 0; c < 5; c++) { let x = -1.1 + r(c) * 0.5, z = -4 + c * 2 + r(c + 7);
+        for (let k = 0; k < 6; k++) { const a = (r(c * 10 + k) - 0.5) * 70; const len = 0.4;
+          m.mat('stone').box({ size: [len, 0.025, 0.075], pos: [x + len / 2, 0.126, z], rot: [0, a, 0], color: '#3a3833' }); x += len * 0.85; z += Math.sin(a * Math.PI / 180) * len * -0.9; } } }
+  }),
+  chimney: (v = 0) => model('chimney' + v, (m) => {     // brick chimney ~7 tall (v1 = short fat 'wrong' one ~2.5)
+    const h = v === 1 ? 2.5 : 7, w = v === 1 ? 1.6 : 0.9;
+    m.mat('brick').box({ size: [w, h, w], pos: [0, h / 2, 0], color: '#a0503a' });
+    for (let y = 0.5; y < h; y += 0.5) m.box({ size: [w + 0.03, 0.04, w + 0.03], pos: [0, y, 0], color: '#7d3c2c' });
+    m.mat('stone').box({ size: [w + 0.3, 0.25, w + 0.3], pos: [0, h + 0.12, 0], color: '#6e6a63' });
+    m.mat('plastic').box({ size: [w - 0.3, 0.05, w - 0.3], pos: [0, h + 0.26, 0], color: '#1c1a18' });
+  }),
+  smoke: (v = 0) => model('smoke' + v, (m) => {         // a puffy smoke column ~3 tall; v0 light grey wisps, v1 thick dark cloud
+    const c = v ? ['#4a4a4e', '#5c5c62', '#3a3a3e'] : ['#d8dadd', '#c4c7cb', '#e8e9eb'];
+    for (let i = 0; i < 11; i++) { const y = 0.3 + i * 0.32, r = (v ? 0.4 : 0.28) + i * (v ? 0.07 : 0.045), sp = 0.3 * (1 + i * 0.25);
+      m.mat(v ? 'stone' : 'glass').sphere({ r, seg: 8, rings: 6, pos: [Math.sin(i * 1.7) * sp, y, Math.cos(i * 2.3) * sp * 0.6], color: c[i % 3] }); }
+  }),
+  fireplace: () => model('fireplace', (m) => {         // big stone hearth with a roaring fire, opening faces +z, ~2.4 wide
+    m.mat('stone').box({ size: [2.6, 2.2, 0.9], pos: [0, 1.1, 0], color: '#8a8378' });
+    m.box({ size: [3.0, 0.25, 1.1], pos: [0, 2.3, 0.05], color: '#6e675c' });
+    m.mat('plastic').box({ size: [1.6, 1.2, 0.2], pos: [0, 0.65, 0.38], color: '#1e1814' });
+    m.mat('bark').cyl({ h: 1.1, r: 0.09, seg: 6, pos: [0, 0.15, 0.45], rot: [0, 0, 90], color: '#5a3a20' });
+    m.mat('plastic').cone({ r: 0.38, h: 0.8, seg: 6, pos: [0, 0.6, 0.47], color: '#ff6a1a', jitter: 0.05 }); m.cone({ r: 0.18, h: 0.45, seg: 5, pos: [-0.2, 0.45, 0.52], color: '#ff4a12' }); m.mat('neon').cone({ r: 0.16, h: 0.45, seg: 5, pos: [0.12, 0.45, 0.58], color: '#b86a10' });
+  }),
+  chest: () => model('chest', (m) => {             // treasure chest ~1 wide, lid open, heaped with gold coins (front = +z)
+    m.mat('wood').box({ size: [1.0, 0.55, 0.65], bevel: 0.03, pos: [0, 0.28, 0], color: '#7a4a24' });
+    m.mat('metal'); for (const x of [-0.38, 0, 0.38]) m.box({ size: [0.07, 0.57, 0.67], pos: [x, 0.28, 0], color: '#e8b830' });
+    m.box({ size: [0.14, 0.16, 0.04], pos: [0, 0.42, 0.34], color: '#e8b830' });
+    m.mat('wood').box({ size: [1.0, 0.08, 0.6], bevel: 0.02, pos: [0, 0.82, -0.47], rot: [-62, 0, 0], color: '#8a5a2c' });
+    m.mat('metal'); for (let i = 0; i < 26; i++) { const a = i * 2.39, r = 0.06 + (i % 7) * 0.05;
+      m.cyl({ h: 0.03, r: 0.07, seg: 8, pos: [Math.cos(a) * r * 1.4, 0.56 + (i % 5) * 0.03 - r * 0.15, Math.sin(a) * r * 0.8], rot: [((i * 37) % 40) - 20, 0, ((i * 53) % 40) - 20], color: i % 3 ? '#f2c230' : '#ffd84a' }); }
+  }),
   goblet: (v = 0) => model('goblet' + v, (m) => {  // drinking cup ~0.35 tall; v0 gold, v1 pewter, v2 wooden mug
     if (v === 2) { m.mat('wood').cyl({ h: 0.3, r: 0.12, seg: 10, pos: [0, 0.15, 0], color: '#8a5a32' });
       m.sphere({ r: 0.07, seg: 6, rings: 4, scale: [0.5, 1, 0.3], pos: [0.15, 0.16, 0], color: '#6e4526' });

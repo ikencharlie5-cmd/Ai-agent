@@ -243,7 +243,7 @@ function terrain(color, r, room, texKind, road) {
 
 // Footprint radius of each prop (at scale 1), so scattered scenery never overlaps.
 const FOOT = { house: 2.8, building: 4, tower: 4.8, castle: 9, mountain: 1, tree: 1.1, pine: 1.4, bush: 0.7, rock: 0.7,
-  bench: 1.1, lamp: 0.4, lighthouse: 2.8, ship: 3, lens: 0.8, firetower: 2.3, carriage: 2, sack: 0.4, bridge: 13, river: 4.5, spiral: 2.4, barn: 4.2, bucket: 0.3, oven: 1.7, loaf: 0.4, ring: 0.3, goblet: 0.15, sheep: 0.5, bell: 0.8, basin: 0.4, pebbles: 0.3, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
+  bench: 1.1, lamp: 0.4, lighthouse: 2.8, ship: 3, lens: 0.8, firetower: 2.3, carriage: 2, sack: 0.4, bridge: 13, river: 4.5, spiral: 2.4, barn: 4.2, bucket: 0.3, oven: 1.7, loaf: 0.4, ring: 0.3, goblet: 0.15, sheep: 0.5, sidewalk: 1.3, chest: 0.6, chimney: 0.6, smoke: 0.3, fireplace: 1.4, bell: 0.8, basin: 0.4, pebbles: 0.3, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
 let taken = [], bobbers = []; // bobbers: props that bounce (pr.bob), e.g. a dancing bridge
 // Is there room for a prop of radius rad at x,z? Mountains may overlap each other a little (ranges), nothing else may.
 function free(type, x, z, rad) {
@@ -470,7 +470,7 @@ function updateScene(i, t, p, probe = false) {
   let spread = 0;
   if (cam.target2 && actors[cam.target2]) { spread = tgt.distanceTo(actors[cam.target2].obj.position); tgt.lerp(actors[cam.target2].obj.position, 0.5); }
   const SHOTS = { wide: [18, 5, 1.4], medium: [5.6, 2.2, 1.35], close: [3.3, 1.9, 1.75], extreme: [2.3, 1.95, 1.9],
-    aerial: [16, 26, 0.5], low: [4.5, 0.5, 1.6], epic: [20, 1.0, 3.5], drone: [22, 13, 1], establishing: [40, 12, 3] };
+    aerial: [16, 26, 0.5], top: [1.6, 8, 0.1], low: [4.5, 0.5, 1.6], epic: [20, 1.0, 3.5], drone: [22, 13, 1], establishing: [40, 12, 3] };
   if (CARTOON) Object.assign(SHOTS, { medium: [5.4, 1.7, 1.2], close: [3.3, 1.55, 1.5], extreme: [2.3, 1.55, 1.55], low: [4.5, 0.5, 1.4] });
   else if (TOON) Object.assign(SHOTS, { medium: [6.2, 2.3, 1.5], close: [4.0, 2.05, 1.95], extreme: [2.9, 2.1, 2.05], low: [5, 0.5, 1.8] }); // big heads
   let [dist, h, look] = SHOTS[cam.shot || 'medium'] || SHOTS.medium;
@@ -478,7 +478,7 @@ function updateScene(i, t, p, probe = false) {
   let fov = { epic: 62, establishing: 55, extreme: 40, close: 44 }[cam.shot] || 48;
   // two-shot of actors standing far apart: back off until both fit
   if (spread && !['epic', 'aerial', 'drone', 'establishing'].includes(cam.shot)) dist = Math.max(dist, spread * (CARTOON ? 2.6 : 2.1) + 2);
-  if (cam.zoom) dist *= cam.zoom;
+  if (cam.zoom) { dist *= cam.zoom; if (cam.shot === 'aerial' || cam.shot === 'top') h = look + (h - look) * cam.zoom; } // overhead shots: zoom brings the camera down too
   // default: camera sits in front of whoever it's following (slightly to the side), so we see faces
   let ang = cam.angle != null ? cam.angle * Math.PI / 180 : (actors[tgtId] ? actors[tgtId].obj.rotation.y : 0) + 0.4;
   const k = ease(cp), fast = 1 - Math.pow(1 - Math.min(1, shotT / 0.35), 3);
@@ -502,6 +502,11 @@ function updateScene(i, t, p, probe = false) {
   if (actors[tgtId]?.obj.userData.head && (cam.shot === 'close' || cam.shot === 'extreme')) {
     const hp = new THREE.Vector3(); actors[tgtId].obj.userData.head.getWorldPosition(hp);
     h += hp.y - look; look = hp.y - 0.05;
+  } else if (actors[tgtId]?.obj.userData.headH && (cam.shot === 'close' || cam.shot === 'extreme') && cam.lookY == null) {
+    // 2D cartoon close-ups: aim from the character's real head height (kids are shorter) and sit the face a bit
+    // above frame centre, so the captions (lower-middle, ~63% down) never cover the face
+    const hy = actors[tgtId].obj.userData.headH * (actors[tgtId].obj.scale?.y || 1) + baseY, nl = hy - (cam.shot === 'extreme' ? 0.1 : 0.24);
+    h += nl - look; look = nl;
   }
   camera.position.set(tgt.x + Math.sin(ang) * dist, h, tgt.z + Math.cos(ang) * dist);
   // brainrot fx: zoom punches (scene start 'boom', and on punch words), shakes

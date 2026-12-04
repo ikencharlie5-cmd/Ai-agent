@@ -1,0 +1,1568 @@
+{
+ "slug": "017-the-tall-chimney",
+ "title": "Why Are Chimneys So Tall?",
+ "hook": "A TOWER... FOR SMOKE?",
+ "description": "Castles used to be full of smoke. Bea built a chimney so tall and skinny the whole court laughed at her. Then the queen came for the biggest feast of the year, and someone stuffed a sack in it.",
+ "moral": "Hot air rises.",
+ "narrator": "Charlie",
+ "look": "cartoon",
+ "music": "beat_sneaky.mp3",
+ "tags": [
+  "castle",
+  "history",
+  "chimney"
+ ],
+ "thumb": {
+  "text": "WHY CHIMNEYS ARE TALL"
+ },
+ "cast": {
+  "bea": {
+   "skin": "#e8b48c",
+   "shirt": "#e8d8b0",
+   "jacket": "#6a8a3a",
+   "pants": "#4a3a2a",
+   "hairStyle": "bun",
+   "hair": "#7a2e14",
+   "height": 0.92
+  },
+  "king": {
+   "skin": "#f2c9a0",
+   "shirt": "#7a2a8a",
+   "jacket": "#d9b24a",
+   "pants": "#3a1f4a",
+   "hair": "#e8e8e8",
+   "hairStyle": "bald",
+   "beard": "#f0f0f0",
+   "crown": true,
+   "height": 1.08
+  },
+  "queen": {
+   "skin": "#a86e4a",
+   "shirt": "#3b6ad6",
+   "dress": "#3b6ad6",
+   "hairStyle": "long",
+   "hair": "#1e1a16",
+   "crown": true,
+   "height": 1.04
+  },
+  "mason": {
+   "skin": "#d9a77a",
+   "shirt": "#8a4a2a",
+   "jacket": "#4a3a30",
+   "pants": "#2a2420",
+   "hairStyle": "bald",
+   "hair": "#5a4a3a",
+   "beard": "#8a7a6a",
+   "height": 1.15
+  },
+  "n1": {
+   "shirt": "#e05aa0",
+   "dress": "#e05aa0",
+   "hairStyle": "bun",
+   "hair": "#5a3a1a",
+   "skin": "#f2c9a0"
+  },
+  "n2": {
+   "shirt": "#3bb36f",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This girl built a chimney so tall the whole castle laughed at her.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "bea",
+     "pos": [
+      -1.4,
+      0.8
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "king",
+     "pos": [
+      3,
+      1.2
+     ],
+     "action": "cheer",
+     "face": "bea"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      1.2,
+      -2.5
+     ],
+     "lookY": 3.8,
+     "move": "pull",
+     "zoom": 2.4
+    },
+    {
+     "shot": "close",
+     "target": "king",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "type": "chimney",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "variant": 0
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "y": 7.3,
+     "variant": 0,
+     "bob": 0.2,
+     "bobHz": 0.8,
+     "grow": 0.1
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "tall"
+   ]
+  },
+  {
+   "line": "And now every chimney on Earth copies her.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "low",
+    "at": [
+     1.8,
+     -3.2
+    ],
+    "lookY": 4.2,
+    "move": "push",
+    "zoom": 3.12
+   },
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "type": "chimney",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "variant": 0
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "y": 7.3,
+     "variant": 0,
+     "bob": 0.2,
+     "bobHz": 0.8,
+     "grow": 0.1
+    }
+   ]
+  },
+  {
+   "line": "Ok so. A thousand years ago, castles had a smoke problem.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly"
+   },
+   "props": []
+  },
+  {
+   "line": "A fire in the middle of the hall, and a hole in the roof.",
+   "set": "room",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.4,
+      -1
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.4,
+      -1
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     0,
+     -3
+    ],
+    "lookY": 1.6,
+    "move": "push",
+    "zoom": 1.5
+   },
+   "props": [
+    {
+     "type": "fireplace",
+     "pos": [
+      0,
+      -5.3
+     ]
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0,
+      -4.9
+     ],
+     "y": 2.2,
+     "variant": 1,
+     "bob": 0.15,
+     "bobHz": 0.6
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -2.5,
+      -3.5
+     ],
+     "y": 1.6,
+     "variant": 1,
+     "bob": 0.12,
+     "bobHz": 0.5
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      2.6,
+      -3.8
+     ],
+     "y": 1.8,
+     "variant": 1,
+     "bob": 0.1,
+     "bobHz": 0.7
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -2.2
+     ]
+    }
+   ]
+  },
+  {
+   "line": "The smoke just hung there. Everybody coughed. All day long.",
+   "set": "room",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -1.6,
+      0
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      1.6,
+      0
+     ],
+     "action": "sad"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "n1",
+    "move": "pan",
+    "target2": "n2"
+   },
+   "props": [
+    {
+     "type": "fireplace",
+     "pos": [
+      0,
+      -5.3
+     ]
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0,
+      -4.9
+     ],
+     "y": 2.2,
+     "variant": 1,
+     "bob": 0.15,
+     "bobHz": 0.6
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -2.5,
+      -3.5
+     ],
+     "y": 1.6,
+     "variant": 1,
+     "bob": 0.12,
+     "bobHz": 0.5
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      2.6,
+      -3.8
+     ],
+     "y": 1.8,
+     "variant": 1,
+     "bob": 0.1,
+     "bobHz": 0.7
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -2.2
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Even the king cried at dinner. Not from sadness. From smoke.",
+   "set": "room",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cry"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "king",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "fireplace",
+     "pos": [
+      0,
+      -5.3
+     ]
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0,
+      -4.9
+     ],
+     "y": 2.2,
+     "variant": 1,
+     "bob": 0.15,
+     "bobHz": 0.6
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -2.5,
+      -3.5
+     ],
+     "y": 1.6,
+     "variant": 1,
+     "bob": 0.12,
+     "bobHz": 0.5
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      2.6,
+      -3.8
+     ],
+     "y": 1.8,
+     "variant": 1,
+     "bob": 0.1,
+     "bobHz": 0.7
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -2.2
+     ]
+    }
+   ],
+   "text": "SMOKE TEARS"
+  },
+  {
+   "line": "Then Bea showed up. A mason's apprentice.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "bea",
+     "pos": [
+      -4,
+      1
+     ],
+     "action": "walk",
+     "to": [
+      -0.6,
+      0.6
+     ],
+     "then": "wave"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "bea",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "type": "chimney",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "She stacked bricks around the fire, all the way up past the roof.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "bea",
+     "pos": [
+      0.2,
+      0.6
+     ],
+     "action": "give"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "bea",
+     "move": "push"
+    },
+    {
+     "shot": "low",
+     "at": [
+      1.8,
+      -3.2
+     ],
+     "lookY": 4.2,
+     "move": "rise",
+     "zoom": 2.6
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "type": "chimney",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "Taller. Skinnier. Taller.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "bea",
+     "pos": [
+      0,
+      0.8
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      1.8,
+      -3.2
+     ],
+     "lookY": 4.2,
+     "move": "crash",
+     "zoom": 2.3400000000000003
+    },
+    {
+     "shot": "close",
+     "target": "bea",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "type": "chimney",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "variant": 0
+    }
+   ],
+   "punch": [
+    "Taller"
+   ]
+  },
+  {
+   "line": "The whole court lost it.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.2,
+      0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0.4
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.2,
+      0.6
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "king",
+    "move": "pan",
+    "zoom": 1.5
+   },
+   "text": "HAHAHA"
+  },
+  {
+   "line": "A tower for smoke? Smoke doesn't need a tower, girl.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mason",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "mason",
+    "move": "push"
+   },
+   "voice": "Callum"
+  },
+  {
+   "line": "Even the king started calling it Bea's silly stick.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "king",
+    "move": "push"
+   }
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "bea",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "bea",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "The queen of the next kingdom was coming for the biggest feast of the year.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "queen",
+     "pos": [
+      0,
+      4
+     ],
+     "action": "walk",
+     "to": [
+      0,
+      0.5
+     ],
+     "then": "wave"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "at": [
+      0,
+      0
+     ],
+     "lookY": 4,
+     "move": "crane"
+    },
+    {
+     "shot": "close",
+     "target": "queen",
+     "move": "push"
+    }
+   ],
+   "punch": [
+    "queen"
+   ]
+  },
+  {
+   "line": "Every fire in the castle got lit, and every hall filled with smoke.",
+   "set": "room",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -1.8,
+      0
+     ],
+     "action": "cry"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      1.8,
+      0
+     ],
+     "action": "sad"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "n1",
+    "move": "pan",
+    "target2": "n2"
+   },
+   "props": [
+    {
+     "type": "fireplace",
+     "pos": [
+      0,
+      -5.3
+     ]
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0,
+      -4.9
+     ],
+     "y": 2.2,
+     "variant": 1,
+     "bob": 0.15,
+     "bobHz": 0.6
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -2.5,
+      -3.5
+     ],
+     "y": 1.6,
+     "variant": 1,
+     "bob": 0.12,
+     "bobHz": 0.5
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      2.6,
+      -3.8
+     ],
+     "y": 1.8,
+     "variant": 1,
+     "bob": 0.1,
+     "bobHz": 0.7
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -2.2
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Except Bea's hall. Clear as a summer day.",
+   "set": "room",
+   "time": "day",
+   "actors": [
+    {
+     "id": "bea",
+     "pos": [
+      0,
+      0.3
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      -3
+     ],
+     "lookY": 1.6,
+     "move": "push",
+     "zoom": 1.5
+    },
+    {
+     "shot": "close",
+     "target": "bea",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "fireplace",
+     "pos": [
+      0,
+      -5.3
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -2.2
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.3,
+      -2.1
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      0.4,
+      -2.2
+     ],
+     "y": 0.78
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "The smoke was flying up her chimney like something was sucking it.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "low",
+    "at": [
+     1.8,
+     -3.2
+    ],
+    "lookY": 4.2,
+    "move": "push",
+    "zoom": 2.8600000000000003
+   },
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "type": "chimney",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "variant": 0
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "y": 7.3,
+     "variant": 0,
+     "bob": 0.2,
+     "bobHz": 0.8,
+     "grow": 0.1
+    }
+   ],
+   "text": "WHOOSH",
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "And the head mason did not like that one bit.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "mason",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "mason",
+    "move": "crash"
+   }
+  },
+  {
+   "line": "So he sneaked up on the roof and stuffed a sack of flour into her chimney.",
+   "set": "kingdom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "mason",
+     "pos": [
+      1.0,
+      -1.8
+     ],
+     "action": "give",
+     "face": "bea"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "mason",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "at": [
+      1.8,
+      -3.2
+     ],
+     "y": 6.6,
+     "lookY": 0.8,
+     "move": "push",
+     "zoom": 1.1
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "type": "chimney",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "variant": 0
+    },
+    {
+     "type": "sack",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "y": 7.1
+    }
+   ]
+  },
+  {
+   "line": "Smoke poured into the hall, right as the queen walked in.",
+   "set": "room",
+   "time": "day",
+   "actors": [
+    {
+     "id": "queen",
+     "pos": [
+      -0.4,
+      1.2
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "king",
+     "pos": [
+      2.2,
+      0.4
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "queen",
+     "move": "push",
+     "target2": "king"
+    },
+    {
+     "shot": "close",
+     "target": "queen",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "fireplace",
+     "pos": [
+      0,
+      -5.3
+     ]
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0,
+      -4.9
+     ],
+     "y": 2.2,
+     "variant": 1,
+     "bob": 0.15,
+     "bobHz": 0.6
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -2.5,
+      -3.5
+     ],
+     "y": 1.6,
+     "variant": 1,
+     "bob": 0.12,
+     "bobHz": 0.5
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      2.6,
+      -3.8
+     ],
+     "y": 1.8,
+     "variant": 1,
+     "bob": 0.1,
+     "bobHz": 0.7
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -2.2
+     ]
+    }
+   ],
+   "fx": [
+    "flash"
+   ],
+   "text": "BRO WHAT"
+  },
+  {
+   "line": "Everyone was coughing. The king was crying again.",
+   "set": "room",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cry"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "king",
+    "move": "shake"
+   },
+   "props": [
+    {
+     "type": "fireplace",
+     "pos": [
+      0,
+      -5.3
+     ]
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0,
+      -4.9
+     ],
+     "y": 2.2,
+     "variant": 1,
+     "bob": 0.15,
+     "bobHz": 0.6
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -2.5,
+      -3.5
+     ],
+     "y": 1.6,
+     "variant": 1,
+     "bob": 0.12,
+     "bobHz": 0.5
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      2.6,
+      -3.8
+     ],
+     "y": 1.8,
+     "variant": 1,
+     "bob": 0.1,
+     "bobHz": 0.7
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -2.2
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Bea climbed the roof, found the sack, and yanked it out.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "bea",
+     "pos": [
+      0.4,
+      0.8
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "bea",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "at": [
+      1.8,
+      -3.2
+     ],
+     "y": 6.6,
+     "lookY": 0.8,
+     "move": "crash",
+     "zoom": 1.1
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "type": "chimney",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "variant": 0
+    },
+    {
+     "type": "sack",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "y": 7.1
+    }
+   ],
+   "punch": [
+    "yanked"
+   ]
+  },
+  {
+   "line": "Whoosh. The smoke shot straight up into the sky.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "low",
+    "at": [
+     1.8,
+     -3.2
+    ],
+    "lookY": 4.2,
+    "move": "crane",
+    "zoom": 2.8600000000000003
+   },
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "type": "chimney",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "variant": 0
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "y": 7.3,
+     "variant": 0,
+     "bob": 0.2,
+     "bobHz": 0.8,
+     "grow": 0.1
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "Whoosh"
+   ]
+  },
+  {
+   "line": "And the flour came down on the head mason. All of it.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "mason",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock",
+     "look": {
+      "skin": "#f4f2ee",
+      "hair": "#ffffff",
+      "beard": "#ffffff",
+      "shirt": "#ffffff",
+      "jacket": "#ffffff",
+      "pants": "#e8e8e8"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "mason",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "mason",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "flash"
+   ],
+   "text": "LOL"
+  },
+  {
+   "line": "Here's why it works. Hot smoke is lighter than air, so it rises.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "low",
+    "at": [
+     1.8,
+     -3.2
+    ],
+    "lookY": 4.2,
+    "move": "rise",
+    "zoom": 2.6
+   },
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "type": "chimney",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "variant": 0
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "y": 7.3,
+     "variant": 0,
+     "bob": 0.2,
+     "bobHz": 0.8,
+     "grow": 0.1
+    }
+   ],
+   "text": "HOT AIR RISES"
+  },
+  {
+   "line": "A tall skinny chimney gives it a fast road up, and pulls fresh air in behind it.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      1.8,
+      -3.2
+     ],
+     "lookY": 4.2,
+     "move": "push",
+     "zoom": 2.6
+    },
+    {
+     "shot": "close",
+     "at": [
+      1.8,
+      -3.2
+     ],
+     "y": 6.6,
+     "lookY": 1.4,
+     "move": "push",
+     "zoom": 1.4
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "type": "chimney",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "variant": 0
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "y": 7.3,
+     "variant": 0,
+     "bob": 0.2,
+     "bobHz": 0.8,
+     "grow": 0.1
+    }
+   ]
+  },
+  {
+   "line": "Taller chimney, stronger pull.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "bea",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "bea",
+    "move": "push"
+   },
+   "text": "TALLER = STRONGER"
+  },
+  {
+   "line": "The queen ordered a tall chimney for every castle she owned.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "queen",
+     "pos": [
+      -1.2,
+      0.4
+     ],
+     "action": "cheer",
+     "face": "bea"
+    },
+    {
+     "id": "bea",
+     "pos": [
+      1.4,
+      0.6
+     ],
+     "action": "happy",
+     "face": "queen"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "queen",
+     "move": "push",
+     "target2": "bea"
+    },
+    {
+     "shot": "close",
+     "target": "bea",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "type": "chimney",
+     "pos": [
+      4.2,
+      -3.2
+     ],
+     "variant": 0
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      4.2,
+      -3.2
+     ],
+     "y": 7.3,
+     "variant": 0,
+     "bob": 0.2,
+     "bobHz": 0.8,
+     "grow": 0.1
+    }
+   ]
+  },
+  {
+   "line": "All because one girl built a chimney so tall the whole castle laughed at her.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "bea",
+     "pos": [
+      -1.4,
+      0.8
+     ],
+     "action": "smile"
+    },
+    {
+     "id": "king",
+     "pos": [
+      3,
+      1.2
+     ],
+     "action": "happy",
+     "face": "bea"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "at": [
+      0.5,
+      -2
+     ],
+     "lookY": 4,
+     "move": "crane",
+     "zoom": 0.9
+    },
+    {
+     "shot": "close",
+     "target": "bea",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      0,
+      -3.5
+     ]
+    },
+    {
+     "type": "chimney",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "variant": 0
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      1.8,
+      -3.2
+     ],
+     "y": 7.3,
+     "variant": 0,
+     "bob": 0.2,
+     "bobHz": 0.8,
+     "grow": 0.1
+    }
+   ]
+  }
+ ]
+}
