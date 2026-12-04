@@ -28,9 +28,32 @@ export function buildTiming(dir, story, { silent = false } = {}) {
     scenes.push({ start: wi === 0 ? 0 : first.start - 0.1, wordCount: n });
     wi += n;
   }
-  const end = words[words.length - 1].end + 1.0;
+  const end = words[words.length - 1].end + 0.5;
   scenes.forEach((s, i) => (s.end = scenes[i + 1]?.start ?? end));
+  // punch words: scene "punch": ["word", ...] → zoom punch + boom at the moment that word is said
+  let w0 = 0;
+  story.scenes.forEach((sc, i) => {
+    const n = scenes[i].wordCount, norm = (x) => x.toLowerCase().replace(/[^a-z0-9']/g, '');
+    const want = [].concat(sc.punch || []).map(norm);
+    scenes[i].punches = words.slice(w0, w0 + n).filter((w) => want.includes(norm(w.word))).map((w) => w.start);
+    w0 += n;
+  });
   return { words, scenes, end };
+}
+
+// Sound-effect cues for the brainrot mix: scene fx 'boom' | 'whoosh' | 'ding' | 'flash' (→ hit) + punch words (→ boom).
+export function sfxCues(story, timing) {
+  const cues = [];
+  story.scenes.forEach((sc, i) => {
+    const t = timing.scenes[i].start, fx = [].concat(sc.fx || []);
+    if (fx.includes('boom')) cues.push({ t, kind: 'boom' });
+    if (fx.includes('whoosh')) cues.push({ t: Math.max(0, t - 0.15), kind: 'whoosh' });
+    if (fx.includes('ding')) cues.push({ t, kind: 'ding' });
+    if (fx.includes('flash') && !fx.includes('boom')) cues.push({ t, kind: 'hit' });
+    for (const pt of timing.scenes[i].punches || []) cues.push({ t: pt, kind: 'boom' });
+    for (const c of [].concat(sc.sfx || [])) cues.push({ t: t + (c.at || 0), kind: c.kind || c });
+  });
+  return cues;
 }
 
 function wordsFromAlignment(al) {

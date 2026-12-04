@@ -1,13 +1,14 @@
 {
-  "updated": "2026-12-04T00:35:11.551Z",
+  "updated": "2026-12-04T00:55:44.386Z",
   "channel": {
     "name": "TBD",
-    "niche": "Low-poly 3D story shorts: short moral / emotional stories with a twist"
+    "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "idle",
-    "msg": "002-the-janitor rendered (41.6s, George + Liam + Bill). Not posted: needs Composio YouTube connection.",
-    "time": "2026-12-04T00:35:10.782Z"
+    "step": "voice",
+    "video": "003-the-sandwich",
+    "msg": "Recording voice: Adam narrates (fast), Callum boss, Liam king",
+    "time": "2026-12-04T00:55:28.150Z"
   },
   "totals": {
     "views": 0,
@@ -15,6 +16,69 @@
     "posted": 0
   },
   "videos": [
+    {
+      "slug": "003-the-sandwich",
+      "title": "He got fired for ONE free sandwich… 20 years later an army showed up",
+      "hook": "FIRED FOR ONE SANDWICH",
+      "moral": "Feed the hungry kid. He might be a king.",
+      "status": "voiced",
+      "scenes": 25,
+      "script": "This man got fired for giving away ONE sandwich. Meet Gus. Best sandwich maker in the entire city. People flew in from three countries just to take one bite. Then one rainy night, a tiny kid shows up. No money. Just vibes. Bro was so hungry his stomach was doing beatbox. Gus looks left. Gus looks right. And slides him the biggest sandwich ever made. But guess who was watching from the kitchen. You're fired! Get out of my restaurant! Gus loses everything. His job. His apron. His dignity. So he sells sandwiches off a crate in the middle of the desert. For twenty years. Zero customers. Just rocks. But that's not even the crazy part. One morning, a giant army marches over the hill. Gus thinks, this is it. Sandwich man is done. Then the leader steps forward. It's the kid from the rainy night. Except now, he's a KING. You fed me when nobody else would. That sandwich powered twenty years of pure grinding. Now Gus is the Royal Sandwich Chef of the entire kingdom. His kitchen is literally the size of a stadium. And the old boss? He shows up begging for a job. Gus just smiles. Sorry. We only hire people who share. Feed the hungry kid. He might be a king. And it all started with one sandwich.",
+      "thumb": null,
+      "video": null,
+      "stills": [
+        "videos/003-the-sandwich/scene01a.jpg",
+        "videos/003-the-sandwich/scene01b.jpg",
+        "videos/003-the-sandwich/scene02a.jpg",
+        "videos/003-the-sandwich/scene02b.jpg",
+        "videos/003-the-sandwich/scene03.jpg",
+        "videos/003-the-sandwich/scene04a.jpg",
+        "videos/003-the-sandwich/scene04b.jpg",
+        "videos/003-the-sandwich/scene05.jpg",
+        "videos/003-the-sandwich/scene06a.jpg",
+        "videos/003-the-sandwich/scene06b.jpg",
+        "videos/003-the-sandwich/scene07.jpg",
+        "videos/003-the-sandwich/scene08.jpg",
+        "videos/003-the-sandwich/scene09a.jpg",
+        "videos/003-the-sandwich/scene09b.jpg",
+        "videos/003-the-sandwich/scene10a.jpg",
+        "videos/003-the-sandwich/scene10b.jpg",
+        "videos/003-the-sandwich/scene11a.jpg",
+        "videos/003-the-sandwich/scene11b.jpg",
+        "videos/003-the-sandwich/scene12.jpg",
+        "videos/003-the-sandwich/scene13.jpg",
+        "videos/003-the-sandwich/scene14a.jpg",
+        "videos/003-the-sandwich/scene14b.jpg",
+        "videos/003-the-sandwich/scene15.jpg",
+        "videos/003-the-sandwich/scene16.jpg",
+        "videos/003-the-sandwich/scene17a.jpg",
+        "videos/003-the-sandwich/scene17b.jpg",
+        "videos/003-the-sandwich/scene18.jpg",
+        "videos/003-the-sandwich/scene19.jpg",
+        "videos/003-the-sandwich/scene20a.jpg",
+        "videos/003-the-sandwich/scene20b.jpg",
+        "videos/003-the-sandwich/scene21.jpg",
+        "videos/003-the-sandwich/scene22a.jpg",
+        "videos/003-the-sandwich/scene22b.jpg",
+        "videos/003-the-sandwich/scene23.jpg",
+        "videos/003-the-sandwich/scene24.jpg",
+        "videos/003-the-sandwich/scene25.jpg"
+      ],
+      "created": "2026-12-04T00:00:00Z",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "First video in the new style Charlie asked for: grander scenes, characters spread out, much longer, brainrot energy instead of a gentle kids' drama. Took the 'waiter fired for feeding a kid' idea and escalated it absurdly (desert exile, an army, the kid is a king, karma for the boss), with a loop ending back to 'one sandwich'. 25 scenes, 223 words, narrator Adam (brash, opinionated) at speed 1.12 — a contrast to George in 002 so we can compare. Callum voices the boss, Liam the grown-up king. Uses the city skyline, desert mesas and kingdom castle sets, epic/establishing/drone shots, jump-cut camera arrays, booms, flashes, stickers.",
+      "status_label": "voiced"
+    },
     {
       "slug": "002-the-janitor",
       "title": "He mocked the janitor… then learned who paid his school fees",
@@ -84,6 +148,18 @@
   ],
   "learnings": [],
   "log": [
+    {
+      "time": "2026-12-04T00:55:28.150Z",
+      "step": "voice",
+      "video": "003-the-sandwich",
+      "msg": "Recording voice: Adam narrates (fast), Callum boss, Liam king"
+    },
+    {
+      "time": "2026-12-04T00:53:26.361Z",
+      "step": "script",
+      "video": "003-the-sandwich",
+      "msg": "Writing 003 in the new brainrot / epic style"
+    },
     {
       "time": "2026-12-04T00:35:10.782Z",
       "step": null,

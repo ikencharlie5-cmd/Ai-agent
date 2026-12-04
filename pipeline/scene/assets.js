@@ -129,6 +129,34 @@ export const PROPS = {
     m.box({ size: [1.05, 2.1, 0.08], bevel: 0.02, pos: [0, 1.05, 0.04], color: '#6b4527' });
     m.mat('metal').sphere({ r: 0.05, seg: 6, pos: [0.38, 1.05, 0.1], color: '#d9b24a' });
   }),
+  // ---- grand backdrop pieces (placed far away, scaled up) ----
+  mountain: (v = 0) => model('mountain' + v, (m) => {
+    const [base, mid, cap] = [['#5d7a4a', '#7c8a6a', '#f4f6fa'], ['#6e6f78', '#8a8b94', '#f4f6fa'], ['#4f6b45', '#66804f', '#7c9a5c'], ['#c7834f', '#d99a5c', '#e8b878']][v % 4];
+    m.mat('stone').cone({ r: 1, h: 1.6, seg: 6, pos: [0, 0.8, 0], color: base, jitter: 0.08, seed: v + 1, smooth: false });
+    m.cone({ r: 0.62, h: 1.1, seg: 5, pos: [0.45, 0.55, 0.25], color: mid, jitter: 0.06, seed: v + 5, smooth: false });
+    m.cone({ r: 0.32, h: 0.5, seg: 6, pos: [0, 1.36, 0], color: cap, smooth: false });
+  }),
+  tower: (v = 0) => model('tower' + v, (m) => {
+    const r = rng(v + 41), h = 26 + Math.floor(r() * 4) * 6, c = ['#8fa3b8', '#b8c4d0', '#6f7f94', '#c7bfb0'][v % 4];
+    m.mat('concrete').box({ size: [6, h, 6], pos: [0, h / 2, 0], color: c });
+    m.box({ size: [4.4, 6, 4.4], pos: [0, h + 3, 0], color: shade(c, 0.85) });
+    m.mat('metal').cyl({ h: 7, r: 0.15, seg: 4, pos: [0, h + 9.5, 0], color: '#cfd4da' });
+    m.mat('neon').sphere({ r: 0.35, seg: 5, pos: [0, h + 13, 0], color: '#ff5050' });
+    for (let y = 2; y < h - 1; y += 3) {
+      m.box({ size: [6.1, 0.9, 6.1], pos: [0, y, 0], color: r() > 0.4 ? '#ffd890' : '#3a4a60' });
+    }
+  }),
+  castle: () => model('castle', (m) => {
+    m.mat('stone').box({ size: [10, 7, 7], pos: [0, 3.5, 0], color: '#a9a39a' });
+    m.box({ size: [4.5, 12, 4.5], pos: [0, 6, 0], color: '#b5afa5' });
+    m.mat('shingles').cone({ r: 3.4, h: 5, seg: 6, pos: [0, 14.5, 0], color: '#4a5a9a' });
+    for (const [x, z] of [[-5, -3.5], [5, -3.5], [-5, 3.5], [5, 3.5]]) {
+      m.mat('stone').cyl({ h: 10, r: 1.4, seg: 6, pos: [x, 5, z], color: '#9d978d' });
+      m.mat('shingles').cone({ r: 1.8, h: 3.2, seg: 6, pos: [x, 11.6, z], color: '#4a5a9a' });
+    }
+    m.mat('wood').box({ size: [2.4, 3.6, 0.2], pos: [0, 1.8, 3.55], color: '#5a3a22' });
+    m.mat('neon'); for (const x of [-3, 3]) m.box({ size: [0.8, 1.2, 0.1], pos: [x, 5, 3.55], color: '#ffd890' });
+  }),
   cloud: (v = 0) => model('cloud' + v, (m) => {
     [[0, 0, 0, 1.6], [1.5, -0.2, 0.2, 1.1], [-1.4, -0.25, 0, 1.15], [0.6, 0.6, -0.2, 1.0]].forEach(([x, y, z, s], i) =>
       m.sphere({ r: s, seg: 8, rings: 5, pos: [x, y, z], color: '#ffffff', jitter: 0.08, seed: v + i, smooth: false }));

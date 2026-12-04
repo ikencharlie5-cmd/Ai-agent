@@ -1,0 +1,1140 @@
+{
+ "slug": "003-the-sandwich",
+ "title": "He got fired for ONE free sandwich\u2026 20 years later an army showed up",
+ "hook": "FIRED FOR ONE SANDWICH",
+ "moral": "Feed the hungry kid. He might be a king.",
+ "narrator": "Adam",
+ "voice_speed": 1.12,
+ "cast": {
+  "gus": {
+   "shirt": "#f2f2f2",
+   "pants": "#3a3a44",
+   "hair": "#4a3020",
+   "hairStyle": "short",
+   "skin": "#e3b48c",
+   "jacket": "#c0392b",
+   "height": 1.1
+  },
+  "boss": {
+   "shirt": "#2a2a33",
+   "pants": "#1e1e24",
+   "hair": "#1e1a16",
+   "hairStyle": "bald",
+   "beard": "#1e1a16",
+   "skin": "#f2c9a0",
+   "height": 1.15,
+   "jacket": "#7a1a1a"
+  },
+  "pip": {
+   "shirt": "#7a8a99",
+   "pants": "#4a4a55",
+   "hair": "#e0b050",
+   "hairStyle": "spiky",
+   "skin": "#c98e62",
+   "height": 0.8
+  },
+  "king": {
+   "shirt": "#7a2a8a",
+   "pants": "#2a1a3a",
+   "hair": "#e0b050",
+   "hairStyle": "spiky",
+   "skin": "#c98e62",
+   "height": 1.15,
+   "jacket": "#d9b24a"
+  },
+  "c1": {
+   "shirt": "#3bb36f",
+   "hairStyle": "long",
+   "hair": "#2a1a10"
+  },
+  "c2": {
+   "shirt": "#e0a030",
+   "hairStyle": "cap",
+   "capColor": "#3d7dd6"
+  },
+  "c3": {
+   "shirt": "#d63d8a",
+   "hairStyle": "bun",
+   "height": 0.85
+  }
+ },
+ "scenes": [
+  {
+   "line": "This man got fired for giving away ONE sandwich.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad",
+     "yaw": 0.2
+    },
+    {
+     "id": "boss",
+     "pos": [
+      2.2,
+      -3.5
+     ],
+     "action": "point",
+     "face": "gus"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "gus",
+     "target2": "boss",
+     "angle": 15,
+     "move": "crash"
+    },
+    {
+     "shot": "close",
+     "target": "gus",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "one"
+   ]
+  },
+  {
+   "line": "Meet Gus. Best sandwich maker in the entire city.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "establishing",
+     "target": "gus",
+     "move": "fly"
+    },
+    {
+     "shot": "close",
+     "target": "gus",
+     "move": "whip"
+    }
+   ]
+  },
+  {
+   "line": "People flew in from three countries just to take one bite.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "give",
+     "yaw": 0.3
+    },
+    {
+     "id": "c1",
+     "pos": [
+      3,
+      2.5
+     ],
+     "action": "cheer",
+     "face": "gus"
+    },
+    {
+     "id": "c2",
+     "pos": [
+      -3,
+      3
+     ],
+     "action": "happy",
+     "face": "gus"
+    },
+    {
+     "id": "c3",
+     "pos": [
+      1,
+      5
+     ],
+     "action": "jump",
+     "face": "gus"
+    }
+   ],
+   "camera": {
+    "shot": "drone",
+    "target": "gus",
+    "move": "orbit"
+   },
+   "text": "5 STAR",
+   "textColor": "#3bff6f"
+  },
+  {
+   "line": "Then one rainy night, a tiny kid shows up. No money. Just vibes.",
+   "set": "night_city",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      5,
+      4
+     ],
+     "to": [
+      1.5,
+      1.5
+     ],
+     "action": "walk",
+     "then": "sad"
+    },
+    {
+     "id": "gus",
+     "pos": [
+      -1.5,
+      -0.5
+     ],
+     "action": "idle",
+     "face": "pip"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "pip",
+     "move": "pan"
+    },
+    {
+     "shot": "close",
+     "target": "pip",
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Bro was so hungry his stomach was doing beatbox.",
+   "set": "night_city",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "pip",
+    "move": "shake"
+   },
+   "fx": [
+    "shake"
+   ],
+   "text": "STOMACH BEATBOX"
+  },
+  {
+   "line": "Gus looks left. Gus looks right.",
+   "set": "night_city",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think",
+     "yaw": 0.6
+    },
+    {
+     "id": "pip",
+     "pos": [
+      3,
+      1.5
+     ],
+     "action": "sad",
+     "face": "gus"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "gus",
+     "angle": -30,
+     "move": "whip"
+    },
+    {
+     "shot": "close",
+     "target": "gus",
+     "angle": 60,
+     "move": "whip"
+    }
+   ]
+  },
+  {
+   "line": "And slides him the biggest sandwich ever made.",
+   "set": "night_city",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      -0.8,
+      0
+     ],
+     "action": "give",
+     "face": "pip"
+    },
+    {
+     "id": "pip",
+     "pos": [
+      0.9,
+      1.2
+     ],
+     "action": "happy",
+     "face": "gus"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "gus",
+     "target2": "pip",
+     "angle": 0,
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      0,
+      0.55
+     ],
+     "scale": 0.6
+    }
+   ],
+   "fx": [
+    "flash"
+   ],
+   "punch": [
+    "biggest"
+   ]
+  },
+  {
+   "line": "But guess who was watching from the kitchen.",
+   "set": "night_city",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "low",
+     "target": "boss",
+     "move": "dolly"
+    }
+   ],
+   "fx": [
+    "zoom",
+    "red"
+   ]
+  },
+  {
+   "line": "You're fired! Get out of my restaurant!",
+   "set": "night_city",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point",
+     "face": "gus"
+    },
+    {
+     "id": "gus",
+     "pos": [
+      2.6,
+      2.2
+     ],
+     "action": "shock",
+     "face": "boss"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "boss",
+     "move": "crash"
+    },
+    {
+     "shot": "close",
+     "target": "gus",
+     "move": "shake"
+    }
+   ],
+   "voice": "Callum",
+   "fx": [
+    "boom",
+    "shake"
+   ],
+   "text": "FIRED"
+  },
+  {
+   "line": "Gus loses everything. His job. His apron. His dignity.",
+   "set": "night_city",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sit_sad"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "gus",
+     "move": "push"
+    },
+    {
+     "shot": "aerial",
+     "target": "gus",
+     "move": "rise"
+    }
+   ],
+   "fx": [
+    "mono"
+   ],
+   "props": [
+    {
+     "type": "bench",
+     "pos": [
+      0,
+      -0.35
+     ]
+    }
+   ]
+  },
+  {
+   "line": "So he sells sandwiches off a crate in the middle of the desert.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle",
+     "yaw": 0.3
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "target": "gus",
+     "move": "crane"
+    },
+    {
+     "shot": "medium",
+     "target": "gus",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      0.9,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "line": "For twenty years. Zero customers. Just rocks.",
+   "set": "desert",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sit_sad",
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "gus",
+    "move": "orbit"
+   },
+   "props": [
+    {
+     "type": "crate",
+     "pos": [
+      0.9,
+      0.4
+     ]
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -2,
+      1
+     ]
+    }
+   ],
+   "text": "0 CUSTOMERS"
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "desert",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think",
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "gus",
+    "move": "crash"
+   },
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "One morning, a giant army marches over the hill.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "s1",
+     "pos": [
+      -6,
+      -14
+     ],
+     "action": "walk",
+     "look": {
+      "shirt": "#8a2a2a",
+      "pants": "#3a2a2a",
+      "jacket": "#d9b24a",
+      "hairStyle": "cap",
+      "capColor": "#6a1a1a",
+      "skin": "#c98e62",
+      "height": 1.05
+     },
+     "to": [
+      -4,
+      -6
+     ],
+     "then": "idle"
+    },
+    {
+     "id": "s2",
+     "pos": [
+      -2,
+      -15
+     ],
+     "action": "walk",
+     "look": {
+      "shirt": "#8a2a2a",
+      "pants": "#3a2a2a",
+      "jacket": "#d9b24a",
+      "hairStyle": "cap",
+      "capColor": "#6a1a1a",
+      "skin": "#c98e62",
+      "height": 1.05
+     },
+     "to": [
+      -1.3,
+      -7
+     ],
+     "then": "idle"
+    },
+    {
+     "id": "s3",
+     "pos": [
+      2,
+      -15
+     ],
+     "action": "walk",
+     "look": {
+      "shirt": "#8a2a2a",
+      "pants": "#3a2a2a",
+      "jacket": "#d9b24a",
+      "hairStyle": "cap",
+      "capColor": "#6a1a1a",
+      "skin": "#c98e62",
+      "height": 1.05
+     },
+     "to": [
+      1.3,
+      -7
+     ],
+     "then": "idle"
+    },
+    {
+     "id": "s4",
+     "pos": [
+      6,
+      -14
+     ],
+     "action": "walk",
+     "look": {
+      "shirt": "#8a2a2a",
+      "pants": "#3a2a2a",
+      "jacket": "#d9b24a",
+      "hairStyle": "cap",
+      "capColor": "#6a1a1a",
+      "skin": "#c98e62",
+      "height": 1.05
+     },
+     "to": [
+      4,
+      -6
+     ],
+     "then": "idle"
+    },
+    {
+     "id": "s5",
+     "pos": [
+      0,
+      -17
+     ],
+     "action": "walk",
+     "look": {
+      "shirt": "#8a2a2a",
+      "pants": "#3a2a2a",
+      "jacket": "#d9b24a",
+      "hairStyle": "cap",
+      "capColor": "#6a1a1a",
+      "skin": "#c98e62",
+      "height": 1.05
+     },
+     "to": [
+      0,
+      -9
+     ],
+     "then": "idle"
+    },
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      2
+     ],
+     "action": "shock",
+     "yaw": 3.14,
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "target": "gus",
+     "angle": 0,
+     "move": "push"
+    },
+    {
+     "shot": "low",
+     "target": "s5",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "army"
+   ],
+   "text": "BRO WHAT"
+  },
+  {
+   "line": "Gus thinks, this is it. Sandwich man is done.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock",
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "gus",
+    "move": "crash"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "Then the leader steps forward.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      -6
+     ],
+     "to": [
+      0,
+      -1.2
+     ],
+     "action": "walk",
+     "then": "idle"
+    },
+    {
+     "id": "s1",
+     "pos": [
+      -3,
+      -6
+     ],
+     "action": "idle",
+     "look": {
+      "shirt": "#8a2a2a",
+      "pants": "#3a2a2a",
+      "jacket": "#d9b24a",
+      "hairStyle": "cap",
+      "capColor": "#6a1a1a",
+      "skin": "#c98e62",
+      "height": 1.05
+     }
+    },
+    {
+     "id": "s2",
+     "pos": [
+      3,
+      -6
+     ],
+     "action": "idle",
+     "look": {
+      "shirt": "#8a2a2a",
+      "pants": "#3a2a2a",
+      "jacket": "#d9b24a",
+      "hairStyle": "cap",
+      "capColor": "#6a1a1a",
+      "skin": "#c98e62",
+      "height": 1.05
+     }
+    },
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      1.8
+     ],
+     "action": "shock",
+     "face": "king",
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "low",
+    "target": "king",
+    "angle": 0,
+    "move": "push"
+   }
+  },
+  {
+   "line": "It's the kid from the rainy night. Except now, he's a KING.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "king",
+     "move": "crash"
+    },
+    {
+     "shot": "epic",
+     "target": "king",
+     "move": "crane"
+    }
+   ],
+   "fx": [
+    "flash",
+    "boom"
+   ],
+   "punch": [
+    "king"
+   ],
+   "text": "NO WAY",
+   "textColor": "#ffd83b"
+  },
+  {
+   "line": "You fed me when nobody else would.",
+   "set": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "face": "gus"
+    },
+    {
+     "id": "gus",
+     "pos": [
+      2.2,
+      1.6
+     ],
+     "action": "cry",
+     "face": "king",
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "king",
+    "move": "push"
+   },
+   "voice": "Liam"
+  },
+  {
+   "line": "That sandwich powered twenty years of pure grinding.",
+   "set": "desert",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "king",
+    "move": "spin"
+   },
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Now Gus is the Royal Sandwich Chef of the entire kingdom.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cheer",
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd",
+      "shirt": "#ffffff",
+      "jacket": "#d9b24a"
+     }
+    },
+    {
+     "id": "king",
+     "pos": [
+      2,
+      -2.5
+     ],
+     "action": "happy",
+     "face": "gus"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "target": "gus",
+     "angle": 0,
+     "move": "crane"
+    },
+    {
+     "shot": "medium",
+     "target": "gus",
+     "target2": "king",
+     "angle": 0,
+     "move": "push"
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "His kitchen is literally the size of a stadium.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "jump",
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd",
+      "shirt": "#ffffff",
+      "jacket": "#d9b24a"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "establishing",
+    "target": "gus",
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      -2
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      -2
+     ]
+    },
+    {
+     "type": "campfire",
+     "pos": [
+      0,
+      -4
+     ]
+    }
+   ]
+  },
+  {
+   "line": "And the old boss? He shows up begging for a job.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      6,
+      5
+     ],
+     "to": [
+      2,
+      1.5
+     ],
+     "action": "walk",
+     "then": "sad"
+    },
+    {
+     "id": "gus",
+     "pos": [
+      -1,
+      -0.5
+     ],
+     "action": "idle",
+     "face": "boss",
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd",
+      "shirt": "#ffffff",
+      "jacket": "#d9b24a"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "target": "boss",
+     "move": "pan"
+    },
+    {
+     "shot": "close",
+     "target": "boss",
+     "move": "push"
+    }
+   ],
+   "text": "KARMA",
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Gus just smiles. Sorry. We only hire people who share.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile",
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd",
+      "shirt": "#ffffff",
+      "jacket": "#d9b24a"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "gus",
+    "move": "push"
+   },
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "share"
+   ]
+  },
+  {
+   "line": "Feed the hungry kid. He might be a king.",
+   "set": "kingdom",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      -1.3,
+      0
+     ],
+     "action": "wave",
+     "yaw": 0.3
+    },
+    {
+     "id": "gus",
+     "pos": [
+      1.3,
+      -0.8
+     ],
+     "action": "wave",
+     "yaw": -0.3,
+     "look": {
+      "beard": "#cfcfcf",
+      "hair": "#bdbdbd",
+      "shirt": "#ffffff",
+      "jacket": "#d9b24a"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "epic",
+    "target": "king",
+    "target2": "gus",
+    "angle": 0,
+    "move": "crane"
+   }
+  },
+  {
+   "line": "And it all started with one sandwich.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "give"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "gus",
+    "move": "crash"
+   },
+   "fx": [
+    "flash"
+   ]
+  }
+ ]
+}

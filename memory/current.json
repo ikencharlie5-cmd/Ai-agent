@@ -1,5 +1,6 @@
 {
-  "step": "idle",
-  "msg": "002-the-janitor rendered (41.6s, George + Liam + Bill). Not posted: needs Composio YouTube connection.",
-  "time": "2026-12-04T00:35:10.782Z"
+  "step": "voice",
+  "video": "003-the-sandwich",
+  "msg": "Recording voice: Adam narrates (fast), Callum boss, Liam king",
+  "time": "2026-12-04T00:55:28.150Z"
 }

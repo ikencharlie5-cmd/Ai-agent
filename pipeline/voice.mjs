@@ -65,7 +65,7 @@ export async function makeVoice(dir) {
     const res = await proxyFetch(`${API}/text-to-speech/${g.voice.id}/with-timestamps`, {
       method: 'POST',
       headers: { 'xi-api-key': key, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ text: g.text, model_id: cfg.voice.model_id || 'eleven_multilingual_v2', voice_settings: cfg.voice.settings }),
+      body: JSON.stringify({ text: g.text, model_id: cfg.voice.model_id || 'eleven_multilingual_v2', voice_settings: { ...cfg.voice.settings, ...(story.voice_speed ? { speed: story.voice_speed } : {}) } }),
     });
     if (!res.ok) throw new Error(`ElevenLabs ${res.status}: ${await res.text()}`);
     const data = await res.json();

@@ -23,19 +23,20 @@ renderer.outputColorSpace = THREE.SRGBColorSpace;
 
 const out = document.createElement('canvas'); out.width = W; out.height = H;
 const ctx = out.getContext('2d'); ctx.imageSmoothingEnabled = false; document.body.appendChild(out);
-const camera = new THREE.PerspectiveCamera(48, LW / LH, 0.1, 500);
+const camera = new THREE.PerspectiveCamera(48, LW / LH, 0.1, 1200);
 
 const rt = new THREE.WebGLRenderTarget(LW, LH, { minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter, type: THREE.HalfFloatType });
 const postScene = new THREE.Scene(), postCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
 const postMat = new THREE.ShaderMaterial({
-  uniforms: { tex: { value: rt.texture }, levels: { value: COLOR_LEVELS }, warm: { value: 0 } },
+  uniforms: { tex: { value: rt.texture }, levels: { value: COLOR_LEVELS }, warm: { value: 0 }, mono: { value: 0 }, tint: { value: new THREE.Vector3(0, 0, 0) } },
   vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
-  fragmentShader: `uniform sampler2D tex; uniform float levels, warm; varying vec2 vUv;
+  fragmentShader: `uniform sampler2D tex; uniform float levels, warm, mono; uniform vec3 tint; varying vec2 vUv;
     float bayer(vec2 p){ int x = int(mod(p.x, 4.0)), y = int(mod(p.y, 4.0));
       float m[16] = float[16](0.,8.,2.,10.,12.,4.,14.,6.,3.,11.,1.,9.,15.,7.,13.,5.); return m[y*4+x] / 16.0 - 0.5; }
     vec3 toSRGB(vec3 c){ return mix(c * 12.92, 1.055 * pow(c, vec3(1.0/2.4)) - 0.055, step(0.0031308, c)); }
     void main(){ vec3 c = toSRGB(max(texture2D(tex, vUv).rgb, 0.0));
       c += vec3(warm, warm * 0.4, -warm * 0.6);
+      c = mix(c, vec3(dot(c, vec3(0.3, 0.59, 0.11))), mono); c = mix(c, tint, length(tint) > 0.0 ? 0.35 : 0.0);
       vec2 d = vUv - 0.5; c *= 1.0 - 0.28 * smoothstep(0.3, 0.8, length(d * vec2(0.5625, 1.0)) * 1.5);
       c = floor(c * (levels - 1.0) + 0.5 + bayer(gl_FragCoord.xy)) / (levels - 1.0);
       gl_FragColor = vec4(clamp(c, 0.0, 1.0), 1.0); }`,
@@ -77,7 +78,7 @@ function paint(kind, repeat = 1) {
 
 // ---------- sky dome ----------
 function skyDome(top, bottom) {
-  const geo = new THREE.SphereGeometry(300, 16, 8);
+  const geo = new THREE.SphereGeometry(700, 16, 8);
   const m = new THREE.ShaderMaterial({
     side: THREE.BackSide, depthWrite: false, fog: false,
     uniforms: { top: { value: new THREE.Color(top) }, bot: { value: new THREE.Color(bottom) } },
@@ -95,15 +96,22 @@ const TIMES = {
   rain:   { top: '#6c7684', bot: '#b0b8c2', fog: '#a9b1bb', sun: '#e6ecf2', sunI: 1.0, hemiS: '#c9d2dc', hemiG: '#4a4f45', hemiI: 1.2, warm: -0.01, sunPos: [6, 20, 6], night: false },
   indoor: { top: '#2a2a2a', bot: '#2a2a2a', fog: '#2a2420', sun: '#ffe2b8', sunI: 2.0, hemiS: '#ffe9cc', hemiG: '#6a5040', hemiI: 1.3, warm: 0.02, sunPos: [6, 12, 9], night: false },
 };
+// scatter: [prop, count, rMin, rMax]  — the near ring of scenery around the action
+// backdrop: [prop, count, rMin, rMax, scaleMin, scaleMax, variant, arc]  — giant far pieces (mountains, skylines)
+//   arc (optional) = [fromDeg, toDeg] limits where they go (0° = behind the default camera, i.e. -z)
+const MTN = (v, n = 14, r0 = 140, r1 = 220, s0 = 45, s1 = 85, arc) => ['mountain', n, r0, r1, s0, s1, v, arc];
 const SETS = {
-  village: { ground: '#86c15a', scatter: [['house', 5, 10, 24], ['tree', 12, 7, 28], ['bush', 10, 5, 18], ['flower', 30, 3, 12], ['fence', 4, 6, 10], ['grass', 60, 2, 16]] },
-  forest:  { ground: '#5f9c48', scatter: [['pine', 30, 5, 30], ['tree', 12, 5, 26], ['rock', 8, 4, 18], ['bush', 12, 3, 14], ['grass', 70, 2, 14]] },
-  field:   { ground: '#9ccf5f', scatter: [['flower', 50, 2, 18], ['tree', 4, 10, 26], ['fence', 5, 7, 12], ['grass', 90, 2, 18]] },
-  park:    { ground: '#7cbf52', scatter: [['tree', 14, 7, 24], ['bench', 3, 5, 9], ['lamp', 4, 5, 10], ['flower', 20, 3, 12], ['bush', 8, 4, 14], ['grass', 60, 2, 14]] },
-  city:    { ground: '#7b7f87', tex: 'tiles', road: true, scatter: [['building', 18, 11, 32], ['lamp', 6, 4, 9], ['car', 4, 5, 12]] },
-  night_city: { ground: '#4a4d55', tex: 'tiles', road: true, scatter: [['building', 20, 11, 32], ['lamp', 8, 4, 10], ['car', 3, 5, 12]] },
-  school:  { ground: '#8fbf62', scatter: [['building', 3, 12, 20], ['tree', 8, 6, 22], ['bench', 3, 4, 8], ['fence', 4, 8, 14], ['grass', 40, 2, 12]] },
-  beach:   { ground: '#ead39a', tex: 'sand', water: true, scatter: [['rock', 6, 5, 18], ['tree', 3, 8, 16]] },
+  village: { ground: '#86c15a', scatter: [['house', 8, 12, 40], ['tree', 22, 9, 50], ['bush', 14, 7, 30], ['flower', 40, 4, 20], ['fence', 6, 8, 18], ['grass', 90, 3, 26]], backdrop: [MTN(0)] },
+  forest:  { ground: '#5f9c48', scatter: [['pine', 60, 7, 60], ['tree', 18, 7, 45], ['rock', 12, 6, 30], ['bush', 16, 5, 22], ['grass', 90, 3, 22]], backdrop: [MTN(2, 16, 110, 180), MTN(1, 8, 220, 300, 90, 140)] },
+  field:   { ground: '#9ccf5f', scatter: [['flower', 80, 3, 30], ['tree', 7, 14, 60], ['fence', 6, 9, 22], ['grass', 140, 3, 30]], backdrop: [MTN(0, 12, 170, 260, 55, 100)] },
+  park:    { ground: '#7cbf52', scatter: [['tree', 24, 9, 40], ['bench', 4, 7, 14], ['lamp', 6, 7, 16], ['flower', 30, 4, 18], ['bush', 12, 6, 22], ['grass', 80, 3, 22]], backdrop: [['tower', 16, 80, 150, 1, 1.5]] },
+  city:    { ground: '#7b7f87', tex: 'tiles', road: true, scatter: [['building', 26, 13, 45], ['lamp', 8, 6, 14], ['car', 6, 7, 20]], backdrop: [['tower', 26, 55, 140, 1, 1.8], MTN(1, 8, 260, 330, 90, 140)] },
+  night_city: { ground: '#4a4d55', tex: 'tiles', road: true, scatter: [['building', 28, 13, 45], ['lamp', 10, 6, 16], ['car', 5, 7, 20]], backdrop: [['tower', 30, 55, 140, 1, 1.8]] },
+  school:  { ground: '#8fbf62', scatter: [['building', 4, 16, 30], ['tree', 14, 9, 36], ['bench', 4, 7, 12], ['fence', 6, 11, 20], ['grass', 60, 3, 18]], backdrop: [MTN(0, 12, 160, 240)] },
+  beach:   { ground: '#ead39a', tex: 'sand', water: true, scatter: [['rock', 10, 7, 30], ['tree', 6, 10, 26]], backdrop: [MTN(2, 9, 120, 200, 50, 90, [100, 260])] },
+  mountains: { ground: '#7c9a5c', scatter: [['pine', 40, 8, 50], ['rock', 24, 6, 40], ['grass', 60, 3, 20]], backdrop: [MTN(1, 14, 70, 130, 50, 90), MTN(1, 10, 180, 280, 100, 160)] },
+  desert:  { ground: '#e0b27a', tex: 'sand', scatter: [['rock', 18, 7, 50], ['mountain', 6, 30, 60]], backdrop: [MTN(3, 16, 110, 220, 35, 80)], scatterScale: { mountain: [6, 12, 3] } },
+  kingdom: { ground: '#86c15a', scatter: [['house', 10, 14, 45], ['tree', 18, 10, 50], ['fence', 6, 9, 18], ['grass', 80, 3, 24]], backdrop: [['castle', 1, 70, 70, 3, 3, 0, [0, 0]], MTN(0, 14, 170, 260, 60, 110)] },
   room:    { ground: '#b98e64', room: true, scatter: [] },
 };
 
@@ -171,27 +179,28 @@ function animate(a, action, t, local, seed) {
 let story, timing, scene, built = -1, actors = {}, lights = [];
 
 function terrain(color, r, room, texKind) {
-  const size = 160, seg = room ? 1 : 40;
+  const size = room ? 160 : 700, seg = room ? 1 : 60;
   const geo = new THREE.PlaneGeometry(size, size, seg, seg); geo.rotateX(-Math.PI / 2);
   const pos = geo.attributes.position, cols = [], base = new THREE.Color(color), c = new THREE.Color();
   for (let i = 0; i < pos.count; i++) {
     const x = pos.getX(i), z = pos.getZ(i), d = Math.hypot(x, z);
     const n = Math.sin(x * 0.11) * Math.cos(z * 0.09) + Math.sin(x * 0.05 + z * 0.07) * 1.6;
-    if (!room) pos.setY(i, Math.max(0, d - 16) * 0.06 * (1.2 + n) + (d > 16 ? n * 0.4 : 0));
+    if (!room) pos.setY(i, Math.max(0, d - 30) * 0.05 * (1.2 + n) + (d > 30 ? n * 0.6 : 0));
     c.copy(base).multiplyScalar(0.9 + (Math.sin(x * 1.3) * Math.cos(z * 1.7) + 1) * 0.06 + r() * 0.04);
     cols.push(c.r, c.g, c.b);
   }
   geo.setAttribute('color', new THREE.Float32BufferAttribute(cols, 3));
   geo.computeVertexNormals();
-  const m = new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ vertexColors: true, flatShading: true, map: paint(texKind || (room ? 'planks' : 'grass'), room ? 10 : 60) }));
+  const m = new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ vertexColors: true, flatShading: true, map: paint(texKind || (room ? 'planks' : 'grass'), room ? 10 : 260) }));
   m.receiveShadow = true; return m;
 }
 
-function place(obj, x, z, rot = 0, scale = 1) { obj.position.set(x, 0, z); obj.rotation.y = rot; obj.scale.setScalar(scale); scene.add(obj); return obj; }
+function place(obj, x, z, rot = 0, scale = 1) { obj.userData.blocker = true; obj.position.set(x, 0, z); obj.rotation.y = rot; obj.scale.setScalar(scale); scene.add(obj); return obj; }
 function addPointLight(x, y, z, color = '#ffd28a', power = 12) {
   if (lights.length >= 6) return;
   const l = new THREE.PointLight(color, power, 12, 1.8); l.position.set(x, y, z); scene.add(l); lights.push(l);
 }
+const set0 = (sc) => SETS[sc.set] || SETS.village;
 const timeOf = (sc) => sc.time || (sc.set === 'room' ? 'indoor' : 'day');
 
 function buildScene(i) {
@@ -199,28 +208,28 @@ function buildScene(i) {
   const r = rng(hash(story.slug + ':' + (sc.set || 'village')));
   scene = new THREE.Scene(); lights = [];
   const time = timeOf(sc), T = TIMES[time] || TIMES.day;
-  scene.fog = new THREE.Fog(T.fog, 30, 120);
+  scene.fog = new THREE.Fog(T.fog, 70, set0(sc).room ? 120 : 420);
   scene.add(skyDome(T.top, T.bot));
   const hemi = new THREE.HemisphereLight(T.hemiS, T.hemiG, T.hemiI); scene.add(hemi);
   const sun = new THREE.DirectionalLight(T.sun, T.sunI);
   sun.castShadow = true;
   sun.shadow.mapSize.set(512, 512); sun.shadow.bias = -0.001; sun.shadow.normalBias = 0.03;
-  Object.assign(sun.shadow.camera, { left: -18, right: 18, top: 18, bottom: -18, near: 1, far: 80 });
+  Object.assign(sun.shadow.camera, { left: -26, right: 26, top: 26, bottom: -26, near: 1, far: 120 });
   scene.add(sun, sun.target); scene.userData.sun = sun; scene.userData.sunPos = T.sunPos;
 
   const set = SETS[sc.set] || SETS.village;
   scene.add(terrain(set.ground, r, set.room, set.tex));
   if (set.road) {
-    const road = new THREE.Mesh(new THREE.PlaneGeometry(7, 160), new THREE.MeshLambertMaterial({ color: '#3a3d44', map: paint('road', 1) }));
+    const road = new THREE.Mesh(new THREE.PlaneGeometry(7, 600), new THREE.MeshLambertMaterial({ color: '#3a3d44', map: paint('road', 1) }));
     road.rotation.x = -Math.PI / 2; road.position.set(-6, 0.02, 0); road.receiveShadow = true; scene.add(road);
     const dashM = new THREE.MeshLambertMaterial({ color: '#f2e6a0' });
-    for (let z = -70; z < 70; z += 4) { const d = new THREE.Mesh(new THREE.PlaneGeometry(0.25, 1.8), dashM); d.rotation.x = -Math.PI / 2; d.position.set(-6, 0.03, z); scene.add(d); }
-    const walk = new THREE.Mesh(new THREE.PlaneGeometry(8, 160), new THREE.MeshLambertMaterial({ color: '#a7a9ad' }));
+    for (let z = -150; z < 150; z += 4) { const d = new THREE.Mesh(new THREE.PlaneGeometry(0.25, 1.8), dashM); d.rotation.x = -Math.PI / 2; d.position.set(-6, 0.03, z); scene.add(d); }
+    const walk = new THREE.Mesh(new THREE.PlaneGeometry(8, 600), new THREE.MeshLambertMaterial({ color: '#a7a9ad' }));
     walk.rotation.x = -Math.PI / 2; walk.position.set(1.5, 0.015, 0); walk.receiveShadow = true; scene.add(walk);
   }
   if (set.water) {
-    const w = new THREE.Mesh(new THREE.PlaneGeometry(300, 120), new THREE.MeshLambertMaterial({ color: '#3fa7d6' }));
-    w.rotation.x = -Math.PI / 2; w.position.set(0, 0.12, -70); scene.add(w);
+    const w = new THREE.Mesh(new THREE.PlaneGeometry(900, 400), new THREE.MeshLambertMaterial({ color: '#3fa7d6' }));
+    w.rotation.x = -Math.PI / 2; w.position.set(0, 0.6, -214); scene.add(w);
   }
   if (set.room) {
     const wallM = new THREE.MeshLambertMaterial({ color: '#efe2cc', map: paint('wall', 3) });
@@ -231,18 +240,28 @@ function buildScene(i) {
     const lamp = new THREE.PointLight('#ffd9a0', time === 'night' ? 14 : 6, 14, 1.6); lamp.position.set(-1.5, 4.5, 1); scene.add(lamp);
     if (time === 'night') { sun.intensity = 0.5; hemi.intensity = 0.7; }
   }
-  if (!set.room) for (let k = 0; k < 7; k++) {
-    const a = r() * Math.PI * 2, d = 70 + r() * 50, cl = PROPS.cloud(k % 3);
-    cl.position.set(Math.cos(a) * d, 28 + r() * 14, Math.sin(a) * d); cl.scale.setScalar(2.5 + r() * 2);
+  if (!set.room) for (let k = 0; k < 12; k++) {
+    const a = r() * Math.PI * 2, d = 120 + r() * 160, cl = PROPS.cloud(k % 3);
+    cl.position.set(Math.cos(a) * d, 45 + r() * 40, Math.sin(a) * d); cl.scale.setScalar(5 + r() * 5);
     cl.traverse((o) => (o.castShadow = false)); scene.add(cl);
   }
   for (const [type, n, rMin, rMax] of set.scatter) {
     for (let k = 0; k < n; k++) {
       const ang = r() * Math.PI * 2, d = rMin + r() * (rMax - rMin), x = Math.cos(ang) * d, z = Math.sin(ang) * d;
       if (set.road && x < -1.5 && x > -10.5) continue;
-      const big = type === 'house' || type === 'building';
-      place(PROPS[type](k % 4), x, z, big ? Math.atan2(-x, -z) : r() * Math.PI * 2, type === 'grass' || type === 'flower' ? 0.8 + r() * 0.6 : 0.85 + r() * 0.3);
+      const big = type === 'house' || type === 'building', cs = set.scatterScale?.[type];
+      place(PROPS[type](cs ? cs[2] : k % 4), x, z, big ? Math.atan2(-x, -z) : r() * Math.PI * 2, cs ? cs[0] + r() * (cs[1] - cs[0]) : type === 'grass' || type === 'flower' ? 0.8 + r() * 0.6 : 0.85 + r() * 0.3);
       if (T.night && type === 'lamp') addPointLight(x, 3.3, z);
+    }
+  }
+  for (const [type, n, rMin, rMax, s0, s1, variant, arc] of set.backdrop || []) {
+    for (let k = 0; k < n; k++) {
+      const deg = arc ? arc[0] + (n > 1 ? (k / (n - 1)) : 0.5) * (arc[1] - arc[0]) + (r() - 0.5) * 10 * (arc[1] !== arc[0]) : r() * 360;
+      const a = deg * Math.PI / 180, d = rMin + r() * (rMax - rMin);
+      const x = Math.sin(a) * d, z = -Math.cos(a) * d;
+      if (set.road && Math.abs(x + 6) < 8 && type !== 'mountain') continue;
+      const o = place(PROPS[type](variant ?? k % 4), x, z, type === 'mountain' ? r() * 6.3 : Math.atan2(-x, -z), s0 + r() * (s1 - s0));
+      o.traverse((m) => { m.castShadow = false; });
     }
   }
   for (const pr of sc.props || []) {
@@ -262,6 +281,20 @@ function buildScene(i) {
   snapAll(scene);
   postMat.uniforms.warm.value = T.warm;
   built = i;
+}
+
+// Like a game camera: any scenery piece between the camera and the subject is hidden for that frame.
+const ray = new THREE.Raycaster(), hidden = [];
+function hideBlockers(from, to) {
+  for (const o of hidden) o.visible = true; hidden.length = 0; scene.updateMatrixWorld();
+  const dir = to.clone().sub(from), len = dir.length(); dir.normalize();
+  for (const y of [0, 0.8]) {
+    ray.set(from, dir.clone().add(new THREE.Vector3(0, y / Math.max(1, len), 0)).normalize()); ray.far = len - 0.5;
+    for (const hit of ray.intersectObjects(scene.children, true)) {
+      let o = hit.object; while (o && !o.userData.blocker) o = o.parent;
+      if (o && o.visible && o.parent === scene) { o.visible = false; hidden.push(o); }
+    }
+  }
 }
 
 function actorPos(spec, p) {
@@ -285,20 +318,39 @@ function updateScene(i, t, p) {
     obj.rotation.y = yaw;
     animate(obj, action, t, p, seed);
   }
-  const cam = sc.camera || {};
+  // camera: one shot, or an array of shots that split the scene into hard jump-cuts
+  const cams = Array.isArray(sc.camera) ? sc.camera : [sc.camera || {}];
+  const wts = cams.map((c) => c.dur ?? 1), wsum = wts.reduce((x, y) => x + y, 0);
+  let ci = 0, acc = 0; while (ci < cams.length - 1 && p >= (acc + wts[ci]) / wsum) acc += wts[ci++];
+  const cam = cams[ci], cp = Math.min(1, (p - acc / wsum) / (wts[ci] / wsum));
+  const sceneDur = Math.max(0.3, (timing.scenes[i].end - timing.scenes[i].start) * wts[ci] / wsum);
+  const shotT = cp * sceneDur;                         // seconds since this shot started
   const tgtId = cam.target || Object.keys(actors)[0];
   const tgt = actors[tgtId] ? actors[tgtId].obj.position.clone() : new THREE.Vector3(cam.at?.[0] ?? 0, 0, cam.at?.[1] ?? 0);
-  if (cam.target2 && actors[cam.target2]) tgt.lerp(actors[cam.target2].obj.position, 0.5);
-  let [dist, h, look] = { wide: [12, 4.5, 1.2], medium: [5.6, 2.2, 1.35], close: [3.3, 1.9, 1.75], extreme: [1.7, 1.95, 1.9], aerial: [9, 15, 0.5], low: [4.5, 0.5, 1.6] }[cam.shot || 'medium'];
+  let spread = 0;
+  if (cam.target2 && actors[cam.target2]) { spread = tgt.distanceTo(actors[cam.target2].obj.position); tgt.lerp(actors[cam.target2].obj.position, 0.5); }
+  const SHOTS = { wide: [18, 5, 1.4], medium: [5.6, 2.2, 1.35], close: [3.3, 1.9, 1.75], extreme: [2.3, 1.95, 1.9],
+    aerial: [16, 26, 0.5], low: [4.5, 0.5, 1.6], epic: [20, 1.0, 3.5], drone: [22, 13, 1], establishing: [40, 12, 3] };
+  let [dist, h, look] = SHOTS[cam.shot || 'medium'] || SHOTS.medium;
+  let fov = { epic: 62, establishing: 55, extreme: 40, close: 44 }[cam.shot] || 48;
+  // two-shot of actors standing far apart: back off until both fit
+  if (spread && !['epic', 'aerial', 'drone', 'establishing'].includes(cam.shot)) dist = Math.max(dist, spread * 2.1 + 2);
+  if (cam.zoom) dist *= cam.zoom;
   // default: camera sits in front of whoever it's following (slightly to the side), so we see faces
   let ang = cam.angle != null ? cam.angle * Math.PI / 180 : (actors[tgtId] ? actors[tgtId].obj.rotation.y : 0) + 0.4;
-  const k = ease(p);
+  const k = ease(cp), fast = 1 - Math.pow(1 - Math.min(1, shotT / 0.35), 3);
   switch (cam.move) {
     case 'push': dist *= 1 - 0.28 * k; break;
     case 'pull': dist *= 0.78 + 0.32 * k; break;
     case 'orbit': ang += 0.6 * k; break;
+    case 'spin': ang += -1.2 + 2.4 * k; break;                            // big fast orbit, centred on the front
     case 'pan': ang += -0.3 + 0.6 * k; break;
     case 'rise': h += 4 * k; break;
+    case 'crane': h += 10 * k; dist *= 1 + 0.5 * k; look += 2 * k; break; // big rise + pull-back reveal
+    case 'fly': dist *= 1.6 - 0.9 * k; h *= 1.3 - 0.5 * k; break;         // drone flying in
+    case 'crash': dist *= 1.9 - 0.9 * fast; break;                        // brainrot crash-zoom in
+    case 'whip': ang += (1 - fast) * 1.4; break;                          // whip pan landing on target
+    case 'dolly': dist *= 0.7 + 0.8 * k; fov = 2 * Math.atan(Math.tan(fov * Math.PI / 360) * 0.7 / (0.7 + 0.8 * k)) * 180 / Math.PI; break;
     default: dist *= 1 - 0.05 * k;
   }
   if (actors[tgtId] && (cam.shot === 'close' || cam.shot === 'extreme')) {
@@ -306,46 +358,81 @@ function updateScene(i, t, p) {
     h += hp.y - look; look = hp.y - 0.05;
   }
   camera.position.set(tgt.x + Math.sin(ang) * dist, h, tgt.z + Math.cos(ang) * dist);
-  if (cam.move === 'shake') { camera.position.x += Math.sin(t * 40) * 0.05; camera.position.y += Math.cos(t * 33) * 0.04; }
+  // brainrot fx: zoom punches (scene start 'boom', and on punch words), shakes
+  const fx = [].concat(sc.fx || []);
+  let punch = 0, shake = cam.move === 'shake' ? 0.05 : 0;
+  if (fx.includes('boom') && ci === 0) punch = Math.max(punch, Math.max(0, 1 - (t - timing.scenes[i].start) / 0.4));
+  for (const pt of timing.scenes[i].punches || []) if (t >= pt && t < pt + 0.4) punch = Math.max(punch, 1 - (t - pt) / 0.4);
+  if (fx.includes('shake')) shake = Math.max(shake, 0.12);
+  shake = Math.max(shake, punch * 0.25);
+  if (fx.includes('zoom')) fov *= 1 - 0.25 * ease(p);
+  fov *= 1 - 0.22 * punch * punch;
+  if (camera.fov !== fov) { camera.fov = fov; camera.updateProjectionMatrix(); }
+  if (shake) { camera.position.x += Math.sin(t * 47) * shake; camera.position.y += Math.cos(t * 39) * shake; }
   camera.lookAt(tgt.x, look, tgt.z);
+  hideBlockers(camera.position, new THREE.Vector3(tgt.x, Math.min(look, 1.5), tgt.z));
+  if (shake) camera.rotation.z += Math.sin(t * 31) * shake * 0.25;
+  postMat.uniforms.mono.value = fx.includes('mono') ? 1 : 0;
+  postMat.uniforms.tint.value.set(...(fx.includes('red') ? [1, 0.05, 0.05] : fx.includes('blue') ? [0.1, 0.3, 1] : [0, 0, 0]));
   const sun = scene.userData.sun, sp = scene.userData.sunPos;
   sun.position.set(tgt.x + sp[0], sp[1], tgt.z + sp[2]); sun.target.position.copy(tgt);
 }
 
 // ---------- captions ----------
+// Brainrot style: 1-2 words at a time, huge, popping in, highlight colour rotates each chunk.
+const HL = ['#ffd83b', '#3bff6f', '#3be3ff', '#ff4fd8', '#ff6a3b'];
 function drawCaptions(t) {
   const words = timing.words;
   if (!timing.chunks) {
     const chunks = []; let cur = [];
-    words.forEach((w, i) => { cur.push(i); if (cur.length >= 3 || /[.,!?;:]$/.test(w.word)) { chunks.push(cur); cur = []; } });
+    words.forEach((w, i) => { cur.push(i); if (cur.length >= 2 || w.word.length > 7 || /[.,!?;:]$/.test(w.word)) { chunks.push(cur); cur = []; } });
     if (cur.length) chunks.push(cur);
     timing.chunks = chunks;
   }
-  const chunk = timing.chunks.find((c) => t >= words[c[0]].start - 0.05 && t < (words[c[c.length - 1] + 1]?.start ?? words[c[c.length - 1]].end + 0.4));
-  if (!chunk) return;
-  ctx.font = '900 84px "Arial Black", Arial, sans-serif';
+  const ci = timing.chunks.findIndex((c) => t >= words[c[0]].start - 0.05 && t < (words[c[c.length - 1] + 1]?.start ?? words[c[c.length - 1]].end + 0.4));
+  if (ci < 0) return;
+  const chunk = timing.chunks[ci];
+  ctx.font = '900 112px "Arial Black", Arial, sans-serif';
   ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
   const parts = chunk.map((i) => words[i].word.toUpperCase());
-  const widths = parts.map((s) => ctx.measureText(s).width);
-  const gap = 24, total = widths.reduce((a, b) => a + b, 0) + gap * (parts.length - 1);
-  let x = (W - total) / 2; const y = H * 0.68;
-  const pop = Math.min(1, Math.max(0, (t - words[chunk[0]].start + 0.05) / 0.1));
-  ctx.save(); ctx.translate(W / 2, y); ctx.scale(0.85 + 0.15 * pop, 0.85 + 0.15 * pop); ctx.translate(-W / 2, -y);
+  let widths = parts.map((s) => ctx.measureText(s).width);
+  const gap = 28; let total = widths.reduce((a, b) => a + b, 0) + gap * (parts.length - 1);
+  const fit = Math.min(1, (W - 90) / total);
+  const y = H * 0.64, age = t - words[chunk[0]].start + 0.05;
+  const pop = age < 0.12 ? 0.6 + (age / 0.12) * 0.55 : age < 0.22 ? 1.15 - ((age - 0.12) / 0.1) * 0.15 : 1;
+  const tilt = ((ci * 7919) % 5 - 2) * 0.018;
+  ctx.save(); ctx.translate(W / 2, y); ctx.rotate(tilt); ctx.scale(pop * fit, pop * fit); ctx.translate(-W / 2, -y);
+  let x = (W - total) / 2;
   parts.forEach((s, j) => {
-    const w = words[chunk[j]], active = t >= w.start && t < w.end + 0.08;
-    ctx.lineWidth = 18; ctx.strokeStyle = '#000'; ctx.strokeText(s, x, y + 4);
-    ctx.lineWidth = 14; ctx.strokeText(s, x, y);
-    ctx.fillStyle = active ? '#ffd83b' : '#ffffff'; ctx.fillText(s, x, y);
+    const w = words[chunk[j]], active = t >= w.start - 0.03;
+    ctx.lineWidth = 24; ctx.strokeStyle = '#000'; ctx.strokeText(s, x + 6, y + 8);
+    ctx.lineWidth = 18; ctx.strokeText(s, x, y);
+    ctx.fillStyle = active && j === parts.length - 1 ? HL[ci % HL.length] : '#ffffff'; ctx.fillText(s, x, y);
     x += widths[j] + gap;
+  });
+  ctx.restore();
+}
+// Meme sticker text for a scene ("text": "BRO WHAT"): slams in tilted near the top.
+function drawSticker(i, t) {
+  const sc = story.scenes[i]; if (!sc.text) return;
+  const age = t - timing.scenes[i].start; if (age < 0) return;
+  ctx.font = '900 92px "Arial Black", Arial, sans-serif';
+  const lines = wrap(sc.text.toUpperCase(), 860), lh = 104, top = 330;
+  const sc0 = age < 0.15 ? 2.2 - (age / 0.15) * 1.2 : 1, rot = (i % 2 ? 1 : -1) * 0.07;
+  ctx.save(); ctx.translate(W / 2, top + (lines.length - 1) * lh / 2); ctx.rotate(rot); ctx.scale(sc0, sc0); ctx.translate(-W / 2, -(top + (lines.length - 1) * lh / 2));
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  lines.forEach((l, k) => {
+    ctx.lineWidth = 26; ctx.strokeStyle = '#000'; ctx.strokeText(l, W / 2, top + k * lh);
+    ctx.fillStyle = sc.textColor || '#ff3b3b'; ctx.fillText(l, W / 2, top + k * lh);
   });
   ctx.restore();
 }
 function drawHook(t) {
   if (!story.hook || t > 2.8) return;
   ctx.globalAlpha = t < 2.4 ? 1 : 1 - (t - 2.4) / 0.4;
-  ctx.font = '900 66px "Arial Black", Arial, sans-serif';
-  const lines = wrap(story.hook.toUpperCase(), 900), lh = 82, top = 250;
-  ctx.fillStyle = '#ffd83b'; roundRect(70, top - 66, W - 140, lines.length * lh + 50, 28); ctx.fill();
+  ctx.font = '900 78px "Arial Black", Arial, sans-serif';
+  const lines = wrap(story.hook.toUpperCase(), 880), lh = 94, top = 250;
+  ctx.fillStyle = '#ffd83b'; roundRect(60, top - 74, W - 120, lines.length * lh + 56, 28); ctx.fill();
   ctx.fillStyle = '#111'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   lines.forEach((l, i) => ctx.fillText(l, W / 2, top + i * lh));
   ctx.globalAlpha = 1;
@@ -368,9 +455,10 @@ window.renderAt = (t) => {
   updateScene(i, t, p);
   renderFrame();
   ctx.drawImage(gl, 0, 0, W, H);
-  const since = t - sc.start;
-  if (i > 0 && since < 0.2) { ctx.fillStyle = `rgba(0,0,0,${1 - since / 0.2})`; ctx.fillRect(0, 0, W, H); }
-  if (t > timing.end - 0.6) { ctx.fillStyle = `rgba(0,0,0,${(t - (timing.end - 0.6)) / 0.6})`; ctx.fillRect(0, 0, W, H); }
+  const since = t - sc.start, fx = [].concat(story.scenes[i].fx || []);
+  // hard cuts (no fades). 'flash' = white flash frame on the cut.
+  if (fx.includes('flash') && since < 0.18) { ctx.fillStyle = `rgba(255,255,255,${1 - since / 0.18})`; ctx.fillRect(0, 0, W, H); }
+  drawSticker(i, t);
   drawCaptions(t); drawHook(t);
   return out.toDataURL('image/jpeg', 0.92);
 };

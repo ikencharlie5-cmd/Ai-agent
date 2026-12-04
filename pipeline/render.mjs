@@ -7,7 +7,9 @@ import path from 'node:path';
 import http from 'node:http';
 import { spawn } from 'node:child_process';
 import puppeteer from 'puppeteer';
-import { buildTiming } from './timing.mjs';
+import os from 'node:os';
+import { execFileSync } from 'node:child_process';
+import { buildTiming, sfxCues } from './timing.mjs';
 
 const CHROME_PATHS = ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser'];
 
@@ -49,17 +51,25 @@ export async function render(dir, { silent = false, preview = false } = {}) {
   const tracks = fs.existsSync(musicDir) ? fs.readdirSync(musicDir).filter((f) => /\.(mp3|wav|m4a)$/i.test(f)) : [];
   const music = story.music ? path.join(musicDir, story.music) : tracks.length ? path.join(musicDir, tracks[story.slug.length % tracks.length]) : null;
 
+  // brainrot sound effects, synthesized with ffmpeg (no downloaded samples needed)
+  const cues = hasVoice ? sfxCues(story, timing) : [];
+  const sfxFile = cues.length ? makeSfxTrack(cues, timing.end) : null;
+
   const outFile = path.join(dir, preview ? 'preview.mp4' : 'final.mp4');
   const args = ['-y', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-'];
-  if (hasVoice) args.push('-i', voice);
-  if (music) args.push('-stream_loop', '-1', '-i', music);
+  const ins = [];
+  if (hasVoice) { args.push('-i', voice); ins.push('voice'); }
+  if (sfxFile) { args.push('-i', sfxFile); ins.push('sfx'); }
+  if (music) { args.push('-stream_loop', '-1', '-i', music); ins.push('music'); }
   const scale = preview ? ['-vf', 'scale=540:960'] : [];
   let audioMap = [];
-  if (hasVoice && music) {
-    args.push('-filter_complex', '[2:a]volume=0.12[m];[1:a][m]amix=inputs=2:duration=first:dropout_transition=0[a]');
+  if (ins.length) {
+    const vol = { voice: 1, sfx: 0.7, music: hasVoice ? 0.14 : 0.25 };
+    const parts = ins.map((k, j) => `[${j + 1}:a]volume=${vol[k]}[a${j}]`);
+    const mix = ins.length > 1 ? `${ins.map((_, j) => `[a${j}]`).join('')}amix=inputs=${ins.length}:duration=first:normalize=0,alimiter=limit=0.95[a]` : '[a0]anull[a]';
+    args.push('-filter_complex', [...parts, mix].join(';'));
     audioMap = ['-map', '0:v', '-map', '[a]'];
-  } else if (hasVoice) audioMap = ['-map', '0:v', '-map', '1:a'];
-  else if (music) { args.push('-filter_complex', '[1:a]volume=0.25[a]'); audioMap = ['-map', '0:v', '-map', '[a]']; }
+  }
   args.push(...audioMap, ...scale, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-t', String(timing.end), '-movflags', '+faststart', outFile);
 
   const ff = spawn('ffmpeg', args, { stdio: ['pipe', 'ignore', 'pipe'] });
@@ -80,6 +90,26 @@ export async function render(dir, { silent = false, preview = false } = {}) {
   return outFile;
 }
 
+// One WAV with every sound-effect cue placed on the timeline. Effects are synthesized:
+//   boom = falling sub-bass hit, whoosh = swept noise, hit = short punch, ding = bright bell.
+const SFX = {
+  boom: "aevalsrc='0.95*sin(2*PI*(38+90*exp(-t*14))*t)*exp(-t*2.6)+0.25*sin(2*PI*76*t)*exp(-t*6)':s=44100:d=1.3",
+  whoosh: "anoisesrc=d=0.55:c=pink:a=0.9:r=44100,bandpass=f=900:w=1200,afade=t=in:d=0.3,afade=t=out:st=0.3:d=0.25",
+  hit: "aevalsrc='0.8*sin(2*PI*(70+140*exp(-t*30))*t)*exp(-t*9)':s=44100:d=0.4",
+  ding: "aevalsrc='0.45*(sin(2*PI*1568*t)+0.5*sin(2*PI*2352*t))*exp(-t*4)':s=44100:d=1.0",
+};
+function makeSfxTrack(cues, dur) {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'sfx-')), out = path.join(tmp, 'sfx.wav');
+  const use = cues.filter((c) => SFX[c.kind]);
+  if (!use.length) return null;
+  const args = ['-loglevel', 'error', '-y'];
+  use.forEach((c) => args.push('-f', 'lavfi', '-i', SFX[c.kind]));
+  const chains = use.map((c, j) => `[${j}:a]aformat=channel_layouts=stereo,adelay=${Math.round(c.t * 1000)}:all=1[s${j}]`);
+  args.push('-filter_complex', chains.join(';') + ';' + use.map((_, j) => `[s${j}]`).join('') + `amix=inputs=${use.length}:normalize=0,apad,atrim=0:${dur.toFixed(2)}[o]`, '-map', '[o]', out);
+  execFileSync('ffmpeg', args);
+  return out;
+}
+
 // Grab single still frames (one per scene) to eyeball the look fast.
 export async function stills(dir) {
   const story = JSON.parse(fs.readFileSync(path.join(dir, 'story.json'), 'utf8'));
@@ -93,9 +123,17 @@ export async function stills(dir) {
   await page.waitForFunction('window.ready === true');
   await page.evaluate((s, t) => window.setup(s, t), story, timing);
   fs.mkdirSync(path.join(dir, 'stills'), { recursive: true });
+  for (const f of fs.readdirSync(path.join(dir, 'stills'))) fs.rmSync(path.join(dir, 'stills', f));
   for (const [i, sc] of timing.scenes.entries()) {
-    const url = await page.evaluate((t) => window.renderAt(t), (sc.start + sc.end) / 2);
-    fs.writeFileSync(path.join(dir, 'stills', `scene${String(i + 1).padStart(2, '0')}.jpg`), Buffer.from(url.split(',')[1], 'base64'));
+    // one still per shot (camera arrays = several jump-cuts per scene), taken at 60% through each shot
+    const cams = [].concat(story.scenes[i].camera || {}), w = cams.map((c) => c.dur ?? 1), sum = w.reduce((a, b) => a + b, 0);
+    let acc = 0;
+    for (const [k, c] of cams.entries()) {
+      const t = sc.start + (sc.end - sc.start) * (acc + w[k] * 0.6) / sum; acc += w[k];
+      const url = await page.evaluate((t) => window.renderAt(t), t);
+      const name = `scene${String(i + 1).padStart(2, '0')}${cams.length > 1 ? 'abcdef'[k] : ''}.jpg`;
+      fs.writeFileSync(path.join(dir, 'stills', name), Buffer.from(url.split(',')[1], 'base64'));
+    }
   }
   await browser.close(); srv.close();
   console.log(`stills: saved ${timing.scenes.length} to ${dir}/stills`);

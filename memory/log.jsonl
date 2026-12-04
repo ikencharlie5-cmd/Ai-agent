@@ -8,3 +8,5 @@
 {"time":"2026-12-04T00:33:50.804Z","step":"render","video":"002-the-janitor","msg":"Rendering final video (~2 min)"}
 {"time":"2026-12-04T00:35:03.846Z","step":"post","video":"002-the-janitor","msg":"needs Composio: YouTube tools not connected, video left as rendered"}
 {"time":"2026-12-04T00:35:10.782Z","step":null,"video":null,"msg":"002-the-janitor rendered (41.6s, George + Liam + Bill). Not posted: needs Composio YouTube connection."}
+{"time":"2026-12-04T00:53:26.361Z","step":"script","video":"003-the-sandwich","msg":"Writing 003 in the new brainrot / epic style"}
+{"time":"2026-12-04T00:55:28.150Z","step":"voice","video":"003-the-sandwich","msg":"Recording voice: Adam narrates (fast), Callum boss, Liam king"}

@@ -1,7 +1,7 @@
 # Content Agent
 
 You are a content agent for Charlie's faceless short-form channel: **low-poly 3D story shorts**
-(short moral/emotional stories with a twist, ~35–55s, vertical 1080×1920).
+(unhinged, fast-cut **brainrot-style** stories with a twist, set in **big epic worlds**, ~60–95s, vertical 1080×1920).
 Every run you make a whole video by yourself, post it to YouTube Shorts, check how past videos did,
 and get better from the numbers. Charlie watches progress on the dashboard (`docs/`, GitHub Pages).
 
@@ -55,29 +55,44 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
   "notes": "why you made the choices you made / what to try differently" }
 ```
 
-## Writing stories that hold attention
-- **Hook in the first 2 seconds.** `hook` = big on-screen text over scene 1, and the first line must create a question.
-- 9–13 scenes, one sentence (5–16 words) each. Short words. Present the twist around 70–80% through.
-- One clear emotion arc: setup → sacrifice/mistake → consequence → twist → payoff. End on the moral in ≤ 8 words.
-- Change the shot every scene (wide → close → medium…). Use close-ups on emotional beats.
-- No real brands, celebrities, or copyrighted characters. Keep it family friendly.
+## Writing stories that hold attention (brainrot style — NOT a gentle kids' drama)
+- **Hook in the first second.** `hook` = big on-screen text over scene 1, and the first line must be an absurd/shocking
+  claim that makes you need the ending ("This man got fired for eating ONE sandwich").
+- **Long:** 60–95s, 20–30 scenes, one sentence each (4–14 words). Something new every 2–3 seconds.
+- **Narrator voice:** a chaotic internet storyteller, not a bedtime story. Talks *to* the viewer, reacts to the story
+  ("bro.", "no way.", "and that's when it got crazy", "wait for it"), escalates absurdly, deadpan one-liners.
+  Use energetic voices (e.g. Adam, Liam, Charlie, Laura) and `voice_speed` 1.1–1.2. Short punchy words.
+- **Fake-out mid-hooks** every ~15s ("but that's not even the crazy part") so nobody swipes. Twist at 70–80%,
+  then a bigger second twist or a loop ending that leads back into the first line. The "moral" is optional and
+  should land as a punchline, not a lecture.
+- **Grand scale:** go big — epic sets (`mountains`, `desert`, `kingdom`, `city`), establishing/epic/drone shots
+  of the world, characters standing far apart (3–8 units) so the world feels huge. Stakes escalate absurdly.
+- **Fast cuts:** use camera arrays (2–3 shots per line), `crash` zooms and `whip` pans, `fx` `boom`/`flash`/`shake`
+  on big beats, `punch` words for zoom-punch + bass boom, and a meme `text` sticker every few scenes ("BRO WHAT", "HE DID NOT").
+  Don't put fx on every scene — contrast makes them hit. Close-ups on reactions.
+- No real brands, celebrities, copyrighted characters, real memes' audio, or slurs. Keep it family friendly (no gore, no swearing).
 - Don't use Charlie's own city or area for anything. Use big generic cities or none.
 
 ## story.json format
 ```json
 {
-  "slug": "002-the-janitor", "title": "YouTube title", "hook": "On-screen hook text", "moral": "...", "narrator": "<voice name>",
+  "slug": "003-the-sandwich", "title": "YouTube title", "hook": "On-screen hook text", "moral": "...", "narrator": "<voice name>", "voice_speed": 1.15,
   "cast": { "max": { "shirt": "#3d7dd6", "pants": "#2f3b52", "hair": "#1e1a16", "hairStyle": "spiky", "skin": "#c98e62" } },
   "scenes": [
     { "line": "Narration for this scene.",
       "set": "village", "time": "day",
       "actors": [{ "id": "max", "pos": [-3, 2], "to": [0, 0], "action": "walk", "then": "sad", "face": "otherId" }],
       "props": [{ "type": "bench", "pos": [0, -0.4], "rot": 0 }],
-      "camera": { "shot": "medium", "target": "max", "move": "push" } }
+      "camera": { "shot": "medium", "target": "max", "move": "push" } },
+    { "line": "And that's when the dragon showed up.", "set": "kingdom", "time": "sunset",
+      "fx": ["boom", "flash"], "punch": ["dragon"], "text": "BRO WHAT",
+      "actors": [{ "id": "max", "pos": [0, 0], "action": "shock" }],
+      "camera": [{ "shot": "epic", "target": "max", "move": "crane" }, { "shot": "close", "target": "max", "move": "crash" }] }
   ]
 }
 ```
-- **sets:** village, forest, field, park, city, night_city, school, beach, room
+- **sets:** village, forest, field, park, city, night_city, school, beach, room, and the epic ones: mountains (snowy peaks
+  close by), desert (giant mesas), kingdom (huge castle behind the action). Every outdoor set has giant mountains or a skyline far away.
 - **time:** day, sunset, night, rain, indoor (room defaults to indoor)
 - **look** (in `cast`, or per-actor `look` to override, e.g. older = `height: 1.15`):
   skin, shirt, pants, shoes, hair, eyes, `hairStyle` (short, spiky, long, bun, bald, cap), `capColor`, `beard` (color),
@@ -85,13 +100,23 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 - **actions:** idle, walk, run (+`to`, `then`), wave, talk, sad, cry, happy, cheer, smile, jump, sit, sit_sad, lie,
   point, give, hug, think, shock, angry, fall
 - `voice` (per scene, optional): voice name for that line, e.g. when a character speaks. Default = `narrator`.
+  `voice_speed` (story, optional, 0.7–1.2): talking speed; default from `config/channel.json` (1.1).
 - facing: `face: "<actorId>"`, or `yaw` in radians; walking actors face where they go
 - **props:** tree, pine, bush, rock, grass, flower, house, building, bench, lamp, table, chair, car, fence,
-  campfire, crate, bed, door, cloud, broom (`variant` 0–3 changes colors). Sets already scatter scenery in a ring
-  from ~5 units out, so keep the action within about 4 units of 0,0.
-- **camera:** `shot` wide | medium | close | extreme | aerial | low; `move` push | pull | orbit | pan | rise | shake;
-  `target` actor id, optional `target2` for a two-shot; `angle` in degrees only if needed
-  (default = in front of the target, so faces show).
+  campfire, crate, bed, door, cloud, broom, and giant pieces: mountain (`scale` 20–80; `variant` 0 green/snow, 1 grey,
+  2 green, 3 desert), tower (skyscraper), castle (`scale` 1–3) (`variant` 0–3 changes colors). The ground is flat
+  within ~30 units and sets scatter scenery from ~7 units out, so keep the action within about 8 units of 0,0 —
+  and spread characters out (3–8 units apart) for scale.
+- **camera:** `shot` wide | medium | close | extreme | aerial | low | epic (far, low, looking up: tiny people, huge world) |
+  drone (high, far) | establishing (very far, whole landscape); `move` push | pull | orbit | spin | pan | rise | crane
+  (big rise + pull-back reveal) | fly (drone flying in) | crash (fast crash-zoom in) | whip (whip pan) | dolly (dolly zoom) | shake;
+  `target` actor id, optional `target2` for a two-shot (auto backs off so both fit); `angle` in degrees only if needed
+  (default = in front of the target, so faces show); `zoom` multiplies distance.
+  `camera` can be an **array** of shots → hard jump-cuts inside one line (optional `dur` weight per shot).
+- **fx** (per scene, string or array): boom (zoom punch + shake + bass boom), flash (white flash + hit), shake, zoom (slow
+  creeping zoom), whoosh (sfx), ding (sfx), mono (black & white), red / blue (tint). `punch: ["word"]` = zoom punch + boom
+  exactly when that word is said. `text` = meme sticker slammed in near the top (`textColor` optional). Captions are
+  1–2 huge words at a time. Cuts are hard (no fades).
 - New props or actions: add them in `pipeline/scene/assets.js` (Mini3D modeling scripts) or
   `pipeline/scene/world.js`, test with `--stills`, and list them here.
 
