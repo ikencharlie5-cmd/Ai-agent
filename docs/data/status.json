@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-04T02:04:53.774Z",
+  "updated": "2026-12-04T02:07:40.920Z",
   "channel": {
     "name": "Lowpoly Lore",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
     "step": "post",
-    "video": "003-the-sandwich",
-    "msg": "Uploading to YouTube via Composio",
-    "time": "2026-12-04T02:03:01.173Z"
+    "video": "002-the-janitor",
+    "msg": "Uploading to YouTube",
+    "time": "2026-12-04T02:06:10.646Z"
   },
   "totals": {
     "views": 0,
     "likes": 0,
-    "posted": 0
+    "posted": 2
   },
   "videos": [
     {
@@ -21,7 +21,7 @@
       "title": "He got fired for ONE free sandwich… 20 years later an army showed up",
       "hook": "FIRED FOR ONE SANDWICH",
       "moral": "Feed the hungry kid. He might be a king.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 39,
       "script": "This man got fired for giving away ONE sandwich. Meet Gus. Best sandwich maker in the entire city. People flew in from three countries just to take one bite. Then one rainy night, a tiny kid shows up. No money. Just vibes. Bro was so hungry his stomach was doing beatbox. Gus looks left. Gus looks right. And slides him the biggest sandwich ever made. But guess who was watching from the kitchen. You're fired! Get out of my restaurant! Gus loses everything. His job. His apron. His dignity. So he sells sandwiches off a crate in the middle of the desert. For twenty years. Zero customers. Just rocks. Year three, a sandstorm eats his entire crate. Year seven, he builds a brand new one. Out of rocks. Year twelve, he starts talking to a rock named Kevin. Kevin was a great listener. Terrible tipper. Meanwhile, back in the city, the old boss got richer and richer. Forty restaurants. And free food banned in every single one. But that's not even the crazy part. One morning, a giant army marches over the hill. Gus thinks, this is it. Sandwich man is done. Then the leader steps forward. It's the kid from the rainy night. Except now, he's a KING. You fed me when nobody else would. Wait. How does a starving kid become a king? Turns out, that night he walked into the mountains with his sandwich. At the top, he finds an old hermit. Starving. Just like him. So the kid splits the sandwich in half. Plot twist. The hermit was the old king. And he had no heir. One sandwich. Shared twice. One whole kingdom. That sandwich powered twenty years of pure grinding. Now Gus is the Royal Sandwich Chef of the entire kingdom. His kitchen is literally the size of a stadium. And the old boss? He shows up begging for a job. Gus just smiles. Sorry. We only hire people who share. The boss walks home. All forty restaurants? Completely empty. Because the whole city is eating free sandwiches at the castle. Feed the hungry kid. He might be a king. And it all started with one sandwich.",
       "thumb": "videos/003-the-sandwich/thumb.jpg",
@@ -87,10 +87,10 @@
         "videos/003-the-sandwich/scene39.jpg"
       ],
       "created": "2026-12-04T00:00:00Z",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "_uBcXQlbfy0",
+      "url": "https://youtube.com/shorts/_uBcXQlbfy0",
+      "posted_at": "2026-12-04T02:06:03.222Z",
+      "title_posted": "He got fired for ONE free sandwich… 20 years later an army showed up",
       "stats": {
         "views": 0,
         "likes": 0,
@@ -99,14 +99,15 @@
         "checked_at": ""
       },
       "notes": "First video in the new style Charlie asked for: grander scenes, characters spread out, much longer, brainrot energy instead of a gentle kids' drama. Took the 'waiter fired for feeding a kid' idea and escalated it absurdly (desert exile, an army, the kid is a king, karma for the boss), with a loop ending back to 'one sandwich'. 25 scenes, 223 words, narrator Adam (brash, opinionated) at speed 1.12 — a contrast to George in 002 so we can compare. Callum voices the boss, Liam the grown-up king. Uses the city skyline, desert mesas and kingdom castle sets, epic/establishing/drone shots, jump-cut camera arrays, booms, flashes, stickers. Rendered 78.2s. Not posted: Composio YouTube isn't connected. Compare vs 002 (gentle, 41s, George) once both are up: retention and avg view % will tell us if the brainrot style holds people longer. v2: Charlie wanted ~2 min, so I extended it to 39 scenes / 362 words (126.8s): desert years (sandstorm, Kevin the rock), the boss's no-free-food empire, the kid-and-hermit origin with a second twist, and the boss's empty restaurants. Also fixed flicker: one-piece mountains, no overlapping scenery, decals with depth offset, blockers hidden once per shot, snapped shadows.",
-      "status_label": "rendered"
+      "privacy_posted": "public",
+      "status_label": "posted"
     },
     {
       "slug": "002-the-janitor",
       "title": "He mocked the janitor… then learned who paid his school fees",
       "hook": "He laughed at the janitor every day",
       "moral": "Respect everyone. You never know their story.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 12,
       "script": "Ethan laughed at the school janitor every single day. Old Sam just smiled and kept sweeping. Hey loser, you missed a spot! Everyone laughed. Sam said nothing. Then one night, Ethan's dad sat him down. The money was gone. Ethan would have to leave his school. But the next morning, the principal said his fees were paid. Paid in full, by someone who wanted to stay secret. Days later, Ethan saw who it was. Old Sam, paying at the office. Your grandpa helped me once, son. Now it's my turn. Ethan cried and hugged the man he'd mocked for years. Now they sweep the halls together. Respect everyone. You never know their story.",
       "thumb": "videos/002-the-janitor/thumb.jpg",
@@ -126,10 +127,10 @@
         "videos/002-the-janitor/scene12.jpg"
       ],
       "created": "2026-12-04T00:00:00Z",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "W-QsfRC9y3Y",
+      "url": "https://youtube.com/shorts/W-QsfRC9y3Y",
+      "posted_at": "2026-12-04T02:07:26.315Z",
+      "title_posted": "He mocked the janitor… then learned who paid his school fees",
       "stats": {
         "views": 0,
         "likes": 0,
@@ -138,7 +139,8 @@
         "checked_at": ""
       },
       "notes": "Picked 'rich kid mocks janitor' — first idea in the bank and a strong 'hidden kindness' twist like 001. Narrator George (warm British storyteller) for a heartfelt story; Liam for Ethan's taunt, Bill (older male) for Sam's reveal line. 12 scenes, twist at scene 9 (~75%). First shot: medium two-shot of the mockery so the conflict is visible in second 1. Added a 'broom' prop for the janitor. Stills fix pass: Sam showed his back and Ethan blocked his dad when actors used 'face' on each other, so I switched two-shots to cheated 3/4 yaws (~±0.7) with camera angle 0, and tightened scene 9 where the medium shot cropped everyone. Final: 41.6s. Not posted: the Composio YouTube tools aren't connected in this session. Planned title: 'He mocked the janitor… then learned who paid his school fees'.",
-      "status_label": "rendered"
+      "privacy_posted": "public",
+      "status_label": "posted"
     },
     {
       "slug": "001-the-last-apple",
@@ -171,6 +173,12 @@
   ],
   "learnings": [],
   "log": [
+    {
+      "time": "2026-12-04T02:06:10.646Z",
+      "step": "post",
+      "video": "002-the-janitor",
+      "msg": "Uploading to YouTube"
+    },
     {
       "time": "2026-12-04T02:03:01.173Z",
       "step": "post",

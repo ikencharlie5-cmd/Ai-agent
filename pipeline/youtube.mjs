@@ -144,4 +144,7 @@ try {
   else if (cmd === 'channel') await channel();
   else if (cmd === 'banner') await banner(arg);
   else console.log('usage: node pipeline/youtube.mjs upload videos/<slug> | stats | channel | banner <img>');
-} catch (e) { console.error(e.message); process.exit(1); }
+} catch (e) {
+  if (/quota/i.test(e.message)) { console.error('YouTube API quota is used up for today — try again tomorrow (nothing was changed).'); process.exit(2); }
+  console.error(e.message); process.exit(1);
+}

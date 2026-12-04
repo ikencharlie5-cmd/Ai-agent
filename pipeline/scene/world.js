@@ -354,6 +354,24 @@ function actorPos(spec, p) {
 }
 
 let shotKey = '';
+// Lip sync: the speaking actor's mouth follows the voice — open/close per syllable while a word is being said,
+// shut between words. Speaker = scene "speaker" (actor id), else the actor doing "talk" in a line with its own voice.
+function speakerOf(sc) {
+  if (sc.speaker) return sc.speaker;
+  if (!sc.voice) return null;
+  const a = (sc.actors || []).find((x) => x.action === 'talk');
+  return a ? a.id : null;
+}
+const syllables = (w) => Math.max(1, (w.toLowerCase().match(/[aeiouy]+/g) || []).length);
+function lipSync(obj, t) {
+  const { smile, open, line } = obj.userData;
+  const w = timing.words.find((x) => t >= x.start && t < x.end);
+  let lvl = 0;
+  if (w) { const k = (t - w.start) / Math.max(0.05, w.end - w.start); lvl = Math.abs(Math.sin(Math.PI * syllables(w.word.replace(/[^a-z]/gi, '')) * k)); }
+  const isOpen = lvl > 0.12;
+  smile.visible = false; open.visible = isOpen; line.visible = !isOpen;
+  if (isOpen) open.scale.y = 0.35 + lvl * 1.0;
+}
 function updateScene(i, t, p, probe = false) {
   const sc = story.scenes[i];
   for (const id in actors) {
@@ -369,6 +387,7 @@ function updateScene(i, t, p, probe = false) {
     else yaw = spec.yaw ?? 0;
     obj.rotation.y = yaw;
     animate(obj, action, t, p, seed);
+    if (id === speakerOf(sc)) lipSync(obj, t);
   }
   // camera: one shot, or an array of shots that split the scene into hard jump-cuts
   const cams = Array.isArray(sc.camera) ? sc.camera : [sc.camera || {}];

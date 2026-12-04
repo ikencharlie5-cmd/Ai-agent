@@ -106,6 +106,7 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 - **actions:** idle, walk, run (+`to`, `then`), wave, talk, sad, cry, happy, cheer, smile, jump, sit, sit_sad, lie,
   point, give, hug, think, shock, angry, fall
 - `voice` (per scene, optional): voice name for that line, e.g. when a character speaks. Default = `narrator`.
+  `speaker` (per scene, optional): actor id whose mouth lip-syncs to the line (defaults to the `talk` actor in a line with its own `voice`).
   `voice_speed` (story, optional, 0.7–1.2): talking speed; default from `config/channel.json` (1.1).
 - facing: `face: "<actorId>"`, or `yaw` in radians; walking actors face where they go
 - **props:** tree, pine, bush, rock, grass, flower, house, building, bench, lamp, table, chair, car, fence,
@@ -140,7 +141,8 @@ vertices snapped to a 2px grid, 6 colour levels with Bayer dithering, flat shadi
 - `videos/<slug>/` story.json, meta.json, voice.mp3, alignment.json (final.mp4 + stills are git-ignored)
 - `ideas/bank.md`, `memory/learnings.md`, `memory/log.jsonl`, `memory/current.json`
 - `docs/` dashboard website (GitHub Pages). Only `pipeline/dashboard.mjs` writes `docs/data` and `docs/videos`.
-- `music/` optional background tracks (royalty-free only), mixed quietly under the voice.
+- `music/` background loops, mixed quietly under the voice. `python3 pipeline/music.py` makes original synth beats
+  (bounce, chase, sneaky); set `"music": "beat_chase.mp3"` in story.json to pick one that fits (else one is picked by slug).
 
 ## Setup checks (start of every run)
 `npm install` if `node_modules` is missing (if Chrome isn't found, set `CHROME_PATH`).
