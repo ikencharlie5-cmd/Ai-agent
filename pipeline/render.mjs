@@ -90,6 +90,19 @@ export async function render(dir, { silent = false, preview = false } = {}) {
   return outFile;
 }
 
+// Open the scene page in headless Chrome (used by stills and QA).
+export async function openScene(story, timing) {
+  const srv = await serve(process.cwd());
+  const exe = process.env.CHROME_PATH || CHROME_PATHS.find((p) => fs.existsSync(p));
+  const browser = await puppeteer.launch({ headless: true, executablePath: exe, args: ['--no-sandbox', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+  const page = await browser.newPage();
+  page.on('pageerror', (e) => console.error('page error:', e.message));
+  await page.goto(`http://localhost:${srv.address().port}/pipeline/scene/index.html`);
+  await page.waitForFunction('window.ready === true');
+  await page.evaluate((s, t) => window.setup(s, t), story, timing);
+  return { page, close: async () => { await browser.close(); srv.close(); } };
+}
+
 // One WAV with every sound-effect cue placed on the timeline. Effects are synthesized:
 //   boom = falling sub-bass hit, whoosh = swept noise, hit = short punch, ding = bright bell.
 const SFX = {

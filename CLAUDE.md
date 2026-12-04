@@ -34,6 +34,10 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 5. **Scenes:** `node pipeline/render.mjs videos/<slug> --stills` then **look at every still** in
    `videos/<slug>/stills/`. Fix anything bad in story.json and re-run stills: faces hidden, camera in a wall,
    characters overlapping or off screen, night too dark, captions covering a face. Do at least one fix pass.
+   Then **motion QA**: `node pipeline/qa.mjs videos/<slug> --save`. Stills can't show flicker; this renders frames in a
+   row for every shot and flags pixels that flip and snap back. For each flagged shot look at `qa/<shot>_mask.png`
+   (red = flipping pixels): red on a fast-moving body edge (a bounce, a jump) is fine; red on ground, walls, shadows,
+   faces or whole objects is real flicker — fix it (move the camera/props, or fix the engine) before rendering.
 6. **Render:** `node pipeline/render.mjs videos/<slug>`. It takes **~2 min** (longer for long videos), so run it in the background and
    wait for it, never with a short timeout. Then check 3–4 frames
    (`ffmpeg -ss <t> -i final.mp4 -frames:v 1 /tmp/f.jpg`), and play the start to confirm audio is there.

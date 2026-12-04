@@ -231,7 +231,7 @@ function buildScene(i) {
   const hemi = new THREE.HemisphereLight(T.hemiS, T.hemiG, T.hemiI); scene.add(hemi);
   const sun = new THREE.DirectionalLight(T.sun, T.sunI);
   sun.castShadow = true;
-  sun.shadow.mapSize.set(512, 512); sun.shadow.bias = -0.001; sun.shadow.normalBias = 0.03;
+  sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.06;
   Object.assign(sun.shadow.camera, { left: -26, right: 26, top: 26, bottom: -26, near: 1, far: 120 });
   scene.add(sun, sun.target); scene.userData.sun = sun; scene.userData.sunPos = T.sunPos;
 
@@ -310,9 +310,15 @@ function buildScene(i) {
   for (const ac of sc.actors || []) {
     const a = makeCharacter({ ...(story.cast?.[ac.id] || {}), ...(ac.look || {}) });
     a.position.set(ac.pos?.[0] ?? 0, 0, ac.pos?.[1] ?? 0);
+    // characters cast shadows on the world but never shadow themselves (animated self-shadow = blotchy flicker)
+    a.traverse((o) => { if (o.isMesh) o.receiveShadow = false; });
     scene.add(a);
     actors[ac.id] = { obj: a, spec: ac, seed: hash(ac.id) % 10 };
   }
+  // one fixed shadow area per scene (centre of all actor positions), so shadows never slide or jump mid-scene
+  const pts = (sc.actors || []).flatMap((ac) => [ac.pos || [0, 0], ac.to || ac.pos || [0, 0]]);
+  const cx = pts.length ? pts.reduce((a, p) => a + p[0], 0) / pts.length : 0, cz = pts.length ? pts.reduce((a, p) => a + p[1], 0) / pts.length : 0;
+  sun.position.set(cx + T.sunPos[0], T.sunPos[1], cz + T.sunPos[2]); sun.target.position.set(cx, 0, cz);
   snapAll(scene);
   postMat.uniforms.warm.value = T.warm;
   built = i;
@@ -411,6 +417,7 @@ function updateScene(i, t, p, probe = false) {
   for (const pt of timing.scenes[i].punches || []) if (t >= pt && t < pt + 0.4) punch = Math.max(punch, 1 - (t - pt) / 0.4);
   if (fx.includes('shake')) shake = Math.max(shake, 0.12);
   shake = Math.max(shake, punch * 0.25);
+  if (window.__qa) shake = 0;   // QA ignores deliberate camera shake
   if (fx.includes('zoom')) fov *= 1 - 0.25 * ease(p);
   fov *= 1 - 0.22 * punch * punch;
   if (camera.fov !== fov) { camera.fov = fov; camera.updateProjectionMatrix(); }
@@ -434,9 +441,7 @@ function updateScene(i, t, p, probe = false) {
   if (shake) camera.rotation.z += Math.sin(t * 31) * shake * 0.25;
   postMat.uniforms.mono.value = fx.includes('mono') ? 1 : 0;
   postMat.uniforms.tint.value.set(...(fx.includes('red') ? [1, 0.05, 0.05] : fx.includes('blue') ? [0.1, 0.3, 1] : [0, 0, 0]));
-  const sun = scene.userData.sun, sp = scene.userData.sunPos;
-  const gx = Math.round(tgt.x / 4) * 4, gz = Math.round(tgt.z / 4) * 4;   // snapped so shadow edges don't crawl
-  sun.position.set(gx + sp[0], sp[1], gz + sp[2]); sun.target.position.set(gx, 0, gz);
+
 }
 
 // ---------- captions ----------
@@ -507,7 +512,7 @@ function wrap(text, max) {
 
 // ---------- public API ----------
 window.setup = (s, tm) => { story = s; timing = tm; built = -1; return true; };
-window.renderAt = (t) => {
+window.renderAt = (t, opts = {}) => {
   let i = timing.scenes.findIndex((sc) => t >= sc.start && t < sc.end);
   if (i < 0) i = t < timing.scenes[0].start ? 0 : timing.scenes.length - 1;
   if (i !== built) buildScene(i);
@@ -522,5 +527,19 @@ window.renderAt = (t) => {
   drawSticker(i, t);
   drawCaptions(t); drawHook(t);
   return out.toDataURL('image/jpeg', 0.92);
+};
+// QA: render the 3D picture only (no captions/stickers/flash) and return it as 135x240 grey levels.
+const qa = document.createElement('canvas'); qa.width = 135; qa.height = 240; const qctx = qa.getContext('2d', { willReadFrequently: true });
+window.qaFrame = (t) => {
+  window.__qa = true;
+  let i = timing.scenes.findIndex((sc) => t >= sc.start && t < sc.end);
+  if (i < 0) i = timing.scenes.length - 1;
+  if (i !== built) buildScene(i);
+  const sc = timing.scenes[i], p = Math.min(1, Math.max(0, (t - sc.start) / (sc.end - sc.start)));
+  updateScene(i, t, p); renderFrame();
+  qctx.drawImage(gl, 0, 0, 135, 240);
+  const d = qctx.getImageData(0, 0, 135, 240).data, g = new Array(135 * 240);
+  for (let k = 0; k < g.length; k++) g[k] = (d[k * 4] * 3 + d[k * 4 + 1] * 6 + d[k * 4 + 2]) / 10 | 0;
+  return g;
 };
 window.ready = true;
