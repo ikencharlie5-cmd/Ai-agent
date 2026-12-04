@@ -1,6 +1,5 @@
 {
-  "step": "voice",
-  "video": "011-the-first-salute",
-  "msg": "Faster + more engaging voice test",
-  "time": "2026-12-04T04:18:36.856Z"
+  "step": "idle",
+  "msg": "011 The First Salute rendered (73s, faster Liam narration)",
+  "time": "2026-12-04T04:25:31.995Z"
 }

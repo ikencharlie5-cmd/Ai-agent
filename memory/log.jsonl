@@ -40,3 +40,4 @@
 {"time":"2026-12-04T03:59:43.415Z","step":"scenes","video":"008-the-backwards-stairs","msg":"Stills pass 1"}
 {"time":"2026-12-04T04:01:47.753Z","step":"render","video":"008-the-backwards-stairs","msg":"Rendering (106s)"}
 {"time":"2026-12-04T04:18:36.856Z","step":"voice","video":"011-the-first-salute","msg":"Faster + more engaging voice test"}
+{"time":"2026-12-04T04:25:31.995Z","step":null,"video":null,"msg":"011 The First Salute rendered (73s, faster Liam narration)"}
