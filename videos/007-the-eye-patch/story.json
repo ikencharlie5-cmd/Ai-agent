@@ -23,8 +23,8 @@
    "shirt": "#f2ecdc",
    "jacket": "#2f5a8a",
    "pants": "#4a3b2e",
-   "hair": "#e0a030",
-   "hairStyle": "spiky",
+   "hair": "#4a2c18",
+   "hairStyle": "short",
    "patch": "left",
    "height": 0.9
   },
@@ -131,7 +131,7 @@
     }
    ],
    "camera": {
-    "shot": "drone",
+    "shot": "establishing",
     "at": [
      0,
      -30
@@ -593,14 +593,13 @@
     }
    ],
    "camera": {
-    "shot": "wide",
+    "shot": "establishing",
     "at": [
      -4,
      -38
     ],
-    "move": "pan",
-    "lookY": 3,
-    "zoom": 1.5
+    "move": "pull",
+    "angle": 35
    },
    "fx": [
     "blue"
@@ -695,7 +694,7 @@
     }
    ],
    "camera": {
-    "shot": "wide",
+    "shot": "medium",
     "target": "c1",
     "move": "whip"
    },
@@ -1610,7 +1609,7 @@
     {
      "id": "c1",
      "pos": [
-      -3,
+      -4.5,
       -30
      ],
      "action": "cheer",
@@ -1622,7 +1621,7 @@
     {
      "id": "captain",
      "pos": [
-      0.2,
+      -1.6,
       -30
      ],
      "action": "happy",
@@ -1634,7 +1633,7 @@
     {
      "id": "c2",
      "pos": [
-      3.5,
+      3.6,
       -30
      ],
      "action": "cheer",
