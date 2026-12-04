@@ -21,3 +21,4 @@
 {"time":"2026-12-04T01:32:08.006Z","step":"post","video":"003-the-sandwich","msg":"needs Composio: 2-min video left as rendered"}
 {"time":"2026-12-04T01:32:08.027Z","step":null,"video":null,"msg":"003-the-sandwich: 2-min version (127s), flicker + overlap fixed. Not posted: needs Composio."}
 {"time":"2026-12-04T01:41:56.828Z","step":"render","video":"003-the-sandwich","msg":"Shadow flicker fixed + motion QA added; re-rendering"}
+{"time":"2026-12-04T01:45:40.669Z","step":null,"video":null,"msg":"003-the-sandwich re-rendered: shadow flicker fixed, motion QA added. Not posted: needs Composio."}
