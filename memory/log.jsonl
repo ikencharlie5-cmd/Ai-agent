@@ -18,3 +18,5 @@
 {"time":"2026-12-04T01:23:42.301Z","step":"voice","video":"003-the-sandwich","msg":"Extended to ~2 min: re-recording voice"}
 {"time":"2026-12-04T01:24:27.478Z","step":"render","video":"003-the-sandwich","msg":"Rendering 2-min version with flicker fixes"}
 {"time":"2026-12-04T01:28:42.868Z","step":"render","video":"003-the-sandwich","msg":"Fixed vertex-snap flicker; final 2-min render"}
+{"time":"2026-12-04T01:32:08.006Z","step":"post","video":"003-the-sandwich","msg":"needs Composio: 2-min video left as rendered"}
+{"time":"2026-12-04T01:32:08.027Z","step":null,"video":null,"msg":"003-the-sandwich: 2-min version (127s), flicker + overlap fixed. Not posted: needs Composio."}
