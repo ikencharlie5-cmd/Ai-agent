@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-04T05:42:13.440Z",
+  "updated": "2026-12-04T08:09:23.165Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "idle",
-    "msg": "Made 016 sidewalk lines, 017 tall chimney, 018 bridesmaids; ready for Charlie to upload",
-    "time": "2026-12-04T05:41:28.755Z"
+    "step": "stats",
+    "msg": "Banner set, stats linked 004-018, Ricks Clips numbers pulled",
+    "time": "2026-12-04T08:08:25.569Z"
   },
   "totals": {
-    "views": 0,
-    "likes": 0,
-    "posted": 0
+    "views": 2,
+    "likes": 1,
+    "posted": 15
   },
   "videos": [
     {
@@ -20,7 +20,7 @@
       "title": "Why Do Brides Have Bridesmaids?",
       "hook": "SIX BRIDES??",
       "moral": "Decoys win.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 31,
       "script": "This bride made five of her friends wear the exact same dress as her. And that's the reason bridesmaids exist. Ok so. Rosa was getting married in the next kingdom over. To get there, she had to cross the bandit pass. Carrying a whole chest of gold for the wedding. And bandits love a bride with a chest of gold. So Rosa came up with a plan. She dressed all her friends exactly like her. Same dress. Same veil. Rosa's mom thought she had lost her mind. Six brides? The whole kingdom will laugh at us. And they did. The whole village laughed. Rosa didn't care. She just packed the wagons. Halfway through the pass, it happened. Bandits. Everywhere. Which one of you is the bride? And all six brides pointed at each other. The bandit looked left. Then right. Then left again. Bro could not tell them apart. So he grabbed the closest bride and dumped out her bag. Empty. Next bride. Empty. Next bride. A bag of rocks. But that's not even the crazy part. The gold was never with the brides at all. It was with Rosa's little sister. The flower girl. While the bandits searched every bride, she just strolled through the pass. And by the time they figured it out, the royal guards showed up. Rosa got married that night. With every single coin. Here's the trick. If you can't hide the target, make five more of it. That's where bridesmaids come from. All because one bride made five of her friends wear the exact same dress as her.",
       "thumb": "videos/018-the-bridesmaids/thumb.jpg",
@@ -72,26 +72,27 @@
         "videos/018-the-bridesmaids/scene31b.jpg"
       ],
       "created": "2026-12-04T05:20:05.877448+00:00",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "EUW59-n-Cao",
+      "url": "https://youtube.com/shorts/EUW59-n-Cao",
+      "posted_at": "2026-12-04T07:00:16Z",
+      "title_posted": "Why Do Brides Have Bridesmaids?",
       "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.425Z"
       },
       "notes": "Legend: bridesmaids as decoys (folk legend; told as 'kind of true'). Extra-care batch: new dress/veil/bandit-mask looks, a second twist (the flower girl had the gold). Narrator Jessica (2nd). Sarah = mom, Harry = bandit boss. Family friendly: bandits want gold, nobody gets hurt.",
-      "status_label": "rendered"
+      "privacy_posted": "private",
+      "status_label": "posted"
     },
     {
       "slug": "017-the-tall-chimney",
       "title": "Why Are Chimneys So Tall?",
       "hook": "A TOWER... FOR SMOKE?",
       "moral": "Hot air rises.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 29,
       "script": "This girl built a chimney so tall the whole castle laughed at her. And now every chimney on Earth copies her. Ok so. A thousand years ago, castles had a smoke problem. A fire in the middle of the hall, and a hole in the roof. The smoke just hung there. Everybody coughed. All day long. Even the king cried at dinner. Not from sadness. From smoke. Then Bea showed up. A mason's apprentice. She stacked bricks around the fire, all the way up past the roof. Taller. Skinnier. Taller. The whole court lost it. A tower for smoke? Smoke doesn't need a tower, girl. Even the king started calling it Bea's silly stick. But that's not even the crazy part. The queen of the next kingdom was coming for the biggest feast of the year. Every fire in the castle got lit, and every hall filled with smoke. Except Bea's hall. Clear as a summer day. The smoke was flying up her chimney like something was sucking it. And the head mason did not like that one bit. So he sneaked up on the roof and stuffed a sack of flour into her chimney. Smoke poured into the hall, right as the queen walked in. Everyone was coughing. The king was crying again. Bea climbed the roof, found the sack, and yanked it out. Whoosh. The smoke shot straight up into the sky. And the flour came down on the head mason. All of it. Here's why it works. Hot smoke is lighter than air, so it rises. A tall skinny chimney gives it a fast road up, and pulls fresh air in behind it. Taller chimney, stronger pull. The queen ordered a tall chimney for every castle she owned. All because one girl built a chimney so tall the whole castle laughed at her.",
       "thumb": "videos/017-the-tall-chimney/thumb.jpg",
@@ -140,26 +141,27 @@
         "videos/017-the-tall-chimney/scene29b.jpg"
       ],
       "created": "2026-12-04T05:17:14.839601+00:00",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "nd_Ii4-YaKs",
+      "url": "https://youtube.com/shorts/nd_Ii4-YaKs",
+      "posted_at": "2026-12-04T06:58:04Z",
+      "title_posted": "Why Are Chimneys So Tall?",
       "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.425Z"
       },
       "notes": "Legend: tall chimneys (stack effect). Extra-care batch per Charlie: new chimney/smoke/fireplace props, floured-mason gag via per-actor look override, second twist (sabotage). Narrator Charlie (2nd). Callum = head mason.",
-      "status_label": "rendered"
+      "privacy_posted": "private",
+      "status_label": "posted"
     },
     {
       "slug": "016-the-sidewalk-lines",
       "title": "Why Do Sidewalks Have Lines in Them?",
       "hook": "HE RUINED THE NEW SIDEWALK",
       "moral": "Plan where it breaks.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 31,
       "script": "This kid got fined by the mayor for scratching lines into a brand new sidewalk. And now every sidewalk on Earth has them. Ok so. The city just poured brand new sidewalks for the big summer parade. Perfectly smooth. Not one line. And the mayor was so proud. Milo's dad was the guy pouring the concrete. And Milo noticed something weird. Every old sidewalk in town was cracked to pieces. Big ugly cracks. Everywhere. So that night, Milo grabbed a stick. And dragged it across the wet concrete, every few steps. Line. Line. Line. All the way down the street. Next morning, the mayor saw it. Who scratched up my beautiful sidewalk? And everyone pointed at Milo. Fined. In front of the whole city. His dad had to pay it with a whole month of wages. People called it the scratched street. And they laughed. But that's not even the crazy part. That summer was the hottest one anybody could remember. And the concrete started making noises. Crack. Every smooth sidewalk in the city split wide open. On parade day, the band tripped. The horses tripped. Even the mayor tripped. Every street in town was wrecked. Except one. The scratched street. Not one ugly crack. Just the straight lines. Here's why. Concrete grows in the heat and shrinks in the cold. So it has to crack somewhere. Milo's lines just told it where. The mayor gave Milo's dad his money back. Times ten. Now every sidewalk gets those lines on purpose. They're called control joints. All because one kid got fined for scratching lines into a brand new sidewalk.",
       "thumb": "videos/016-the-sidewalk-lines/thumb.jpg",
@@ -208,26 +210,27 @@
         "videos/016-the-sidewalk-lines/scene31b.jpg"
       ],
       "created": "2026-12-04T05:11:55.458540+00:00",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "yLfbjvuqjAU",
+      "url": "https://youtube.com/shorts/yLfbjvuqjAU",
+      "posted_at": "2026-12-04T06:59:15Z",
+      "title_posted": "Why Do Sidewalks Have Lines in Them?",
       "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.425Z"
       },
       "notes": "Legend: control joints in sidewalks (thermal expansion). Charlie asked to take time and make these look really good: new sidewalk prop (smooth / cut lines / heat-cracked / wet), multiple still passes. Narrator Laura (2nd Laura) to compare vs Liam/Jessica/Charlie. Adam = mayor.",
-      "status_label": "rendered"
+      "privacy_posted": "private",
+      "status_label": "posted"
     },
     {
       "slug": "015-the-fog-bell",
       "title": "Why Do Ships Ring a Bell in Fog?",
       "hook": "THEY ALMOST THREW HER OVERBOARD",
       "moral": "Sound goes where sight can't.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 30,
       "script": "This girl almost got thrown overboard for ringing a bell. And it's why every ship on the ocean still carries one. Ok so. Nell was the youngest sailor on the ship. Her job? Scrub the deck. Polish the bell. The boring stuff. But Nell had a theory. When fog rolls in, you can't see a thing. Not even the front of your own ship. But you can still hear. So every time the fog came in, Nell rang the bell. All. Night. Long. Dong. Dong. Dong. The crew could not sleep. One more ring and you're swimming home. And bro was dead serious. So Nell stopped. And the ship went silent. But that's when it got crazy. The thickest fog in a hundred years rolled in. You couldn't see your own hand. Then Nell heard something. Creaking wood. Splashing water. Something huge. And close. A giant ship, heading straight for them. And neither ship could see the other. Nell didn't ask permission. She grabbed that rope and rang the bell like her life depended on it. Because it did. Across the water, the other crew heard it. And swung hard left. They missed the ship by this much. The captain looked at the bell. Then at Nell. Ring it. All night if you have to. Here's the trick. Fog blocks light, but sound goes right through it. That's why ships still ring bells and blast horns in fog today. All because one girl almost got thrown overboard for ringing a bell.",
       "thumb": "videos/015-the-fog-bell/thumb.jpg",
@@ -270,26 +273,27 @@
         "videos/015-the-fog-bell/scene30b.jpg"
       ],
       "created": "2026-12-04T04:48:18.209240+00:00",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "7ORnr7_LSnw",
+      "url": "https://youtube.com/shorts/7ORnr7_LSnw",
+      "posted_at": "2026-12-04T05:04:25Z",
+      "title_posted": "Why Do Ships Ring a Bell in Fog?",
       "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.425Z"
       },
       "notes": "Legend: fog bells (sound carries where light can't). Narrator Liam again (second Liam on the fast pace, to compare with Laura/Jessica/Charlie). Adam = captain. New time 'fog' + bell prop.",
-      "status_label": "rendered"
+      "privacy_posted": "private",
+      "status_label": "posted"
     },
     {
       "slug": "014-the-pebble-count",
       "title": "The Kid Who Counted Sheep With Rocks",
       "hook": "HE CARRIED A BAG OF ROCKS",
       "moral": "Count what matters.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 31,
       "script": "This kid got laughed at for carrying a bag of rocks everywhere he went. And those rocks are why we have the word calculate. Ok so. Ollie was a shepherd with a hundred sheep. One problem. Ollie could not count that high. Honestly? Nobody in his village could. So Ollie came up with a hack. Every morning, one sheep out the gate, one pebble in the bag. Every night, one sheep back in, one pebble out. Pebble for sheep. Sheep for pebble. Every single day. The whole village thought he'd lost it. Rocks? Just look at them, boy. They're all there. Every other shepherd just eyeballed the flock. Looks like a lot of sheep. Must be all of them. And then winter showed up. A blizzard came screaming down the mountain. Out of nowhere. Everybody rushed their sheep home through the snow. The elder took one look. All here. Close the gate. But Ollie still had one pebble in his hand. One pebble means one sheep. Still out there. And bro walked straight back into the blizzard. Everyone said he was crazy. An hour later, the whole village was waiting at the gate. Then a little shape came out of the snow. Ollie. Carrying the lamb. Then the elder counted his own flock again. Three missing. Pebbles. Now. By spring, every shepherd in the valley carried a bag of rocks. Here's the trick. You don't need numbers. Just one thing for one thing. The Romans called those little counting pebbles calculi. And that's where the word calculate comes from. All because one kid got laughed at for carrying a bag of rocks everywhere he went.",
       "thumb": "videos/014-the-pebble-count/thumb.jpg",
@@ -333,26 +337,27 @@
         "videos/014-the-pebble-count/scene31b.jpg"
       ],
       "created": "2026-12-04T04:45:41.885603+00:00",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "4AFnesx_ECw",
+      "url": "https://youtube.com/shorts/4AFnesx_ECw",
+      "posted_at": "2026-12-04T05:03:12Z",
+      "title_posted": "The Kid Who Counted Sheep With Rocks",
       "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.424Z"
       },
       "notes": "Legend: counting with pebbles -> 'calculate' (Latin calculus = pebble). Narrator Jessica (playful) on the faster pace. Brian = elder. New props sheep (v1 lamb), pebbles. Snow mountain act for scale. Title is a statement rather than a 'Why' question - compare vs the Why-titles.",
-      "status_label": "rendered"
+      "privacy_posted": "private",
+      "status_label": "posted"
     },
     {
       "slug": "013-the-soap-doctor",
       "title": "Why Do Doctors Wash Their Hands?",
       "hook": "LAUGHED AT FOR USING SOAP",
       "moral": "Wash your hands.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 32,
       "script": "This doctor got laughed out of a hospital for washing her hands. And today it's the number one rule in every hospital on Earth. Ok so. Two hundred years ago, doctors did not wash their hands. At all. Patient to patient to patient. Same hands. Bro. Then a new doctor showed up. Ada. And Ada washed her hands before every single patient. Soap. Water. Every. Time. The other doctors thought it was hilarious. And the chief doctor laughed the loudest. Soap is for laundry, girl. Not for medicine. They called her the washerwoman. Ada didn't care. She just kept washing. The chief even hid her soap. She just made more. But that's not even the crazy part. That winter, a fever swept through the whole city. Ward after ward filled up with sick people. The chief's ward? Packed. Ada's ward? Almost nobody. A whole hospital full of fever, except the washerwoman's ward. The chief stormed in, ready to yell. Then he saw it. Empty beds. Healthy people going home. He looked down at his own hands. And for the first time in his life, he picked up the soap. Show me how. Here's what nobody could see back then. Germs. Tiny bugs riding on your hands, way too small to see. Soap grabs them, and the water washes them away. One bowl of soapy water saved more lives than any medicine in that hospital. Today every doctor scrubs in before they ever touch you. All because one doctor got laughed out of a hospital for washing her hands.",
       "thumb": "videos/013-the-soap-doctor/thumb.jpg",
@@ -396,26 +401,27 @@
         "videos/013-the-soap-doctor/scene32b.jpg"
       ],
       "created": "2026-12-04T04:41:57.962515+00:00",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "tae0nDV3ZCM",
+      "url": "https://youtube.com/shorts/tae0nDV3ZCM",
+      "posted_at": "2026-12-04T05:01:41Z",
+      "title_posted": "Why Do Doctors Wash Their Hands?",
       "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.424Z"
       },
       "notes": "Legend: handwashing (based loosely on the real Semmelweis story, softened, no gore). Narrator Charlie (deep energetic) on the faster pace. Bill = chief doctor. New prop basin.",
-      "status_label": "rendered"
+      "privacy_posted": "private",
+      "status_label": "posted"
     },
     {
       "slug": "012-the-first-toast",
       "title": "Why Do We Clink Glasses?",
       "hook": "HE SPILLED THE KING'S DRINK",
       "moral": "Cheers.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 31,
       "script": "This kid got laughed out of a royal feast for spilling the king's drink. And it's the reason you clink glasses today. Ok so. Pip was the king's taster. His whole job? Sip the king's drink first. Just in case. Bro had the scariest job in the castle. But Pip had one weird habit. Before every toast, he smashed his cup into the king's cup. Clink! So hard that drink splashed from one cup right into the other. The whole court lost it. And the duke laughed the loudest. A taster who can't even hold a cup. Pathetic. Even the king told him to knock it off. If my cup is safe, your cup is safe. Nobody got what he meant. Yet. Then came the biggest feast of the year. A hundred guests, a mountain of food, and a duke smiling way too much. Wait for it. The duke handed the king a golden cup. Personally. And he kept his own cup very, very close. Pip stood up. Cup in the air. And clinked. Hard. The king's drink splashed straight into the duke's cup. And the duke went pale. Your turn, my lord. Drink. The duke would not drink. Because he had put a sleeping potion in the king's cup. His plan? Steal the throne while the king snored. The guards dragged him out before dessert. From that day on, every toast in the kingdom started with a clink. Splash the drinks together, and nobody dares to poison yours. So next time you clink glasses, remember the kid who got laughed out of a royal feast for spilling the king's drink.",
       "thumb": "videos/012-the-first-toast/thumb.jpg",
@@ -459,26 +465,27 @@
         "videos/012-the-first-toast/scene31b.jpg"
       ],
       "created": "2026-12-04T04:39:40.195003Z",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "MvQCW3psVXs",
+      "url": "https://youtube.com/shorts/MvQCW3psVXs",
+      "posted_at": "2026-12-04T04:59:59Z",
+      "title_posted": "Why Do We Clink Glasses?",
       "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.424Z"
       },
       "notes": "Legend: clinking glasses to slosh drinks (anti-poison). Narrator Laura (lively, female - first Laura legend; compare vs Liam 011). Faster pace config (speed 1.2 + tempo 1.05). New props goblet; shaded accessories (crown, beards, helmets) locked to the head per Charlie. Character voices: Victor (duke), Will (Pip).",
-      "status_label": "rendered"
+      "privacy_posted": "private",
+      "status_label": "posted"
     },
     {
       "slug": "011-the-first-salute",
       "title": "Why Do Soldiers Salute?",
       "hook": "ONE KNIGHT SAVED THE KING",
       "moral": "Show your face.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 31,
       "script": "This is the story of how one knight lifting his visor saved a king. And why soldiers still do it every single day. Ok so, a thousand years ago, every knight wore a helmet with the visor down. Which means you never saw anyone's face. Ever. Except Tom. Every time Tom walked past the king, he flipped his visor up. So the king could see exactly who he was. The other knights thought this was the dumbest thing ever. Bro, it's a helmet, not a door! Even the king thought it was a little weird. But wait, because this is where it gets crazy. The royal tournament. Every knight in the land, lined up in front of the king. Then a knight nobody recognized walked right up to the king. Shiny gold armor. Visor down. I am Sir Gareth, your most loyal knight. And he reached for the king's crown. Then Tom stepped forward and lifted his visor. If you're really Sir Gareth, show us your face! The stranger froze. Every knight turned and stared at him. He wasn't Sir Gareth. He was a crown thief from across the sea. The guards walked him straight out of the kingdom. So why did a lifted visor matter so much? Because a visor down means you could be anybody. Lifting it shows your face and proves your hand isn't holding a weapon. That night, the king made a new rule. Every knight lifts his visor when he meets the king. Years later, the helmets went away. But the move stayed. Hand to the forehead. Today we call it a salute. And it all started because one knight lifting his visor saved a king.",
       "thumb": "videos/011-the-first-salute/thumb.jpg",
@@ -523,26 +530,27 @@
         "videos/011-the-first-salute/scene31b.jpg"
       ],
       "created": "2026-12-04T04:18:36.834899+00:00",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "rm-VEp1V4a8",
+      "url": "https://youtube.com/shorts/rm-VEp1V4a8",
+      "posted_at": "2026-12-04T04:32:46Z",
+      "title_posted": "Why Do Soldiers Salute?",
       "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.424Z"
       },
       "notes": "Charlie asked for a MORE ENGAGING voice and FASTER talking (shorter but not cut). First video on the new voice settings: speed 1.2 (ElevenLabs max) + tempo 1.05 (1.12 gave 4.1 words/s - too fast to follow; 1.05 ≈ 3.9 w/s vs 2.85 before) (atempo, timings scaled), stability 0.26 / style 0.78 for more expression. Narrator Liam (social-media creator voice) + chattier narration ('ok so', 'bro', 'wait'). Legend: the visor-lifting origin of the salute (popular, unproven). New knight helmet/visor look.",
-      "status_label": "rendered"
+      "privacy_posted": "private",
+      "status_label": "posted"
     },
     {
       "slug": "010-the-hole-in-the-bread",
       "title": "Why Do Donuts Have a Hole?",
       "hook": "HE SOLD BREAD WITH A HOLE",
       "moral": "Sometimes the best part is the part that's missing.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 33,
       "script": "Two hundred years ago, a boy got laughed out of a bakery for putting a hole in his bread. And that hole is probably in your breakfast right now. His name was Nico, and he worked for the best baker in the city. Hugo made giant round loaves, famous across the whole kingdom. But they had one big problem. The outside burned before the inside could cook. Cut one open, and the middle was still raw dough. So one morning, Nico poked a hole right through the middle. Ring shaped bread. Hugo almost fell over laughing. You can't sell people a hole! The customers laughed too. Bread with nothing in the middle. But that's not even the crazy part. That winter, the king threw the biggest feast the city had ever seen. And he ordered a thousand of Hugo's famous loaves. Hugo baked all night. Bigger loaves. Hotter ovens. At the feast, the king picked up the very first loaf. And bit straight into raw, gooey dough. Every loaf on every table was the same. The king was furious. Then somebody noticed a little basket in the corner. Nico's rings. Crispy outside. Cooked all the way through. Who made these? The king ate six of them. So how does a hole fix bread? Heat cooks bread from the outside in. And the middle of a big loaf is the farthest spot from the heat. Poke a hole there, and there's no middle left. Every bite sits close to the hot air, so it all cooks at once. The next morning, the king made Nico the royal baker. And Hugo? He started poking holes in everything. Today we call them bagels and donuts. All because a boy got laughed out of a bakery for putting a hole in his bread.",
       "thumb": "videos/010-the-hole-in-the-bread/thumb.jpg",
@@ -592,26 +600,27 @@
         "videos/010-the-hole-in-the-bread/scene33b.jpg"
       ],
       "created": "2026-12-04T04:05:59.785832+00:00",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "oH8KkGDLS1M",
+      "url": "https://youtube.com/shorts/oH8KkGDLS1M",
+      "posted_at": "2026-12-04T04:31:21Z",
+      "title_posted": "Why Do Donuts Have a Hole?",
       "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.424Z"
       },
       "notes": "Legend #7: why donuts/bagels have holes (the even-cooking explanation is real; the baker boy + king feast is invented, echoing the sea-captain donut legend). Food topic for broad appeal. Narrator Charlie (deep, confident, energetic) - 6th narrator. Hugo = Adam, king = Callum again (recurring). New oven/loaf/ring props. Question title again (vs 009) to compare question vs 'why...really' styles.",
-      "status_label": "rendered"
+      "privacy_posted": "private",
+      "status_label": "posted"
     },
     {
       "slug": "009-the-red-barn",
       "title": "Why Are Barns Painted Red?",
       "hook": "SHE PAINTED IT WITH RUST",
       "moral": "Cheap and weird beat expensive and normal.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 32,
       "script": "Two hundred years ago, a girl painted her barn with rust and milk. And the whole village said she had ruined it. Her name was Greta, and her family had the poorest farm in the valley. Real paint cost more than a cow. So she decided to make her own. Milk from the cows. Oil squeezed from flax seeds. And rust, scraped off every old nail and horseshoe she could find. She stirred it all together, and painted the whole barn. It came out bright red. The neighbors laughed so hard they could barely breathe. Otto, the richest farmer around, called it the ugliest barn in the land. Looks like a barn that lost a fight! But that's not even the crazy part. That winter was the wettest anyone could remember. Rain for months. Then snow. Then even more rain. By spring, every barn in the valley had gone soft and green. Otto's barn started to sag. Then it cracked. Then the whole thing fell over. With all his hay inside. One by one, the barns came down. All except one. Greta's ugly red barn didn't have a single rotten board. So how did rust and milk beat a whole year of rain? Wood rots because tiny mold and fungus eat it when it gets wet. But rust is poison to mold. Nothing could grow on Greta's boards. And the oil soaked in and sealed the wood, so water just rolled off. Her homemade paint beat the expensive kind. That summer, Otto showed up at her farm holding a bucket. He wasn't laughing anymore. Within ten years, every barn in the valley was red. Then every barn in the country. And that's why, to this day, so many barns are painted red. All because a girl painted her barn with rust and milk.",
       "thumb": "videos/009-the-red-barn/thumb.jpg",
@@ -658,26 +667,27 @@
         "videos/009-the-red-barn/scene32b.jpg"
       ],
       "created": "2026-12-04T04:02:58.195321+00:00",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "92o9VgxFikY",
+      "url": "https://youtube.com/shorts/92o9VgxFikY",
+      "posted_at": "2026-12-04T04:28:42Z",
+      "title_posted": "Why Are Barns Painted Red?",
       "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.424Z"
       },
       "notes": "Legend #6: red barns (iron-oxide + milk/linseed paint really did protect wood; the girl is invented). First FEMALE narrator (Jessica, playful/warm) to test vs the male narrators. Wyatt (rustic) for the rival farmer. New barn (red/weathered/broken) + bucket props. Title is a plain question 'Why Are Barns Painted Red?' - tests question titles vs statement titles.",
-      "status_label": "rendered"
+      "privacy_posted": "private",
+      "status_label": "posted"
     },
     {
       "slug": "008-the-backwards-stairs",
       "title": "Why Castle Stairs Spiral the 'Wrong' Way",
       "hook": "HE BUILT THE STAIRS BACKWARDS",
       "moral": "Backwards to them. Genius to the king.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 34,
       "script": "Eight hundred years ago, a mason built a castle staircase completely backwards. And that mistake ended up saving the whole kingdom. His name was Bram, and he had built stairs his entire life. The king wanted a new tower. The tallest in the land. The royal architect drew the plans. Stairs turning the normal way. But Bram built them turning the other way. The architect was furious. You built it backwards! Tear it down! The whole court laughed at the mason who couldn't read a plan. Even the king said it looked silly. But Bram only said one thing. Trust me. One day, you'll see. But that's not even the crazy part. Ten years later, an army marched on the castle. They smashed through the gate in a single night. The king ran for the tower. The only way up was Bram's backwards staircase. The invaders charged up after him, swords out. And that's when it got weird. Every time they tried to swing, their swords smacked into the stone. Swing. Clang. Swing. Clang. But the guards coming down? They had all the room in the world. Two guards held the whole tower against an entire army. By sunrise, the invaders gave up and went home. So how does a staircase win a sword fight? Most people swing a sword with their right hand. Climbing these stairs, the stone column sits right next to your sword arm. No room to swing. But coming down, your sword arm swings out into the open side. Same stairs. One side gets all the space. The next morning, the king climbed those stairs to find Bram. He made him royal builder on the spot. And the architect? He got a new job. Sweeping the stairs. People still argue about whether this is really why castle stairs spiral. But it all started when a mason built a castle staircase completely backwards.",
       "thumb": "videos/008-the-backwards-stairs/thumb.jpg",
@@ -727,26 +737,27 @@
         "videos/008-the-backwards-stairs/scene34b.jpg"
       ],
       "created": "2026-12-04T03:59:43.308977+00:00",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "7ZW3c5BgGZI",
+      "url": "https://youtube.com/shorts/7ZW3c5BgGZI",
+      "posted_at": "2026-12-04T04:25:53Z",
+      "title_posted": "Why Castle Stairs Spiral the 'Wrong' Way",
       "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.424Z"
       },
       "notes": "Legend #5: the 'clockwise spiral stairs for right-handed defenders' castle myth (popular, disputed - script says people still argue). Medieval/castle topic + sword fight (no injuries: swords hit stone). Narrator Liam (energetic creator voice) at 1.05 - 5th narrator, the energetic end of the range. New spiral prop + cartoon sword look. Recurring king. Title uses 'Wrong' in quotes for the curiosity gap.",
-      "status_label": "rendered"
+      "privacy_posted": "private",
+      "status_label": "posted"
     },
     {
       "slug": "007-the-eye-patch",
       "title": "Why Pirates Really Wore Eye Patches",
       "hook": "HIS EYE WAS FINE",
       "moral": "Keep one eye ready for the dark.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 34,
       "script": "In 1720, a sailor wore an eye patch over a perfectly good eye. And that patch ended up saving his whole ship. His name was Finn, the youngest sailor on board. Every single day, he wore that patch. Left eye. Never took it off. The crew thought he was just pretending to be a pirate. Nice patch, kid. Lose a fight with a seagull? Even the captain rolled his eyes. But Finn had a secret. Every time he went below deck, he flipped the patch to the other eye. And somehow, down there, he could see just fine. Nobody knew why. And honestly, nobody cared. But that's not even the crazy part. One night, another ship crept up beside them. No lights. No sound. Pirates. They jumped on board, and the whole fight moved below deck. And down there, it was pitch black. The crew came stumbling in from the moonlight. They couldn't see a thing. Everyone tripping over barrels. Bumping into walls. Then Finn flipped his patch. And he could see everything. He ran straight to the lanterns and lit every single one. Suddenly the pirates were the ones blinking in the light. And the crew chased them right off the ship. The captain just stared at the kid with the fake pirate patch. So how does a patch help you see in the dark? When you walk from bright light into darkness, your eyes need time to adjust. Sometimes up to twenty minutes before you can really see. But Finn kept one eye in the dark all day long. So that eye was always ready. Flip the patch, and you can see instantly. The next morning, the captain called the whole crew up on deck. And he handed out eye patches. To everyone. Some historians think that's why so many pirates wore them. Not because they lost an eye. But because a sailor wore an eye patch over a perfectly good eye.",
       "thumb": "videos/007-the-eye-patch/thumb.jpg",
@@ -795,26 +806,27 @@
         "videos/007-the-eye-patch/scene34.jpg"
       ],
       "created": "2026-12-04T03:23:58.125185+00:00",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "EdUpuI3YqxU",
+      "url": "https://youtube.com/shorts/EdUpuI3YqxU",
+      "posted_at": "2026-12-04T04:03:09Z",
+      "title_posted": "Why Pirates Really Wore Eye Patches",
       "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.423Z"
       },
       "notes": "Legend #4: the eye-patch dark-adaptation theory (a real popular theory, unproven - framed as 'some historians think'). Pirates = huge Shorts topic. Narrator Daniel (steady broadcaster) - 4th narrator to compare. Ship deck via actors at y 2.75 on a 2.5x ship. New cartoon look key: patch (left/right). 'Why ... really ...' title like 006.",
-      "status_label": "rendered"
+      "privacy_posted": "private",
+      "status_label": "posted"
     },
     {
       "slug": "006-the-dancing-bridge",
       "title": "Why Soldiers Never March Across Bridges",
       "hook": "THE BRIDGE STARTED DANCING",
       "moral": "Sometimes the smallest push, at the right moment, is the biggest one.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 35,
       "script": "Two hundred years ago, an army marched onto a brand new bridge, and the bridge started to dance. And the only person who saw it coming got laughed out of the castle. Her name was Edith, and she built bridges for the king. And the king wanted the biggest bridge the world had ever seen. Two stone towers. Iron chains. Three hundred feet across. Edith built it in one single year. But she had one weird rule. Never let soldiers march across it in step. The general thought that was the funniest thing he had ever heard. My men have marched through deserts and blizzards. And you think a bridge is going to stop them? The whole court laughed. Even the king. But that's not even the crazy part. On opening day, the general lined up sixty soldiers. Left. Right. Left. Right. Perfectly in step. They marched onto the bridge, and at first, nothing happened. Then the bridge started to move. Just a little. Up and down. Up and down. Right in time with their boots. Every step made it bounce higher. The chains started screaming. Stones fell into the river. The soldiers froze. The king froze. The general froze. And Edith ran onto the bridge, screaming one word. Scatter! Every soldier started walking at their own pace. Out of step. And just like that, the bridge went still. So how can marching break a bridge? Every bridge has a natural bounce, kind of like a swing. Push a swing at just the right moment, and it goes higher every time. Sixty soldiers stepping together were pushing at exactly that moment. Break the rhythm, and all those pushes cancel each other out. The next morning, the general showed up at Edith's door. He wasn't laughing this time. From that day on, every army in the kingdom broke step on bridges. And soldiers still do it today. All because of one bridge that started to dance.",
       "thumb": "videos/006-the-dancing-bridge/thumb.jpg",
@@ -866,26 +878,27 @@
         "videos/006-the-dancing-bridge/scene35.jpg"
       ],
       "created": "2026-12-04T03:20:08.801340+00:00",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "vgEGTWoUzqM",
+      "url": "https://youtube.com/shorts/vgEGTWoUzqM",
+      "posted_at": "2026-12-04T04:00:53Z",
+      "title_posted": "Why Soldiers Never March Across Bridges",
       "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.423Z"
       },
       "notes": "Legend #3 (half-true: Broughton bridge 1831 + 'break step' rule, which armies really follow). Female engineer lead for variety; recurring cartoon king cameo. Narrator Brian (deep, resonant) — 3rd narrator to compare vs Chris (004) and George (005). New bridge/river props + bouncing props (bob) and actors riding them (y, bob). Title is a 'why' question (curiosity) vs 004/005 statement titles.",
-      "status_label": "rendered"
+      "privacy_posted": "private",
+      "status_label": "posted"
     },
     {
       "slug": "005-the-salt-road",
       "title": "The Boy Who Got Fined for Salting a Road",
       "hook": "FINED FOR SALTING A ROAD",
       "moral": "Sometimes the crazy kid is just early.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 37,
       "script": "Three hundred years ago, a boy got fined for putting salt on a road. And back then, that was basically a crime. Because salt was worth almost as much as gold. Soldiers got paid in it. That's where the word salary comes from. Every winter, the mountain road to the castle turned to solid ice. Carts slid. Horses fell. Nobody could get bread up to the castle. Tomas was ten, and his dad sold salt in the village. And he noticed something weird. Wherever his dad spilled salt, the ice just disappeared. So one evening, he grabbed a sack and walked up the mountain road. And he salted the whole thing. Every single step. But that's not even the crazy part. The next morning, the road wasn't icy. It was just wet. The baker drove straight up to the castle for the first time in weeks. Then the king found out where the salt went. You threw the royal salt on the dirt? Tomas's dad had to pay a fine of three whole sacks. And the whole village laughed at the boy who seasons roads. The king made a new rule. No salt on the road. Ever. Then the blizzard hit. The road froze harder than ever. And that night, the king's carriage had to come down that mountain. Halfway down, the wheels hit the ice. The carriage started sliding. Straight toward the cliff. The driver screamed. The king screamed. Everybody screamed. And then, it just stopped. Right at the edge. On one single wet patch of road. Tomas had snuck out and salted it again. So how does a pinch of salt beat a mountain of ice? Ice always has a super thin layer of water on top. Salt dissolves into that water and turns it into salt water. And salt water won't freeze until it gets way colder. So the ice melts from the top down, and wheels can grip again. The next morning, the king knocked on the salt shop door. He cancelled the fine. Then he ordered a hundred more sacks. And today, trucks dump millions of tons of it on winter roads. All because of a ten year old who got fined for seasoning a road.",
       "thumb": "videos/005-the-salt-road/thumb.jpg",
@@ -942,26 +955,27 @@
         "videos/005-the-salt-road/scene37b.jpg"
       ],
       "created": "2026-12-04T03:15:02.906376Z",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "qnXwmhw2KD4",
+      "url": "https://youtube.com/shorts/qnXwmhw2KD4",
+      "posted_at": "2026-12-04T07:00:28Z",
+      "title_posted": "The Boy Who Got Fined for Salting a Road",
       "stats": {
         "views": 0,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.423Z"
       },
       "notes": "Second Ricks-style legend (half-true: salt-as-pay / 'salary' myth + road salting). Recurring cartoon king from 004 (same look + Callum voice) to build a channel character. Narrator George (warm storyteller) vs Chris on 004 to compare. Snowy mountains = new 'snow' time + carriage/sack/road props. Music beat_chase for the blizzard act.",
-      "status_label": "rendered"
+      "privacy_posted": "public",
+      "status_label": "posted"
     },
     {
       "slug": "004-the-lighthouse-glass",
       "title": "The Glass That Beat a Bonfire",
       "hook": "THEY LAUGHED AT HIS GLASS",
       "moral": "You don't need a bigger fire. You need better glass.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 35,
       "script": "In 1822, every lighthouse on the coast burned a giant fire. And every winter, ships still smashed into the rocks. So the king had a simple plan. Build a bigger fire. Then a quiet glassmaker named Elias raised his hand. You don't need a bigger fire. You need better glass. The whole court burst out laughing. Glass? A pretty window for a candle! So Elias went home and built it anyway. Hundreds of glass rings, stacked like a beehive. It took him three years and every coin he had. His neighbors said he had lost his mind. But he carried it up the oldest lighthouse on the coast. One tiny lamp inside. Barely bigger than a candle. And that night, the beam reached twenty miles out to sea. Fishermen thought the moon had fallen into the water. But that's not even the crazy part. That winter, the worst storm in a hundred years hit the coast. The king's giant fire tower roared into the sky. The rain put it out in four minutes. Forty ships were out there in total darkness. Every captain was searching for one thing. A light. And there it was. One beam, cutting straight through the storm. Every single ship made it home. So how did a candle beat a bonfire? A normal fire throws light everywhere. Up, down, into the ground. Most of it is wasted before it ever reaches a ship. Elias's rings caught that wasted light and bent it. Each ring tilted it a little, until every ray pointed the same way. One straight beam. A whole bonfire, squeezed into a laser. The next morning, the king knocked on his door. He wasn't laughing this time. He ordered one for every lighthouse in the kingdom. And those rings are still out there today, bending light the same way. Because you don't need a bigger fire. You need better glass.",
       "thumb": "videos/004-the-lighthouse-glass/thumb.jpg",
@@ -1014,19 +1028,20 @@
         "videos/004-the-lighthouse-glass/scene35.jpg"
       ],
       "created": "2026-12-04T03:10:00Z",
-      "youtube_id": "",
-      "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "youtube_id": "glTXg5nkxH8",
+      "url": "https://youtube.com/shorts/glTXg5nkxH8",
+      "posted_at": "2026-12-04T03:15:10Z",
+      "title_posted": "The Glass That Beat a Bonfire",
       "stats": {
-        "views": 0,
-        "likes": 0,
+        "views": 2,
+        "likes": 1,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-04T08:06:41.419Z"
       },
       "notes": "First video in the new 2D cartoon look and the new story format Charlie picked after seeing @RicksClips3000: a half-true history legend (Fresnel-style lighthouse lens, 1820s) told as an underdog story — laughed at by the king, vindicated by a storm, then a 'how it works' explanation, with a loop ending back to 'better glass'. Calmer storyteller than the brainrot cut: narrator Chris (charming, down-to-earth, new voice to compare), Eric for Elias, Callum for the king. Fewer stickers (2) and fx; mostly smooth push/crane moves like the reference. 35 scenes / 316 words, aiming ~1:45. | First cartoon-look video + first Ricks-style half-true legend (111.6s). QA flags only on lip-sync mouth (sc7) and far outline edges in a pan (sc20) — fine. Compare vs 002/003 brainrot: if legends retain better, keep the format.",
-      "status_label": "rendered"
+      "privacy_posted": "public",
+      "status_label": "posted"
     },
     {
       "slug": "003-the-sandwich",
@@ -1186,11 +1201,17 @@
     "**Why Pencils Are Yellow** — a pencil maker paints his pencils loud yellow; the guild calls it gaudy; then the kingdom's scribes can't find any other pencil on a cluttered desk. Cutaway: bright colours = easy to spot (legend: yellow meant the best graphite).",
     "**Why Ships Have Round Windows** — a shipwright insists on round portholes; the captain wants square ones like a house; the storm cracks every square corner. Cutaway: stress gathers at corners.",
     "**Why Roads Are Painted With a Middle Line** — a cart driver paints a white stripe down the king's road; the guards call it vandalism; then two royal carriages meet head-on in the fog. Cutaway: one side each.",
-    "**Why Barns Are Painted Red** — a farm girl mixes rust into her paint and the village mocks her 'ugly' barn; a hard winter rots every white barn but hers. Cutaway: rust (iron oxide) protects wood.",
+    "**The Jar That Warned a City** — a potter buries a ring of jars with balls balanced on top; the council laughs; an earthquake far away tips the balls and the city gets ready in time. Cutaway: the first seismometer.",
     "**Why Bells Hang in Church Towers** — a bell maker hauls a giant bell up a tower and the town calls him mad; a flood comes at night and only the tower bell wakes the valley. Cutaway: height = sound travels farther."
   ],
   "learnings": [],
   "log": [
+    {
+      "time": "2026-12-04T08:08:25.569Z",
+      "step": "stats",
+      "video": null,
+      "msg": "Banner set, stats linked 004-018, Ricks Clips numbers pulled"
+    },
     {
       "time": "2026-12-04T05:41:28.755Z",
       "step": null,
@@ -1424,12 +1445,6 @@
       "step": "post",
       "video": "002-the-janitor",
       "msg": "needs Composio: YouTube tools not connected, video left as rendered"
-    },
-    {
-      "time": "2026-12-04T00:33:50.804Z",
-      "step": "render",
-      "video": "002-the-janitor",
-      "msg": "Rendering final video (~2 min)"
     }
   ]
 }

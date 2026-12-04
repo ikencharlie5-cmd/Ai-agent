@@ -190,6 +190,32 @@ async function banner(file) {
   console.log('banner set');
 }
 
+
+// Top videos of another channel (public data) for research: views, length, title.
+async function research(handle) {
+  const items = (r) => r.data?.items || r.data?.response_data?.items || [];
+  const c = await app('YOUTUBE_GET_CHANNEL_ID_BY_HANDLE', { channel_handle: handle });
+  const cid = c.data?.channel_id || c.data?.id || items(c)[0]?.id;
+  if (!cid) throw new Error(`no channel id: ${JSON.stringify(c).slice(0, 400)}`);
+  const ids = []; let page;
+  for (let i = 0; i < 4; i++) {
+    const r = await app('YOUTUBE_LIST_CHANNEL_VIDEOS', { channelId: cid, part: 'snippet', maxResults: 50, ...(page ? { pageToken: page } : {}) });
+    for (const it of items(r)) { const id = it.id?.videoId || it.snippet?.resourceId?.videoId || (typeof it.id === 'string' ? it.id : null); if (id) ids.push(id); }
+    page = r.data?.nextPageToken || r.data?.response_data?.nextPageToken; if (!page) break;
+  }
+  const out = [];
+  for (let i = 0; i < ids.length; i += 50) {
+    const r = await app('YOUTUBE_GET_VIDEO_DETAILS_BATCH', { id: ids.slice(i, i + 50), parts: ['snippet', 'statistics', 'contentDetails'] });
+    for (const v of items(r)) {
+      const d = v.contentDetails?.duration || ''; const m = d.match(/(?:(\d+)M)?(?:(\d+)S)?$/) || [];
+      out.push({ id: v.id, title: v.snippet?.title, published: v.snippet?.publishedAt?.slice(0, 10), secs: (+m[1] || 0) * 60 + (+m[2] || 0),
+        views: +v.statistics?.viewCount || 0, likes: +v.statistics?.likeCount || 0, comments: +v.statistics?.commentCount || 0 });
+    }
+  }
+  out.sort((a, b) => b.views - a.views);
+  console.log(JSON.stringify({ channel: cid, count: out.length, videos: out }, null, 1));
+}
+
 const [cmd, arg] = process.argv.slice(2);
 try {
   if (cmd === 'upload') await upload(arg);
@@ -197,6 +223,7 @@ try {
   else if (cmd === 'stats') await stats();
   else if (cmd === 'channel') await channel();
   else if (cmd === 'banner') await banner(arg);
+  else if (cmd === 'research') await research(arg);
   else console.log('usage: node pipeline/youtube.mjs upload videos/<slug> | stats | channel | banner <img>');
 } catch (e) {
   if (/quota/i.test(e.message)) { console.error('YouTube API quota is used up for today — try again tomorrow (nothing was changed).'); process.exit(2); }

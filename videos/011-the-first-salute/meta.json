@@ -1,16 +1,17 @@
 {
-  "status": "rendered",
-  "created": "2026-12-04T04:18:36.834899+00:00",
-  "youtube_id": "",
-  "url": "",
-  "posted_at": "",
-  "title_posted": "",
-  "stats": {
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "avg_view_pct": null,
-    "checked_at": ""
-  },
-  "notes": "Charlie asked for a MORE ENGAGING voice and FASTER talking (shorter but not cut). First video on the new voice settings: speed 1.2 (ElevenLabs max) + tempo 1.05 (1.12 gave 4.1 words/s - too fast to follow; 1.05 \u2248 3.9 w/s vs 2.85 before) (atempo, timings scaled), stability 0.26 / style 0.78 for more expression. Narrator Liam (social-media creator voice) + chattier narration ('ok so', 'bro', 'wait'). Legend: the visor-lifting origin of the salute (popular, unproven). New knight helmet/visor look."
+ "status": "posted",
+ "created": "2026-12-04T04:18:36.834899+00:00",
+ "youtube_id": "rm-VEp1V4a8",
+ "url": "https://youtube.com/shorts/rm-VEp1V4a8",
+ "posted_at": "2026-12-04T04:32:46Z",
+ "title_posted": "Why Do Soldiers Salute?",
+ "stats": {
+  "views": 0,
+  "likes": 0,
+  "comments": 0,
+  "avg_view_pct": null,
+  "checked_at": "2026-12-04T08:06:41.424Z"
+ },
+ "notes": "Charlie asked for a MORE ENGAGING voice and FASTER talking (shorter but not cut). First video on the new voice settings: speed 1.2 (ElevenLabs max) + tempo 1.05 (1.12 gave 4.1 words/s - too fast to follow; 1.05 ≈ 3.9 w/s vs 2.85 before) (atempo, timings scaled), stability 0.26 / style 0.78 for more expression. Narrator Liam (social-media creator voice) + chattier narration ('ok so', 'bro', 'wait'). Legend: the visor-lifting origin of the salute (popular, unproven). New knight helmet/visor look.",
+ "privacy_posted": "private"
 }

@@ -41,5 +41,5 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [ ] **Why Ships Have Round Windows** — a shipwright insists on round portholes; the captain wants square ones like a house; the storm cracks every square corner. Cutaway: stress gathers at corners.
 - [x] **Why Brides Have Bridesmaids** (018) — the legend of friends dressed the same so the bandits couldn't tell who the bride was. Cutaway: decoys.
 - [ ] **Why Roads Are Painted With a Middle Line** — a cart driver paints a white stripe down the king's road; the guards call it vandalism; then two royal carriages meet head-on in the fog. Cutaway: one side each.
-- [ ] **Why Barns Are Painted Red** — a farm girl mixes rust into her paint and the village mocks her 'ugly' barn; a hard winter rots every white barn but hers. Cutaway: rust (iron oxide) protects wood.
+- [ ] **The Jar That Warned a City** — a potter buries a ring of jars with balls balanced on top; the council laughs; an earthquake far away tips the balls and the city gets ready in time. Cutaway: the first seismometer.
 - [ ] **Why Bells Hang in Church Towers** — a bell maker hauls a giant bell up a tower and the town calls him mad; a flood comes at night and only the tower bell wakes the valley. Cutaway: height = sound travels farther.

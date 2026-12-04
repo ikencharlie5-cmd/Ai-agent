@@ -26,3 +26,18 @@ Two Shorts seen: "The Ancient Jar That Warned an Empire" (~68s) and "Why Perfect
 2. Bigger faces/expressions: more close-ups, add an "angry purple face + steam" and "sweat drop" effect.
 3. A/B the edit: one video ~70s with smoother camera and fewer stickers/booms vs our ~2 min brainrot cut.
 4. Titles about the object: "The ___ That ___", "Why ___ Don't ___".
+
+## The numbers (pulled 2026-12-04 via YouTube API, 150 most recent uploads; raw data in `memory/ricks-clips-videos.json`)
+Their channel had three eras: long "#shorts #movie" clips (Jan–Feb 2026, 72–110s: mostly **25k–45k views**, one 15.9M fluke),
+10-second meme clips (Apr–Jul 2026: median ~0.5M), then the **cartoon legend/explainer format from 2026-10-07** (what we copy):
+- **33 legend videos in ~6.5 weeks (~5 a week, not 3 a day). Median 9.7M views; worst 166k.**
+- Top: The Ancient Jar That Warned an Empire 36.0M (65s) · Why Perfect Railroads Don't Work 32.8M (66s) · The Job Nobody Wants in Japan
+  19.4M (61s) · Why Sailors Carried Storm Oil 17.4M (65s) · Your Brain's Secret Idea Zone 16.9M (40s) · The Window That Breaks Japan's
+  Gambling Law 16.6M (46s) · This Shape Saved Roller Coasters 14.5M (64s) · What the Grave Bell Really Meant 14.3M (60s) · How One Cart
+  Stopped an Entire Army 10.6M (67s).
+- **Length:** 50–59s median 8.8M, **60–69s median 10.4M**, 70s+ median 45k (all the old long format). Their legends are **40–67s;
+  none over 69s.** Ours are 67–84s → aim for **60–66s** (~230–250 words at our pace).
+- **Titles:** "Why <everyday thing> …" (median 7.7M), "The <object> That <did something huge to> an Empire/Army/Law", "How One <small
+  thing> Stopped an Entire <big thing>", "What the <object> Really Meant". Specific object + huge consequence. No emojis, no hashtags in title.
+- Likes ≈ 2.2% of views on the legend videos.
+- Caveat: their channel already had subscribers and a history; a new channel won't start at millions. Use this for *format*, not for odds.

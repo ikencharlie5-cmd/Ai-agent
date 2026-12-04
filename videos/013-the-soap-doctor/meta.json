@@ -1,16 +1,17 @@
 {
-  "status": "rendered",
-  "created": "2026-12-04T04:41:57.962515+00:00",
-  "youtube_id": "",
-  "url": "",
-  "posted_at": "",
-  "title_posted": "",
-  "stats": {
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "avg_view_pct": null,
-    "checked_at": ""
-  },
-  "notes": "Legend: handwashing (based loosely on the real Semmelweis story, softened, no gore). Narrator Charlie (deep energetic) on the faster pace. Bill = chief doctor. New prop basin."
+ "status": "posted",
+ "created": "2026-12-04T04:41:57.962515+00:00",
+ "youtube_id": "tae0nDV3ZCM",
+ "url": "https://youtube.com/shorts/tae0nDV3ZCM",
+ "posted_at": "2026-12-04T05:01:41Z",
+ "title_posted": "Why Do Doctors Wash Their Hands?",
+ "stats": {
+  "views": 0,
+  "likes": 0,
+  "comments": 0,
+  "avg_view_pct": null,
+  "checked_at": "2026-12-04T08:06:41.424Z"
+ },
+ "notes": "Legend: handwashing (based loosely on the real Semmelweis story, softened, no gore). Narrator Charlie (deep energetic) on the faster pace. Bill = chief doctor. New prop basin.",
+ "privacy_posted": "private"
 }

@@ -1,16 +1,17 @@
 {
-  "status": "rendered",
-  "created": "2026-12-04T03:10:00Z",
-  "youtube_id": "",
-  "url": "",
-  "posted_at": "",
-  "title_posted": "",
-  "stats": {
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "avg_view_pct": null,
-    "checked_at": ""
-  },
-  "notes": "First video in the new 2D cartoon look and the new story format Charlie picked after seeing @RicksClips3000: a half-true history legend (Fresnel-style lighthouse lens, 1820s) told as an underdog story \u2014 laughed at by the king, vindicated by a storm, then a 'how it works' explanation, with a loop ending back to 'better glass'. Calmer storyteller than the brainrot cut: narrator Chris (charming, down-to-earth, new voice to compare), Eric for Elias, Callum for the king. Fewer stickers (2) and fx; mostly smooth push/crane moves like the reference. 35 scenes / 316 words, aiming ~1:45. | First cartoon-look video + first Ricks-style half-true legend (111.6s). QA flags only on lip-sync mouth (sc7) and far outline edges in a pan (sc20) \u2014 fine. Compare vs 002/003 brainrot: if legends retain better, keep the format."
+ "status": "posted",
+ "created": "2026-12-04T03:10:00Z",
+ "youtube_id": "glTXg5nkxH8",
+ "url": "https://youtube.com/shorts/glTXg5nkxH8",
+ "posted_at": "2026-12-04T03:15:10Z",
+ "title_posted": "The Glass That Beat a Bonfire",
+ "stats": {
+  "views": 2,
+  "likes": 1,
+  "comments": 0,
+  "avg_view_pct": null,
+  "checked_at": "2026-12-04T08:06:41.419Z"
+ },
+ "notes": "First video in the new 2D cartoon look and the new story format Charlie picked after seeing @RicksClips3000: a half-true history legend (Fresnel-style lighthouse lens, 1820s) told as an underdog story — laughed at by the king, vindicated by a storm, then a 'how it works' explanation, with a loop ending back to 'better glass'. Calmer storyteller than the brainrot cut: narrator Chris (charming, down-to-earth, new voice to compare), Eric for Elias, Callum for the king. Fewer stickers (2) and fx; mostly smooth push/crane moves like the reference. 35 scenes / 316 words, aiming ~1:45. | First cartoon-look video + first Ricks-style half-true legend (111.6s). QA flags only on lip-sync mouth (sc7) and far outline edges in a pan (sc20) — fine. Compare vs 002/003 brainrot: if legends retain better, keep the format.",
+ "privacy_posted": "public"
 }
