@@ -1,6 +1,6 @@
 {
   "step": "render",
   "video": "003-the-sandwich",
-  "msg": "Rendering 2-min version with flicker fixes",
-  "time": "2026-12-04T01:24:27.478Z"
+  "msg": "Fixed vertex-snap flicker; final 2-min render",
+  "time": "2026-12-04T01:28:42.868Z"
 }

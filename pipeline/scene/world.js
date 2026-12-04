@@ -43,7 +43,9 @@ const postMat = new THREE.ShaderMaterial({
 });
 postScene.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), postMat));
 const snapGLSL = `#include <project_vertex>
-  gl_Position.xy = floor(gl_Position.xy / gl_Position.w * ${SNAP} + 0.5) / ${SNAP} * gl_Position.w;`;
+  // PS1 wobble, but only for points in front of the camera: snapping points behind it (big ground/road pieces)
+  // throws whole triangles around from frame to frame = flicker
+  if (gl_Position.w > 0.3) gl_Position.xy = floor(gl_Position.xy / gl_Position.w * ${SNAP} + 0.5) / ${SNAP} * gl_Position.w;`;
 const snapped = new WeakSet();
 function snapAll(root) {
   root.traverse((o) => { if (!o.material) return; [].concat(o.material).forEach((m) => {
@@ -179,7 +181,7 @@ function animate(a, action, t, local, seed) {
 let story, timing, scene, built = -1, actors = {}, lights = [];
 
 function terrain(color, r, room, texKind, road) {
-  const size = room ? 160 : 700, seg = room ? 1 : 60;
+  const size = room ? 160 : 700, seg = room ? 16 : 140;
   const geo = new THREE.PlaneGeometry(size, size, seg, seg); geo.rotateX(-Math.PI / 2);
   const pos = geo.attributes.position, cols = [], base = new THREE.Color(color), c = new THREE.Color();
   for (let i = 0; i < pos.count; i++) {
@@ -236,15 +238,15 @@ function buildScene(i) {
   const set = SETS[sc.set] || SETS.village;
   scene.add(terrain(set.ground, r, set.room, set.tex, set.road));
   if (set.road) {
-    const road = new THREE.Mesh(new THREE.PlaneGeometry(7, 600), decal({ color: '#3a3d44', map: paint('road', 1) }, 2));
+    const road = new THREE.Mesh(new THREE.PlaneGeometry(7, 600, 2, 150), decal({ color: '#3a3d44', map: paint('road', 1) }, 2));
     road.rotation.x = -Math.PI / 2; road.position.set(-6, 0.04, 0); road.receiveShadow = true; scene.add(road);
     const dashM = decal({ color: '#f2e6a0' }, 3);
     for (let z = -150; z < 150; z += 4) { const d = new THREE.Mesh(new THREE.PlaneGeometry(0.25, 1.8), dashM); d.rotation.x = -Math.PI / 2; d.position.set(-6, 0.06, z); scene.add(d); }
-    const walk = new THREE.Mesh(new THREE.PlaneGeometry(8, 600), decal({ color: '#a7a9ad' }, 1));
+    const walk = new THREE.Mesh(new THREE.PlaneGeometry(8, 600, 2, 150), decal({ color: '#a7a9ad' }, 1));
     walk.rotation.x = -Math.PI / 2; walk.position.set(1.5, 0.02, 0); walk.receiveShadow = true; scene.add(walk);
   }
   if (set.water) {
-    const w = new THREE.Mesh(new THREE.PlaneGeometry(900, 400), new THREE.MeshLambertMaterial({ color: '#3fa7d6' }));
+    const w = new THREE.Mesh(new THREE.PlaneGeometry(900, 400, 90, 40), new THREE.MeshLambertMaterial({ color: '#3fa7d6' }));
     w.rotation.x = -Math.PI / 2; w.position.set(0, 0.6, -214); scene.add(w);
   }
   if (set.room) {
