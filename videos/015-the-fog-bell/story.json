@@ -1,0 +1,1353 @@
+{
+ "slug": "015-the-fog-bell",
+ "title": "Why Do Ships Ring a Bell in Fog?",
+ "hook": "THEY ALMOST THREW HER OVERBOARD",
+ "description": "Nell rang the ship's bell all night every time the fog rolled in, and the crew had had enough. Then something huge came out of the thickest fog in a hundred years.",
+ "moral": "Sound goes where sight can't.",
+ "narrator": "Liam",
+ "look": "cartoon",
+ "music": "beat_sneaky.mp3",
+ "tags": [
+  "ships",
+  "history",
+  "sailors"
+ ],
+ "thumb": {
+  "text": "WHY SHIPS RING BELLS"
+ },
+ "cast": {
+  "nell": {
+   "skin": "#e8b48c",
+   "shirt": "#ffffff",
+   "jacket": "#2f5a9a",
+   "pants": "#2f3b52",
+   "hairStyle": "long",
+   "hair": "#4a2a16",
+   "height": 0.9
+  },
+  "cap": {
+   "skin": "#d9a77a",
+   "shirt": "#ffffff",
+   "jacket": "#1f2a44",
+   "pants": "#1f2a44",
+   "hairStyle": "cap",
+   "capColor": "#1f2a44",
+   "beard": "#7a4a2a",
+   "height": 1.12
+  },
+  "c1": {
+   "skin": "#a86e4a",
+   "shirt": "#c0392b",
+   "pants": "#3a3f4a",
+   "hairStyle": "short",
+   "hair": "#1e1a16"
+  },
+  "c2": {
+   "skin": "#f2c9a0",
+   "shirt": "#e0a030",
+   "pants": "#3a3f4a",
+   "hairStyle": "spiky",
+   "hair": "#3a2616"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This girl almost got thrown overboard for ringing a bell.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      1.8,
+      -30
+     ],
+     "action": "cheer",
+     "y": 2.75
+    },
+    {
+     "id": "cap",
+     "pos": [
+      -2.6,
+      -30
+     ],
+     "action": "angry",
+     "y": 2.75,
+     "face": "nell"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "cap",
+     "move": "push",
+     "target2": "nell"
+    },
+    {
+     "shot": "close",
+     "target": "cap",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "overboard"
+   ]
+  },
+  {
+   "line": "And it's why every ship on the ocean still carries one.",
+   "set": "beach",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     3.4,
+     -30.6
+    ],
+    "y": 2.75,
+    "lookY": 1.2,
+    "move": "push",
+    "zoom": 0.9
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Ok so. Nell was the youngest sailor on the ship.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      -2.6,
+      -30
+     ],
+     "action": "wave",
+     "y": 2.75
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "at": [
+      0,
+      -30
+     ],
+     "move": "crane",
+     "lookY": 3,
+     "zoom": 0.8
+    },
+    {
+     "shot": "close",
+     "target": "nell",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ]
+  },
+  {
+   "line": "Her job? Scrub the deck. Polish the bell. The boring stuff.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      2.4,
+      -30
+     ],
+     "action": "give",
+     "y": 2.75,
+     "face": "cap"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "nell",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ]
+  },
+  {
+   "line": "But Nell had a theory.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      -30
+     ],
+     "action": "think",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "nell",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "When fog rolls in, you can't see a thing. Not even the front of your own ship.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      -2.6,
+      -30
+     ],
+     "action": "idle",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "nell",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ]
+  },
+  {
+   "line": "But you can still hear.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      -30
+     ],
+     "action": "smile",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "nell",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "So every time the fog came in, Nell rang the bell. All. Night. Long.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      2.4,
+      -30
+     ],
+     "action": "wave",
+     "y": 2.75
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "nell",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "at": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75,
+     "lookY": 1.2,
+     "move": "crash",
+     "zoom": 0.7
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "punch": [
+    "Long"
+   ]
+  },
+  {
+   "line": "Dong. Dong. Dong.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "c1",
+     "pos": [
+      -3,
+      -30
+     ],
+     "action": "angry",
+     "y": 2.75
+    },
+    {
+     "id": "c2",
+     "pos": [
+      3,
+      -30
+     ],
+     "action": "angry",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "c1",
+    "move": "pan",
+    "target2": "c2"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "text": "DONG DONG DONG"
+  },
+  {
+   "line": "The crew could not sleep.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "c1",
+     "pos": [
+      0,
+      -30
+     ],
+     "action": "cry",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "c1",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ]
+  },
+  {
+   "line": "One more ring and you're swimming home.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      -30
+     ],
+     "action": "talk",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "cap",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "voice": "Adam"
+  },
+  {
+   "line": "And bro was dead serious.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      -30
+     ],
+     "action": "angry",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "cap",
+    "move": "crash"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "text": "HE MEANT IT"
+  },
+  {
+   "line": "So Nell stopped. And the ship went silent.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      -30
+     ],
+     "action": "sad",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "nell",
+    "move": "pull"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "fx": [
+    "mono"
+   ]
+  },
+  {
+   "line": "But that's when it got crazy.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      -30
+     ],
+     "action": "shock",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "nell",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "The thickest fog in a hundred years rolled in.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -30
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ]
+  },
+  {
+   "line": "You couldn't see your own hand.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      -30
+     ],
+     "action": "think",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "nell",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ]
+  },
+  {
+   "line": "Then Nell heard something.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      -30
+     ],
+     "action": "shock",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "nell",
+    "move": "crash"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Creaking wood. Splashing water. Something huge. And close.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      -1,
+      -30
+     ],
+     "action": "shock",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "nell",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ]
+  },
+  {
+   "line": "A giant ship, heading straight for them.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "epic",
+     "at": [
+      0,
+      -30
+     ],
+     "lookY": 3,
+     "move": "crash",
+     "zoom": 0.9
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 3,
+     "variant": 1
+    }
+   ],
+   "fx": [
+    "boom",
+    "flash"
+   ],
+   "punch": [
+    "giant"
+   ],
+   "text": "BRO WHAT"
+  },
+  {
+   "line": "And neither ship could see the other.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "c1",
+     "pos": [
+      -4.4,
+      -30
+     ],
+     "action": "shock",
+     "y": 2.75
+    },
+    {
+     "id": "cap",
+     "pos": [
+      -2,
+      -30
+     ],
+     "action": "shock",
+     "y": 2.75
+    },
+    {
+     "id": "c2",
+     "pos": [
+      2,
+      -30
+     ],
+     "action": "shock",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "cap",
+    "move": "pan",
+    "zoom": 1.2
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ]
+  },
+  {
+   "line": "Nell didn't ask permission.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      -30
+     ],
+     "action": "angry",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "nell",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ]
+  },
+  {
+   "line": "She grabbed that rope and rang the bell like her life depended on it.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      2.4,
+      -30
+     ],
+     "action": "cheer",
+     "y": 2.75
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "nell",
+     "move": "shake"
+    },
+    {
+     "shot": "close",
+     "at": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75,
+     "lookY": 1.2,
+     "move": "crash",
+     "zoom": 0.6
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "punch": [
+    "rang"
+   ]
+  },
+  {
+   "line": "Because it did.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      -30
+     ],
+     "action": "angry",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "nell",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ]
+  },
+  {
+   "line": "Across the water, the other crew heard it. And swung hard left.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "epic",
+    "at": [
+     0,
+     -30
+    ],
+    "lookY": 3,
+    "move": "whip",
+    "zoom": 0.9
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 3,
+     "variant": 1,
+     "rot": 0.6
+    }
+   ]
+  },
+  {
+   "line": "They missed the ship by this much.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      -30
+     ],
+     "action": "shock",
+     "y": 2.75
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "nell",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "text": "THIS MUCH",
+   "punch": [
+    "much"
+   ]
+  },
+  {
+   "line": "The captain looked at the bell. Then at Nell.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      -2.6,
+      -30
+     ],
+     "action": "shock",
+     "y": 2.75,
+     "face": "nell"
+    },
+    {
+     "id": "nell",
+     "pos": [
+      1.8,
+      -30
+     ],
+     "action": "smile",
+     "y": 2.75,
+     "face": "cap"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "cap",
+    "move": "push",
+    "target2": "nell"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ]
+  },
+  {
+   "line": "Ring it. All night if you have to.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      -30
+     ],
+     "action": "talk",
+     "y": 2.75
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "cap",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "voice": "Adam"
+  },
+  {
+   "line": "Here's the trick. Fog blocks light, but sound goes right through it.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     3.4,
+     -30.6
+    ],
+    "y": 2.75,
+    "lookY": 1.2,
+    "move": "orbit",
+    "zoom": 0.8
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ],
+   "text": "SOUND > SIGHT"
+  },
+  {
+   "line": "That's why ships still ring bells and blast horns in fog today.",
+   "set": "beach",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     -30
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ]
+  },
+  {
+   "line": "All because one girl almost got thrown overboard for ringing a bell.",
+   "set": "beach",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      1.8,
+      -30
+     ],
+     "action": "wave",
+     "y": 2.75
+    },
+    {
+     "id": "cap",
+     "pos": [
+      -2.6,
+      -30
+     ],
+     "action": "happy",
+     "y": 2.75,
+     "face": "nell"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "cap",
+     "move": "pull",
+     "target2": "nell"
+    },
+    {
+     "shot": "close",
+     "target": "nell",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5
+    },
+    {
+     "type": "bell",
+     "pos": [
+      3.4,
+      -30.6
+     ],
+     "y": 2.75
+    }
+   ]
+  }
+ ]
+}

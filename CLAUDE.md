@@ -116,7 +116,7 @@ hook, mid-hooks, pacing and loop ending.
 ```
 - **sets:** village, forest, field, park, city, night_city, school, beach, room, and the epic ones: mountains (snowy peaks
   close by), desert (giant mesas), kingdom (huge castle behind the action). Every outdoor set has giant mountains or a skyline far away.
-- **time:** day, sunset, night, rain, snow (white ground, snowy peaks), indoor (room defaults to indoor). `"snow": true` on a
+- **time:** day, sunset, night, rain, snow (white ground, snowy peaks), fog (thick grey fog: things past ~20 units fade out), indoor (room defaults to indoor). `"snow": true` on a
   scene keeps the snowy ground at sunset/night.
 - **look** (in `cast`, or per-actor `look` to override, e.g. older = `height: 1.15`):
   skin, shirt, pants, shoes, hair, eyes, `hairStyle` (short, spiky, long, bun, bald, cap), `capColor`, `beard` (color, full jaw beard + moustache),
@@ -133,7 +133,7 @@ hook, mid-hooks, pacing and loop ending.
   bigfire (glows), beam (light cone: `len`, `width`, `opacity`, `tilt`), carriage (`variant`), sack (salt/grain),
   road (16 long strip along z; `variant` 0 dirt, 1 ice, 2 salted), bridge (26 long along x, deck top y 2.1), river (along z), spiral (spiral staircase: step k at angle k·30°,
   x=1.3cos, z=-1.3sin, top y=0.25k+0.3; aim stair shots from outside the spiral), barn (`variant` 0 red, 1 weathered,
-  2 broken), bucket, oven (glowing brick oven), loaf (`variant` 1 = cut open, raw), ring (bagel/donut). Tables are ~0.78 high.
+  2 broken), bucket, oven (glowing brick oven), loaf (`variant` 1 = cut open, raw), ring (bagel/donut), goblet (`variant` 0 gold, 1 pewter, 2 mug), bell (ship bell in a frame, ~1.7 tall), basin (wash basin), pebbles, sheep (`variant` 1 = lamb, head toward +z). Tables are ~0.78 high.
   Vertical frames are narrow: a 6-wide building needs a wide shot with zoom ≥1.4 to fit.
   `bob` (+`bobHz`, `grow`) makes a prop bounce (a dancing bridge). Actors take `y` to stand on things (deck y 2.1,
   a 2.5× ship's deck y 2.75) and `bob: true` to ride a bouncing prop; the camera follows their height. Any prop takes `y` (height). Story props

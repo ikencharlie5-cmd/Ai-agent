@@ -1,0 +1,1451 @@
+{
+ "slug": "014-the-pebble-count",
+ "title": "The Kid Who Counted Sheep With Rocks",
+ "hook": "HE CARRIED A BAG OF ROCKS",
+ "description": "Ollie couldn't count to a hundred, so he kept one pebble for every sheep. The whole village laughed. Then the blizzard came down the mountain.",
+ "moral": "Count what matters.",
+ "narrator": "Jessica",
+ "look": "cartoon",
+ "music": "beat_bounce.mp3",
+ "tags": [
+  "shepherd",
+  "history",
+  "math"
+ ],
+ "thumb": {
+  "text": "HE COUNTED WITH ROCKS"
+ },
+ "cast": {
+  "ollie": {
+   "skin": "#e8b48c",
+   "shirt": "#7aa83a",
+   "jacket": "#8a5a32",
+   "pants": "#4a3a2a",
+   "hairStyle": "short",
+   "hair": "#e0b040",
+   "height": 0.86
+  },
+  "elder": {
+   "skin": "#d9a77a",
+   "shirt": "#6a4a8a",
+   "jacket": "#9a6a3a",
+   "pants": "#3a2a20",
+   "hairStyle": "bald",
+   "hair": "#e8e8e8",
+   "beard": "#f0f0f0",
+   "height": 1.1
+  },
+  "n1": {
+   "shirt": "#e05aa0",
+   "hairStyle": "bun",
+   "hair": "#5a3a1a",
+   "skin": "#f2c9a0"
+  },
+  "n2": {
+   "shirt": "#3d7dd6",
+   "hairStyle": "cap",
+   "capColor": "#c0392b",
+   "skin": "#a86e4a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This kid got laughed at for carrying a bag of rocks everywhere he went.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      0.5
+     ],
+     "action": "smile"
+    },
+    {
+     "id": "elder",
+     "pos": [
+      2.6,
+      0.2
+     ],
+     "action": "cheer",
+     "face": "ollie"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ollie",
+     "move": "push",
+     "target2": "elder"
+    },
+    {
+     "shot": "close",
+     "target": "elder",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "sheep",
+     "pos": [
+      -2.5,
+      -1.5
+     ],
+     "rot": 0.4,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -1,
+      -2.4
+     ],
+     "rot": -0.3,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      1.2,
+      -2
+     ],
+     "rot": 0.8,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      2.8,
+      -1.2
+     ],
+     "rot": -0.6,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      0.2,
+      -3.6
+     ],
+     "rot": 0.2,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -3.5,
+      -3
+     ],
+     "rot": 1.2,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      3.5,
+      -3.2
+     ],
+     "rot": -1,
+     "variant": 0
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "rocks"
+   ]
+  },
+  {
+   "line": "And those rocks are why we have the word calculate.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "wave"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "ollie",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "sheep",
+     "pos": [
+      -2.5,
+      -1.5
+     ],
+     "rot": 0.4,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -1,
+      -2.4
+     ],
+     "rot": -0.3,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      1.2,
+      -2
+     ],
+     "rot": 0.8,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      2.8,
+      -1.2
+     ],
+     "rot": -0.6,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      0.2,
+      -3.6
+     ],
+     "rot": 0.2,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -3.5,
+      -3
+     ],
+     "rot": 1.2,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      3.5,
+      -3.2
+     ],
+     "rot": -1,
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "Ok so. Ollie was a shepherd with a hundred sheep.",
+   "set": "mountains",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      1
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "drone",
+     "target": "ollie",
+     "move": "fly"
+    },
+    {
+     "shot": "medium",
+     "target": "ollie",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "sheep",
+     "pos": [
+      -2.5,
+      -1.5
+     ],
+     "rot": 0.4,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -1,
+      -2.4
+     ],
+     "rot": -0.3,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      1.2,
+      -2
+     ],
+     "rot": 0.8,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      2.8,
+      -1.2
+     ],
+     "rot": -0.6,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      0.2,
+      -3.6
+     ],
+     "rot": 0.2,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -3.5,
+      -3
+     ],
+     "rot": 1.2,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      3.5,
+      -3.2
+     ],
+     "rot": -1,
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "One problem. Ollie could not count that high.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "ollie",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Honestly? Nobody in his village could.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2,
+      0.4
+     ],
+     "action": "think"
+    },
+    {
+     "id": "elder",
+     "pos": [
+      0.6,
+      0.2
+     ],
+     "action": "think"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      3,
+      0.4
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "elder",
+    "move": "pan",
+    "zoom": 1.4
+   },
+   "text": "NO MATH"
+  },
+  {
+   "line": "So Ollie came up with a hack.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "ollie",
+    "move": "push"
+   },
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Every morning, one sheep out the gate, one pebble in the bag.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      -1.2,
+      1.2
+     ],
+     "action": "give"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "ollie",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "fence",
+     "pos": [
+      -2,
+      1.6
+     ]
+    },
+    {
+     "type": "fence",
+     "pos": [
+      2.6,
+      1.6
+     ]
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      0.4,
+      1.2
+     ],
+     "rot": 1.57,
+     "variant": 0
+    },
+    {
+     "type": "pebbles",
+     "pos": [
+      -0.4,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Every night, one sheep back in, one pebble out.",
+   "set": "field",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      -1.2,
+      1.2
+     ],
+     "action": "give"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "at": [
+     -0.4,
+     0.6
+    ],
+    "lookY": 0.2,
+    "move": "push",
+    "zoom": 0.35
+   },
+   "props": [
+    {
+     "type": "fence",
+     "pos": [
+      -2,
+      1.6
+     ]
+    },
+    {
+     "type": "fence",
+     "pos": [
+      2.6,
+      1.6
+     ]
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      0.4,
+      1.2
+     ],
+     "rot": -1.57,
+     "variant": 0
+    },
+    {
+     "type": "pebbles",
+     "pos": [
+      -0.4,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Pebble for sheep. Sheep for pebble. Every single day.",
+   "set": "field",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "ollie",
+    "move": "push"
+   }
+  },
+  {
+   "line": "The whole village thought he'd lost it.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2,
+      0.4
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "elder",
+     "pos": [
+      0.4,
+      0.2
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.8,
+      0.4
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "elder",
+    "move": "pan",
+    "zoom": 1.4
+   },
+   "text": "HAHAHA"
+  },
+  {
+   "line": "Rocks? Just look at them, boy. They're all there.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "elder",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "elder",
+    "move": "push"
+   },
+   "voice": "Brian"
+  },
+  {
+   "line": "Every other shepherd just eyeballed the flock.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "elder",
+     "pos": [
+      -1.6,
+      1
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "elder",
+    "move": "pan",
+    "zoom": 1.2
+   },
+   "props": [
+    {
+     "type": "sheep",
+     "pos": [
+      -2.5,
+      -1.5
+     ],
+     "rot": 0.4,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -1,
+      -2.4
+     ],
+     "rot": -0.3,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      1.2,
+      -2
+     ],
+     "rot": 0.8,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      2.8,
+      -1.2
+     ],
+     "rot": -0.6,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      0.2,
+      -3.6
+     ],
+     "rot": 0.2,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -3.5,
+      -3
+     ],
+     "rot": 1.2,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      3.5,
+      -3.2
+     ],
+     "rot": -1,
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "Looks like a lot of sheep. Must be all of them.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "elder",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "elder",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "sheep",
+     "pos": [
+      -2.5,
+      -1.5
+     ],
+     "rot": 0.4,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -1,
+      -2.4
+     ],
+     "rot": -0.3,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      1.2,
+      -2
+     ],
+     "rot": 0.8,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      2.8,
+      -1.2
+     ],
+     "rot": -0.6,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      0.2,
+      -3.6
+     ],
+     "rot": 0.2,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -3.5,
+      -3
+     ],
+     "rot": 1.2,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      3.5,
+      -3.2
+     ],
+     "rot": -1,
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "And then winter showed up.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "A blizzard came screaming down the mountain. Out of nowhere.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "target": "ollie",
+     "move": "crane"
+    },
+    {
+     "shot": "close",
+     "target": "ollie",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "punch": [
+    "blizzard"
+   ]
+  },
+  {
+   "line": "Everybody rushed their sheep home through the snow.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "elder",
+     "pos": [
+      -4,
+      1
+     ],
+     "action": "run",
+     "to": [
+      2,
+      0.5
+     ]
+    },
+    {
+     "id": "ollie",
+     "pos": [
+      -5.5,
+      1.6
+     ],
+     "action": "run",
+     "to": [
+      0.5,
+      1.2
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "elder",
+    "move": "whip",
+    "zoom": 1.4
+   },
+   "props": [
+    {
+     "type": "sheep",
+     "pos": [
+      -2,
+      -0.5
+     ],
+     "rot": 1.57,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -0.5,
+      -1
+     ],
+     "rot": 1.57,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      1,
+      -0.4
+     ],
+     "rot": 1.57,
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "The elder took one look. All here. Close the gate.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "elder",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "elder",
+    "move": "push"
+   }
+  },
+  {
+   "line": "But Ollie still had one pebble in his hand.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "ollie",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "One pebble means one sheep. Still out there.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "ollie",
+    "move": "crash"
+   },
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "Still"
+   ]
+  },
+  {
+   "line": "And bro walked straight back into the blizzard.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      1
+     ],
+     "action": "walk",
+     "to": [
+      0,
+      -5
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "ollie",
+    "move": "pull"
+   },
+   "text": "HE DID NOT"
+  },
+  {
+   "line": "Everyone said he was crazy.",
+   "set": "mountains",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -1.4,
+      0.3
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      1.4,
+      0.3
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "n1",
+    "move": "push",
+    "target2": "n2"
+   }
+  },
+  {
+   "line": "An hour later, the whole village was waiting at the gate.",
+   "set": "mountains",
+   "time": "night",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.6,
+      0.6
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "elder",
+     "pos": [
+      0,
+      0.4
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.6,
+      0.6
+     ],
+     "action": "sad"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "elder",
+    "move": "pan",
+    "zoom": 1.4
+   },
+   "snow": true
+  },
+  {
+   "line": "Then a little shape came out of the snow.",
+   "set": "mountains",
+   "time": "night",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      -6
+     ],
+     "action": "walk",
+     "to": [
+      0,
+      -1.5
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "ollie",
+    "move": "push",
+    "zoom": 1.2
+   },
+   "snow": true,
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "Ollie. Carrying the lamb.",
+   "set": "mountains",
+   "time": "night",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ollie",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "ollie",
+     "move": "crash"
+    }
+   ],
+   "snow": true,
+   "props": [
+    {
+     "type": "sheep",
+     "pos": [
+      0.8,
+      0.3
+     ],
+     "rot": -0.4,
+     "variant": 1
+    }
+   ],
+   "punch": [
+    "lamb"
+   ]
+  },
+  {
+   "line": "Then the elder counted his own flock again. Three missing.",
+   "set": "mountains",
+   "time": "night",
+   "actors": [
+    {
+     "id": "elder",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "elder",
+    "move": "crash"
+   },
+   "snow": true,
+   "fx": [
+    "mono"
+   ],
+   "text": "NO WAY"
+  },
+  {
+   "line": "Pebbles. Now.",
+   "set": "mountains",
+   "time": "night",
+   "actors": [
+    {
+     "id": "elder",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "elder",
+    "move": "push"
+   },
+   "snow": true,
+   "voice": "Brian"
+  },
+  {
+   "line": "By spring, every shepherd in the valley carried a bag of rocks.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      -2.4,
+      0.5
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "elder",
+     "pos": [
+      0,
+      0.3
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.4,
+      0.5
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "elder",
+    "move": "crane",
+    "zoom": 1.5
+   },
+   "props": [
+    {
+     "type": "sheep",
+     "pos": [
+      -2.5,
+      -1.5
+     ],
+     "rot": 0.4,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -1,
+      -2.4
+     ],
+     "rot": -0.3,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      1.2,
+      -2
+     ],
+     "rot": 0.8,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      2.8,
+      -1.2
+     ],
+     "rot": -0.6,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      0.2,
+      -3.6
+     ],
+     "rot": 0.2,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -3.5,
+      -3
+     ],
+     "rot": 1.2,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      3.5,
+      -3.2
+     ],
+     "rot": -1,
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "Here's the trick. You don't need numbers. Just one thing for one thing.",
+   "set": "field",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0,
+     0
+    ],
+    "lookY": 0.15,
+    "move": "orbit",
+    "zoom": 0.28
+   },
+   "props": [
+    {
+     "type": "pebbles",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "The Romans called those little counting pebbles calculi.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "ollie",
+    "move": "push"
+   },
+   "text": "CALCULI"
+  },
+  {
+   "line": "And that's where the word calculate comes from.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "ollie",
+    "move": "push"
+   },
+   "text": "CALCULATE",
+   "punch": [
+    "calculate"
+   ]
+  },
+  {
+   "line": "All because one kid got laughed at for carrying a bag of rocks everywhere he went.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ollie",
+     "pos": [
+      0,
+      0.5
+     ],
+     "action": "smile"
+    },
+    {
+     "id": "elder",
+     "pos": [
+      2.6,
+      0.2
+     ],
+     "action": "happy",
+     "face": "ollie"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ollie",
+     "move": "pull",
+     "target2": "elder"
+    },
+    {
+     "shot": "close",
+     "target": "ollie",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "sheep",
+     "pos": [
+      -2.5,
+      -1.5
+     ],
+     "rot": 0.4,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -1,
+      -2.4
+     ],
+     "rot": -0.3,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      1.2,
+      -2
+     ],
+     "rot": 0.8,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      2.8,
+      -1.2
+     ],
+     "rot": -0.6,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      0.2,
+      -3.6
+     ],
+     "rot": 0.2,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -3.5,
+      -3
+     ],
+     "rot": 1.2,
+     "variant": 0
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      3.5,
+      -3.2
+     ],
+     "rot": -1,
+     "variant": 0
+    }
+   ]
+  }
+ ]
+}

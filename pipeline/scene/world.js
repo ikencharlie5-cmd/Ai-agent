@@ -129,6 +129,7 @@ const TIMES = {
   night:  { top: '#0d1430', bot: '#2a3a6a', fog: '#1e2a4e', sun: '#9fb6ff', sunI: 0.7, hemiS: '#3a4f8a', hemiG: '#1a1a2a', hemiI: 0.8, warm: -0.01, sunPos: [-10, 18, 8], night: true },
   rain:   { top: '#6c7684', bot: '#b0b8c2', fog: '#a9b1bb', sun: '#e6ecf2', sunI: 1.0, hemiS: '#c9d2dc', hemiG: '#4a4f45', hemiI: 1.2, warm: -0.01, sunPos: [6, 20, 6], night: false },
   snow:   { top: '#8ea4bf', bot: '#e4ebf3', fog: '#dfe6ee', sun: '#f4f8ff', sunI: 1.5, hemiS: '#e2ecf8', hemiG: '#8a96a6', hemiI: 1.35, warm: -0.015, sunPos: [8, 20, 8], night: false },
+  fog:    { top: '#b9c1ca', bot: '#dde2e7', fog: '#d2d8de', sun: '#eef2f6', sunI: 1.1, hemiS: '#e2e8ee', hemiG: '#6a7078', hemiI: 1.35, warm: -0.01, sunPos: [6, 20, 6], night: false, fogNear: 6, fogFar: 64 },
   indoor: { top: '#2a2a2a', bot: '#2a2a2a', fog: '#2a2420', sun: '#ffe2b8', sunI: 2.0, hemiS: '#ffe9cc', hemiG: '#6a5040', hemiI: 1.3, warm: 0.02, sunPos: [6, 12, 9], night: false },
 };
 // scatter: [prop, count, rMin, rMax]  — the near ring of scenery around the action
@@ -267,7 +268,7 @@ function buildScene(i) {
   const r = rng(hash(story.slug + ':' + (sc.set || 'village')));
   scene = new THREE.Scene(); lights = []; taken = []; bobbers = []; shotKey = ''; hidden.length = 0;
   const time = timeOf(sc), T = TIMES[time] || TIMES.day;
-  scene.fog = new THREE.Fog(T.fog, 70, set0(sc).room ? 120 : 420);
+  scene.fog = new THREE.Fog(T.fog, T.fogNear ?? 70, T.fogFar ?? (set0(sc).room ? 120 : 420));
   scene.add(skyDome(T.top, T.bot));
   const hemi = new THREE.HemisphereLight(T.hemiS, T.hemiG, T.hemiI * (TOON ? 1.25 : 1)); scene.add(hemi);
   const sun = new THREE.DirectionalLight(T.sun, T.sunI * (TOON ? 1.2 : 1));
@@ -376,7 +377,7 @@ function buildScene(i) {
   const pts = (sc.actors || []).flatMap((ac) => [ac.pos || [0, 0], ac.to || ac.pos || [0, 0]]);
   const cx = pts.length ? pts.reduce((a, p) => a + p[0], 0) / pts.length : 0, cz = pts.length ? pts.reduce((a, p) => a + p[1], 0) / pts.length : 0;
   sun.position.set(cx + T.sunPos[0], T.sunPos[1], cz + T.sunPos[2]); sun.target.position.set(cx, 0, cz);
-  if (CARTOON) { const tint = { night: '#7d8cc0', sunset: '#ffe2cc', rain: '#cfd6de', snow: '#e6edf6', indoor: '#fff1e2' }[time] || '#ffffff';
+  if (CARTOON) { const tint = { night: '#7d8cc0', sunset: '#ffe2cc', rain: '#cfd6de', snow: '#e6edf6', fog: '#e4e8ec', indoor: '#fff1e2' }[time] || '#ffffff';
     for (const id in actors) actors[id].obj.userData.mat?.color.set(tint); }
   toonAll(scene); snapAll(scene);
   // own copies of each head's materials, so one character's anger flush doesn't tint everyone sharing a material

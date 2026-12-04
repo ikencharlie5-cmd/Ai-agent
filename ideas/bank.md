@@ -26,14 +26,17 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [ ] **The Chimney That Pulled Smoke Up** — a smoky castle everyone coughs in; a mason builds a tall narrow chimney, the court laughs at the "tower for smoke"; the feast is saved. Cutaway: hot air rises, the draft.
 - [ ] **The Map With a Blank Spot** — a mapmaker refuses to draw land he hasn't seen and leaves it blank; the king wants it filled; the explorers who trust the blank survive. Cutaway: why maps once had "here be dragons".
 - [x] **Why Pirates Wore Eye Patches** — a kid keeps one eye dark-ready; the fight below deck in pitch black. Cutaway: dark adaptation.
-- [ ] **Why Ships Ring a Bell in Fog** — a deckhand rings the bell all night and everyone wants to throw it overboard; then the fog and two ships. Cutaway: sound carries where light can't.
+- [x] **Why Ships Ring a Bell in Fog** (015) — a deckhand rings the bell all night and everyone wants to throw it overboard; then the fog and two ships. Cutaway: sound carries where light can't.
 - [x] **The Baker Who Put a Hole in Bread** — a baker's rings of dough get laughed at; his are the only ones cooked all the way through. Cutaway: the hole lets heat reach the middle (bagels/donuts legend).
 - [x] **The Castle That Was Built Crooked** — a mason builds the staircase spiralling clockwise; the king calls it backwards; then the invaders (right-handed swordsmen) can't swing on the way up. Cutaway: the spiral blocks the attacker's sword arm.
 - [x] **Why Barns Are Painted Red** — a farmer mixes rust and milk into his paint; the town laughs at his "bloody" barn; ten winters later it's the only barn still standing. Cutaway: rust kills mould and seals wood.
-- [ ] **Why Bells Ring on Ships in Fog** (kept from above) — or swap for: **The Shepherd Who Counted Sheep With Stones** — a shepherd boy drops a pebble in a bag for each sheep; the village calls it a waste of rocks; the night of the wolf, his count is the only one right. Cutaway: one-to-one counting, the origin of 'calculate' (Latin calculus = pebble).
+- [x] **Why Bells Ring on Ships in Fog** (kept from above) — or swap for: **The Shepherd (014) Who Counted Sheep With Stones** — a shepherd boy drops a pebble in a bag for each sheep; the village calls it a waste of rocks; the night of the wolf, his count is the only one right. Cutaway: one-to-one counting, the origin of 'calculate' (Latin calculus = pebble).
 - [ ] **The Night Watchman Who Shouted the Hour** — a watchman yells the time every hour all night; the town complains; the night of the fire, everyone already knows the streets. Cutaway: why town criers existed.
 - [ ] **The Fool Who Put Cork in the Bottle** — a monk seals wine with tree bark; the abbot laughs; years later, his is the only cellar that didn't turn to vinegar. Cutaway: cork squeezes in and springs back to seal.
 
 - [x] **Why Do Soldiers Salute?** — 011
-- [ ] **Why Doctors Wash Their Hands** — a young doctor scrubs before every patient and the hospital mocks his 'wasted soap'; then the fever ward. Cutaway: germs you can't see.
-- [ ] **Why We Clink Glasses** — a royal taster splashes drinks together at a feast; the court calls it rude; the poisoned cup gets caught. Cutaway: legend of sloshing drinks to share.
+- [x] **Why Doctors Wash Their Hands** (013) — a young doctor scrubs before every patient and the hospital mocks his 'wasted soap'; then the fever ward. Cutaway: germs you can't see.
+- [x] **Why We Clink Glasses** (012) — a royal taster splashes drinks together at a feast; the court calls it rude; the poisoned cup gets caught. Cutaway: legend of sloshing drinks to share.
+- [ ] **Why Pencils Are Yellow** — a pencil maker paints his pencils loud yellow; the guild calls it gaudy; then the kingdom's scribes can't find any other pencil on a cluttered desk. Cutaway: bright colours = easy to spot (legend: yellow meant the best graphite).
+- [ ] **Why Ships Have Round Windows** — a shipwright insists on round portholes; the captain wants square ones like a house; the storm cracks every square corner. Cutaway: stress gathers at corners.
+- [ ] **Why Brides Have Bridesmaids** — the legend of friends dressed the same so the bandits couldn't tell who the bride was. Cutaway: decoys.
