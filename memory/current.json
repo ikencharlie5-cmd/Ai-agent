@@ -1,6 +1,6 @@
 {
-  "step": "voice",
+  "step": "scenes",
   "video": "002-the-janitor",
-  "msg": "Recording voice: George narrates, Liam as Ethan, Bill as Sam",
-  "time": "2026-12-04T00:32:32.034Z"
+  "msg": "Rendering stills to check every scene",
+  "time": "2026-12-04T00:32:47.800Z"
 }

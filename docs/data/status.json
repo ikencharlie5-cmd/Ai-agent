@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-04T00:32:45.618Z",
+  "updated": "2026-12-04T00:33:48.686Z",
   "channel": {
     "name": "TBD",
     "niche": "Low-poly 3D story shorts: short moral / emotional stories with a twist"
   },
   "current": {
-    "step": "voice",
+    "step": "scenes",
     "video": "002-the-janitor",
-    "msg": "Recording voice: George narrates, Liam as Ethan, Bill as Sam",
-    "time": "2026-12-04T00:32:32.034Z"
+    "msg": "Rendering stills to check every scene",
+    "time": "2026-12-04T00:32:47.800Z"
   },
   "totals": {
     "views": 0,
@@ -26,7 +26,20 @@
       "script": "Ethan laughed at the school janitor every single day. Old Sam just smiled and kept sweeping. Hey loser, you missed a spot! Everyone laughed. Sam said nothing. Then one night, Ethan's dad sat him down. The money was gone. Ethan would have to leave his school. But the next morning, the principal said his fees were paid. Paid in full, by someone who wanted to stay secret. Days later, Ethan saw who it was. Old Sam, paying at the office. Your grandpa helped me once, son. Now it's my turn. Ethan cried and hugged the man he'd mocked for years. Now they sweep the halls together. Respect everyone. You never know their story.",
       "thumb": null,
       "video": null,
-      "stills": [],
+      "stills": [
+        "videos/002-the-janitor/scene01.jpg",
+        "videos/002-the-janitor/scene02.jpg",
+        "videos/002-the-janitor/scene03.jpg",
+        "videos/002-the-janitor/scene04.jpg",
+        "videos/002-the-janitor/scene05.jpg",
+        "videos/002-the-janitor/scene06.jpg",
+        "videos/002-the-janitor/scene07.jpg",
+        "videos/002-the-janitor/scene08.jpg",
+        "videos/002-the-janitor/scene09.jpg",
+        "videos/002-the-janitor/scene10.jpg",
+        "videos/002-the-janitor/scene11.jpg",
+        "videos/002-the-janitor/scene12.jpg"
+      ],
       "created": "2026-12-04T00:00:00Z",
       "youtube_id": "",
       "url": "",
@@ -70,6 +83,12 @@
   ],
   "learnings": [],
   "log": [
+    {
+      "time": "2026-12-04T00:32:47.800Z",
+      "step": "scenes",
+      "video": "002-the-janitor",
+      "msg": "Rendering stills to check every scene"
+    },
     {
       "time": "2026-12-04T00:32:32.034Z",
       "step": "voice",

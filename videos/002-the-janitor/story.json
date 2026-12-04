@@ -1,88 +1,437 @@
 {
   "slug": "002-the-janitor",
-  "title": "He mocked the janitor… then learned who paid his school fees",
+  "title": "He mocked the janitor\u2026 then learned who paid his school fees",
   "hook": "He laughed at the janitor every day",
   "moral": "Respect everyone. You never know their story.",
   "narrator": "George",
   "cast": {
-    "ethan": { "shirt": "#3d7dd6", "pants": "#2f3b52", "hair": "#e0b050", "hairStyle": "spiky", "skin": "#f2c9a0", "jacket": "#1e2a44", "height": 0.92 },
-    "sam": { "shirt": "#6b7a55", "pants": "#3f4a3a", "hair": "#d9d9d9", "hairStyle": "short", "beard": "#cfcfcf", "skin": "#8a5a3c", "capColor": "#4a5a3a", "height": 1.05 },
-    "dad": { "shirt": "#e9e4d8", "pants": "#2a2a33", "hair": "#c89a40", "hairStyle": "short", "skin": "#f2c9a0", "jacket": "#2a2a33", "height": 1.12 },
-    "principal": { "shirt": "#8a3a3a", "pants": "#333340", "hair": "#4a3020", "hairStyle": "bun", "skin": "#c98e62", "glasses": true, "height": 1.08 }
+    "ethan": {
+      "shirt": "#3d7dd6",
+      "pants": "#2f3b52",
+      "hair": "#e0b050",
+      "hairStyle": "spiky",
+      "skin": "#f2c9a0",
+      "jacket": "#1e2a44",
+      "height": 0.92
+    },
+    "sam": {
+      "shirt": "#6b7a55",
+      "pants": "#3f4a3a",
+      "hair": "#d9d9d9",
+      "hairStyle": "short",
+      "beard": "#cfcfcf",
+      "skin": "#8a5a3c",
+      "capColor": "#4a5a3a",
+      "height": 1.05
+    },
+    "dad": {
+      "shirt": "#e9e4d8",
+      "pants": "#2a2a33",
+      "hair": "#c89a40",
+      "hairStyle": "short",
+      "skin": "#f2c9a0",
+      "jacket": "#2a2a33",
+      "height": 1.12
+    },
+    "principal": {
+      "shirt": "#8a3a3a",
+      "pants": "#333340",
+      "hair": "#4a3020",
+      "hairStyle": "bun",
+      "skin": "#c98e62",
+      "glasses": true,
+      "height": 1.08
+    }
   },
   "scenes": [
-    { "line": "Ethan laughed at the school janitor every single day.",
-      "set": "school", "time": "day",
+    {
+      "line": "Ethan laughed at the school janitor every single day.",
+      "set": "school",
+      "time": "day",
       "actors": [
-        { "id": "ethan", "pos": [-1.2, 0.6], "action": "point", "face": "sam" },
-        { "id": "sam", "pos": [1.1, -0.4], "action": "idle", "face": "ethan" }],
-      "props": [{ "type": "broom", "pos": [1.55, -0.3] }],
-      "camera": { "shot": "medium", "target": "ethan", "target2": "sam", "move": "push" } },
-    { "line": "Old Sam just smiled and kept sweeping.",
-      "set": "school", "time": "day",
-      "actors": [{ "id": "sam", "pos": [0, 0], "action": "smile" }],
-      "props": [{ "type": "broom", "pos": [0.45, 0.15] }],
-      "camera": { "shot": "close", "target": "sam", "move": "push" } },
-    { "line": "Hey loser, you missed a spot!",
+        {
+          "id": "ethan",
+          "pos": [
+            -0.8,
+            0.4
+          ],
+          "action": "point",
+          "yaw": 0.9
+        },
+        {
+          "id": "sam",
+          "pos": [
+            0.8,
+            0
+          ],
+          "action": "idle",
+          "yaw": -0.7
+        }
+      ],
+      "props": [
+        {
+          "type": "broom",
+          "pos": [
+            1.25,
+            0.15
+          ]
+        }
+      ],
+      "camera": {
+        "shot": "medium",
+        "target": "ethan",
+        "target2": "sam",
+        "angle": 0,
+        "move": "push"
+      }
+    },
+    {
+      "line": "Old Sam just smiled and kept sweeping.",
+      "set": "school",
+      "time": "day",
+      "actors": [
+        {
+          "id": "sam",
+          "pos": [
+            0,
+            0
+          ],
+          "action": "smile"
+        }
+      ],
+      "props": [
+        {
+          "type": "broom",
+          "pos": [
+            0.45,
+            0.15
+          ]
+        }
+      ],
+      "camera": {
+        "shot": "close",
+        "target": "sam",
+        "move": "push"
+      }
+    },
+    {
+      "line": "Hey loser, you missed a spot!",
       "voice": "Liam",
-      "set": "school", "time": "day",
-      "actors": [{ "id": "ethan", "pos": [0, 0], "action": "point", "yaw": 0.3 }],
-      "camera": { "shot": "close", "target": "ethan", "move": "shake" } },
-    { "line": "Everyone laughed. Sam said nothing.",
-      "set": "school", "time": "day",
+      "set": "school",
+      "time": "day",
       "actors": [
-        { "id": "ethan", "pos": [-1.4, 0.8], "action": "cheer", "face": "sam" },
-        { "id": "sam", "pos": [1.2, -0.6], "action": "sad", "yaw": 0.6 }],
-      "props": [{ "type": "broom", "pos": [1.65, -0.5] }],
-      "camera": { "shot": "wide", "target": "sam", "move": "pan" } },
-    { "line": "Then one night, Ethan's dad sat him down.",
-      "set": "room", "time": "indoor",
+        {
+          "id": "ethan",
+          "pos": [
+            0,
+            0
+          ],
+          "action": "point",
+          "yaw": 0.3
+        }
+      ],
+      "camera": {
+        "shot": "close",
+        "target": "ethan",
+        "move": "shake"
+      }
+    },
+    {
+      "line": "Everyone laughed. Sam said nothing.",
+      "set": "school",
+      "time": "day",
       "actors": [
-        { "id": "dad", "pos": [-0.8, 0], "action": "sit_sad", "face": "ethan" },
-        { "id": "ethan", "pos": [0.8, 0.2], "action": "idle", "face": "dad" }],
-      "props": [{ "type": "chair", "pos": [-0.8, -0.1], "rot": 1.2 }],
-      "camera": { "shot": "medium", "target": "dad", "target2": "ethan", "move": "pull" } },
-    { "line": "The money was gone. Ethan would have to leave his school.",
-      "set": "room", "time": "indoor",
-      "actors": [{ "id": "ethan", "pos": [0, 0], "action": "cry" }],
-      "camera": { "shot": "close", "target": "ethan", "move": "push" } },
-    { "line": "But the next morning, the principal said his fees were paid.",
-      "set": "school", "time": "day",
+        {
+          "id": "ethan",
+          "pos": [
+            -1,
+            0.4
+          ],
+          "action": "cheer",
+          "yaw": 0.6
+        },
+        {
+          "id": "sam",
+          "pos": [
+            1,
+            -0.2
+          ],
+          "action": "sad",
+          "yaw": -0.3
+        }
+      ],
+      "props": [
+        {
+          "type": "broom",
+          "pos": [
+            1.45,
+            -0.05
+          ]
+        }
+      ],
+      "camera": {
+        "shot": "medium",
+        "target": "sam",
+        "target2": "ethan",
+        "angle": 0,
+        "move": "pan"
+      }
+    },
+    {
+      "line": "Then one night, Ethan's dad sat him down.",
+      "set": "room",
+      "time": "indoor",
       "actors": [
-        { "id": "principal", "pos": [-0.9, 0], "action": "talk", "face": "ethan" },
-        { "id": "ethan", "pos": [0.9, 0.3], "action": "shock", "face": "principal" }],
-      "camera": { "shot": "medium", "target": "ethan", "target2": "principal", "move": "orbit" } },
-    { "line": "Paid in full, by someone who wanted to stay secret.",
-      "set": "school", "time": "day",
-      "actors": [{ "id": "ethan", "pos": [0, 0], "action": "think" }],
-      "camera": { "shot": "low", "target": "ethan", "move": "rise" } },
-    { "line": "Days later, Ethan saw who it was. Old Sam, paying at the office.",
-      "set": "school", "time": "sunset",
+        {
+          "id": "dad",
+          "pos": [
+            -0.8,
+            0
+          ],
+          "action": "sit_sad",
+          "yaw": 0.6
+        },
+        {
+          "id": "ethan",
+          "pos": [
+            0.9,
+            0.3
+          ],
+          "action": "idle",
+          "yaw": -0.8
+        }
+      ],
+      "props": [
+        {
+          "type": "chair",
+          "pos": [
+            -0.8,
+            -0.15
+          ],
+          "rot": 0.6
+        }
+      ],
+      "camera": {
+        "shot": "medium",
+        "target": "dad",
+        "target2": "ethan",
+        "angle": 0,
+        "move": "pull"
+      }
+    },
+    {
+      "line": "The money was gone. Ethan would have to leave his school.",
+      "set": "room",
+      "time": "indoor",
       "actors": [
-        { "id": "sam", "pos": [0.9, -0.2], "action": "give", "face": "principal" },
-        { "id": "principal", "pos": [2.1, -0.6], "action": "idle", "face": "sam" },
-        { "id": "ethan", "pos": [-2.2, 1.4], "action": "shock", "face": "sam" }],
-      "props": [{ "type": "table", "pos": [1.5, -0.4], "rot": 1.57 }],
-      "camera": { "shot": "wide", "target": "ethan", "target2": "sam", "move": "push" } },
-    { "line": "Your grandpa helped me once, son. Now it's my turn.",
+        {
+          "id": "ethan",
+          "pos": [
+            0,
+            0
+          ],
+          "action": "cry"
+        }
+      ],
+      "camera": {
+        "shot": "close",
+        "target": "ethan",
+        "move": "push"
+      }
+    },
+    {
+      "line": "But the next morning, the principal said his fees were paid.",
+      "set": "school",
+      "time": "day",
+      "actors": [
+        {
+          "id": "principal",
+          "pos": [
+            -0.9,
+            0
+          ],
+          "action": "talk",
+          "yaw": 0.8
+        },
+        {
+          "id": "ethan",
+          "pos": [
+            0.9,
+            0.3
+          ],
+          "action": "shock",
+          "yaw": -0.7
+        }
+      ],
+      "camera": {
+        "shot": "medium",
+        "target": "ethan",
+        "target2": "principal",
+        "angle": 0,
+        "move": "orbit"
+      }
+    },
+    {
+      "line": "Paid in full, by someone who wanted to stay secret.",
+      "set": "school",
+      "time": "day",
+      "actors": [
+        {
+          "id": "ethan",
+          "pos": [
+            0,
+            0
+          ],
+          "action": "think"
+        }
+      ],
+      "camera": {
+        "shot": "low",
+        "target": "ethan",
+        "move": "rise"
+      }
+    },
+    {
+      "line": "Days later, Ethan saw who it was. Old Sam, paying at the office.",
+      "set": "school",
+      "time": "sunset",
+      "actors": [
+        {
+          "id": "sam",
+          "pos": [
+            0.3,
+            -0.6
+          ],
+          "action": "give",
+          "yaw": 1.3
+        },
+        {
+          "id": "principal",
+          "pos": [
+            1.25,
+            -0.4
+          ],
+          "action": "idle",
+          "yaw": -1.4
+        },
+        {
+          "id": "ethan",
+          "pos": [
+            -0.8,
+            0.8
+          ],
+          "action": "shock",
+          "yaw": 0.6
+        }
+      ],
+      "camera": {
+        "shot": "medium",
+        "target": "sam",
+        "target2": "ethan",
+        "angle": 0,
+        "move": "pull"
+      }
+    },
+    {
+      "line": "Your grandpa helped me once, son. Now it's my turn.",
       "voice": "Bill",
-      "set": "school", "time": "sunset",
+      "set": "school",
+      "time": "sunset",
       "actors": [
-        { "id": "sam", "pos": [0, 0], "action": "talk", "face": "ethan" },
-        { "id": "ethan", "pos": [1.2, 0.9], "action": "sad", "face": "sam" }],
-      "camera": { "shot": "close", "target": "sam", "move": "push" } },
-    { "line": "Ethan cried and hugged the man he'd mocked for years.",
-      "set": "school", "time": "sunset",
+        {
+          "id": "sam",
+          "pos": [
+            0,
+            0
+          ],
+          "action": "talk",
+          "yaw": 0
+        }
+      ],
+      "camera": {
+        "shot": "close",
+        "target": "sam",
+        "move": "push"
+      }
+    },
+    {
+      "line": "Ethan cried and hugged the man he'd mocked for years.",
+      "set": "school",
+      "time": "sunset",
       "actors": [
-        { "id": "ethan", "pos": [-0.45, 0], "action": "hug", "face": "sam" },
-        { "id": "sam", "pos": [0.45, 0], "action": "hug", "face": "ethan" }],
-      "camera": { "shot": "medium", "target": "ethan", "target2": "sam", "move": "orbit" } },
-    { "line": "Now they sweep the halls together. Respect everyone. You never know their story.",
-      "set": "school", "time": "day",
+        {
+          "id": "ethan",
+          "pos": [
+            -0.45,
+            0
+          ],
+          "action": "hug",
+          "face": "sam"
+        },
+        {
+          "id": "sam",
+          "pos": [
+            0.45,
+            0
+          ],
+          "action": "hug",
+          "face": "ethan"
+        }
+      ],
+      "camera": {
+        "shot": "medium",
+        "target": "ethan",
+        "target2": "sam",
+        "move": "orbit"
+      }
+    },
+    {
+      "line": "Now they sweep the halls together. Respect everyone. You never know their story.",
+      "set": "school",
+      "time": "day",
       "actors": [
-        { "id": "ethan", "pos": [-0.9, 0.2], "action": "happy", "face": "sam" },
-        { "id": "sam", "pos": [0.9, 0], "action": "smile", "face": "ethan" }],
-      "props": [{ "type": "broom", "pos": [-0.45, 0.35] }, { "type": "broom", "pos": [1.35, 0.15] }],
-      "camera": { "shot": "wide", "target": "ethan", "target2": "sam", "move": "pull" } }
+        {
+          "id": "ethan",
+          "pos": [
+            -0.9,
+            0.2
+          ],
+          "action": "happy",
+          "yaw": 0.6
+        },
+        {
+          "id": "sam",
+          "pos": [
+            0.9,
+            0
+          ],
+          "action": "smile",
+          "yaw": -0.6
+        }
+      ],
+      "props": [
+        {
+          "type": "broom",
+          "pos": [
+            -0.4,
+            0.3
+          ]
+        },
+        {
+          "type": "broom",
+          "pos": [
+            1.35,
+            0.1
+          ]
+        }
+      ],
+      "camera": {
+        "shot": "medium",
+        "target": "ethan",
+        "target2": "sam",
+        "angle": 0,
+        "move": "pull"
+      }
+    }
   ]
 }
