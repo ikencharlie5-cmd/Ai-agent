@@ -10,7 +10,7 @@
   "likes": 0,
   "comments": 0,
   "avg_view_pct": null,
-  "checked_at": "2026-12-04T22:21:36.573Z"
+  "checked_at": "2026-12-05T08:49:31.079Z"
  },
  "notes": "Charlie asked for a MORE ENGAGING voice and FASTER talking (shorter but not cut). First video on the new voice settings: speed 1.2 (ElevenLabs max) + tempo 1.05 (1.12 gave 4.1 words/s - too fast to follow; 1.05 ≈ 3.9 w/s vs 2.85 before) (atempo, timings scaled), stability 0.26 / style 0.78 for more expression. Narrator Liam (social-media creator voice) + chattier narration ('ok so', 'bro', 'wait'). Legend: the visor-lifting origin of the salute (popular, unproven). New knight helmet/visor look.",
  "privacy_posted": "private"
