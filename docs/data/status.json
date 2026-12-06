@@ -1,14 +1,13 @@
 {
-  "updated": "2026-12-06T17:09:43.999Z",
+  "updated": "2026-12-06T17:25:20.652Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "render",
-    "video": "019-the-middle-line",
-    "msg": "Rendering 019-021 (shorter batch)",
-    "time": "2026-12-06T17:08:23.130Z"
+    "step": "idle",
+    "msg": "Made 019 middle line, 020 round window, 021 moat (shorter 54-60s batch)",
+    "time": "2026-12-06T17:23:38.102Z"
   },
   "totals": {
     "views": 3,
@@ -21,11 +20,11 @@
       "title": "The Ditch That Stopped an Entire Army",
       "hook": "A DITCH??",
       "moral": "Keep them away from the wall.",
-      "status": "voiced",
+      "status": "rendered",
       "scenes": 24,
       "script": "This girl stopped an entire army with a DITCH. And that's why castles have moats. Ok so. Mira heard that an army was coming, with giant towers on wheels. Towers so tall, they roll right up to the castle wall. So Mira started digging. All the way around the castle. The king thought she had lost her mind. You're digging a hole around my castle? The whole court laughed at her. Mira didn't care. She dug for forty days, then filled it with river water. Three days later, the army showed up. Ten giant towers, rolling straight at the walls. Roll them right up to the wall! And the first tower rolled forward. Right into the moat. Turns out you can't roll a tower across water. Next tower. Splash. Then the third one. Splash. But that's not even the crazy part. So they tried digging a tunnel under it instead. The tunnel filled up with water too. The army packed up and went home without firing a single arrow. Here's why it works. Water keeps towers, ladders and even tunnels away from the walls. The king was speechless. The king gave Mira a medal. And a brand new shovel. Because one girl stopped an entire army with a DITCH.",
-      "thumb": null,
-      "video": null,
+      "thumb": "videos/021-the-moat/thumb.jpg",
+      "video": "videos/021-the-moat/video.mp4",
       "stills": [
         "videos/021-the-moat/scene01a.jpg",
         "videos/021-the-moat/scene01b.jpg",
@@ -72,18 +71,18 @@
         "checked_at": ""
       },
       "notes": "Legend: castle moats vs siege towers and tunnels (true function). Title follows the Ricks Clips top pattern ('The <thing> That Stopped an Entire Army', their 'How One Cart Stopped an Entire Army' did 10.6M) instead of a 'Why...' question, to compare. Shorter batch. New props: moat, siegetower (rolling + tipping via to/toY/toTilt). Narrator Charlie; Brian = king, Harry = general. Family friendly: nobody hurt, towers just fall in the water.",
-      "status_label": "voiced"
+      "status_label": "rendered"
     },
     {
       "slug": "020-the-round-window",
       "title": "Why Ship Windows Are Always Round",
       "hook": "ROUND WINDOWS??",
       "moral": "Corners are weak spots.",
-      "status": "voiced",
+      "status": "rendered",
       "scenes": 23,
       "script": "This guy got kicked off a ship for making the windows ROUND. And that's why every ship window on Earth is round. Ok so. The navy was building the biggest fleet in the world. Every ship got big square windows. Just like a house. But Ivo, the youngest builder, made his windows round. The captain took one look and lost it. Round windows? Is this a ship or a cheese? The whole dock laughed. So Ivo got stuck on the tiniest ship in the fleet. Then the fleet sailed into the biggest storm in a hundred years. Waves as tall as castles. And on the big ships, something started to crack. Right at the corners of every square window. Water sprayed in everywhere. The sailors grabbed buckets. The captain grabbed two. But on Ivo's tiny ship? Nothing. Not one crack. Not one drop. So the tiny ship towed the captain's ship all the way home. Here's why. A corner is a weak spot. All the pressure piles up there. A circle has no corners, so the pressure spreads out evenly. That's why ships, planes and rockets all have round windows. And the captain made Ivo build every ship in the navy. Even though this guy got kicked off a ship for making the windows ROUND.",
-      "thumb": null,
-      "video": null,
+      "thumb": "videos/020-the-round-window/thumb.jpg",
+      "video": "videos/020-the-round-window/video.mp4",
       "stills": [
         "videos/020-the-round-window/scene01a.jpg",
         "videos/020-the-round-window/scene01b.jpg",
@@ -131,18 +130,18 @@
         "checked_at": ""
       },
       "notes": "Legend: round portholes (real reason: stress concentrates at corners; also why plane windows are rounded). Shorter batch (60-66s target). New hull prop (round / square / cracked window). Narrator Laura; Haytham = captain.",
-      "status_label": "voiced"
+      "status_label": "rendered"
     },
     {
       "slug": "019-the-middle-line",
       "title": "Why Roads Have a Line Down the Middle",
       "hook": "SHE RUINED THE KING'S ROAD?",
       "moral": "Same rule for everyone.",
-      "status": "voiced",
+      "status": "rendered",
       "scenes": 26,
       "script": "This girl got fined for painting ONE line on the king's road. And now every road on Earth has one. Ok so. Tess drove a cart over Dragon Pass every morning. The pass was so narrow, two carts barely fit. So every week, somebody crashed right in the middle. So one night, Tess grabbed a bucket of white paint. And painted a line straight down the middle of the road. Your side. My side. Easy. The next morning, the road warden lost his mind. Who scribbled all over the king's road? He fined her ten gold coins. In front of the whole town. Then one morning, the fog rolled in. And the king's carriage was flying down the pass. Straight toward the duke's carriage, coming up the other way. Full speed. Zero visibility. The drivers couldn't see the road. Or each other. They could only see one thing. The white line. Each driver kept to their own side. And the carriages passed by one inch. The king jumped out and asked who painted that line. The warden said it was his idea. Bro. But the whole town pointed at Tess. The king made her royal road painter. Here's the trick. One line, one rule, even when nobody can see. All because one girl got fined for painting ONE line on the king's road.",
-      "thumb": null,
-      "video": null,
+      "thumb": "videos/019-the-middle-line/thumb.jpg",
+      "video": "videos/019-the-middle-line/video.mp4",
       "stills": [
         "videos/019-the-middle-line/scene01a.jpg",
         "videos/019-the-middle-line/scene01b.jpg",
@@ -194,7 +193,7 @@
         "checked_at": ""
       },
       "notes": "Legend: the road centre line (kind of true: early 1900s painted centre lines after head-on crashes). First of the SHORTER batch: Charlie agreed to 60-66s after the Ricks Clips numbers (their legends are 40-67s, ours were 67-84s). ~220 words. New: moving props (carriages drive with 'to'), road variants 3-5 (wide road, painted line). Narrator Liam; Grant Gravitas = road warden.",
-      "status_label": "voiced"
+      "status_label": "rendered"
     },
     {
       "slug": "018-the-bridesmaids",
@@ -1380,13 +1379,20 @@
     "**The Night Watchman Who Shouted the Hour** — a watchman yells the time every hour all night; the town complains; the night of the fire, everyone already knows the streets. Cutaway: why town criers existed.",
     "**The Fool Who Put Cork in the Bottle** — a monk seals wine with tree bark; the abbot laughs; years later, his is the only cellar that didn't turn to vinegar. Cutaway: cork squeezes in and springs back to seal.",
     "**Why Pencils Are Yellow** — a pencil maker paints his pencils loud yellow; the guild calls it gaudy; then the kingdom's scribes can't find any other pencil on a cluttered desk. Cutaway: bright colours = easy to spot (legend: yellow meant the best graphite).",
-    "**Why Ships Have Round Windows** — a shipwright insists on round portholes; the captain wants square ones like a house; the storm cracks every square corner. Cutaway: stress gathers at corners.",
-    "**Why Roads Are Painted With a Middle Line** — a cart driver paints a white stripe down the king's road; the guards call it vandalism; then two royal carriages meet head-on in the fog. Cutaway: one side each.",
     "**The Jar That Warned a City** — a potter buries a ring of jars with balls balanced on top; the council laughs; an earthquake far away tips the balls and the city gets ready in time. Cutaway: the first seismometer.",
-    "**Why Bells Hang in Church Towers** — a bell maker hauls a giant bell up a tower and the town calls him mad; a flood comes at night and only the tower bell wakes the valley. Cutaway: height = sound travels farther."
+    "**Why Bells Hang in Church Towers** — a bell maker hauls a giant bell up a tower and the town calls him mad; a flood comes at night and only the tower bell wakes the valley. Cutaway: height = sound travels farther.",
+    "**The Rope That Saved a Mountain Village** — a goat herder ties everyone together with one long rope before crossing the glacier; the elders call it a leash. Cutaway: roped teams (one falls, the others hold).",
+    "**How One Bucket Line Saved a Whole City** — a baker lines the street up passing buckets hand to hand; everyone else runs back and forth. The great fire. Cutaway: the bucket brigade (nobody runs, water never stops).",
+    "**The Horn That Beat an Avalanche** — a shepherd blows a giant horn from the peak at the first rumble; the town says it's noise pollution. Cutaway: early warning beats speed."
   ],
   "learnings": [],
   "log": [
+    {
+      "time": "2026-12-06T17:23:38.102Z",
+      "step": null,
+      "video": null,
+      "msg": "Made 019 middle line, 020 round window, 021 moat (shorter 54-60s batch)"
+    },
     {
       "time": "2026-12-06T17:08:23.130Z",
       "step": "render",
@@ -1620,12 +1626,6 @@
       "step": null,
       "video": null,
       "msg": "003-the-sandwich re-rendered with overlap fixes (78s). Not posted: needs Composio."
-    },
-    {
-      "time": "2026-12-04T01:02:25.000Z",
-      "step": "render",
-      "video": "003-the-sandwich",
-      "msg": "Fixed overlapping scenery; re-rendering 003"
     }
   ]
 }

@@ -53,3 +53,4 @@
 {"time":"2026-12-06T17:03:42.864Z","step":"scenes","video":"020-the-round-window","msg":"Stills fixed; motion QA"}
 {"time":"2026-12-06T17:04:48.215Z","step":"scenes","video":"021-the-moat","msg":"Stills fixed; motion QA"}
 {"time":"2026-12-06T17:08:23.130Z","step":"render","video":"019-the-middle-line","msg":"Rendering 019-021 (shorter batch)"}
+{"time":"2026-12-06T17:23:38.102Z","step":null,"video":null,"msg":"Made 019 middle line, 020 round window, 021 moat (shorter 54-60s batch)"}
