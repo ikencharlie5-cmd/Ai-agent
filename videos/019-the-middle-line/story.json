@@ -1,0 +1,1171 @@
+{
+ "slug": "019-the-middle-line",
+ "title": "Why Roads Have a Line Down the Middle",
+ "hook": "SHE RUINED THE KING'S ROAD?",
+ "description": "Every week two carts crashed on Dragon Pass. Tess painted one white line down the middle and got fined in front of the whole town. Then the fog rolled in and two royal carriages came flying at each other.",
+ "moral": "Same rule for everyone.",
+ "narrator": "Liam",
+ "look": "cartoon",
+ "music": "beat_chase.mp3",
+ "tags": [
+  "road",
+  "history",
+  "traffic"
+ ],
+ "thumb": {
+  "text": "WHY ROADS HAVE A LINE"
+ },
+ "cast": {
+  "tess": {
+   "skin": "#e8b48c",
+   "shirt": "#e0a030",
+   "pants": "#3a5a8a",
+   "hairStyle": "cap",
+   "capColor": "#d8453b",
+   "hair": "#3a2214",
+   "height": 0.92
+  },
+  "warden": {
+   "skin": "#f2c9a0",
+   "shirt": "#e8e0d0",
+   "jacket": "#2a3a6a",
+   "pants": "#2a2a36",
+   "hairStyle": "bald",
+   "beard": "#9a9a9a",
+   "glasses": true,
+   "height": 1.12
+  },
+  "king": {
+   "skin": "#e8b48c",
+   "shirt": "#e8b030",
+   "jacket": "#7a1f3d",
+   "pants": "#3a2a4a",
+   "hairStyle": "short",
+   "hair": "#e8e8e8",
+   "beard": "#f2f2f2",
+   "crown": true,
+   "height": 1.1
+  },
+  "driver": {
+   "skin": "#a86e4a",
+   "shirt": "#7a1f3d",
+   "jacket": "#e8c050",
+   "pants": "#2a2a30",
+   "hairStyle": "short",
+   "hair": "#1e1a16"
+  },
+  "driver2": {
+   "skin": "#f2d0b0",
+   "shirt": "#24407a",
+   "jacket": "#e8c050",
+   "pants": "#2a2a30",
+   "hairStyle": "spiky",
+   "hair": "#5a3a1a"
+  },
+  "n1": {
+   "shirt": "#3bb36f",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  },
+  "n2": {
+   "shirt": "#9b59b6",
+   "dress": "#9b59b6",
+   "hairStyle": "bun",
+   "hair": "#5a3a1a",
+   "skin": "#f2c9a0"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This girl got fined for painting ONE line on the king's road.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "tess",
+     "pos": [
+      -0.9,
+      0.5
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "warden",
+     "pos": [
+      2.2,
+      -0.6
+     ],
+     "action": "angry",
+     "face": "tess"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0.6,
+      0
+     ],
+     "move": "pull",
+     "zoom": 1.5
+    },
+    {
+     "shot": "close",
+     "target": "warden",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 5
+    },
+    {
+     "type": "bucket",
+     "pos": [
+      -0.3,
+      1.4
+     ]
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "ONE"
+   ]
+  },
+  {
+   "line": "And now every road on Earth has one.",
+   "set": "field",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Ok so. Tess drove a cart over Dragon Pass every morning.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "tess",
+     "pos": [
+      -1.25,
+      -3
+     ],
+     "action": "happy",
+     "y": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "establishing",
+     "at": [
+      0,
+      0
+     ],
+     "move": "fly"
+    },
+    {
+     "shot": "medium",
+     "target": "tess",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 4
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      1.3,
+      1
+     ],
+     "variant": 2,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "line": "The pass was so narrow, two carts barely fit.",
+   "set": "field",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "zoom": 0.7
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 4
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -1.1,
+      -2
+     ],
+     "variant": 2,
+     "rot": 0
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      1.1,
+      2.5
+     ],
+     "variant": 1,
+     "rot": 3.1416
+    }
+   ]
+  },
+  {
+   "line": "So every week, somebody crashed right in the middle.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -1.3,
+      1.6
+     ],
+     "action": "angry",
+     "face": "n2"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      1.3,
+      1.4
+     ],
+     "action": "angry",
+     "face": "n1"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      0.6
+     ],
+     "move": "push",
+     "zoom": 2.1
+    },
+    {
+     "shot": "close",
+     "target": "n1",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 4
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -0.6,
+      -3.4
+     ],
+     "variant": 2,
+     "rot": 0.3
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0.7,
+      -2.4
+     ],
+     "variant": 1,
+     "rot": 2.9
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "text": "BONK"
+  },
+  {
+   "line": "So one night, Tess grabbed a bucket of white paint.",
+   "set": "village",
+   "time": "night",
+   "actors": [
+    {
+     "id": "tess",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "tess",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "bucket",
+     "pos": [
+      0.7,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "line": "And painted a line straight down the middle of the road.",
+   "set": "field",
+   "time": "night",
+   "actors": [
+    {
+     "id": "tess",
+     "pos": [
+      0.3,
+      -4
+     ],
+     "action": "walk",
+     "to": [
+      0.3,
+      2
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "tess",
+     "move": "push",
+     "zoom": 1.2
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 5
+    },
+    {
+     "type": "lamp",
+     "pos": [
+      3.2,
+      -1
+     ]
+    },
+    {
+     "type": "lamp",
+     "pos": [
+      -3.2,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Your side. My side. Easy.",
+   "set": "field",
+   "time": "night",
+   "actors": [
+    {
+     "id": "tess",
+     "pos": [
+      0,
+      0.4
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "tess",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    },
+    {
+     "type": "lamp",
+     "pos": [
+      2.6,
+      -1.5
+     ]
+    }
+   ],
+   "text": "EASY"
+  },
+  {
+   "line": "The next morning, the road warden lost his mind.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "warden",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "warden",
+     "move": "push"
+    },
+    {
+     "shot": "extreme",
+     "target": "warden",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "lost"
+   ]
+  },
+  {
+   "line": "Who scribbled all over the king's road?",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "warden",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "warden",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    }
+   ],
+   "voice": "Grant Gravitas"
+  },
+  {
+   "line": "He fined her ten gold coins. In front of the whole town.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.6,
+      0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "tess",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.6,
+      0.6
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "tess",
+     "move": "pan",
+     "zoom": 1.5
+    },
+    {
+     "shot": "close",
+     "target": "tess",
+     "move": "push"
+    }
+   ],
+   "text": "HAHAHA"
+  },
+  {
+   "line": "Then one morning, the fog rolled in.",
+   "set": "field",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "zoom": 1.3
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "And the king's carriage was flying down the pass.",
+   "set": "field",
+   "time": "fog",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -1.25,
+      -2
+     ],
+     "move": "pan",
+     "zoom": 1.3
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -1.25,
+      -7
+     ],
+     "variant": 0,
+     "rot": 0,
+     "to": [
+      -1.25,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Straight toward the duke's carriage, coming up the other way.",
+   "set": "field",
+   "time": "fog",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      1.25,
+      2
+     ],
+     "move": "pan",
+     "zoom": 1.3
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      1.25,
+      7
+     ],
+     "variant": 1,
+     "rot": 3.1416,
+     "to": [
+      1.25,
+      -7
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Full speed. Zero visibility.",
+   "set": "field",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "driver",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "driver",
+     "move": "crash"
+    },
+    {
+     "shot": "extreme",
+     "target": "driver",
+     "move": "shake"
+    }
+   ],
+   "fx": [
+    "boom",
+    "shake"
+   ],
+   "punch": [
+    "Zero"
+   ],
+   "text": "BRO"
+  },
+  {
+   "line": "The drivers couldn't see the road. Or each other.",
+   "set": "field",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "driver",
+     "pos": [
+      -1.5,
+      0
+     ],
+     "action": "shock",
+     "yaw": 0.6
+    },
+    {
+     "id": "driver2",
+     "pos": [
+      1.5,
+      0
+     ],
+     "action": "shock",
+     "yaw": -0.6
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "driver",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "driver2",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "They could only see one thing.",
+   "set": "field",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "top",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "zoom": 1.8
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "The white line.",
+   "set": "field",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "top",
+    "at": [
+     0,
+     0
+    ],
+    "move": "crash",
+    "zoom": 0.9
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    }
+   ],
+   "punch": [
+    "line"
+   ]
+  },
+  {
+   "line": "Each driver kept to their own side.",
+   "set": "field",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "zoom": 0.85
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -1.25,
+      -7
+     ],
+     "variant": 0,
+     "rot": 0,
+     "to": [
+      -1.25,
+      7
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      1.25,
+      7
+     ],
+     "variant": 1,
+     "rot": 3.1416,
+     "to": [
+      1.25,
+      -7
+     ]
+    }
+   ]
+  },
+  {
+   "line": "And the carriages passed by one inch.",
+   "set": "field",
+   "time": "fog",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      0,
+      -0.6
+     ],
+     "lookY": 1.4,
+     "move": "shake",
+     "zoom": 1.1
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -1.25,
+      -5
+     ],
+     "variant": 0,
+     "rot": 0,
+     "to": [
+      -1.25,
+      5
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      1.25,
+      5
+     ],
+     "variant": 1,
+     "rot": 3.1416,
+     "to": [
+      1.25,
+      -5
+     ]
+    }
+   ],
+   "fx": [
+    "flash"
+   ],
+   "text": "ONE INCH"
+  },
+  {
+   "line": "The king jumped out and asked who painted that line.",
+   "set": "field",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "king",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "king",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    }
+   ]
+  },
+  {
+   "line": "The warden said it was his idea. Bro.",
+   "set": "field",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "warden",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "warden",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    }
+   ],
+   "text": "BRO??"
+  },
+  {
+   "line": "But the whole town pointed at Tess.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.6,
+      0.8
+     ],
+     "action": "point",
+     "face": "tess"
+    },
+    {
+     "id": "tess",
+     "pos": [
+      0,
+      -0.6
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.6,
+      0.8
+     ],
+     "action": "point",
+     "face": "tess"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "tess",
+     "move": "push",
+     "zoom": 1.5
+    },
+    {
+     "shot": "close",
+     "target": "tess",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "The king made her royal road painter.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "king",
+     "pos": [
+      -1.2,
+      0.2
+     ],
+     "action": "happy",
+     "face": "tess"
+    },
+    {
+     "id": "tess",
+     "pos": [
+      1.2,
+      0.4
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "king",
+     "move": "push",
+     "target2": "tess"
+    },
+    {
+     "shot": "close",
+     "target": "tess",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "Here's the trick. One line, one rule, even when nobody can see.",
+   "set": "field",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -1.25,
+      -6
+     ],
+     "variant": 0,
+     "rot": 0,
+     "to": [
+      -1.25,
+      2
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      1.25,
+      6
+     ],
+     "variant": 1,
+     "rot": 3.1416,
+     "to": [
+      1.25,
+      -2
+     ]
+    }
+   ],
+   "text": "YOUR SIDE / MY SIDE"
+  },
+  {
+   "line": "All because one girl got fined for painting ONE line on the king's road.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "tess",
+     "pos": [
+      -0.9,
+      0.5
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "warden",
+     "pos": [
+      2.2,
+      -0.6
+     ],
+     "action": "angry",
+     "face": "tess"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0.6,
+      0
+     ],
+     "move": "pull",
+     "zoom": 1.5
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 5
+    }
+   ]
+  }
+ ]
+}

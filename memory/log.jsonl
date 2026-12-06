@@ -46,3 +46,10 @@
 {"time":"2026-12-04T05:14:55.924Z","step":"voice","video":"016-the-sidewalk-lines","msg":"Laura narrates the sidewalk lines legend"}
 {"time":"2026-12-04T05:41:28.755Z","step":null,"video":null,"msg":"Made 016 sidewalk lines, 017 tall chimney, 018 bridesmaids; ready for Charlie to upload"}
 {"time":"2026-12-04T08:08:25.569Z","step":"stats","video":null,"msg":"Banner set, stats linked 004-018, Ricks Clips numbers pulled"}
+{"time":"2026-12-06T16:57:33.160Z","step":"voice","video":"019-the-middle-line","msg":"Voicing (shorter 60-66s batch)"}
+{"time":"2026-12-06T16:57:44.772Z","step":"voice","video":"020-the-round-window","msg":"Voicing (shorter 60-66s batch)"}
+{"time":"2026-12-06T16:57:52.473Z","step":"voice","video":"021-the-moat","msg":"Voicing (shorter 60-66s batch)"}
+{"time":"2026-12-06T17:02:30.607Z","step":"scenes","video":"019-the-middle-line","msg":"Stills fixed; motion QA"}
+{"time":"2026-12-06T17:03:42.864Z","step":"scenes","video":"020-the-round-window","msg":"Stills fixed; motion QA"}
+{"time":"2026-12-06T17:04:48.215Z","step":"scenes","video":"021-the-moat","msg":"Stills fixed; motion QA"}
+{"time":"2026-12-06T17:08:23.130Z","step":"render","video":"019-the-middle-line","msg":"Rendering 019-021 (shorter batch)"}

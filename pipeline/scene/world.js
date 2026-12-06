@@ -32,9 +32,9 @@ rt.depthTexture = new THREE.DepthTexture(LW, LH);
 let TOON = false, CARTOON = false; // cartoon = toon world + flat drawn 2D characters
 const postScene = new THREE.Scene(), postCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
 const postMat = new THREE.ShaderMaterial({
-  uniforms: { toon: { value: 0 }, dtex: { value: rt.depthTexture }, texel: { value: new THREE.Vector2(1 / LW, 1 / LH) }, tex: { value: rt.texture }, levels: { value: COLOR_LEVELS }, warm: { value: 0 }, mono: { value: 0 }, tint: { value: new THREE.Vector3(0, 0, 0) } },
+  uniforms: { toon: { value: 0 }, dtex: { value: rt.depthTexture }, texel: { value: new THREE.Vector2(1 / LW, 1 / LH) }, tex: { value: rt.texture }, levels: { value: COLOR_LEVELS }, warm: { value: 0 }, mono: { value: 0 }, tint: { value: new THREE.Vector3(0, 0, 0) }, inkFade: { value: new THREE.Vector2(590, 600) } },
   vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
-  fragmentShader: `uniform sampler2D tex, dtex; uniform float levels, warm, mono, toon; uniform vec2 texel; uniform vec3 tint; varying vec2 vUv;
+  fragmentShader: `uniform sampler2D tex, dtex; uniform float levels, warm, mono, toon; uniform vec2 texel; uniform vec3 tint; uniform vec2 inkFade; varying vec2 vUv;
     float lin(vec2 uv){ float z = texture2D(dtex, uv).r; return 0.3 * 1200.0 / (1200.0 - z * (1200.0 - 0.3)); }
     float bayer(vec2 p){ int x = int(mod(p.x, 4.0)), y = int(mod(p.y, 4.0));
       float m[16] = float[16](0.,8.,2.,10.,12.,4.,14.,6.,3.,11.,1.,9.,15.,7.,13.,5.); return m[y*4+x] / 16.0 - 0.5; }
@@ -48,7 +48,7 @@ const postMat = new THREE.ShaderMaterial({
         float d0 = lin(vUv), e = 0.0;
         for (int k = 0; k < 4; k++) { vec2 o = 1.5 * (k == 0 ? vec2(texel.x, 0.) : k == 1 ? vec2(-texel.x, 0.) : k == 2 ? vec2(0., texel.y) : vec2(0., -texel.y));
           e = max(e, abs(lin(vUv + o) - d0) / d0); }
-        float ink = smoothstep(0.05, 0.22, e) * (d0 < 600.0 ? 1.0 : 0.0);
+        float ink = smoothstep(0.05, 0.22, e) * (1.0 - smoothstep(inkFade.x, inkFade.y, d0)); // far lines fade out (fog: with the fog)
         float l = dot(c, vec3(0.3, 0.59, 0.11)); c = mix(vec3(l), c, 1.45); c = (c - 0.5) * 1.1 + 0.55;
         c = mix(c, c * 0.18 + vec3(0.03, 0.02, 0.05), ink);
       } else
@@ -127,9 +127,10 @@ const TIMES = {
   day:    { top: '#4f9be0', bot: '#cfe8ff', fog: '#cfe3f2', sun: '#fff1d8', sunI: 2.6, hemiS: '#bfe0ff', hemiG: '#6b7a4a', hemiI: 1.2, warm: 0.0, sunPos: [14, 22, 10], night: false },
   sunset: { top: '#5a5aa8', bot: '#ffb27a', fog: '#f2b08a', sun: '#ffb06a', sunI: 2.4, hemiS: '#ffc9a0', hemiG: '#5a4a5a', hemiI: 1.0, warm: 0.035, sunPos: [-18, 7, -6], night: false },
   night:  { top: '#0d1430', bot: '#2a3a6a', fog: '#1e2a4e', sun: '#9fb6ff', sunI: 0.7, hemiS: '#3a4f8a', hemiG: '#1a1a2a', hemiI: 0.8, warm: -0.01, sunPos: [-10, 18, 8], night: true },
-  rain:   { top: '#6c7684', bot: '#b0b8c2', fog: '#a9b1bb', sun: '#e6ecf2', sunI: 1.0, hemiS: '#c9d2dc', hemiG: '#4a4f45', hemiI: 1.2, warm: -0.01, sunPos: [6, 20, 6], night: false },
+  rain:   { top: '#6c7684', bot: '#b0b8c2', fog: '#a9b1bb', sun: '#e6ecf2', sunI: 1.0, hemiS: '#c9d2dc', hemiG: '#4a4f45', hemiI: 1.2, warm: -0.01, sunPos: [6, 20, 6], night: false, rain: true },
   snow:   { top: '#8ea4bf', bot: '#e4ebf3', fog: '#dfe6ee', sun: '#f4f8ff', sunI: 1.5, hemiS: '#e2ecf8', hemiG: '#8a96a6', hemiI: 1.35, warm: -0.015, sunPos: [8, 20, 8], night: false },
   fog:    { top: '#b9c1ca', bot: '#dde2e7', fog: '#d2d8de', sun: '#eef2f6', sunI: 1.1, hemiS: '#e2e8ee', hemiG: '#6a7078', hemiI: 1.35, warm: -0.01, sunPos: [6, 20, 6], night: false, fogNear: 6, fogFar: 64 },
+  storm:  { top: '#2e3644', bot: '#5c6676', fog: '#4e5866', sun: '#aab6c6', sunI: 0.9, hemiS: '#8a96a8', hemiG: '#2a2e34', hemiI: 1.05, warm: -0.02, sunPos: [6, 20, 6], night: false, rain: true, sea: '#2a5a78', fogNear: 20, fogFar: 160 },
   indoor: { top: '#2a2a2a', bot: '#2a2a2a', fog: '#2a2420', sun: '#ffe2b8', sunI: 2.0, hemiS: '#ffe9cc', hemiG: '#6a5040', hemiI: 1.3, warm: 0.02, sunPos: [6, 12, 9], night: false },
 };
 // scatter: [prop, count, rMin, rMax]  — the near ring of scenery around the action
@@ -243,8 +244,8 @@ function terrain(color, r, room, texKind, road) {
 
 // Footprint radius of each prop (at scale 1), so scattered scenery never overlaps.
 const FOOT = { house: 2.8, building: 4, tower: 4.8, castle: 9, mountain: 1, tree: 1.1, pine: 1.4, bush: 0.7, rock: 0.7,
-  bench: 1.1, lamp: 0.4, lighthouse: 2.8, ship: 3, lens: 0.8, firetower: 2.3, carriage: 2, sack: 0.4, bridge: 13, river: 4.5, spiral: 2.4, barn: 4.2, bucket: 0.3, oven: 1.7, loaf: 0.4, ring: 0.3, goblet: 0.15, sheep: 0.5, sidewalk: 1.3, chest: 0.6, chimney: 0.6, smoke: 0.3, fireplace: 1.4, bell: 0.8, basin: 0.4, pebbles: 0.3, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
-let taken = [], bobbers = []; // bobbers: props that bounce (pr.bob), e.g. a dancing bridge
+  bench: 1.1, lamp: 0.4, lighthouse: 2.8, ship: 3, lens: 0.8, firetower: 2.3, carriage: 2, sack: 0.4, bridge: 13, river: 4.5, spiral: 2.4, barn: 4.2, bucket: 0.3, oven: 1.7, loaf: 0.4, ring: 0.3, goblet: 0.15, sheep: 0.5, sidewalk: 1.3, chest: 0.6, chimney: 0.6, smoke: 0.3, fireplace: 1.4, hull: 2, siegetower: 1.6, bell: 0.8, basin: 0.4, pebbles: 0.3, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
+let taken = [], bobbers = [], movers = []; // bobbers: props that bounce (pr.bob), e.g. a dancing bridge
 // Is there room for a prop of radius rad at x,z? Mountains may overlap each other a little (ranges), nothing else may.
 function free(type, x, z, rad) {
   for (const o of taken) {
@@ -266,10 +267,21 @@ const timeOf = (sc) => sc.time || (sc.set === 'room' ? 'indoor' : 'day');
 function buildScene(i) {
   const sc = story.scenes[i];
   const r = rng(hash(story.slug + ':' + (sc.set || 'village')));
-  scene = new THREE.Scene(); lights = []; taken = []; bobbers = []; shotKey = ''; hidden.length = 0;
+  scene = new THREE.Scene(); lights = []; taken = []; bobbers = []; movers = []; shotKey = ''; hidden.length = 0;
   const time = timeOf(sc), T = TIMES[time] || TIMES.day;
   scene.fog = new THREE.Fog(T.fog, T.fogNear ?? 70, T.fogFar ?? (set0(sc).room ? 120 : 420));
+  postMat.uniforms.inkFade.value.set(T.fogNear != null ? T.fogNear * 1.5 : 590, T.fogFar != null ? T.fogFar * 0.6 : 600);
   scene.add(skyDome(T.top, T.bot));
+  // falling rain streaks (rain / storm): two stacked 18-high slabs of slanted lines riding in front of the camera
+  if (camera.userData.rain) { camera.remove(camera.userData.rain); camera.userData.rain = null; }
+  if (T.rain && !set0(sc).room) {
+    const rr = rng(77), pos = [];
+    for (let k = 0; k < 1400; k++) { const x = -10 + rr() * 20, y = rr() * 18, z = -1.5 - rr() * 16; pos.push(x, y, z, x + 0.12, y - 0.85, z); }
+    const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+    const mat = new THREE.LineBasicMaterial({ color: '#dfe8f2', transparent: true, opacity: time === 'storm' ? 0.6 : 0.45, depthWrite: false, fog: false });
+    const g = new THREE.Group(); for (const y0 of [-9, 9]) { const l = new THREE.LineSegments(geo, mat); l.position.y = y0; g.add(l); }
+    camera.add(g); camera.userData.rain = g; scene.add(camera);
+  }
   const hemi = new THREE.HemisphereLight(T.hemiS, T.hemiG, T.hemiI * (TOON ? 1.25 : 1)); scene.add(hemi);
   const sun = new THREE.DirectionalLight(T.sun, T.sunI * (TOON ? 1.2 : 1));
   sun.castShadow = true;
@@ -289,7 +301,7 @@ function buildScene(i) {
     walk.rotation.x = -Math.PI / 2; walk.position.set(1.5, 0.02, 0); walk.receiveShadow = true; scene.add(walk);
   }
   if (set.water) {
-    const w = new THREE.Mesh(new THREE.PlaneGeometry(900, 400, 90, 40), new THREE.MeshLambertMaterial({ color: '#3fa7d6' }));
+    const w = new THREE.Mesh(new THREE.PlaneGeometry(900, 400, 90, 40), new THREE.MeshLambertMaterial({ color: T.sea || '#3fa7d6' }));
     w.rotation.x = -Math.PI / 2; w.position.set(0, 0.6, -214); scene.add(w);
   }
   if (set.room) {
@@ -357,7 +369,10 @@ function buildScene(i) {
     const o = place(PROPS[pr.type](pr.variant || 0), x, z, pr.rot ?? 0, pr.scale ?? 1);
     o.userData.blocker = false; // props the story asked for are the point of the shot: never auto-hide them
     if (pr.y) o.position.y = pr.y;
+    if (pr.tilt) o.rotation.x = pr.tilt; // lean/tip a prop over (radians about x)
     if (pr.bob) bobbers.push({ o, base: o.position.y, amp: pr.bob, hz: pr.bobHz ?? 1.3, grow: pr.grow });
+    // moving props: to [x,z] (and/or toY, toTilt in radians about the prop's own x axis, e.g. a tower tipping over), from = start fraction of the scene
+    if (pr.to || pr.toY != null || pr.toTilt != null) movers.push({ o, a: [x, z], b: pr.to || [x, z], from: pr.from ?? 0, tilt: pr.toTilt ?? 0, y1: pr.toY });
     if (pr.type === 'ship' && pr.y == null) o.position.y = 0.45; // float on the sea (water level 0.6)
     if (pr.type === 'bigfire') addPointLight(x, (pr.y ?? 0) + 2, z, '#ff9a40', 40);
     if (pr.type === 'campfire') addPointLight(x, 0.8, z, '#ff9a40', 18);
@@ -377,7 +392,7 @@ function buildScene(i) {
   const pts = (sc.actors || []).flatMap((ac) => [ac.pos || [0, 0], ac.to || ac.pos || [0, 0]]);
   const cx = pts.length ? pts.reduce((a, p) => a + p[0], 0) / pts.length : 0, cz = pts.length ? pts.reduce((a, p) => a + p[1], 0) / pts.length : 0;
   sun.position.set(cx + T.sunPos[0], T.sunPos[1], cz + T.sunPos[2]); sun.target.position.set(cx, 0, cz);
-  if (CARTOON) { const tint = { night: '#7d8cc0', sunset: '#ffe2cc', rain: '#cfd6de', snow: '#e6edf6', fog: '#e4e8ec', indoor: '#fff1e2' }[time] || '#ffffff';
+  if (CARTOON) { const tint = { night: '#7d8cc0', sunset: '#ffe2cc', rain: '#cfd6de', storm: '#b4bfcf', snow: '#e6edf6', fog: '#e4e8ec', indoor: '#fff1e2' }[time] || '#ffffff';
     for (const id in actors) actors[id].obj.userData.mat?.color.set(tint); }
   toonAll(scene); snapAll(scene);
   // own copies of each head's materials, so one character's anger flush doesn't tint everyone sharing a material
@@ -442,6 +457,14 @@ function updateScene(i, t, p, probe = false) {
   // bouncing props (pr.bob = height in units, bobHz, grow: amplitude ramps up over the scene); actors with bob:true ride along
   let bobOff = 0;
   for (const b of bobbers) { bobOff = b.amp * (b.grow ? p : 1) * Math.sin(t * b.hz * Math.PI * 2); b.o.position.y = b.base + bobOff; }
+  if (camera.userData.rain) camera.userData.rain.position.y = -((t * 16) % 18);
+  for (const mv of movers) {
+    if (mv.y0 == null) mv.y0 = mv.o.position.y;
+    const k = ease(Math.max(0, Math.min(1, (p - mv.from) / Math.max(0.05, 1 - mv.from))));
+    mv.o.position.x = mv.a[0] + (mv.b[0] - mv.a[0]) * k; mv.o.position.z = mv.a[1] + (mv.b[1] - mv.a[1]) * k;
+    if (mv.y1 != null) mv.o.position.y = mv.y0 + (mv.y1 - mv.y0) * k;
+    if (mv.tilt) mv.o.rotation.x = mv.tilt * k;
+  }
   for (const id in actors) {
     const { obj, spec, seed } = actors[id];
     const [x, z] = actorPos(spec, p);

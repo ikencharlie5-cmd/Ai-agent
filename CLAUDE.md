@@ -66,7 +66,9 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 ## Story format now: half-true history legends (Charlie prefers these, like @RicksClips3000)
 A "kind of real" legend about an invention or why something exists (lighthouse lens, sidewalk cracks, bridges).
 Arc: underdog has an idea → everyone mocks it (king, town) → disaster → idea saves the day → quick "here's how it
-actually works" payoff shot → loop ending back into the first line. **~65–80s, ~270–300 words, 28–34 scenes.**
+actually works" payoff shot → loop ending back into the first line. **~55–66s, ~210–225 words, 22–26 scenes** (Charlie OK'd shorter
+on 2026-12-06: @RicksClips3000's legends are 40–67s, median ~10M views at 60–69s; see `memory/research-ricks-clips.md`).
+Titles: try their pattern too — "The <thing> That Stopped an Entire Army" — not only "Why do…".
 **Pace (Charlie asked: more engaging voice, talk faster, shorter but not cut):** narrator = the liveliest, most
 excited voices (Liam, Laura, Charlie, Jessica), chatty and reacting ("bro.", "no way."). Leave `voice_speed` unset so
 config applies (ElevenLabs speed 1.2, style 0.78, stability 0.26) plus `tempo` 1.05 (ffmpeg speed-up after TTS, ≈3.9
@@ -116,7 +118,7 @@ hook, mid-hooks, pacing and loop ending.
 ```
 - **sets:** village, forest, field, park, city, night_city, school, beach, room, and the epic ones: mountains (snowy peaks
   close by), desert (giant mesas), kingdom (huge castle behind the action). Every outdoor set has giant mountains or a skyline far away.
-- **time:** day, sunset, night, rain, snow (white ground, snowy peaks), fog (thick grey fog: things past ~20 units fade out), indoor (room defaults to indoor). `"snow": true` on a
+- **time:** day, sunset, night, rain, snow (white ground, snowy peaks), fog (thick grey fog: things past ~20 units fade out, ink lines too), storm (dark sky, dark sea, falling rain streaks; `rain` also gets streaks), indoor (room defaults to indoor). `"snow": true` on a
   scene keeps the snowy ground at sunset/night.
 - **look** (in `cast`, or per-actor `look` to override, e.g. older = `height: 1.15`):
   skin, shirt, pants, shoes, hair, eyes, `hairStyle` (short, spiky, long, bun, bald, cap), `capColor`, `beard` (color, full jaw beard + moustache),
@@ -131,11 +133,11 @@ hook, mid-hooks, pacing and loop ending.
   campfire, crate, bed, door, cloud, broom, and giant pieces: mountain (`scale` 20–80; `variant` 0 green/snow, 1 grey,
   2 green, 3 desert), tower (skyscraper), castle (`scale` 1–3) (`variant` 0–3 changes colors), lighthouse, ship (`variant`), lens, firetower,
   bigfire (glows), beam (light cone: `len`, `width`, `opacity`, `tilt`), carriage (`variant`), sack (salt/grain),
-  road (16 long strip along z; `variant` 0 dirt, 1 ice, 2 salted), bridge (26 long along x, deck top y 2.1), river (along z), spiral (spiral staircase: step k at angle k·30°,
+  road (16 long strip along z; `variant` 0 dirt, 1 ice, 2 salted, 3 wide stone road with a painted white middle line, 4 same without, 5 line painted on the z>0 half), bridge (26 long along x, deck top y 2.1), river (along z), spiral (spiral staircase: step k at angle k·30°,
   x=1.3cos, z=-1.3sin, top y=0.25k+0.3; aim stair shots from outside the spiral), barn (`variant` 0 red, 1 weathered,
-  2 broken), bucket, oven (glowing brick oven), loaf (`variant` 1 = cut open, raw), ring (bagel/donut), chest (treasure chest of gold), sidewalk (`variant` 0 smooth, 1 cut lines, 2 heat-cracked, 3 wet; 2.4×9.6 along z), chimney (`variant` 1 short), smoke (`variant` 1 thick dark; use `bob`), fireplace, goblet (`variant` 0 gold, 1 pewter, 2 mug), bell (ship bell in a frame, ~1.7 tall), basin (wash basin), pebbles, sheep (`variant` 1 = lamb, head toward +z). Tables are ~0.78 high.
+  2 broken), bucket, oven (glowing brick oven), loaf (`variant` 1 = cut open, raw), ring (bagel/donut), chest (treasure chest of gold), sidewalk (`variant` 0 smooth, 1 cut lines, 2 heat-cracked, 3 wet; 2.4×9.6 along z), chimney (`variant` 1 short), smoke (`variant` 1 thick dark; use `bob`), fireplace, goblet (`variant` 0 gold, 1 pewter, 2 mug), bell (ship bell in a frame, ~1.7 tall), basin (wash basin), pebbles, sheep (`variant` 1 = lamb, head toward +z), hull (ship's hull wall 4.4×3.2 facing +z, window centre y 1.8: `variant` 0 round brass porthole, 1 square window, 2 square cracked at the corners + water spraying), moat (square water ring around a castle: inner edge ±9, outer ±13; `variant` 1 dry ditch), siegetower (wooden tower on wheels ~9 tall). Tables are ~0.78 high.
   Vertical frames are narrow: a 6-wide building needs a wide shot with zoom ≥1.4 to fit.
-  `bob` (+`bobHz`, `grow`) makes a prop bounce (a dancing bridge). Actors take `y` to stand on things (deck y 2.1,
+  `bob` (+`bobHz`, `grow`) makes a prop bounce (a dancing bridge). Props can move: `to: [x,z]` (eased over the scene, `from` = start fraction), `toY`, `toTilt` (radians about x: a tower tipping over); `tilt` leans a prop statically. Actors take `y` to stand on things (deck y 2.1,
   a 2.5× ship's deck y 2.75) and `bob: true` to ride a bouncing prop; the camera follows their height. Any prop takes `y` (height). Story props
   are never auto-hidden as blockers — place the camera so they don't block faces. The ground is flat
   within ~30 units and sets scatter scenery from ~7 units out, so keep the action within about 8 units of 0,0 —

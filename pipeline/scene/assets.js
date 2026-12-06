@@ -208,6 +208,13 @@ export const PROPS = {
     m.mat('concrete').sphere({ r: 0.22, seg: 8, scale: [1, 0.4, 1], pos: [0, 1.0, 0], color: '#ffffff' });
   }),
   road: (v = 0) => model('road' + v, (m) => {      // flat strip 3 wide x 16 long; v0 dirt, v1 ice, v2 salted (wet + white grains)
+    if (v >= 3) {                                   // v3 wide stone road (5 wide) with a hand-painted white middle line, v4 same road, no line, v5 line painted halfway (z>0 only)
+      m.mat('concrete').box({ size: [5, 0.05, 16], pos: [0, 0.1, 0], color: '#7a736b' });
+      for (const x of [-2.6, 2.6]) m.mat('stone').box({ size: [0.25, 0.14, 16], pos: [x, 0.08, 0], color: '#5e5850' });
+      if (v === 3) m.mat('plastic').box({ size: [0.3, 0.03, 16], pos: [0, 0.135, 0], color: '#f6f3ea' });
+      if (v === 5) m.mat('plastic').box({ size: [0.3, 0.03, 8], pos: [0, 0.135, 4], color: '#f6f3ea' });
+      return;
+    }
     const col = ['#8a6a4a', '#a9dcf5', '#6f7b86'][v % 3];
     m.mat(v === 1 ? 'glass' : 'concrete').box({ size: [3, 0.04, 16], pos: [0, 0.02 + v * 0.025, 0], color: col }); // own height per kind: overlapping strips never z-fight
     if (v === 2) for (let i = 0; i < 40; i++) m.box({ size: [0.12, 0.03, 0.12], pos: [Math.sin(i * 7.3) * 1.3, 0.1, Math.cos(i * 3.1) * 7.6], color: '#ffffff' });
@@ -273,6 +280,44 @@ export const PROPS = {
       for (let c = 0; c < 5; c++) { let x = -1.1 + r(c) * 0.5, z = -4 + c * 2 + r(c + 7);
         for (let k = 0; k < 6; k++) { const a = (r(c * 10 + k) - 0.5) * 70; const len = 0.4;
           m.mat('stone').box({ size: [len, 0.025, 0.075], pos: [x + len / 2, 0.126, z], rot: [0, a, 0], color: '#3a3833' }); x += len * 0.85; z += Math.sin(a * Math.PI / 180) * len * -0.9; } } }
+  }),
+  hull: (v = 0) => model('hull' + v, (m) => {           // ship's hull wall 4.4 wide x 3.2 tall, faces +z; window centre y 1.8
+    // v0 round brass porthole, v1 square window, v2 square window cracked at every corner + water spraying in
+    m.mat('wood').box({ size: [4.4, 3.2, 0.35], pos: [0, 1.6, 0], color: '#7a5030' });
+    for (let y = 0.4; y < 3.2; y += 0.4) m.box({ size: [4.42, 0.04, 0.37], pos: [0, y, 0], color: '#5a3a20' });
+    if (v === 0) {
+      m.mat('metal').torus({ R: 0.62, r: 0.13, seg: 20, tube: 8, pos: [0, 1.8, 0.2], rot: [90, 0, 0], color: '#d8a83a' });
+      m.mat('glass').cyl({ h: 0.06, r: 0.6, seg: 20, pos: [0, 1.8, 0.2], rot: [90, 0, 0], color: '#bfe6f5' });
+      for (let k = 0; k < 6; k++) { const a = k * Math.PI / 3; m.mat('metal').sphere({ r: 0.05, seg: 6, pos: [Math.cos(a) * 0.62, 1.8 + Math.sin(a) * 0.62, 0.33], color: '#a07820' }); }
+    } else {
+      m.mat('metal').box({ size: [1.3, 1.3, 0.12], pos: [0, 1.8, 0.2], color: '#d8a83a' });
+      m.mat('glass').box({ size: [1.05, 1.05, 0.14], pos: [0, 1.8, 0.21], color: '#bfe6f5' });
+      m.mat('metal').box({ size: [0.06, 1.05, 0.16], pos: [0, 1.8, 0.22], color: '#d8a83a' }); m.box({ size: [1.05, 0.06, 0.16], pos: [0, 1.8, 0.22], color: '#d8a83a' });
+      if (v === 2) for (const [sx, sy] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) {
+        let x = sx * 0.66, y = 1.8 + sy * 0.66;
+        for (let k = 0; k < 4; k++) { const a = Math.atan2(sy, sx) * 180 / Math.PI + (k % 2 ? 22 : -18), L = 0.32;
+          m.mat('stone').box({ size: [L, 0.05, 0.05], pos: [x + Math.cos(a * Math.PI / 180) * L / 2, y + Math.sin(a * Math.PI / 180) * L / 2, 0.2], rot: [0, 0, a], color: '#1e1610' });
+          x += Math.cos(a * Math.PI / 180) * L * 0.9; y += Math.sin(a * Math.PI / 180) * L * 0.9; }
+        m.mat('glass').cone({ r: 0.16, h: 0.7, seg: 6, pos: [sx * 0.72, 1.8 + sy * 0.72, 0.55], rot: [90, 0, 0], color: '#7fd0f0' });
+      }
+    }
+  }),
+  moat: (v = 0) => model('moat' + v, (m) => {            // square ring of water around a castle: inner edge ±9, 4 wide (outer ±13). v1 = dry ditch (mud)
+    const mat = v === 1 ? 'concrete' : 'glass', col = v === 1 ? '#6a4a2e' : '#3fa7d6';
+    for (const s of [-1, 1]) {
+      m.mat(mat).box({ size: [26, 0.05, 4], pos: [0, 0.05, s * 11], color: col });
+      m.mat(mat).box({ size: [4, 0.05, 18], pos: [s * 11, 0.05, 0], color: col });
+      m.mat('stone').box({ size: [26.6, 0.25, 0.5], pos: [0, 0.1, s * 13.1], color: '#8a8478' }); m.box({ size: [18.6, 0.25, 0.5], pos: [0, 0.1, s * 8.9], color: '#8a8478' });
+      m.box({ size: [0.5, 0.25, 26.6], pos: [s * 13.1, 0.1, 0], color: '#8a8478' }); m.box({ size: [0.5, 0.25, 18.6], pos: [s * 8.9, 0.1, 0], color: '#8a8478' });
+    }
+  }),
+  siegetower: () => model('siegetower', (m) => {       // wooden siege tower on wheels, ~8 tall, faces +z (ramp side)
+    m.mat('wood').box({ size: [2.6, 7, 2.6], pos: [0, 4.3, 0], color: '#8a6440' });
+    for (let y = 1.6; y < 8; y += 1.4) m.box({ size: [2.7, 0.14, 2.7], pos: [0, y, 0], color: '#5a3a22' });
+    for (const x of [-1.3, 1.3]) for (const z of [-1.3, 1.3]) m.box({ size: [0.2, 7.2, 0.2], pos: [x, 4.4, z], color: '#4a2e18' });
+    m.box({ size: [2.2, 2.6, 0.16], pos: [0, 7.4, 1.32], color: '#6a4a2a' });
+    m.mat('fabric').box({ size: [1.2, 0.8, 0.03], pos: [0, 9.3, 0], color: '#7a2f8a' }); m.mat('wood').cyl({ h: 1.6, r: 0.05, seg: 5, pos: [-0.6, 9.0, 0], color: '#4a2e18' });
+    for (const x of [-1.4, 1.4]) for (const z of [-0.9, 0.9]) m.mat('wood').cyl({ h: 0.25, r: 0.6, seg: 12, pos: [x, 0.6, z], rot: [0, 0, 90], color: '#4a2e18' });
   }),
   chimney: (v = 0) => model('chimney' + v, (m) => {     // brick chimney ~7 tall (v1 = short fat 'wrong' one ~2.5)
     const h = v === 1 ? 2.5 : 7, w = v === 1 ? 1.6 : 0.9;

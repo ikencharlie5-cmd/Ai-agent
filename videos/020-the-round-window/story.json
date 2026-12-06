@@ -1,0 +1,998 @@
+{
+ "slug": "020-the-round-window",
+ "title": "Why Ship Windows Are Always Round",
+ "hook": "ROUND WINDOWS??",
+ "description": "The navy built the biggest fleet in the world with big square windows. Ivo made his round, and the captain laughed him onto the tiniest ship in the fleet. Then came the storm.",
+ "moral": "Corners are weak spots.",
+ "narrator": "Laura",
+ "look": "cartoon",
+ "music": "beat_chase.mp3",
+ "tags": [
+  "ships",
+  "history",
+  "engineering"
+ ],
+ "thumb": {
+  "text": "WHY SHIP WINDOWS ARE ROUND"
+ },
+ "cast": {
+  "ivo": {
+   "skin": "#c98e62",
+   "shirt": "#3a7dd6",
+   "pants": "#5a3a22",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "height": 0.95
+  },
+  "cap": {
+   "skin": "#f2c9a0",
+   "shirt": "#f2f2f2",
+   "jacket": "#1f2a4a",
+   "pants": "#1f2a4a",
+   "hairStyle": "cap",
+   "capColor": "#1f2a4a",
+   "beard": "#cfcfcf",
+   "height": 1.12
+  },
+  "n1": {
+   "skin": "#a86e4a",
+   "shirt": "#f2f2f2",
+   "pants": "#3a5a8a",
+   "hairStyle": "short",
+   "hair": "#1e1a16"
+  },
+  "n2": {
+   "skin": "#f2d0b0",
+   "shirt": "#d8453b",
+   "pants": "#3a5a8a",
+   "hairStyle": "bun",
+   "hair": "#8a3a1a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This guy got kicked off a ship for making the windows ROUND.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ivo",
+     "pos": [
+      -1.4,
+      -2.6
+     ],
+     "action": "shock",
+     "face": "cap"
+    },
+    {
+     "id": "cap",
+     "pos": [
+      1.4,
+      -2.4
+     ],
+     "action": "angry",
+     "face": "ivo"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ivo",
+     "move": "pull",
+     "target2": "cap",
+     "zoom": 0.55
+    },
+    {
+     "shot": "close",
+     "target": "cap",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "hull",
+     "pos": [
+      0,
+      -4.6
+     ],
+     "variant": 0
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "ROUND"
+   ]
+  },
+  {
+   "line": "And that's why every ship window on Earth is round.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0,
+     -4.6
+    ],
+    "lookY": 1.8,
+    "move": "push",
+    "zoom": 1.3
+   },
+   "props": [
+    {
+     "type": "hull",
+     "pos": [
+      0,
+      -4.6
+     ],
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "Ok so. The navy was building the biggest fleet in the world.",
+   "set": "beach",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "establishing",
+     "at": [
+      0,
+      -30
+     ],
+     "move": "fly"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -14,
+      -34
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708
+    },
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708
+    },
+    {
+     "type": "ship",
+     "pos": [
+      14,
+      -34
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708
+    }
+   ]
+  },
+  {
+   "line": "Every ship got big square windows. Just like a house.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      1.6,
+      -2.8
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "at": [
+      0,
+      -4.6
+     ],
+     "lookY": 1.8,
+     "move": "push",
+     "zoom": 1.5
+    },
+    {
+     "shot": "medium",
+     "target": "n1",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "hull",
+     "pos": [
+      0,
+      -4.6
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "But Ivo, the youngest builder, made his windows round.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ivo",
+     "pos": [
+      -1.5,
+      -2.8
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ivo",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "at": [
+      0,
+      -4.6
+     ],
+     "lookY": 1.8,
+     "move": "crash",
+     "zoom": 1.3
+    }
+   ],
+   "props": [
+    {
+     "type": "hull",
+     "pos": [
+      0,
+      -4.6
+     ],
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "The captain took one look and lost it.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "cap",
+     "move": "push"
+    },
+    {
+     "shot": "extreme",
+     "target": "cap",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": "Round windows? Is this a ship or a cheese?",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "cap",
+    "move": "push"
+   },
+   "voice": "Haytham",
+   "text": "CHEESE??"
+  },
+  {
+   "line": "The whole dock laughed.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.6,
+      0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "ivo",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.6,
+      0.6
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "ivo",
+    "move": "pan",
+    "zoom": 1.5
+   },
+   "text": "HAHAHA"
+  },
+  {
+   "line": "So Ivo got stuck on the tiniest ship in the fleet.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ivo",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -24
+     ],
+     "move": "push",
+     "zoom": 1.0
+    },
+    {
+     "shot": "close",
+     "target": "ivo",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -9,
+      -32
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708
+    },
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -24
+     ],
+     "scale": 1.0,
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "ship",
+     "pos": [
+      9,
+      -32
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708
+    }
+   ],
+   "text": "TINY"
+  },
+  {
+   "line": "Then the fleet sailed into the biggest storm in a hundred years.",
+   "set": "beach",
+   "time": "storm",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -30
+    ],
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -14,
+      -34
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708,
+     "bob": 0.6,
+     "bobHz": 0.5
+    },
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708,
+     "bob": 0.6,
+     "bobHz": 0.5
+    },
+    {
+     "type": "ship",
+     "pos": [
+      14,
+      -34
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708,
+     "bob": 0.6,
+     "bobHz": 0.5
+    }
+   ],
+   "fx": [
+    "boom",
+    "flash"
+   ],
+   "punch": [
+    "storm"
+   ]
+  },
+  {
+   "line": "Waves as tall as castles.",
+   "set": "beach",
+   "time": "storm",
+   "actors": [],
+   "camera": {
+    "shot": "epic",
+    "at": [
+     0,
+     -30
+    ],
+    "lookY": 5,
+    "move": "shake"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -14,
+      -34
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708,
+     "bob": 1.2,
+     "bobHz": 0.45,
+     "grow": true
+    },
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708,
+     "bob": 1.2,
+     "bobHz": 0.45,
+     "grow": true
+    },
+    {
+     "type": "ship",
+     "pos": [
+      14,
+      -34
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708,
+     "bob": 1.2,
+     "bobHz": 0.45,
+     "grow": true
+    }
+   ]
+  },
+  {
+   "line": "And on the big ships, something started to crack.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      1.7,
+      -2.8
+     ],
+     "action": "shock",
+     "yaw": -0.5
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "at": [
+      0,
+      -4.6
+     ],
+     "lookY": 1.8,
+     "move": "shake",
+     "zoom": 1.6
+    }
+   ],
+   "props": [
+    {
+     "type": "hull",
+     "pos": [
+      0,
+      -4.6
+     ],
+     "variant": 1
+    }
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": "Right at the corners of every square window.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0,
+     -4.6
+    ],
+    "lookY": 1.8,
+    "move": "push",
+    "zoom": 1.7
+   },
+   "props": [
+    {
+     "type": "hull",
+     "pos": [
+      0,
+      -4.6
+     ],
+     "variant": 2
+    }
+   ],
+   "fx": [
+    "flash"
+   ],
+   "punch": [
+    "corners"
+   ],
+   "text": "CRACK"
+  },
+  {
+   "line": "Water sprayed in everywhere.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      1.6,
+      -2.8
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      -1.6,
+      -2.6
+     ],
+     "action": "cry"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      -3.6
+     ],
+     "lookY": 1.6,
+     "move": "shake",
+     "zoom": 1.5
+    },
+    {
+     "shot": "close",
+     "target": "n2",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "hull",
+     "pos": [
+      0,
+      -4.6
+     ],
+     "variant": 2
+    }
+   ]
+  },
+  {
+   "line": "The sailors grabbed buckets. The captain grabbed two.",
+   "set": "beach",
+   "time": "storm",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "cap",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "cap",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "bucket",
+     "pos": [
+      -0.6,
+      0.5
+     ]
+    },
+    {
+     "type": "bucket",
+     "pos": [
+      0.6,
+      0.5
+     ]
+    }
+   ],
+   "text": "BRO"
+  },
+  {
+   "line": "But on Ivo's tiny ship? Nothing.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ivo",
+     "pos": [
+      -1.5,
+      -2.8
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "at": [
+      0,
+      -4.6
+     ],
+     "lookY": 1.8,
+     "move": "push",
+     "zoom": 1.4
+    },
+    {
+     "shot": "close",
+     "target": "ivo",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "hull",
+     "pos": [
+      0,
+      -4.6
+     ],
+     "variant": 0
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "Not one crack. Not one drop.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ivo",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "ivo",
+    "move": "push"
+   }
+  },
+  {
+   "line": "So the tiny ship towed the captain's ship all the way home.",
+   "set": "beach",
+   "time": "storm",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -28
+    ],
+    "move": "pan",
+    "zoom": 1.3
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -4,
+      -26
+     ],
+     "scale": 1.0,
+     "variant": 0,
+     "rot": 1.5708,
+     "to": [
+      8,
+      -26
+     ]
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -14,
+      -30
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708,
+     "to": [
+      -2,
+      -30
+     ],
+     "bob": 0.3
+    }
+   ]
+  },
+  {
+   "line": "Here's why. A corner is a weak spot. All the pressure piles up there.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0.66,
+     -4.6
+    ],
+    "lookY": 2.46,
+    "move": "push",
+    "zoom": 0.75
+   },
+   "props": [
+    {
+     "type": "hull",
+     "pos": [
+      0,
+      -4.6
+     ],
+     "variant": 2
+    }
+   ],
+   "text": "WEAK SPOT"
+  },
+  {
+   "line": "A circle has no corners, so the pressure spreads out evenly.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0,
+     -4.6
+    ],
+    "lookY": 1.8,
+    "move": "push",
+    "zoom": 1.0
+   },
+   "props": [
+    {
+     "type": "hull",
+     "pos": [
+      0,
+      -4.6
+     ],
+     "variant": 0
+    }
+   ],
+   "text": "NO CORNERS"
+  },
+  {
+   "line": "That's why ships, planes and rockets all have round windows.",
+   "set": "beach",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -30
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -14,
+      -34
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708
+    },
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -30
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708
+    },
+    {
+     "type": "ship",
+     "pos": [
+      14,
+      -34
+     ],
+     "scale": 2.5,
+     "variant": 1,
+     "rot": 1.5708
+    }
+   ]
+  },
+  {
+   "line": "And the captain made Ivo build every ship in the navy.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      -1.2,
+      0.2
+     ],
+     "action": "happy",
+     "face": "ivo"
+    },
+    {
+     "id": "ivo",
+     "pos": [
+      1.2,
+      0.4
+     ],
+     "action": "cheer",
+     "face": "cap"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "cap",
+     "move": "push",
+     "target2": "ivo"
+    },
+    {
+     "shot": "close",
+     "target": "ivo",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "Even though this guy got kicked off a ship for making the windows ROUND.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "ivo",
+     "pos": [
+      -1.4,
+      -2.6
+     ],
+     "action": "shock",
+     "face": "cap"
+    },
+    {
+     "id": "cap",
+     "pos": [
+      1.4,
+      -2.4
+     ],
+     "action": "angry",
+     "face": "ivo"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "ivo",
+    "move": "pull",
+    "target2": "cap",
+    "zoom": 0.55
+   },
+   "props": [
+    {
+     "type": "hull",
+     "pos": [
+      0,
+      -4.6
+     ],
+     "variant": 0
+    }
+   ]
+  }
+ ]
+}

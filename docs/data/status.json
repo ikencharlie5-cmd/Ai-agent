@@ -1,20 +1,201 @@
 {
-  "updated": "2026-12-04T08:09:23.165Z",
+  "updated": "2026-12-06T17:09:43.999Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "stats",
-    "msg": "Banner set, stats linked 004-018, Ricks Clips numbers pulled",
-    "time": "2026-12-04T08:08:25.569Z"
+    "step": "render",
+    "video": "019-the-middle-line",
+    "msg": "Rendering 019-021 (shorter batch)",
+    "time": "2026-12-06T17:08:23.130Z"
   },
   "totals": {
-    "views": 2,
+    "views": 3,
     "likes": 1,
     "posted": 15
   },
   "videos": [
+    {
+      "slug": "021-the-moat",
+      "title": "The Ditch That Stopped an Entire Army",
+      "hook": "A DITCH??",
+      "moral": "Keep them away from the wall.",
+      "status": "voiced",
+      "scenes": 24,
+      "script": "This girl stopped an entire army with a DITCH. And that's why castles have moats. Ok so. Mira heard that an army was coming, with giant towers on wheels. Towers so tall, they roll right up to the castle wall. So Mira started digging. All the way around the castle. The king thought she had lost her mind. You're digging a hole around my castle? The whole court laughed at her. Mira didn't care. She dug for forty days, then filled it with river water. Three days later, the army showed up. Ten giant towers, rolling straight at the walls. Roll them right up to the wall! And the first tower rolled forward. Right into the moat. Turns out you can't roll a tower across water. Next tower. Splash. Then the third one. Splash. But that's not even the crazy part. So they tried digging a tunnel under it instead. The tunnel filled up with water too. The army packed up and went home without firing a single arrow. Here's why it works. Water keeps towers, ladders and even tunnels away from the walls. The king was speechless. The king gave Mira a medal. And a brand new shovel. Because one girl stopped an entire army with a DITCH.",
+      "thumb": null,
+      "video": null,
+      "stills": [
+        "videos/021-the-moat/scene01a.jpg",
+        "videos/021-the-moat/scene01b.jpg",
+        "videos/021-the-moat/scene02.jpg",
+        "videos/021-the-moat/scene03a.jpg",
+        "videos/021-the-moat/scene03b.jpg",
+        "videos/021-the-moat/scene04.jpg",
+        "videos/021-the-moat/scene05a.jpg",
+        "videos/021-the-moat/scene05b.jpg",
+        "videos/021-the-moat/scene06.jpg",
+        "videos/021-the-moat/scene07.jpg",
+        "videos/021-the-moat/scene08.jpg",
+        "videos/021-the-moat/scene09a.jpg",
+        "videos/021-the-moat/scene09b.jpg",
+        "videos/021-the-moat/scene10.jpg",
+        "videos/021-the-moat/scene11a.jpg",
+        "videos/021-the-moat/scene11b.jpg",
+        "videos/021-the-moat/scene12.jpg",
+        "videos/021-the-moat/scene13.jpg",
+        "videos/021-the-moat/scene14a.jpg",
+        "videos/021-the-moat/scene14b.jpg",
+        "videos/021-the-moat/scene15.jpg",
+        "videos/021-the-moat/scene16.jpg",
+        "videos/021-the-moat/scene17.jpg",
+        "videos/021-the-moat/scene18.jpg",
+        "videos/021-the-moat/scene19.jpg",
+        "videos/021-the-moat/scene20.jpg",
+        "videos/021-the-moat/scene21.jpg",
+        "videos/021-the-moat/scene22.jpg",
+        "videos/021-the-moat/scene23a.jpg",
+        "videos/021-the-moat/scene23b.jpg",
+        "videos/021-the-moat/scene24.jpg"
+      ],
+      "created": "2026-12-06T16:57:20.999020+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Legend: castle moats vs siege towers and tunnels (true function). Title follows the Ricks Clips top pattern ('The <thing> That Stopped an Entire Army', their 'How One Cart Stopped an Entire Army' did 10.6M) instead of a 'Why...' question, to compare. Shorter batch. New props: moat, siegetower (rolling + tipping via to/toY/toTilt). Narrator Charlie; Brian = king, Harry = general. Family friendly: nobody hurt, towers just fall in the water.",
+      "status_label": "voiced"
+    },
+    {
+      "slug": "020-the-round-window",
+      "title": "Why Ship Windows Are Always Round",
+      "hook": "ROUND WINDOWS??",
+      "moral": "Corners are weak spots.",
+      "status": "voiced",
+      "scenes": 23,
+      "script": "This guy got kicked off a ship for making the windows ROUND. And that's why every ship window on Earth is round. Ok so. The navy was building the biggest fleet in the world. Every ship got big square windows. Just like a house. But Ivo, the youngest builder, made his windows round. The captain took one look and lost it. Round windows? Is this a ship or a cheese? The whole dock laughed. So Ivo got stuck on the tiniest ship in the fleet. Then the fleet sailed into the biggest storm in a hundred years. Waves as tall as castles. And on the big ships, something started to crack. Right at the corners of every square window. Water sprayed in everywhere. The sailors grabbed buckets. The captain grabbed two. But on Ivo's tiny ship? Nothing. Not one crack. Not one drop. So the tiny ship towed the captain's ship all the way home. Here's why. A corner is a weak spot. All the pressure piles up there. A circle has no corners, so the pressure spreads out evenly. That's why ships, planes and rockets all have round windows. And the captain made Ivo build every ship in the navy. Even though this guy got kicked off a ship for making the windows ROUND.",
+      "thumb": null,
+      "video": null,
+      "stills": [
+        "videos/020-the-round-window/scene01a.jpg",
+        "videos/020-the-round-window/scene01b.jpg",
+        "videos/020-the-round-window/scene02.jpg",
+        "videos/020-the-round-window/scene03.jpg",
+        "videos/020-the-round-window/scene04a.jpg",
+        "videos/020-the-round-window/scene04b.jpg",
+        "videos/020-the-round-window/scene05a.jpg",
+        "videos/020-the-round-window/scene05b.jpg",
+        "videos/020-the-round-window/scene06a.jpg",
+        "videos/020-the-round-window/scene06b.jpg",
+        "videos/020-the-round-window/scene07.jpg",
+        "videos/020-the-round-window/scene08.jpg",
+        "videos/020-the-round-window/scene09a.jpg",
+        "videos/020-the-round-window/scene09b.jpg",
+        "videos/020-the-round-window/scene10.jpg",
+        "videos/020-the-round-window/scene11.jpg",
+        "videos/020-the-round-window/scene12.jpg",
+        "videos/020-the-round-window/scene13.jpg",
+        "videos/020-the-round-window/scene14a.jpg",
+        "videos/020-the-round-window/scene14b.jpg",
+        "videos/020-the-round-window/scene15a.jpg",
+        "videos/020-the-round-window/scene15b.jpg",
+        "videos/020-the-round-window/scene16a.jpg",
+        "videos/020-the-round-window/scene16b.jpg",
+        "videos/020-the-round-window/scene17.jpg",
+        "videos/020-the-round-window/scene18.jpg",
+        "videos/020-the-round-window/scene19.jpg",
+        "videos/020-the-round-window/scene20.jpg",
+        "videos/020-the-round-window/scene21.jpg",
+        "videos/020-the-round-window/scene22a.jpg",
+        "videos/020-the-round-window/scene22b.jpg",
+        "videos/020-the-round-window/scene23.jpg"
+      ],
+      "created": "2026-12-06T16:56:33.214504+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Legend: round portholes (real reason: stress concentrates at corners; also why plane windows are rounded). Shorter batch (60-66s target). New hull prop (round / square / cracked window). Narrator Laura; Haytham = captain.",
+      "status_label": "voiced"
+    },
+    {
+      "slug": "019-the-middle-line",
+      "title": "Why Roads Have a Line Down the Middle",
+      "hook": "SHE RUINED THE KING'S ROAD?",
+      "moral": "Same rule for everyone.",
+      "status": "voiced",
+      "scenes": 26,
+      "script": "This girl got fined for painting ONE line on the king's road. And now every road on Earth has one. Ok so. Tess drove a cart over Dragon Pass every morning. The pass was so narrow, two carts barely fit. So every week, somebody crashed right in the middle. So one night, Tess grabbed a bucket of white paint. And painted a line straight down the middle of the road. Your side. My side. Easy. The next morning, the road warden lost his mind. Who scribbled all over the king's road? He fined her ten gold coins. In front of the whole town. Then one morning, the fog rolled in. And the king's carriage was flying down the pass. Straight toward the duke's carriage, coming up the other way. Full speed. Zero visibility. The drivers couldn't see the road. Or each other. They could only see one thing. The white line. Each driver kept to their own side. And the carriages passed by one inch. The king jumped out and asked who painted that line. The warden said it was his idea. Bro. But the whole town pointed at Tess. The king made her royal road painter. Here's the trick. One line, one rule, even when nobody can see. All because one girl got fined for painting ONE line on the king's road.",
+      "thumb": null,
+      "video": null,
+      "stills": [
+        "videos/019-the-middle-line/scene01a.jpg",
+        "videos/019-the-middle-line/scene01b.jpg",
+        "videos/019-the-middle-line/scene02.jpg",
+        "videos/019-the-middle-line/scene03a.jpg",
+        "videos/019-the-middle-line/scene03b.jpg",
+        "videos/019-the-middle-line/scene04.jpg",
+        "videos/019-the-middle-line/scene05a.jpg",
+        "videos/019-the-middle-line/scene05b.jpg",
+        "videos/019-the-middle-line/scene06.jpg",
+        "videos/019-the-middle-line/scene07.jpg",
+        "videos/019-the-middle-line/scene08.jpg",
+        "videos/019-the-middle-line/scene09a.jpg",
+        "videos/019-the-middle-line/scene09b.jpg",
+        "videos/019-the-middle-line/scene10.jpg",
+        "videos/019-the-middle-line/scene11a.jpg",
+        "videos/019-the-middle-line/scene11b.jpg",
+        "videos/019-the-middle-line/scene12.jpg",
+        "videos/019-the-middle-line/scene13.jpg",
+        "videos/019-the-middle-line/scene14.jpg",
+        "videos/019-the-middle-line/scene15a.jpg",
+        "videos/019-the-middle-line/scene15b.jpg",
+        "videos/019-the-middle-line/scene16a.jpg",
+        "videos/019-the-middle-line/scene16b.jpg",
+        "videos/019-the-middle-line/scene17.jpg",
+        "videos/019-the-middle-line/scene18.jpg",
+        "videos/019-the-middle-line/scene19.jpg",
+        "videos/019-the-middle-line/scene20.jpg",
+        "videos/019-the-middle-line/scene21a.jpg",
+        "videos/019-the-middle-line/scene21b.jpg",
+        "videos/019-the-middle-line/scene22.jpg",
+        "videos/019-the-middle-line/scene23a.jpg",
+        "videos/019-the-middle-line/scene23b.jpg",
+        "videos/019-the-middle-line/scene24a.jpg",
+        "videos/019-the-middle-line/scene24b.jpg",
+        "videos/019-the-middle-line/scene25.jpg",
+        "videos/019-the-middle-line/scene26.jpg"
+      ],
+      "created": "2026-12-06T16:55:35.595598+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Legend: the road centre line (kind of true: early 1900s painted centre lines after head-on crashes). First of the SHORTER batch: Charlie agreed to 60-66s after the Ricks Clips numbers (their legends are 40-67s, ours were 67-84s). ~220 words. New: moving props (carriages drive with 'to'), road variants 3-5 (wide road, painted line). Narrator Liam; Grant Gravitas = road warden.",
+      "status_label": "voiced"
+    },
     {
       "slug": "018-the-bridesmaids",
       "title": "Why Do Brides Have Bridesmaids?",
@@ -81,7 +262,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.425Z"
+        "checked_at": "2026-12-05T08:49:31.080Z"
       },
       "notes": "Legend: bridesmaids as decoys (folk legend; told as 'kind of true'). Extra-care batch: new dress/veil/bandit-mask looks, a second twist (the flower girl had the gold). Narrator Jessica (2nd). Sarah = mom, Harry = bandit boss. Family friendly: bandits want gold, nobody gets hurt.",
       "privacy_posted": "private",
@@ -150,7 +331,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.425Z"
+        "checked_at": "2026-12-05T08:49:31.080Z"
       },
       "notes": "Legend: tall chimneys (stack effect). Extra-care batch per Charlie: new chimney/smoke/fireplace props, floured-mason gag via per-actor look override, second twist (sabotage). Narrator Charlie (2nd). Callum = head mason.",
       "privacy_posted": "private",
@@ -219,7 +400,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.425Z"
+        "checked_at": "2026-12-05T08:49:31.080Z"
       },
       "notes": "Legend: control joints in sidewalks (thermal expansion). Charlie asked to take time and make these look really good: new sidewalk prop (smooth / cut lines / heat-cracked / wet), multiple still passes. Narrator Laura (2nd Laura) to compare vs Liam/Jessica/Charlie. Adam = mayor.",
       "privacy_posted": "private",
@@ -282,10 +463,10 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.425Z"
+        "checked_at": "2026-12-05T08:49:31.080Z"
       },
       "notes": "Legend: fog bells (sound carries where light can't). Narrator Liam again (second Liam on the fast pace, to compare with Laura/Jessica/Charlie). Adam = captain. New time 'fog' + bell prop.",
-      "privacy_posted": "private",
+      "privacy_posted": "public",
       "status_label": "posted"
     },
     {
@@ -346,7 +527,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.424Z"
+        "checked_at": "2026-12-05T08:49:31.079Z"
       },
       "notes": "Legend: counting with pebbles -> 'calculate' (Latin calculus = pebble). Narrator Jessica (playful) on the faster pace. Brian = elder. New props sheep (v1 lamb), pebbles. Snow mountain act for scale. Title is a statement rather than a 'Why' question - compare vs the Why-titles.",
       "privacy_posted": "private",
@@ -410,7 +591,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.424Z"
+        "checked_at": "2026-12-05T08:49:31.079Z"
       },
       "notes": "Legend: handwashing (based loosely on the real Semmelweis story, softened, no gore). Narrator Charlie (deep energetic) on the faster pace. Bill = chief doctor. New prop basin.",
       "privacy_posted": "private",
@@ -474,7 +655,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.424Z"
+        "checked_at": "2026-12-05T08:49:31.079Z"
       },
       "notes": "Legend: clinking glasses to slosh drinks (anti-poison). Narrator Laura (lively, female - first Laura legend; compare vs Liam 011). Faster pace config (speed 1.2 + tempo 1.05). New props goblet; shaded accessories (crown, beards, helmets) locked to the head per Charlie. Character voices: Victor (duke), Will (Pip).",
       "privacy_posted": "private",
@@ -539,7 +720,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.424Z"
+        "checked_at": "2026-12-05T08:49:31.079Z"
       },
       "notes": "Charlie asked for a MORE ENGAGING voice and FASTER talking (shorter but not cut). First video on the new voice settings: speed 1.2 (ElevenLabs max) + tempo 1.05 (1.12 gave 4.1 words/s - too fast to follow; 1.05 ≈ 3.9 w/s vs 2.85 before) (atempo, timings scaled), stability 0.26 / style 0.78 for more expression. Narrator Liam (social-media creator voice) + chattier narration ('ok so', 'bro', 'wait'). Legend: the visor-lifting origin of the salute (popular, unproven). New knight helmet/visor look.",
       "privacy_posted": "private",
@@ -609,7 +790,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.424Z"
+        "checked_at": "2026-12-05T08:49:31.079Z"
       },
       "notes": "Legend #7: why donuts/bagels have holes (the even-cooking explanation is real; the baker boy + king feast is invented, echoing the sea-captain donut legend). Food topic for broad appeal. Narrator Charlie (deep, confident, energetic) - 6th narrator. Hugo = Adam, king = Callum again (recurring). New oven/loaf/ring props. Question title again (vs 009) to compare question vs 'why...really' styles.",
       "privacy_posted": "private",
@@ -676,10 +857,10 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.424Z"
+        "checked_at": "2026-12-05T08:49:31.078Z"
       },
       "notes": "Legend #6: red barns (iron-oxide + milk/linseed paint really did protect wood; the girl is invented). First FEMALE narrator (Jessica, playful/warm) to test vs the male narrators. Wyatt (rustic) for the rival farmer. New barn (red/weathered/broken) + bucket props. Title is a plain question 'Why Are Barns Painted Red?' - tests question titles vs statement titles.",
-      "privacy_posted": "private",
+      "privacy_posted": "public",
       "status_label": "posted"
     },
     {
@@ -742,14 +923,14 @@
       "posted_at": "2026-12-04T04:25:53Z",
       "title_posted": "Why Castle Stairs Spiral the 'Wrong' Way",
       "stats": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.424Z"
+        "checked_at": "2026-12-05T08:49:31.078Z"
       },
       "notes": "Legend #5: the 'clockwise spiral stairs for right-handed defenders' castle myth (popular, disputed - script says people still argue). Medieval/castle topic + sword fight (no injuries: swords hit stone). Narrator Liam (energetic creator voice) at 1.05 - 5th narrator, the energetic end of the range. New spiral prop + cartoon sword look. Recurring king. Title uses 'Wrong' in quotes for the curiosity gap.",
-      "privacy_posted": "private",
+      "privacy_posted": "public",
       "status_label": "posted"
     },
     {
@@ -811,14 +992,14 @@
       "posted_at": "2026-12-04T04:03:09Z",
       "title_posted": "Why Pirates Really Wore Eye Patches",
       "stats": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.423Z"
+        "checked_at": "2026-12-05T08:49:31.078Z"
       },
       "notes": "Legend #4: the eye-patch dark-adaptation theory (a real popular theory, unproven - framed as 'some historians think'). Pirates = huge Shorts topic. Narrator Daniel (steady broadcaster) - 4th narrator to compare. Ship deck via actors at y 2.75 on a 2.5x ship. New cartoon look key: patch (left/right). 'Why ... really ...' title like 006.",
-      "privacy_posted": "private",
+      "privacy_posted": "public",
       "status_label": "posted"
     },
     {
@@ -887,10 +1068,10 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.423Z"
+        "checked_at": "2026-12-05T08:49:31.077Z"
       },
       "notes": "Legend #3 (half-true: Broughton bridge 1831 + 'break step' rule, which armies really follow). Female engineer lead for variety; recurring cartoon king cameo. Narrator Brian (deep, resonant) — 3rd narrator to compare vs Chris (004) and George (005). New bridge/river props + bouncing props (bob) and actors riding them (y, bob). Title is a 'why' question (curiosity) vs 004/005 statement titles.",
-      "privacy_posted": "private",
+      "privacy_posted": "public",
       "status_label": "posted"
     },
     {
@@ -964,7 +1145,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.423Z"
+        "checked_at": "2026-12-05T08:49:31.077Z"
       },
       "notes": "Second Ricks-style legend (half-true: salt-as-pay / 'salary' myth + road salting). Recurring cartoon king from 004 (same look + Callum voice) to build a channel character. Narrator George (warm storyteller) vs Chris on 004 to compare. Snowy mountains = new 'snow' time + carriage/sack/road props. Music beat_chase for the blizzard act.",
       "privacy_posted": "public",
@@ -1033,11 +1214,11 @@
       "posted_at": "2026-12-04T03:15:10Z",
       "title_posted": "The Glass That Beat a Bonfire",
       "stats": {
-        "views": 2,
+        "views": 0,
         "likes": 1,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-04T08:06:41.419Z"
+        "checked_at": "2026-12-05T08:49:31.072Z"
       },
       "notes": "First video in the new 2D cartoon look and the new story format Charlie picked after seeing @RicksClips3000: a half-true history legend (Fresnel-style lighthouse lens, 1820s) told as an underdog story — laughed at by the king, vindicated by a storm, then a 'how it works' explanation, with a loop ending back to 'better glass'. Calmer storyteller than the brainrot cut: narrator Chris (charming, down-to-earth, new voice to compare), Eric for Elias, Callum for the king. Fewer stickers (2) and fx; mostly smooth push/crane moves like the reference. 35 scenes / 316 words, aiming ~1:45. | First cartoon-look video + first Ricks-style half-true legend (111.6s). QA flags only on lip-sync mouth (sc7) and far outline edges in a pan (sc20) — fine. Compare vs 002/003 brainrot: if legends retain better, keep the format.",
       "privacy_posted": "public",
@@ -1206,6 +1387,48 @@
   ],
   "learnings": [],
   "log": [
+    {
+      "time": "2026-12-06T17:08:23.130Z",
+      "step": "render",
+      "video": "019-the-middle-line",
+      "msg": "Rendering 019-021 (shorter batch)"
+    },
+    {
+      "time": "2026-12-06T17:04:48.215Z",
+      "step": "scenes",
+      "video": "021-the-moat",
+      "msg": "Stills fixed; motion QA"
+    },
+    {
+      "time": "2026-12-06T17:03:42.864Z",
+      "step": "scenes",
+      "video": "020-the-round-window",
+      "msg": "Stills fixed; motion QA"
+    },
+    {
+      "time": "2026-12-06T17:02:30.607Z",
+      "step": "scenes",
+      "video": "019-the-middle-line",
+      "msg": "Stills fixed; motion QA"
+    },
+    {
+      "time": "2026-12-06T16:57:52.473Z",
+      "step": "voice",
+      "video": "021-the-moat",
+      "msg": "Voicing (shorter 60-66s batch)"
+    },
+    {
+      "time": "2026-12-06T16:57:44.772Z",
+      "step": "voice",
+      "video": "020-the-round-window",
+      "msg": "Voicing (shorter 60-66s batch)"
+    },
+    {
+      "time": "2026-12-06T16:57:33.160Z",
+      "step": "voice",
+      "video": "019-the-middle-line",
+      "msg": "Voicing (shorter 60-66s batch)"
+    },
     {
       "time": "2026-12-04T08:08:25.569Z",
       "step": "stats",
@@ -1403,48 +1626,6 @@
       "step": "render",
       "video": "003-the-sandwich",
       "msg": "Fixed overlapping scenery; re-rendering 003"
-    },
-    {
-      "time": "2026-12-04T00:57:53.011Z",
-      "step": null,
-      "video": null,
-      "msg": "New brainrot + epic style live. 003-the-sandwich rendered (78s). Not posted: needs Composio."
-    },
-    {
-      "time": "2026-12-04T00:57:52.986Z",
-      "step": "post",
-      "video": "003-the-sandwich",
-      "msg": "needs Composio: video left as rendered"
-    },
-    {
-      "time": "2026-12-04T00:55:47.335Z",
-      "step": "render",
-      "video": "003-the-sandwich",
-      "msg": "Rendering 003 (~3 min)"
-    },
-    {
-      "time": "2026-12-04T00:55:28.150Z",
-      "step": "voice",
-      "video": "003-the-sandwich",
-      "msg": "Recording voice: Adam narrates (fast), Callum boss, Liam king"
-    },
-    {
-      "time": "2026-12-04T00:53:26.361Z",
-      "step": "script",
-      "video": "003-the-sandwich",
-      "msg": "Writing 003 in the new brainrot / epic style"
-    },
-    {
-      "time": "2026-12-04T00:35:10.782Z",
-      "step": null,
-      "video": null,
-      "msg": "002-the-janitor rendered (41.6s, George + Liam + Bill). Not posted: needs Composio YouTube connection."
-    },
-    {
-      "time": "2026-12-04T00:35:03.846Z",
-      "step": "post",
-      "video": "002-the-janitor",
-      "msg": "needs Composio: YouTube tools not connected, video left as rendered"
     }
   ]
 }
