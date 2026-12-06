@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-06T17:25:20.652Z",
+  "updated": "2026-12-06T18:02:18.983Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "idle",
-    "msg": "Made 019 middle line, 020 round window, 021 moat (shorter 54-60s batch)",
-    "time": "2026-12-06T17:23:38.102Z"
+    "step": "stats",
+    "msg": "Sunday stats check",
+    "time": "2026-12-06T18:00:44.291Z"
   },
   "totals": {
-    "views": 3,
+    "views": 15,
     "likes": 1,
     "posted": 15
   },
@@ -261,7 +261,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.080Z"
+        "checked_at": "2026-12-06T18:00:49.963Z"
       },
       "notes": "Legend: bridesmaids as decoys (folk legend; told as 'kind of true'). Extra-care batch: new dress/veil/bandit-mask looks, a second twist (the flower girl had the gold). Narrator Jessica (2nd). Sarah = mom, Harry = bandit boss. Family friendly: bandits want gold, nobody gets hurt.",
       "privacy_posted": "private",
@@ -330,7 +330,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.080Z"
+        "checked_at": "2026-12-06T18:00:49.962Z"
       },
       "notes": "Legend: tall chimneys (stack effect). Extra-care batch per Charlie: new chimney/smoke/fireplace props, floured-mason gag via per-actor look override, second twist (sabotage). Narrator Charlie (2nd). Callum = head mason.",
       "privacy_posted": "private",
@@ -399,7 +399,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.080Z"
+        "checked_at": "2026-12-06T18:00:49.962Z"
       },
       "notes": "Legend: control joints in sidewalks (thermal expansion). Charlie asked to take time and make these look really good: new sidewalk prop (smooth / cut lines / heat-cracked / wet), multiple still passes. Narrator Laura (2nd Laura) to compare vs Liam/Jessica/Charlie. Adam = mayor.",
       "privacy_posted": "private",
@@ -462,7 +462,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.080Z"
+        "checked_at": "2026-12-06T18:00:49.962Z"
       },
       "notes": "Legend: fog bells (sound carries where light can't). Narrator Liam again (second Liam on the fast pace, to compare with Laura/Jessica/Charlie). Adam = captain. New time 'fog' + bell prop.",
       "privacy_posted": "public",
@@ -526,7 +526,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.079Z"
+        "checked_at": "2026-12-06T18:00:49.962Z"
       },
       "notes": "Legend: counting with pebbles -> 'calculate' (Latin calculus = pebble). Narrator Jessica (playful) on the faster pace. Brian = elder. New props sheep (v1 lamb), pebbles. Snow mountain act for scale. Title is a statement rather than a 'Why' question - compare vs the Why-titles.",
       "privacy_posted": "private",
@@ -590,10 +590,10 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.079Z"
+        "checked_at": "2026-12-06T18:00:49.962Z"
       },
       "notes": "Legend: handwashing (based loosely on the real Semmelweis story, softened, no gore). Narrator Charlie (deep energetic) on the faster pace. Bill = chief doctor. New prop basin.",
-      "privacy_posted": "private",
+      "privacy_posted": "public",
       "status_label": "posted"
     },
     {
@@ -654,10 +654,10 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.079Z"
+        "checked_at": "2026-12-06T18:00:49.962Z"
       },
       "notes": "Legend: clinking glasses to slosh drinks (anti-poison). Narrator Laura (lively, female - first Laura legend; compare vs Liam 011). Faster pace config (speed 1.2 + tempo 1.05). New props goblet; shaded accessories (crown, beards, helmets) locked to the head per Charlie. Character voices: Victor (duke), Will (Pip).",
-      "privacy_posted": "private",
+      "privacy_posted": "public",
       "status_label": "posted"
     },
     {
@@ -715,14 +715,14 @@
       "posted_at": "2026-12-04T04:32:46Z",
       "title_posted": "Why Do Soldiers Salute?",
       "stats": {
-        "views": 0,
+        "views": 3,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.079Z"
+        "checked_at": "2026-12-06T18:00:49.962Z"
       },
       "notes": "Charlie asked for a MORE ENGAGING voice and FASTER talking (shorter but not cut). First video on the new voice settings: speed 1.2 (ElevenLabs max) + tempo 1.05 (1.12 gave 4.1 words/s - too fast to follow; 1.05 ≈ 3.9 w/s vs 2.85 before) (atempo, timings scaled), stability 0.26 / style 0.78 for more expression. Narrator Liam (social-media creator voice) + chattier narration ('ok so', 'bro', 'wait'). Legend: the visor-lifting origin of the salute (popular, unproven). New knight helmet/visor look.",
-      "privacy_posted": "private",
+      "privacy_posted": "public",
       "status_label": "posted"
     },
     {
@@ -789,10 +789,10 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.079Z"
+        "checked_at": "2026-12-06T18:00:49.961Z"
       },
       "notes": "Legend #7: why donuts/bagels have holes (the even-cooking explanation is real; the baker boy + king feast is invented, echoing the sea-captain donut legend). Food topic for broad appeal. Narrator Charlie (deep, confident, energetic) - 6th narrator. Hugo = Adam, king = Callum again (recurring). New oven/loaf/ring props. Question title again (vs 009) to compare question vs 'why...really' styles.",
-      "privacy_posted": "private",
+      "privacy_posted": "public",
       "status_label": "posted"
     },
     {
@@ -856,7 +856,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.078Z"
+        "checked_at": "2026-12-06T18:00:49.961Z"
       },
       "notes": "Legend #6: red barns (iron-oxide + milk/linseed paint really did protect wood; the girl is invented). First FEMALE narrator (Jessica, playful/warm) to test vs the male narrators. Wyatt (rustic) for the rival farmer. New barn (red/weathered/broken) + bucket props. Title is a plain question 'Why Are Barns Painted Red?' - tests question titles vs statement titles.",
       "privacy_posted": "public",
@@ -926,7 +926,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.078Z"
+        "checked_at": "2026-12-06T18:00:49.961Z"
       },
       "notes": "Legend #5: the 'clockwise spiral stairs for right-handed defenders' castle myth (popular, disputed - script says people still argue). Medieval/castle topic + sword fight (no injuries: swords hit stone). Narrator Liam (energetic creator voice) at 1.05 - 5th narrator, the energetic end of the range. New spiral prop + cartoon sword look. Recurring king. Title uses 'Wrong' in quotes for the curiosity gap.",
       "privacy_posted": "public",
@@ -991,11 +991,11 @@
       "posted_at": "2026-12-04T04:03:09Z",
       "title_posted": "Why Pirates Really Wore Eye Patches",
       "stats": {
-        "views": 1,
+        "views": 10,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.078Z"
+        "checked_at": "2026-12-06T18:00:49.961Z"
       },
       "notes": "Legend #4: the eye-patch dark-adaptation theory (a real popular theory, unproven - framed as 'some historians think'). Pirates = huge Shorts topic. Narrator Daniel (steady broadcaster) - 4th narrator to compare. Ship deck via actors at y 2.75 on a 2.5x ship. New cartoon look key: patch (left/right). 'Why ... really ...' title like 006.",
       "privacy_posted": "public",
@@ -1067,7 +1067,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.077Z"
+        "checked_at": "2026-12-06T18:00:49.960Z"
       },
       "notes": "Legend #3 (half-true: Broughton bridge 1831 + 'break step' rule, which armies really follow). Female engineer lead for variety; recurring cartoon king cameo. Narrator Brian (deep, resonant) — 3rd narrator to compare vs Chris (004) and George (005). New bridge/river props + bouncing props (bob) and actors riding them (y, bob). Title is a 'why' question (curiosity) vs 004/005 statement titles.",
       "privacy_posted": "public",
@@ -1144,7 +1144,7 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.077Z"
+        "checked_at": "2026-12-06T18:00:49.959Z"
       },
       "notes": "Second Ricks-style legend (half-true: salt-as-pay / 'salary' myth + road salting). Recurring cartoon king from 004 (same look + Callum voice) to build a channel character. Narrator George (warm storyteller) vs Chris on 004 to compare. Snowy mountains = new 'snow' time + carriage/sack/road props. Music beat_chase for the blizzard act.",
       "privacy_posted": "public",
@@ -1217,7 +1217,7 @@
         "likes": 1,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-05T08:49:31.072Z"
+        "checked_at": "2026-12-06T18:00:49.958Z"
       },
       "notes": "First video in the new 2D cartoon look and the new story format Charlie picked after seeing @RicksClips3000: a half-true history legend (Fresnel-style lighthouse lens, 1820s) told as an underdog story — laughed at by the king, vindicated by a storm, then a 'how it works' explanation, with a loop ending back to 'better glass'. Calmer storyteller than the brainrot cut: narrator Chris (charming, down-to-earth, new voice to compare), Eric for Elias, Callum for the king. Fewer stickers (2) and fx; mostly smooth push/crane moves like the reference. 35 scenes / 316 words, aiming ~1:45. | First cartoon-look video + first Ricks-style half-true legend (111.6s). QA flags only on lip-sync mouth (sc7) and far outline edges in a pan (sc20) — fine. Compare vs 002/003 brainrot: if legends retain better, keep the format.",
       "privacy_posted": "public",
@@ -1385,8 +1385,20 @@
     "**How One Bucket Line Saved a Whole City** — a baker lines the street up passing buckets hand to hand; everyone else runs back and forth. The great fire. Cutaway: the bucket brigade (nobody runs, water never stops).",
     "**The Horn That Beat an Avalanche** — a shepherd blows a giant horn from the peak at the first rumble; the town says it's noise pollution. Cutaway: early warning beats speed."
   ],
-  "learnings": [],
+  "learnings": [
+    "11 public (004–013, 015), 15 lifetime views total. 007 eye patch 10, 011 salute 3, 008 stairs 2, rest 0.",
+    "Analytics (lags ~3 days, only to Dec 3): 004 got 2 views, both from the Shorts feed, avg 99.9% watched, 1 like.",
+    "Channel context: ~2,200 views in Jan 2025, then near 0 for ~20 months; old videos deleted. Effectively a cold start.",
+    "Watching (1 video, NOT a learning): 007 is the only famous-myth topic people already wonder about (pirate eye patches)",
+    "Next check: when analytics covers Dec 4–7, compare swipe-away and avg % viewed by length (67–84s vs 019–021 at 54–60s)."
+  ],
   "log": [
+    {
+      "time": "2026-12-06T18:00:44.291Z",
+      "step": "stats",
+      "video": null,
+      "msg": "Sunday stats check"
+    },
     {
       "time": "2026-12-06T17:23:38.102Z",
       "step": null,
@@ -1620,12 +1632,6 @@
       "step": "voice",
       "video": "003-the-sandwich",
       "msg": "Extended to ~2 min: re-recording voice"
-    },
-    {
-      "time": "2026-12-04T01:04:25.464Z",
-      "step": null,
-      "video": null,
-      "msg": "003-the-sandwich re-rendered with overlap fixes (78s). Not posted: needs Composio."
     }
   ]
 }
