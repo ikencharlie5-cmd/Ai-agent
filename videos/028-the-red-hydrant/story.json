@@ -4,7 +4,7 @@
  "hook": "RED PAINT SAVED A TOWN",
  "description": "Fire hydrants used to be plain grey iron, the same color as the street, and in winter they vanished under the snow. Mae painted them bright red and stuck a flag on top. The chief called it a birthday present.",
  "moral": "Bright = found fast.",
- "narrator": "Mike Mills - Commercial",
+ "narrator": "Mike Mills - Natural",
  "look": "cartoon",
  "tags": [
   "fire hydrant",
@@ -175,7 +175,7 @@
    ]
   },
   {
-   "line": "Ok so. Back then, hydrants were plain grey iron.",
+   "line": "Back then, hydrants were plain grey iron.",
    "set": "village",
    "time": "day",
    "actors": [],

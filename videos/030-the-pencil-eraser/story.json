@@ -4,7 +4,7 @@
  "hook": "THIS SAVED HER EXAM",
  "description": "Pencils and erasers used to be two separate things, and erasers always vanished. Nia stuck one right on the end of her pencil. Her teacher called it cheating. Then came the final exam.",
  "moral": "Keep the fix where the mistake happens.",
- "narrator": "Mike Mills - Warm",
+ "narrator": "Mike Mills - Natural",
  "look": "cartoon",
  "tags": [
   "pencil",
@@ -189,7 +189,7 @@
    ]
   },
   {
-   "line": "Ok so. Back then, a pencil and an eraser were two separate things.",
+   "line": "Back then, a pencil and an eraser were two separate things.",
    "set": "room",
    "time": "indoor",
    "actors": [],

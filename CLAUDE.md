@@ -73,10 +73,7 @@ Arc: underdog has an idea → everyone mocks it (king, town) → disaster → id
 actually works" payoff shot → loop ending back into the first line. **~55–66s, ~210–225 words, 22–26 scenes** (Charlie OK'd shorter
 on 2026-12-06: @RicksClips3000's legends are 40–67s, median ~10M views at 60–69s; see `memory/research-ricks-clips.md`).
 Titles: try their pattern too — "The <thing> That Stopped an Entire Army" — not only "Why do…".
-**Pace (Charlie asked: more engaging voice, talk faster, shorter but not cut):** narrator = the liveliest, most
-excited MALE voices (Liam, Charlie, and Charlie's picks Mike Mills + Wyman from the Voice Library; Charlie said on 2026-12-08 the woman narrator voices are "not it", so no Laura/Jessica as narrator), chatty and reacting ("bro.", "no way."). Leave `voice_speed` unset so
-config applies (ElevenLabs speed 1.2, style 0.78, stability 0.26) plus `tempo` 1.05 (ffmpeg speed-up after TTS, ≈3.9
-words/s; 1.12 was too fast). One voice per main character. Smooth camera,
+**Voice (Charlie, 2026-12-08: the old hyped settings sounded "so AI"; he picked the natural v3 sample):** narrator = `Mike Mills - Natural` (Voice Library), model `eleven_v3`, stability 0.5, style 0, speed 1.0, `tempo` 1.06, pauses trimmed to `max_gap` 0.32 (≈3–3.2 words/s, 67–76s for ~225 words). voice.mjs re-aligns v3 audio with ElevenLabs forced alignment (v3's own timings are smeared). MALE voices only (no Laura/Jessica). Leave `voice_speed`/`voice_settings` unset so config applies. **Never start a line with "Ok so"** (Charlie: "the OK so is always bad"). One voice per main character. Smooth camera,
 fewer stickers/fx than brainrot (save them for the 2–3 biggest beats). The brainrot rules below still apply to the
 hook, mid-hooks, pacing and loop ending.
 
@@ -88,7 +85,7 @@ hook, mid-hooks, pacing and loop ending.
   2–3 seconds. Structure it in 3–4 escalating acts, each ending on a mid-hook, so a 2-minute story never sags.
 - **Narrator voice:** a chaotic internet storyteller, not a bedtime story. Talks *to* the viewer, reacts to the story
   ("bro.", "no way.", "and that's when it got crazy", "wait for it"), escalates absurdly, deadpan one-liners.
-  Use energetic male voices (e.g. Liam, Charlie, Mike Mills, Wyman) and `voice_speed` 1.1–1.2. Short punchy words.
+  Male voices (default Mike Mills - Natural on eleven_v3, see Voice above; leave speed unset). Short punchy words.
 - **Fake-out mid-hooks** every ~15s ("but that's not even the crazy part") so nobody swipes. Twist at 70–80%,
   then a bigger second twist or a loop ending that leads back into the first line. The "moral" is optional and
   should land as a punchline, not a lecture.

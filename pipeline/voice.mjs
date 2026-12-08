@@ -11,6 +11,7 @@ import path from 'node:path';
 import os from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { loadEnv, proxyFetch } from './util.mjs';
+import { FormData } from 'undici';
 
 const API = 'https://api.elevenlabs.io/v1';
 
@@ -94,6 +95,23 @@ export async function makeVoice(dir) {
     al.character_end_times_seconds = al.character_end_times_seconds.map((t) => t / tempo);
   }
   // tighten: cut dead air between words down to max_gap seconds (Ricks Clips talks non-stop: 1 pause in 58s; ours had 24 = ~13s of silence)
+  // eleven_v3 returns smeared timings (silences spread over the letters): measure real ones from the finished audio
+  const model = story.voice_model || cfg.voice.model_id || '';
+  if (story.realign ?? cfg.voice.realign ?? /v3/.test(model)) {
+    const text = groups.map((g) => g.text).join(' ');
+    const form = new FormData();
+    form.append('file', new Blob([fs.readFileSync(path.join(dir, 'voice.mp3'))], { type: 'audio/mpeg' }), 'voice.mp3');
+    form.append('text', text);
+    const res = await proxyFetch(`${API}/forced-alignment`, { method: 'POST', headers: { 'xi-api-key': key }, body: form });
+    if (!res.ok) console.warn(`voice: forced alignment failed (${res.status}), keeping TTS timings`);
+    else {
+      const fa = await res.json();
+      al.characters = fa.characters.map((c) => c.text);
+      al.character_start_times_seconds = fa.characters.map((c) => c.start);
+      al.character_end_times_seconds = fa.characters.map((c) => c.end);
+      console.log(`voice: re-aligned ${fa.characters.length} chars from the audio (loss ${fa.loss?.toFixed(2)})`);
+    }
+  }
   const maxGap = story.max_gap ?? cfg.voice.max_gap ?? 0.18;
   if (maxGap > 0) tighten(path.join(dir, 'voice.mp3'), al, maxGap, tmp);
   fs.writeFileSync(path.join(dir, 'alignment.json'), JSON.stringify(al));

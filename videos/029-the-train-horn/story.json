@@ -4,8 +4,7 @@
  "hook": "1 HONK SAVED A WEDDING",
  "description": "The first trains were a hundred tons of quiet steel, and you couldn't hear one coming. Otto bolted a brass horn on his engine. His boss said it's a train, not a goose. Then came the fog.",
  "moral": "In fog, sound beats light.",
- "narrator": "Wyman",
- "tempo": 1.0,
+ "narrator": "Mike Mills - Natural",
  "look": "cartoon",
  "tags": [
   "trains",
@@ -219,7 +218,7 @@
    ]
   },
   {
-   "line": "Ok so. The first trains were basically silent giants.",
+   "line": "The first trains were basically silent giants.",
    "set": "field",
    "time": "day",
    "actors": [],
@@ -570,7 +569,7 @@
     "target": "boss",
     "move": "push"
    },
-   "voice": "Mike Mills - Commercial"
+   "voice": "Wyman"
   },
   {
    "line": "The other drivers called him Honk Boy.",
