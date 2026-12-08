@@ -11,3 +11,11 @@ Delete lines that later data proves wrong.
   and it has 5× the views of the rest. If the next famous-myth topic (e.g. salute 011 is 2nd with 3) also leads, prefer
   "myths everyone has heard of" over invented-feeling ones.
 - Next check: when analytics covers Dec 4–7, compare swipe-away and avg % viewed by length (67–84s vs 019–021 at 54–60s).
+
+## Status 2026-12-08 (analytics through Dec 5)
+- 14 views total Dec 4–5: **11 from YouTube search, only 3 from the Shorts feed.** The feed is barely testing the videos.
+- Swipe: 007 eye patch 9 views, **0 engaged, avg 0s** (search viewers left in the first second). 008 avg 5s (4.7%),
+  011 avg 14s (19.7%), 004 avg 111s (99.9%, 2 views).
+- Our first frames (004, 007, 008, 011, 015, 019) are all wide shots with tiny characters, a small yellow hook box and a
+  caption like "IN 1720," — nothing to stop a thumb. Fix: open on an extreme close-up reaction + big hook, first words = the claim.
+- Search is the only working source so far: titles should match what people literally type ("Why do pirates wear eye patches").
