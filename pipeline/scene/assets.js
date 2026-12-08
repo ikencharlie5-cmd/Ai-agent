@@ -158,9 +158,10 @@ export const PROPS = {
     m.mat('neon'); for (const x of [-3, 3]) m.box({ size: [0.8, 1.2, 0.1], pos: [x, 5, 3.55], color: '#ffd890' });
   }),
   // ---- story props: coast / inventions ----
-  lighthouse: () => model('lighthouse', (m) => {   // ~13 units tall; lamp room at y≈11
+  lighthouse: (v = 0) => model('lighthouse' + v, (m) => {   // ~13 units tall; lamp room at y≈11. v0 red/white stripes, v1 plain white, v2 black/white bands
     m.mat('stone').cyl({ h: 1.2, r: 2.6, seg: 10, pos: [0, 0.6, 0], color: '#8f8a80' });
-    for (let i = 0; i < 5; i++) m.mat('concrete').cyl({ h: 1.9, rTop: 1.75 - (i + 1) * 0.12, rBot: 1.75 - i * 0.12, seg: 12, pos: [0, 2.15 + i * 1.9, 0], color: i % 2 ? '#d8453b' : '#f4f1ea' });
+    const band = ['#d8453b', '#f4f1ea', '#22232a'][v % 3];
+    for (let i = 0; i < 5; i++) m.mat('concrete').cyl({ h: 1.9, rTop: 1.75 - (i + 1) * 0.12, rBot: 1.75 - i * 0.12, seg: 12, pos: [0, 2.15 + i * 1.9, 0], color: i % 2 ? band : '#f4f1ea' });
     m.mat('metal').cyl({ h: 0.25, r: 1.6, seg: 12, pos: [0, 11.3, 0], color: '#2e2e36' });
     m.mat('glass').cyl({ h: 1.5, r: 1.05, seg: 10, pos: [0, 12.15, 0], color: '#fff4c0' });
     m.mat('metal').cone({ r: 1.3, h: 1.1, seg: 10, pos: [0, 13.45, 0], color: '#2e2e36' });
@@ -334,6 +335,20 @@ export const PROPS = {
     m.box({ size: [0.04, 0.04, 0.2], pos: [-0.06, 0.03, 0], color: '#f2c230' });
     m.mat('wood').cyl({ h: 0.14, r: 0.025, seg: 6, pos: [-0.15, 0.03, 0], rot: [0, 0, 90], color: '#5a3a22' });
     m.mat('metal').sphere({ r: 0.035, seg: 6, rings: 4, pos: [-0.23, 0.03, 0], color: '#f2c230' });
+  }),
+  bus: (v = 0) => model('bus' + v, (m) => {         // old school bus ~6.4 long along x (front toward +x), ~2.6 tall. v0 yellow, v1 dark green
+    const c = ['#f2b81c', '#2f4a3a'][v % 2];
+    m.mat('metal').box({ size: [5.2, 1.9, 2.1], bevel: 0.2, pos: [-0.4, 1.45, 0], color: c });
+    m.box({ size: [1.3, 1.1, 2.0], bevel: 0.15, pos: [2.55, 1.0, 0], color: c });
+    m.box({ size: [6.4, 0.1, 2.16], pos: [0.2, 0.75, 0], color: '#1e1e22' });
+    for (const s of [-1, 1]) for (let i = 0; i < 6; i++) m.mat('glass').box({ size: [0.62, 0.6, 0.04], pos: [-2.6 + i * 0.82, 1.85, s * 1.06], color: '#cfe8ff' });
+    m.mat('glass').box({ size: [0.04, 0.7, 1.8], pos: [1.82, 1.85, 0], color: '#cfe8ff' });
+    for (const z of [-0.7, 0.7]) m.mat('neon').sphere({ r: 0.13, seg: 8, rings: 5, pos: [3.22, 1.15, z], color: '#fff4c0' });
+    for (const x of [-2.0, 2.1]) for (const z of [-1.08, 1.08]) m.mat('rubber').cyl({ h: 0.3, r: 0.5, seg: 12, pos: [x, 0.5, z], rot: [90, 0, 0], color: '#1e1e22' });
+  }),
+  glow: (v = 0) => model('glow' + v, (m) => {       // a glowing lamp/light ball r 0.3 (ship side lights): v0 red, v1 green, v2 white. Lights things up.
+    m.mat('metal').cyl({ h: 0.2, r: 0.32, seg: 10, pos: [0, -0.3, 0], color: '#2e2e36' });
+    m.mat('neon').sphere({ r: 0.3, seg: 10, rings: 7, pos: [0, 0, 0], color: ['#b00000', '#00a030', '#d8cc90'][v % 3] });
   }),
   sidewalk: (v = 0) => model('sidewalk' + v, (m) => {   // concrete path 2.4 wide x 9.6 long along z, top y 0.12
     // v0 smooth new, v1 neat cut lines every 1.2 (no cracks), v2 smooth + jagged heat cracks, v3 wet & fresh (darker)

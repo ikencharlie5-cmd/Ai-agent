@@ -1,0 +1,1457 @@
+{
+ "slug": "027-the-ship-lights",
+ "title": "Why Do Ships Have Red and Green Lights?",
+ "hook": "2 LIGHTS STOPPED A CRASH",
+ "description": "Ships at night carried one white lantern, so you could see a ship but not which way it was going. Kai put a red light on the left and a green light on the right. The admiral called it a Christmas tree.",
+ "moral": "Red left, green right.",
+ "narrator": "Liam",
+ "look": "cartoon",
+ "music": "beat_sneaky.mp3",
+ "tags": [
+  "ships",
+  "navy",
+  "history"
+ ],
+ "thumb": {
+  "text": "WHY RED AND GREEN?"
+ },
+ "cast": {
+  "kai": {
+   "skin": "#c98e62",
+   "shirt": "#f4f1ea",
+   "jacket": "#24407a",
+   "pants": "#f4f1ea",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "height": 0.9
+  },
+  "adm": {
+   "skin": "#f2c9a0",
+   "shirt": "#f4f1ea",
+   "jacket": "#1c2a4a",
+   "pants": "#1c2a4a",
+   "hairStyle": "cap",
+   "capColor": "#1c2a4a",
+   "hair": "#cfcfcf",
+   "beard": "#cfcfcf",
+   "height": 1.12
+  },
+  "cap": {
+   "skin": "#8a5a3a",
+   "shirt": "#f4f1ea",
+   "jacket": "#2d2f3a",
+   "pants": "#2d2f3a",
+   "hairStyle": "cap",
+   "capColor": "#2d2f3a",
+   "hair": "#1e1a16",
+   "beard": "#1e1a16",
+   "height": 1.1
+  },
+  "n1": {
+   "shirt": "#f4f1ea",
+   "jacket": "#24407a",
+   "hairStyle": "short",
+   "hair": "#5a3a1a",
+   "skin": "#f2c9a0"
+  },
+  "n2": {
+   "shirt": "#f4f1ea",
+   "jacket": "#24407a",
+   "hairStyle": "cap",
+   "capColor": "#24407a",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "Two tiny lights stopped a giant crash.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      6,
+      -26
+     ],
+     "lookY": 2,
+     "move": "crash",
+     "zoom": 1.15,
+     "angle": 270
+    },
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -26
+     ],
+     "lookY": 2,
+     "move": "shake",
+     "zoom": 2.2,
+     "angle": 180
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      10,
+      -26
+     ],
+     "variant": 1,
+     "scale": 1.5,
+     "rot": 3.1416,
+     "to": [
+      6,
+      -26
+     ]
+    },
+    {
+     "type": "glow",
+     "pos": [
+      10,
+      -24.75
+     ],
+     "y": 2.3,
+     "variant": 0,
+     "scale": 1.8,
+     "to": [
+      6,
+      -24.75
+     ]
+    },
+    {
+     "type": "glow",
+     "pos": [
+      10,
+      -27.25
+     ],
+     "y": 2.3,
+     "variant": 1,
+     "scale": 1.8,
+     "to": [
+      6,
+      -27.25
+     ]
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -14,
+      -33
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0,
+     "to": [
+      -5,
+      -33
+     ]
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -14,
+      -34.25
+     ],
+     "y": 2.3,
+     "variant": 0,
+     "scale": 1.8,
+     "to": [
+      -5,
+      -34.25
+     ]
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -14,
+      -31.75
+     ],
+     "y": 2.3,
+     "variant": 1,
+     "scale": 1.8,
+     "to": [
+      -5,
+      -31.75
+     ]
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "crash"
+   ]
+  },
+  {
+   "line": "And that's why ships have a red and a green light.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -26
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -6,
+      -26
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -6,
+      -27.25
+     ],
+     "y": 2.3,
+     "variant": 0,
+     "scale": 1.8
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -6,
+      -24.75
+     ],
+     "y": 2.3,
+     "variant": 1,
+     "scale": 1.8
+    },
+    {
+     "type": "ship",
+     "pos": [
+      8,
+      -34
+     ],
+     "variant": 1,
+     "scale": 1.5,
+     "rot": 3.1416
+    },
+    {
+     "type": "glow",
+     "pos": [
+      8,
+      -32.75
+     ],
+     "y": 2.3,
+     "variant": 0,
+     "scale": 1.8
+    },
+    {
+     "type": "glow",
+     "pos": [
+      8,
+      -35.25
+     ],
+     "y": 2.3,
+     "variant": 1,
+     "scale": 1.8
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Ok so. Back then, ships at night had one white lantern.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -26
+    ],
+    "lookY": 2,
+    "move": "push",
+    "zoom": 2.4,
+    "angle": 60
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -26
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      -26
+     ],
+     "y": 4.6,
+     "variant": 2
+    }
+   ]
+  },
+  {
+   "line": "So you could see a ship was out there.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -26
+    ],
+    "lookY": 2,
+    "move": "pan",
+    "zoom": 3.4,
+    "angle": 20
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -26
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      -26
+     ],
+     "y": 4.6,
+     "variant": 2
+    }
+   ]
+  },
+  {
+   "line": "But which way was it going? No clue.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "cap",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ],
+   "text": "???"
+  },
+  {
+   "line": "Left? Right? Straight at you? Nobody knew.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -26
+     ],
+     "lookY": 2,
+     "move": "whip",
+     "zoom": 2.4,
+     "angle": 0
+    },
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -26
+     ],
+     "lookY": 2,
+     "move": "whip",
+     "zoom": 2.4,
+     "angle": 180
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -26
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      -26
+     ],
+     "y": 4.6,
+     "variant": 2
+    }
+   ]
+  },
+  {
+   "line": "So ships kept bonking into each other in the dark.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -26
+    ],
+    "lookY": 2,
+    "move": "shake",
+    "zoom": 2.6,
+    "angle": 90
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -10,
+      -26
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0,
+     "to": [
+      -4.5,
+      -26
+     ]
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -10,
+      -26
+     ],
+     "y": 4.6,
+     "variant": 2,
+     "to": [
+      -4.5,
+      -26
+     ]
+    },
+    {
+     "type": "ship",
+     "pos": [
+      10,
+      -27
+     ],
+     "variant": 1,
+     "scale": 1.5,
+     "rot": 3.1416,
+     "to": [
+      4.5,
+      -27
+     ]
+    },
+    {
+     "type": "glow",
+     "pos": [
+      10,
+      -27
+     ],
+     "y": 4.6,
+     "variant": 2,
+     "to": [
+      4.5,
+      -27
+     ]
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "text": "BONK"
+  },
+  {
+   "line": "Kai, the youngest sailor in the navy, had an idea.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "kai",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "kai",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "kai",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "A red light on the left side. A green light on the right.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "kai",
+     "pos": [
+      0,
+      0.4
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "kai",
+    "move": "push",
+    "zoom": 1.3
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -1.6,
+      -0.6
+     ],
+     "y": 1.9,
+     "variant": 0
+    },
+    {
+     "type": "glow",
+     "pos": [
+      1.6,
+      -0.6
+     ],
+     "y": 1.9,
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "Now one look tells you which way a ship is facing.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -26
+    ],
+    "lookY": 2,
+    "move": "orbit",
+    "zoom": 2.4,
+    "angle": 60
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -26
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      -27.25
+     ],
+     "y": 2.3,
+     "variant": 0,
+     "scale": 1.8
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      -24.75
+     ],
+     "y": 2.3,
+     "variant": 1,
+     "scale": 1.8
+    }
+   ]
+  },
+  {
+   "line": "The admiral took one look and lost it.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "adm",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "adm",
+    "move": "crash"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": "Red and green? It's a warship, not a Christmas tree.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "adm",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "adm",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ],
+   "voice": "Bill",
+   "text": "LOL"
+  },
+  {
+   "line": "The whole crew laughed at him.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.4,
+      0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "kai",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.4,
+      0.6
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "kai",
+    "move": "pan",
+    "zoom": 1.5
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -1.6,
+      -0.6
+     ],
+     "y": 1.9,
+     "variant": 0
+    },
+    {
+     "type": "glow",
+     "pos": [
+      1.6,
+      -0.6
+     ],
+     "y": 1.9,
+     "variant": 1
+    }
+   ],
+   "text": "HAHAHA"
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "kai",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "kai",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "One night, the whole fleet sailed into thick fog.",
+   "set": "beach",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -26
+    ],
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -6,
+      -26
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -6,
+      -27.25
+     ],
+     "y": 2.3,
+     "variant": 0,
+     "scale": 1.8
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -6,
+      -24.75
+     ],
+     "y": 2.3,
+     "variant": 1,
+     "scale": 1.8
+    },
+    {
+     "type": "ship",
+     "pos": [
+      6,
+      -36
+     ],
+     "variant": 2,
+     "scale": 1.5,
+     "rot": 0
+    },
+    {
+     "type": "glow",
+     "pos": [
+      6,
+      -37.25
+     ],
+     "y": 2.3,
+     "variant": 0,
+     "scale": 1.8
+    },
+    {
+     "type": "glow",
+     "pos": [
+      6,
+      -34.75
+     ],
+     "y": 2.3,
+     "variant": 1,
+     "scale": 1.8
+    }
+   ]
+  },
+  {
+   "line": "And a giant ship came out of the dark, straight at them.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     6,
+     -26
+    ],
+    "lookY": 2,
+    "move": "crash",
+    "zoom": 1.6,
+    "angle": 270
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      16,
+      -26
+     ],
+     "variant": 1,
+     "scale": 1.5,
+     "rot": 3.1416,
+     "to": [
+      6,
+      -26
+     ]
+    },
+    {
+     "type": "glow",
+     "pos": [
+      16,
+      -24.75
+     ],
+     "y": 2.3,
+     "variant": 0,
+     "scale": 1.8,
+     "to": [
+      6,
+      -24.75
+     ]
+    },
+    {
+     "type": "glow",
+     "pos": [
+      16,
+      -27.25
+     ],
+     "y": 2.3,
+     "variant": 1,
+     "scale": 1.8,
+     "to": [
+      6,
+      -27.25
+     ]
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "giant"
+   ],
+   "text": "BRO WHAT"
+  },
+  {
+   "line": "The captain saw red and green. Both at once.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      6,
+      -26
+     ],
+     "lookY": 2,
+     "move": "crash",
+     "zoom": 1.1,
+     "angle": 270
+    },
+    {
+     "shot": "close",
+     "target": "cap",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      6,
+      -26
+     ],
+     "variant": 1,
+     "scale": 1.5,
+     "rot": 3.1416
+    },
+    {
+     "type": "glow",
+     "pos": [
+      6,
+      -24.75
+     ],
+     "y": 2.3,
+     "variant": 0,
+     "scale": 1.8
+    },
+    {
+     "type": "glow",
+     "pos": [
+      6,
+      -27.25
+     ],
+     "y": 2.3,
+     "variant": 1,
+     "scale": 1.8
+    },
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ],
+   "punch": [
+    "green"
+   ]
+  },
+  {
+   "line": "Both colors means it's coming straight at you!",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "cap",
+    "move": "crash"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ],
+   "text": "HEAD ON"
+  },
+  {
+   "line": "Turn right! Both ships turned, and slid right past each other.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -26
+    ],
+    "lookY": 2,
+    "move": "pan",
+    "zoom": 2.8,
+    "angle": 60
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -10,
+      -24
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0,
+     "to": [
+      6,
+      -24
+     ]
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -10,
+      -25.25
+     ],
+     "y": 2.3,
+     "variant": 0,
+     "scale": 1.8,
+     "to": [
+      6,
+      -25.25
+     ]
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -10,
+      -22.75
+     ],
+     "y": 2.3,
+     "variant": 1,
+     "scale": 1.8,
+     "to": [
+      6,
+      -22.75
+     ]
+    },
+    {
+     "type": "ship",
+     "pos": [
+      10,
+      -29
+     ],
+     "variant": 1,
+     "scale": 1.5,
+     "rot": 3.1416,
+     "to": [
+      -6,
+      -29
+     ]
+    },
+    {
+     "type": "glow",
+     "pos": [
+      10,
+      -27.75
+     ],
+     "y": 2.3,
+     "variant": 0,
+     "scale": 1.8,
+     "to": [
+      -6,
+      -27.75
+     ]
+    },
+    {
+     "type": "glow",
+     "pos": [
+      10,
+      -30.25
+     ],
+     "y": 2.3,
+     "variant": 1,
+     "scale": 1.8,
+     "to": [
+      -6,
+      -30.25
+     ]
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "They missed by the length of one tiny rowboat.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "cap",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ],
+   "text": "CLOSE"
+  },
+  {
+   "line": "Here's why it works. Red is always left. Green is always right.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     0,
+     -26
+    ],
+    "move": "push",
+    "zoom": 0.9
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -26
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      -27.25
+     ],
+     "y": 2.3,
+     "variant": 0,
+     "scale": 1.8
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      -24.75
+     ],
+     "y": 2.3,
+     "variant": 1,
+     "scale": 1.8
+    }
+   ],
+   "text": "RED = LEFT"
+  },
+  {
+   "line": "So from any angle, you know which way a ship is going.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -26
+    ],
+    "lookY": 2,
+    "move": "orbit",
+    "zoom": 2.4,
+    "angle": 60
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -26
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      -27.25
+     ],
+     "y": 2.3,
+     "variant": 0,
+     "scale": 1.8
+    },
+    {
+     "type": "glow",
+     "pos": [
+      0,
+      -24.75
+     ],
+     "y": 2.3,
+     "variant": 1,
+     "scale": 1.8
+    }
+   ]
+  },
+  {
+   "line": "The admiral put the lights on every ship in the navy.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -30
+    ],
+    "move": "pull"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -8,
+      -26
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -8,
+      -27.25
+     ],
+     "y": 2.3,
+     "variant": 0,
+     "scale": 1.8
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -8,
+      -24.75
+     ],
+     "y": 2.3,
+     "variant": 1,
+     "scale": 1.8
+    },
+    {
+     "type": "ship",
+     "pos": [
+      6,
+      -34
+     ],
+     "variant": 1,
+     "scale": 1.5,
+     "rot": 0
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -2,
+      -44
+     ],
+     "variant": 2,
+     "scale": 1.5,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "line": "And Kai got promoted. Twice.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "adm",
+     "pos": [
+      -1.2,
+      0.4
+     ],
+     "action": "give",
+     "face": "kai"
+    },
+    {
+     "id": "kai",
+     "pos": [
+      1.2,
+      0.6
+     ],
+     "action": "cheer",
+     "face": "adm"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "adm",
+     "move": "push",
+     "target2": "kai"
+    },
+    {
+     "shot": "close",
+     "target": "kai",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "All because two tiny lights stopped a giant crash.",
+   "set": "beach",
+   "time": "night",
+   "actors": [
+    {
+     "id": "kai",
+     "pos": [
+      0,
+      0.4
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "kai",
+    "move": "pull",
+    "zoom": 1.3
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    },
+    {
+     "type": "glow",
+     "pos": [
+      -1.6,
+      -0.6
+     ],
+     "y": 1.9,
+     "variant": 0
+    },
+    {
+     "type": "glow",
+     "pos": [
+      1.6,
+      -0.6
+     ],
+     "y": 1.9,
+     "variant": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1308 @@
+{
+ "slug": "025-the-striped-lighthouse",
+ "title": "Why Are Lighthouses Striped?",
+ "hook": "STRIPES SAVED A FLEET",
+ "description": "Every lighthouse was plain white, so in daylight sailors couldn't tell which bay they were sailing into. Ada painted red stripes on hers. The harbor master called it a candy cane.",
+ "moral": "Look different on purpose.",
+ "narrator": "Laura",
+ "look": "cartoon",
+ "music": "beat_chase.mp3",
+ "tags": [
+  "lighthouse",
+  "history",
+  "ships"
+ ],
+ "thumb": {
+  "scene": 18,
+  "shot": 0,
+  "text": "WHY STRIPES?"
+ },
+ "cast": {
+  "ada": {
+   "skin": "#f2c9a0",
+   "shirt": "#d8453b",
+   "pants": "#2f3b52",
+   "hairStyle": "long",
+   "hair": "#e0b040",
+   "height": 0.9
+  },
+  "hm": {
+   "skin": "#c98e62",
+   "shirt": "#f4f1ea",
+   "jacket": "#24407a",
+   "pants": "#24407a",
+   "hairStyle": "cap",
+   "capColor": "#24407a",
+   "hair": "#8a8a8a",
+   "beard": "#8a8a8a",
+   "height": 1.1
+  },
+  "cap": {
+   "skin": "#e8b48c",
+   "shirt": "#f4f1ea",
+   "jacket": "#2d2f3a",
+   "pants": "#2d2f3a",
+   "hairStyle": "cap",
+   "capColor": "#2d2f3a",
+   "hair": "#5a3a1a",
+   "beard": "#f4f1ea",
+   "height": 1.12
+  },
+  "n1": {
+   "shirt": "#e0a030",
+   "jacket": "#5a4a3a",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  },
+  "n2": {
+   "shirt": "#3bb36f",
+   "dress": "#3bb36f",
+   "hairStyle": "bun",
+   "hair": "#5a3a1a",
+   "skin": "#f2c9a0"
+  }
+ },
+ "scenes": [
+  {
+   "line": "Two red stripes saved a whole fleet.",
+   "set": "beach",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      5,
+      -12
+     ],
+     "lookY": 5,
+     "move": "crash",
+     "zoom": 2.6,
+     "angle": 200
+    },
+    {
+     "shot": "epic",
+     "at": [
+      7,
+      -9
+     ],
+     "lookY": 8,
+     "move": "crane"
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 0
+    },
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -3,
+      -14
+     ],
+     "scale": 2.6
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -1,
+      -19
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": -0.6,
+     "to": [
+      -3.5,
+      -21
+     ]
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "stripes"
+   ]
+  },
+  {
+   "line": "And that's why lighthouses have stripes.",
+   "set": "beach",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     7,
+     -9
+    ],
+    "move": "fly",
+    "lookY": 6
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 0
+    },
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -3,
+      -14
+     ],
+     "scale": 2.6
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Ok so. Back then, every lighthouse was plain white.",
+   "set": "beach",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -9
+    ],
+    "lookY": 6,
+    "move": "pan",
+    "zoom": 3.0
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      -6,
+      -9
+     ],
+     "variant": 1
+    },
+    {
+     "type": "lighthouse",
+     "pos": [
+      0,
+      -11
+     ],
+     "variant": 1
+    },
+    {
+     "type": "lighthouse",
+     "pos": [
+      6,
+      -9
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "At night, no problem. You just follow the bright light.",
+   "set": "beach",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "low",
+    "at": [
+     7,
+     -9
+    ],
+    "move": "rise",
+    "lookY": 8,
+    "zoom": 4.5
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 1
+    },
+    {
+     "type": "beam",
+     "pos": [
+      7,
+      -9
+     ],
+     "y": 12.1,
+     "rot": 3.4,
+     "len": 90,
+     "width": 6,
+     "opacity": 0.45
+    }
+   ]
+  },
+  {
+   "line": "But in the day? They all looked exactly the same.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -9
+     ],
+     "lookY": 6,
+     "move": "push",
+     "zoom": 3.0
+    },
+    {
+     "shot": "close",
+     "target": "cap",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      -5,
+      -9
+     ],
+     "variant": 1
+    },
+    {
+     "type": "lighthouse",
+     "pos": [
+      5,
+      -10
+     ],
+     "variant": 1
+    },
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ],
+   "text": "SAME??"
+  },
+  {
+   "line": "So sailors kept mixing up which bay they were sailing into.",
+   "set": "beach",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     -2.5,
+     -30
+    ],
+    "move": "pan",
+    "lookY": 3.5,
+    "zoom": 4.2,
+    "angle": 15
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -2.5,
+      -30
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0.2
+    },
+    {
+     "type": "ship",
+     "pos": [
+      3,
+      -46
+     ],
+     "variant": 1,
+     "scale": 1.5,
+     "rot": -0.25
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -1,
+      -64
+     ],
+     "variant": 2,
+     "scale": 1.5,
+     "rot": 0.3
+    }
+   ]
+  },
+  {
+   "line": "And one of those bays was full of giant, ship-eating rocks.",
+   "set": "beach",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "low",
+    "at": [
+     2,
+     -12
+    ],
+    "lookY": 2,
+    "move": "push",
+    "zoom": 2.4
+   },
+   "props": [
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -3,
+      -14
+     ],
+     "scale": 2.6
+    },
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 1
+    }
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": "Ships kept crashing. Every. Single. Month.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cry"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "cap",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ]
+  },
+  {
+   "line": "Ada, the keeper's daughter, had an idea.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      0,
+      1
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ada",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "ada",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 1
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "So she grabbed a bucket and painted big red stripes on her lighthouse.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      3.5,
+      -5.5
+     ],
+     "action": "cheer",
+     "yaw": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "at": [
+      7,
+      -9
+     ],
+     "lookY": 8,
+     "move": "crane",
+     "zoom": 0.9
+    },
+    {
+     "shot": "medium",
+     "target": "ada",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 0
+    },
+    {
+     "type": "bucket",
+     "pos": [
+      4.2,
+      -5.2
+     ]
+    }
+   ]
+  },
+  {
+   "line": "The harbor master saw it and lost it.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "hm",
+     "pos": [
+      0,
+      1
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "hm",
+    "move": "crash"
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 0
+    }
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": "A candy cane lighthouse? You ruined it, kid.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "hm",
+     "pos": [
+      0,
+      1
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "hm",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 0
+    }
+   ],
+   "voice": "Roger",
+   "text": "LOL"
+  },
+  {
+   "line": "The whole town laughed at her.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.6,
+      1.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "ada",
+     "pos": [
+      0,
+      1
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.6,
+      1.6
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "ada",
+    "move": "pan",
+    "zoom": 1.5
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 0
+    }
+   ],
+   "text": "HAHAHA"
+  },
+  {
+   "line": "But bro, that's not even the crazy part.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      0,
+      1
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "ada",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "A week later, the whole fleet came sailing home. Twenty ships.",
+   "set": "beach",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -30
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -2.5,
+      -30
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0.2
+    },
+    {
+     "type": "ship",
+     "pos": [
+      3,
+      -46
+     ],
+     "variant": 1,
+     "scale": 1.5,
+     "rot": -0.25
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -1,
+      -64
+     ],
+     "variant": 2,
+     "scale": 1.5,
+     "rot": 0.3
+    },
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 0
+    },
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -3,
+      -14
+     ],
+     "scale": 2.6
+    }
+   ]
+  },
+  {
+   "line": "Straight toward the bay with the rocks.",
+   "set": "beach",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      2,
+      -12
+     ],
+     "lookY": 2,
+     "move": "push",
+     "zoom": 2.6
+    }
+   ],
+   "props": [
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -3,
+      -14
+     ],
+     "scale": 2.6
+    },
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 0
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -2,
+      -34
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": -1.3,
+     "to": [
+      1,
+      -24
+     ]
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "rocks"
+   ],
+   "text": "BRO WHAT"
+  },
+  {
+   "line": "The captain saw a white tower and thought, safe harbor, right?",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "cap",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ]
+  },
+  {
+   "line": "Then he saw the red stripes.",
+   "set": "beach",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      7,
+      -9
+     ],
+     "move": "crash",
+     "lookY": 7,
+     "zoom": 3.2
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 0
+    },
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -3,
+      -14
+     ],
+     "scale": 2.6
+    }
+   ],
+   "fx": [
+    "flash"
+   ],
+   "punch": [
+    "stripes"
+   ]
+  },
+  {
+   "line": "No way. Stripes means Ada's lighthouse. Wrong bay!",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "extreme",
+     "target": "cap",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ],
+   "text": "WRONG BAY"
+  },
+  {
+   "line": "He spun the wheel, and every ship turned with him.",
+   "set": "beach",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -6,
+     -38
+    ],
+    "lookY": 3,
+    "move": "push",
+    "zoom": 4.0,
+    "angle": 20
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      -2.5,
+      -30
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0.9,
+     "to": [
+      -14,
+      -36
+     ]
+    },
+    {
+     "type": "ship",
+     "pos": [
+      3,
+      -46
+     ],
+     "variant": 1,
+     "scale": 1.5,
+     "rot": 0.9,
+     "to": [
+      -8,
+      -52
+     ]
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -1,
+      -64
+     ],
+     "variant": 2,
+     "scale": 1.5,
+     "rot": 0.9,
+     "to": [
+      -12,
+      -70
+     ]
+    },
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 0
+    },
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -3,
+      -14
+     ],
+     "scale": 2.6
+    }
+   ]
+  },
+  {
+   "line": "They missed the rocks by one single boat length. Bro.",
+   "set": "beach",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "low",
+    "at": [
+     2,
+     -12
+    ],
+    "lookY": 2,
+    "move": "push",
+    "zoom": 2.4
+   },
+   "props": [
+    {
+     "type": "rock",
+     "pos": [
+      2,
+      -12
+     ],
+     "scale": 2.2
+    },
+    {
+     "type": "rock",
+     "pos": [
+      11,
+      -13
+     ],
+     "scale": 1.8
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -3,
+      -14
+     ],
+     "scale": 2.6
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -3,
+      -20
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0.9,
+     "to": [
+      -10,
+      -22
+     ]
+    }
+   ],
+   "text": "CLOSE"
+  },
+  {
+   "line": "Here's why it works. Every lighthouse gets its own pattern.",
+   "set": "beach",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -9
+    ],
+    "lookY": 6,
+    "move": "orbit",
+    "zoom": 3.0
+   },
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      -6,
+      -9
+     ],
+     "variant": 0
+    },
+    {
+     "type": "lighthouse",
+     "pos": [
+      0,
+      -11
+     ],
+     "variant": 1
+    },
+    {
+     "type": "lighthouse",
+     "pos": [
+      6,
+      -9
+     ],
+     "variant": 2
+    }
+   ],
+   "text": "PATTERNS"
+  },
+  {
+   "line": "So in daylight, sailors always know exactly where they are.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "cap",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "cap",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "ship",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "scale": 1.2
+    }
+   ]
+  },
+  {
+   "line": "The harbor master gave Ada a medal. And more paint.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "hm",
+     "pos": [
+      -1.2,
+      1
+     ],
+     "action": "give",
+     "face": "ada"
+    },
+    {
+     "id": "ada",
+     "pos": [
+      1.2,
+      1.2
+     ],
+     "action": "cheer",
+     "face": "hm"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "hm",
+     "move": "push",
+     "target2": "ada"
+    },
+    {
+     "shot": "close",
+     "target": "ada",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 0
+    }
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "All because two red stripes saved a whole fleet.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ada",
+     "pos": [
+      0,
+      1
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ada",
+     "move": "pull",
+     "zoom": 1.3
+    }
+   ],
+   "props": [
+    {
+     "type": "lighthouse",
+     "pos": [
+      7,
+      -9
+     ],
+     "variant": 0
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -2.5,
+      -30
+     ],
+     "variant": 0,
+     "scale": 1.5,
+     "rot": 0.2
+    },
+    {
+     "type": "ship",
+     "pos": [
+      3,
+      -46
+     ],
+     "variant": 1,
+     "scale": 1.5,
+     "rot": -0.25
+    },
+    {
+     "type": "ship",
+     "pos": [
+      -1,
+      -64
+     ],
+     "variant": 2,
+     "scale": 1.5,
+     "rot": 0.3
+    }
+   ]
+  }
+ ]
+}

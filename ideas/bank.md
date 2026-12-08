@@ -50,3 +50,9 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [ ] **The Horn That Beat an Avalanche** — a shepherd blows a giant horn from the peak at the first rumble; the town says it's noise pollution. Cutaway: early warning beats speed.
 - [x] 023 Why Are Dalmatians Fire Dogs? Horses panic at fire; a spotted dog runs ahead and calms them; the fire chief laughs at the 'dog brigade'.
 - [x] 024 Why Do We Shake Hands? Two kings who hate each other; an open right hand proves no dagger; a sleeve-shake catches one.
+- [x] 025 Why Are Lighthouses Striped? Every lighthouse was plain white; Ada paints red stripes; the fleet nearly takes the wrong bay.
+- [x] 026 Why Are School Buses Yellow? Dark green buses vanish in fog; Leo paints his yellow; a truck stops one foot away.
+- [x] 027 Why Do Ships Have Red and Green Lights? One white lantern can't show heading; Kai adds red left, green right; head-on in the dark.
+- [ ] Why Do Pencils Have Erasers on Top? A kid glues the eraser on; the teacher calls it cheating; exam day.
+- [ ] Why Are Fire Hydrants Red/Yellow? Firemen can't find the water in the snow.
+- [ ] Why Do Trains Have Horns? A silent train, a foggy crossing, a cow.

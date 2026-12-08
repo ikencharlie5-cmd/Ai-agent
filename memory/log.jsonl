@@ -64,3 +64,8 @@
 {"time":"2026-12-08T01:04:58.308Z","step":"voice","video":"024-the-handshake","msg":"Voicing 024: Charlie narrates, Brian as King Aldo"}
 {"time":"2026-12-08T01:07:08.973Z","step":"render","video":"024-the-handshake","msg":"Rendering 024"}
 {"time":"2026-12-08T01:11:41.917Z","step":null,"video":null,"msg":"Re-cut 019-021 with the new opening; made 022-024 (stop signs, dalmatians, handshakes) with search titles"}
+{"time":"2026-12-08T01:26:33.765Z","step":"voice","video":"025-the-striped-lighthouse","msg":"Voicing 025: Laura narrates, Roger as the harbor master"}
+{"time":"2026-12-08T01:28:47.307Z","step":"render","video":"025-the-striped-lighthouse","msg":"Rendering 025"}
+{"time":"2026-12-08T01:29:34.837Z","step":"voice","video":"026-the-yellow-bus","msg":"Voicing 026: Jessica narrates, Daniel as the principal"}
+{"time":"2026-12-08T01:31:30.736Z","step":"render","video":"026-the-yellow-bus","msg":"Rendering 026"}
+{"time":"2026-12-08T01:32:46.318Z","step":"voice","video":"027-the-ship-lights","msg":"Voicing 027: Liam narrates, Bill as the admiral"}

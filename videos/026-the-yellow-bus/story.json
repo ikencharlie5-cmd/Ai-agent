@@ -1,0 +1,941 @@
+{
+ "slug": "026-the-yellow-bus",
+ "title": "Why Are School Buses Yellow?",
+ "hook": "YELLOW SAVED THE KIDS",
+ "description": "School buses used to be dark green, and on foggy mornings nobody could see them. Leo wanted to paint his yellow. The principal called it a banana on wheels.",
+ "moral": "Be seen.",
+ "narrator": "Jessica",
+ "look": "cartoon",
+ "music": "beat_bounce.mp3",
+ "tags": [
+  "school bus",
+  "history",
+  "why"
+ ],
+ "thumb": {
+  "scene": 1,
+  "shot": 1,
+  "text": "WHY YELLOW?"
+ },
+ "cast": {
+  "leo": {
+   "skin": "#a86e4a",
+   "shirt": "#f2b81c",
+   "pants": "#2f3b52",
+   "hairStyle": "short",
+   "hair": "#1e1a16",
+   "glasses": true,
+   "height": 0.85
+  },
+  "prin": {
+   "skin": "#f2c9a0",
+   "shirt": "#ffffff",
+   "jacket": "#7a2f2a",
+   "pants": "#3a3a44",
+   "hairStyle": "bun",
+   "hair": "#8a8a8a",
+   "glasses": true,
+   "dress": "#7a2f2a",
+   "height": 1.08
+  },
+  "drv": {
+   "skin": "#c98e62",
+   "shirt": "#3d7dd6",
+   "jacket": "#5a4a3a",
+   "pants": "#2a2a30",
+   "hairStyle": "cap",
+   "capColor": "#d8453b",
+   "hair": "#3a2616",
+   "beard": "#3a2616"
+  },
+  "k1": {
+   "shirt": "#3bb36f",
+   "hairStyle": "spiky",
+   "hair": "#c2652a",
+   "skin": "#f2c9a0",
+   "height": 0.8
+  },
+  "k2": {
+   "shirt": "#d8453b",
+   "dress": "#d8453b",
+   "hairStyle": "long",
+   "hair": "#1e1a16",
+   "skin": "#8a5a3a",
+   "height": 0.8
+  },
+  "n1": {
+   "shirt": "#e0a030",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a",
+   "height": 0.85
+  },
+  "n2": {
+   "shirt": "#3bb36f",
+   "dress": "#3bb36f",
+   "hairStyle": "bun",
+   "hair": "#5a3a1a",
+   "skin": "#f2c9a0",
+   "height": 0.85
+  }
+ },
+ "scenes": [
+  {
+   "line": "Yellow paint saved a busload of kids.",
+   "set": "city",
+   "time": "fog",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -5.5,
+      4
+     ],
+     "lookY": 1.3,
+     "move": "crash",
+     "zoom": 0.75,
+     "angle": 70
+    },
+    {
+     "shot": "low",
+     "at": [
+      -5.5,
+      4.6
+     ],
+     "lookY": 1.4,
+     "move": "shake",
+     "zoom": 1.7,
+     "angle": 60
+    }
+   ],
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      0
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    },
+    {
+     "type": "car",
+     "pos": [
+      -5.6,
+      9
+     ],
+     "variant": 3,
+     "scale": 1.5,
+     "rot": 1.5708,
+     "to": [
+      -5.6,
+      5.6
+     ]
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "Yellow"
+   ]
+  },
+  {
+   "line": "And that's why school buses are yellow.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     -5,
+     0
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      -6
+     ],
+     "variant": 0,
+     "rot": -1.5708,
+     "to": [
+      -5.2,
+      4
+     ]
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Ok so. Back then, school buses were dark green.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -5.2,
+     0
+    ],
+    "lookY": 1.5,
+    "move": "pan",
+    "zoom": 1.5,
+    "angle": 35
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      0
+     ],
+     "variant": 1,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "Dark green. Like a giant pickle.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -5.2,
+     0
+    ],
+    "lookY": 1.5,
+    "move": "push",
+    "zoom": 1.0,
+    "angle": 60
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      0
+     ],
+     "variant": 1,
+     "rot": -1.5708
+    }
+   ],
+   "text": "PICKLE"
+  },
+  {
+   "line": "Looks fine in the sunshine.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "leo",
+     "pos": [
+      -1.2,
+      2.5
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -5.2,
+     0
+    ],
+    "lookY": 1.5,
+    "move": "push",
+    "zoom": 1.3,
+    "angle": 35
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      0
+     ],
+     "variant": 1,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "But on foggy mornings? You could barely see them.",
+   "set": "city",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -5.2,
+     0
+    ],
+    "lookY": 1.5,
+    "move": "push",
+    "zoom": 1.6,
+    "angle": 35
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      0
+     ],
+     "variant": 1,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "Cars kept almost crashing into them. Every single week.",
+   "set": "city",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -5.2,
+     0
+    ],
+    "lookY": 1.5,
+    "move": "shake",
+    "zoom": 1.6,
+    "angle": 35
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      0
+     ],
+     "variant": 1,
+     "rot": -1.5708
+    },
+    {
+     "type": "car",
+     "pos": [
+      -7,
+      -14
+     ],
+     "variant": 0,
+     "rot": 1.5708,
+     "to": [
+      -7,
+      -5.2
+     ]
+    }
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": "Leo rode that bus every day, and he was so over it.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "leo",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "leo",
+    "move": "crash"
+   }
+  },
+  {
+   "line": "Then he noticed something. In fog, yellow pops out first.",
+   "set": "city",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "leo",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "leo",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "leo",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "So he asked the principal if he could paint the bus yellow.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "leo",
+     "pos": [
+      -1.2,
+      1.6
+     ],
+     "action": "talk",
+     "face": "prin"
+    },
+    {
+     "id": "prin",
+     "pos": [
+      1.2,
+      1.4
+     ],
+     "action": "idle",
+     "face": "leo"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "leo",
+    "move": "push",
+    "target2": "prin"
+   }
+  },
+  {
+   "line": "A banana on wheels? Absolutely not.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "prin",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "prin",
+    "move": "push"
+   },
+   "voice": "Daniel",
+   "text": "LOL"
+  },
+  {
+   "line": "The whole school laughed at him.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.6,
+      2.2
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "leo",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.6,
+      2.2
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "leo",
+    "move": "pan",
+    "zoom": 1.5
+   },
+   "text": "HAHAHA"
+  },
+  {
+   "line": "So Leo painted it at night anyway. All of it.",
+   "set": "city",
+   "time": "night",
+   "actors": [
+    {
+     "id": "leo",
+     "pos": [
+      -2.6,
+      2.2
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -5.2,
+      0
+     ],
+     "lookY": 1.5,
+     "move": "push",
+     "zoom": 1.3,
+     "angle": 35
+    },
+    {
+     "shot": "close",
+     "target": "leo",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      0
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    },
+    {
+     "type": "bucket",
+     "pos": [
+      -2.2,
+      2.8
+     ]
+    }
+   ]
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "leo",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "leo",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "The next morning was the foggiest day of the year.",
+   "set": "city",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     -5,
+     0
+    ],
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      0
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "foggiest"
+   ],
+   "text": "BRO WHAT"
+  },
+  {
+   "line": "The bus pulled out, full of kids.",
+   "set": "city",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -5.2,
+     0
+    ],
+    "lookY": 1.5,
+    "move": "pan",
+    "zoom": 1.6,
+    "angle": 35
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      -4
+     ],
+     "variant": 0,
+     "rot": -1.5708,
+     "to": [
+      -5.2,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "line": "And a giant truck came flying around the corner.",
+   "set": "city",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -5.5,
+     6
+    ],
+    "lookY": 1.4,
+    "move": "crash",
+    "zoom": 1.6,
+    "angle": 70
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      0
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    },
+    {
+     "type": "car",
+     "pos": [
+      -5.6,
+      14
+     ],
+     "variant": 3,
+     "scale": 1.5,
+     "rot": 1.5708,
+     "to": [
+      -5.6,
+      8
+     ]
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "punch": [
+    "truck"
+   ]
+  },
+  {
+   "line": "The driver saw a flash of yellow and slammed the brakes.",
+   "set": "city",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "drv",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "drv",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "flash"
+   ],
+   "punch": [
+    "yellow"
+   ]
+  },
+  {
+   "line": "He stopped one foot away from the bus.",
+   "set": "city",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "low",
+    "at": [
+     -5.5,
+     4.4
+    ],
+    "lookY": 1.3,
+    "move": "push",
+    "zoom": 1.8,
+    "angle": 80
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      0
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    },
+    {
+     "type": "car",
+     "pos": [
+      -5.6,
+      7
+     ],
+     "variant": 3,
+     "scale": 1.5,
+     "rot": 1.5708,
+     "to": [
+      -5.6,
+      5.6
+     ]
+    }
+   ],
+   "text": "ONE FOOT"
+  },
+  {
+   "line": "Every kid on that bus was totally fine.",
+   "set": "city",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "k1",
+     "pos": [
+      -2,
+      1.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "leo",
+     "pos": [
+      0,
+      1.2
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "k2",
+     "pos": [
+      2,
+      1.6
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "leo",
+    "move": "push",
+    "zoom": 1.5
+   }
+  },
+  {
+   "line": "Here's why it works. Your eyes catch yellow faster than any color.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -5.2,
+     0
+    ],
+    "lookY": 1.5,
+    "move": "orbit",
+    "zoom": 1.2,
+    "angle": 40
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      0
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    }
+   ],
+   "text": "YELLOW"
+  },
+  {
+   "line": "Even in fog, or out of the corner of your eye.",
+   "set": "city",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -5.2,
+     0
+    ],
+    "lookY": 1.5,
+    "move": "push",
+    "zoom": 1.6,
+    "angle": 35
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      0
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "The principal had every bus in the city painted yellow.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -4,
+     -2
+    ],
+    "lookY": 1.5,
+    "move": "pull",
+    "zoom": 2.2,
+    "angle": 30
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      0
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    },
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      -8
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    },
+    {
+     "type": "bus",
+     "pos": [
+      2,
+      -4
+     ],
+     "variant": 0,
+     "rot": 0.3
+    }
+   ]
+  },
+  {
+   "line": "And Leo got the front seat. Forever.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "leo",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "leo",
+     "move": "crash"
+    }
+   ],
+   "text": "VIP"
+  },
+  {
+   "line": "All because yellow paint saved a busload of kids.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "leo",
+     "pos": [
+      -1.6,
+      2.2
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -5.2,
+     0
+    ],
+    "lookY": 1.5,
+    "move": "pull",
+    "zoom": 1.4,
+    "angle": 35
+   },
+   "props": [
+    {
+     "type": "bus",
+     "pos": [
+      -5.2,
+      0
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    }
+   ]
+  }
+ ]
+}

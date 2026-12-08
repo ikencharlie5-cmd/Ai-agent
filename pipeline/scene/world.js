@@ -223,7 +223,7 @@ function animate(a, action, t, local, seed) {
 // ---------- scene build ----------
 let story, timing, scene, built = -1, actors = {}, lights = [];
 
-function terrain(color, r, room, texKind, road) {
+function terrain(color, r, room, texKind, road, water) {
   const size = room ? 160 : 700, seg = room ? 16 : 140;
   const geo = new THREE.PlaneGeometry(size, size, seg, seg); geo.rotateX(-Math.PI / 2);
   const pos = geo.attributes.position, cols = [], base = new THREE.Color(color), c = new THREE.Color();
@@ -232,6 +232,7 @@ function terrain(color, r, room, texKind, road) {
     const n = Math.sin(x * 0.11) * Math.cos(z * 0.09) + Math.sin(x * 0.05 + z * 0.07) * 1.6;
     if (!room) { let y = Math.max(0, d - 30) * 0.05 * (1.2 + n) + (d > 30 ? n * 0.6 : 0);
       if (road) y *= Math.min(1, Math.max(0, (Math.abs(x + 2) - 10) / 12));   // keep the street corridor flat
+      if (water && z < -12) y = Math.min(y, -0.4);                                // beach: the sea floor stays under the water
       pos.setY(i, Math.max(0, y)); }
     c.copy(base).multiplyScalar(0.9 + (Math.sin(x * 1.3) * Math.cos(z * 1.7) + 1) * 0.06 + r() * 0.04);
     cols.push(c.r, c.g, c.b);
@@ -244,7 +245,7 @@ function terrain(color, r, room, texKind, road) {
 
 // Footprint radius of each prop (at scale 1), so scattered scenery never overlaps.
 const FOOT = { house: 2.8, building: 4, tower: 4.8, castle: 9, mountain: 1, tree: 1.1, pine: 1.4, bush: 0.7, rock: 0.7,
-  bench: 1.1, lamp: 0.4, lighthouse: 2.8, ship: 3, lens: 0.8, firetower: 2.3, carriage: 2, sack: 0.4, bridge: 13, river: 4.5, spiral: 2.4, barn: 4.2, bucket: 0.3, oven: 1.7, loaf: 0.4, ring: 0.3, goblet: 0.15, sheep: 0.5, sidewalk: 1.3, chest: 0.6, chimney: 0.6, smoke: 0.3, fireplace: 1.4, hull: 2, siegetower: 1.6, sign: 0.4, dog: 0.5, horse: 1.1, firewagon: 1.8, bell: 0.8, basin: 0.4, pebbles: 0.3, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
+  bench: 1.1, lamp: 0.4, lighthouse: 2.8, ship: 3, lens: 0.8, firetower: 2.3, carriage: 2, sack: 0.4, bridge: 13, river: 4.5, spiral: 2.4, barn: 4.2, bucket: 0.3, oven: 1.7, loaf: 0.4, ring: 0.3, goblet: 0.15, sheep: 0.5, sidewalk: 1.3, chest: 0.6, chimney: 0.6, smoke: 0.3, fireplace: 1.4, hull: 2, siegetower: 1.6, sign: 0.4, dog: 0.5, horse: 1.1, firewagon: 1.8, bus: 3.2, glow: 0.3, bell: 0.8, basin: 0.4, pebbles: 0.3, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
 let taken = [], bobbers = [], movers = []; // bobbers: props that bounce (pr.bob), e.g. a dancing bridge
 // Is there room for a prop of radius rad at x,z? Mountains may overlap each other a little (ranges), nothing else may.
 function free(type, x, z, rad) {
@@ -291,7 +292,7 @@ function buildScene(i) {
 
   const set = SETS[sc.set] || SETS.village;
   const snowy = (time === 'snow' || sc.snow) && !set.room;
-  scene.add(terrain(snowy ? '#eef2f7' : set.ground, r, set.room, snowy ? 'grass' : set.tex, set.road));
+  scene.add(terrain(snowy ? '#eef2f7' : set.ground, r, set.room, snowy ? 'grass' : set.tex, set.road, set.water));
   if (set.road) {
     const road = new THREE.Mesh(new THREE.PlaneGeometry(7, 600, 2, 150), decal({ color: '#3a3d44', map: paint('road', 1) }, 2));
     road.rotation.x = -Math.PI / 2; road.position.set(-6, 0.04, 0); road.receiveShadow = true; scene.add(road);
@@ -327,7 +328,7 @@ function buildScene(i) {
         const deg = arc ? arc[0] + (n > 1 ? (k / (n - 1)) : 0.5) * (arc[1] - arc[0]) + (r() - 0.5) * 10 * (arc[1] !== arc[0]) : r() * 360;
         const a = deg * Math.PI / 180, d = rMin + r() * (rMax - rMin);
         x = Math.sin(a) * d; z = -Math.cos(a) * d; sc = s0 + r() * (s1 - s0);
-        ok = !(set.road && Math.abs(x + 6) < 8 && type !== 'mountain') && free(type, x, z, FOOT[type] * sc);
+        ok = !(set.road && Math.abs(x + 6) < 8 && type !== 'mountain') && !(set.water && z < -13 && type !== 'mountain') && free(type, x, z, FOOT[type] * sc);
       }
       if (!ok) continue;
       taken.push({ type, x, z, rad: FOOT[type] * sc });
@@ -369,12 +370,14 @@ function buildScene(i) {
     const o = place(PROPS[pr.type](pr.variant || 0), x, z, pr.rot ?? 0, pr.scale ?? 1);
     o.userData.blocker = false; // props the story asked for are the point of the shot: never auto-hide them
     if (pr.y) o.position.y = pr.y;
-    if (pr.tilt) o.rotation.x = pr.tilt; // lean/tip a prop over (radians about x)
+    if (pr.tilt) o.rotation.x = pr.tilt;
+    if (pr.type === 'glow') o.traverse((m) => { if (m.isMesh && m.material && m.material.emissive && m.material.emissive.getHex()) m.material = new THREE.MeshBasicMaterial({ color: ['#ff2020', '#20ff50', '#fff4c0'][(pr.variant || 0) % 3] }); });   // bulbs stay pure colour // lean/tip a prop over (radians about x)
     if (pr.bob) bobbers.push({ o, base: o.position.y, amp: pr.bob, hz: pr.bobHz ?? 1.3, grow: pr.grow });
     // moving props: to [x,z] (and/or toY, toTilt in radians about the prop's own x axis, e.g. a tower tipping over), from = start fraction of the scene
     if (pr.to || pr.toY != null || pr.toTilt != null) movers.push({ o, a: [x, z], b: pr.to || [x, z], from: pr.from ?? 0, tilt: pr.toTilt ?? 0, y1: pr.toY });
     if (pr.type === 'ship' && pr.y == null) o.position.y = 0.45; // float on the sea (water level 0.6)
     if (pr.type === 'bigfire') addPointLight(x, (pr.y ?? 0) + 2, z, '#ff9a40', 40);
+    if (pr.type === 'glow') addPointLight(x, pr.y ?? 0, z, ['#ff3030', '#30ff60', '#fff4c0'][(pr.variant || 0) % 3], 14);
     if (pr.type === 'campfire') addPointLight(x, 0.8, z, '#ff9a40', 18);
     if (pr.type === 'lamp' && T.night) addPointLight(x, 3.3, z);
   }
