@@ -19,3 +19,10 @@ Delete lines that later data proves wrong.
 - Our first frames (004, 007, 008, 011, 015, 019) are all wide shots with tiny characters, a small yellow hook box and a
   caption like "IN 1720," — nothing to stop a thumb. Fix: open on an extreme close-up reaction + big hook, first words = the claim.
 - Search is the only working source so far: titles should match what people literally type ("Why do pirates wear eye patches").
+
+### 2026-12-08 (new channel, first upload)
+- 019 on Charlie's never-used channel with the new opening: 275 views in ~80 min, Shorts feed = main source (184/hr),
+  stayed-to-watch 50.4%, engaged views 136, avg view 0:31 of 57s (~54%), 7 likes, 0 shares. Old channel's feed sent 3 views total.
+- Natural test in the queue: 020 (Laura) and 022 (Jessica) have woman narrators + synth music; 019/021/023/024 male + synth music;
+  025-027 male, no music, open on the thing instead of a face. Compare stayed-to-watch and avg view duration when the numbers come in.
+- Hypothesis to test next: viewers who stay leave around 0:30 (the "everyone laughs" beat) -> shorten the mockery to one line.
