@@ -1,0 +1,1025 @@
+{
+ "slug": "024-the-handshake",
+ "title": "Why Do We Shake Hands?",
+ "hook": "A HANDSHAKE STOPPED A WAR",
+ "description": "King Aldo and King Bram hated each other, and everyone hid a dagger up their sleeve. Juno, the youngest guard in the castle, had a weird idea: grab their hand and shake it.",
+ "moral": "Show your hand.",
+ "narrator": "Charlie",
+ "look": "cartoon",
+ "music": "beat_sneaky.mp3",
+ "tags": [
+  "handshake",
+  "history",
+  "kings"
+ ],
+ "thumb": {
+  "text": "WHY WE SHAKE HANDS"
+ },
+ "cast": {
+  "aldo": {
+   "skin": "#e8b48c",
+   "shirt": "#e8b030",
+   "jacket": "#c8282b",
+   "pants": "#3a2a4a",
+   "hairStyle": "short",
+   "hair": "#5a3a1a",
+   "beard": "#5a3a1a",
+   "crown": true,
+   "height": 1.1
+  },
+  "bram": {
+   "skin": "#8a5a3a",
+   "shirt": "#e8e8f0",
+   "jacket": "#24407a",
+   "pants": "#2a2a30",
+   "hairStyle": "bald",
+   "hair": "#1e1a16",
+   "beard": "#1e1a16",
+   "crown": true,
+   "height": 1.12
+  },
+  "vex": {
+   "skin": "#d8c0a8",
+   "shirt": "#2a2a30",
+   "jacket": "#4a2a5a",
+   "pants": "#2a2a30",
+   "hairStyle": "long",
+   "hair": "#1e1a16",
+   "beard": "#1e1a16",
+   "height": 1.05
+  },
+  "juno": {
+   "skin": "#a86e4a",
+   "shirt": "#8a8a96",
+   "jacket": "#8a8a96",
+   "pants": "#3a3a44",
+   "hairStyle": "bun",
+   "hair": "#1e1a16",
+   "helmet": "#9aa0aa",
+   "visor": "up",
+   "plume": "#c8282b",
+   "height": 0.92
+  },
+  "n1": {
+   "shirt": "#e0a030",
+   "jacket": "#5a4a3a",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  },
+  "n2": {
+   "shirt": "#3bb36f",
+   "dress": "#3bb36f",
+   "hairStyle": "long",
+   "hair": "#5a3a1a",
+   "skin": "#f2c9a0"
+  },
+  "s0": {
+   "skin": "#f2c9a0",
+   "shirt": "#24407a",
+   "jacket": "#8a8a96",
+   "pants": "#2a2a30",
+   "helmet": "#8a8a96",
+   "visor": "down",
+   "plume": "#24407a"
+  },
+  "s1": {
+   "skin": "#a86e4a",
+   "shirt": "#24407a",
+   "jacket": "#8a8a96",
+   "pants": "#2a2a30",
+   "helmet": "#8a8a96",
+   "visor": "down",
+   "plume": "#24407a"
+  },
+  "s2": {
+   "skin": "#c98e62",
+   "shirt": "#24407a",
+   "jacket": "#8a8a96",
+   "pants": "#2a2a30",
+   "helmet": "#8a8a96",
+   "visor": "down",
+   "plume": "#24407a"
+  },
+  "s3": {
+   "skin": "#f2c9a0",
+   "shirt": "#24407a",
+   "jacket": "#8a8a96",
+   "pants": "#2a2a30",
+   "helmet": "#8a8a96",
+   "visor": "down",
+   "plume": "#24407a"
+  },
+  "s4": {
+   "skin": "#a86e4a",
+   "shirt": "#24407a",
+   "jacket": "#8a8a96",
+   "pants": "#2a2a30",
+   "helmet": "#8a8a96",
+   "visor": "down",
+   "plume": "#24407a"
+  },
+  "s5": {
+   "skin": "#c98e62",
+   "shirt": "#24407a",
+   "jacket": "#8a8a96",
+   "pants": "#2a2a30",
+   "helmet": "#8a8a96",
+   "visor": "down",
+   "plume": "#24407a"
+  },
+  "s6": {
+   "skin": "#f2c9a0",
+   "shirt": "#24407a",
+   "jacket": "#8a8a96",
+   "pants": "#2a2a30",
+   "helmet": "#8a8a96",
+   "visor": "down",
+   "plume": "#24407a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "Two kings almost started a war. One handshake stopped it.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "bram",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "extreme",
+     "target": "bram",
+     "move": "crash"
+    },
+    {
+     "shot": "medium",
+     "target": "aldo",
+     "move": "push",
+     "target2": "bram"
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "handshake"
+   ]
+  },
+  {
+   "line": "And that's why we shake hands.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly"
+   },
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Ok so. King Aldo and King Bram hated each other.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aldo",
+     "pos": [
+      -2.6,
+      1.4
+     ],
+     "action": "angry",
+     "face": "bram"
+    },
+    {
+     "id": "bram",
+     "pos": [
+      2.6,
+      1.4
+     ],
+     "action": "angry",
+     "face": "aldo"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "aldo",
+     "move": "push",
+     "target2": "bram"
+    },
+    {
+     "shot": "close",
+     "target": "aldo",
+     "move": "crash"
+    }
+   ]
+  },
+  {
+   "line": "Every time they met, everyone hid a dagger up their sleeve.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "vex",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "vex",
+    "move": "push"
+   },
+   "text": "SUS"
+  },
+  {
+   "line": "Just in case. Every single time.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aldo",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "aldo",
+    "move": "push"
+   }
+  },
+  {
+   "line": "So nobody trusted anybody, and peace talks never worked.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aldo",
+     "pos": [
+      -1.6,
+      1.6
+     ],
+     "action": "angry",
+     "face": "bram"
+    },
+    {
+     "id": "bram",
+     "pos": [
+      1.6,
+      1.6
+     ],
+     "action": "angry",
+     "face": "aldo"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "aldo",
+    "move": "pan",
+    "target2": "bram"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.3,
+      0.6
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.3,
+      0.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "Juno, the youngest guard in the castle, had an idea.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "juno",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "juno",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "juno",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Show your empty right hand, and grab theirs.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "juno",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "give"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "juno",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Give it a shake, and anything hidden falls right out.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "juno",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "juno",
+    "move": "push"
+   }
+  },
+  {
+   "line": "Hold hands with Bram? I'd rather eat my crown.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aldo",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "aldo",
+    "move": "push"
+   },
+   "voice": "Brian",
+   "text": "LOL"
+  },
+  {
+   "line": "The whole court laughed at her.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.6,
+      2.2
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "juno",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.6,
+      2.2
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "juno",
+    "move": "pan",
+    "zoom": 1.5
+   },
+   "text": "HAHAHA"
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "juno",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "juno",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "At the next peace meeting, Bram's whole army waited outside.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "s0",
+     "pos": [
+      -6,
+      -6.0
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "s1",
+     "pos": [
+      -4,
+      -5.2
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "s2",
+     "pos": [
+      -2,
+      -6.0
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "s3",
+     "pos": [
+      0,
+      -5.2
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "s4",
+     "pos": [
+      2,
+      -6.0
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "s5",
+     "pos": [
+      4,
+      -5.2
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "s6",
+     "pos": [
+      6,
+      -6.0
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "epic",
+     "at": [
+      0,
+      -6
+     ],
+     "move": "push",
+     "zoom": 1.2
+    },
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -6
+     ],
+     "lookY": 1,
+     "move": "pan",
+     "zoom": 1.3
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "army"
+   ],
+   "text": "BRO WHAT"
+  },
+  {
+   "line": "One wrong move, and it was war.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aldo",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "aldo",
+    "move": "crash"
+   },
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": "So Juno stepped in. Right hands out. Both of you.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aldo",
+     "pos": [
+      -2,
+      1.2
+     ],
+     "action": "idle",
+     "face": "juno"
+    },
+    {
+     "id": "juno",
+     "pos": [
+      0,
+      2.2
+     ],
+     "action": "talk"
+    },
+    {
+     "id": "bram",
+     "pos": [
+      2,
+      1.2
+     ],
+     "action": "idle",
+     "face": "juno"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "juno",
+    "move": "push",
+    "zoom": 1.5
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0.6
+     ]
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      -0.3,
+      0.6
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "goblet",
+     "pos": [
+      0.3,
+      0.6
+     ],
+     "y": 0.78,
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "The two kings grabbed hands, and shook.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aldo",
+     "pos": [
+      -0.6,
+      1.6
+     ],
+     "action": "give",
+     "face": "bram"
+    },
+    {
+     "id": "bram",
+     "pos": [
+      0.6,
+      1.6
+     ],
+     "action": "give",
+     "face": "aldo"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "aldo",
+     "move": "push",
+     "target2": "bram"
+    },
+    {
+     "shot": "close",
+     "target": "bram",
+     "move": "crash"
+    }
+   ],
+   "punch": [
+    "shook"
+   ]
+  },
+  {
+   "line": "Nothing fell out. Both hands totally empty.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aldo",
+     "pos": [
+      -1,
+      1.6
+     ],
+     "action": "happy",
+     "face": "bram"
+    },
+    {
+     "id": "bram",
+     "pos": [
+      1,
+      1.6
+     ],
+     "action": "happy",
+     "face": "aldo"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "aldo",
+    "move": "push",
+    "target2": "bram"
+   },
+   "text": "CLEAN"
+  },
+  {
+   "line": "Then Juno shook hands with Bram's advisor.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "juno",
+     "pos": [
+      -0.6,
+      1.6
+     ],
+     "action": "give",
+     "face": "vex"
+    },
+    {
+     "id": "vex",
+     "pos": [
+      0.6,
+      1.6
+     ],
+     "action": "give",
+     "face": "juno"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "juno",
+    "move": "push",
+    "target2": "vex"
+   }
+  },
+  {
+   "line": "And a dagger fell right out of his sleeve.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "vex",
+     "pos": [
+      0.6,
+      1.6
+     ],
+     "action": "shock",
+     "face": "juno"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0.3,
+      2.2
+     ],
+     "lookY": 0.7,
+     "move": "push",
+     "zoom": 1.15
+    },
+    {
+     "shot": "close",
+     "target": "vex",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "dagger",
+     "pos": [
+      0.1,
+      2.3
+     ],
+     "rot": 0.4,
+     "scale": 2.2,
+     "y": 1.0,
+     "toY": 0.0
+    }
+   ],
+   "fx": [
+    "flash"
+   ],
+   "punch": [
+    "dagger"
+   ],
+   "text": "CAUGHT"
+  },
+  {
+   "line": "No way. He was secretly planning to start the war himself.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "vex",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "vex",
+    "move": "push"
+   },
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": "Bram threw him out, and the two kings made peace.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "vex",
+     "pos": [
+      0,
+      2
+     ],
+     "action": "run",
+     "to": [
+      0,
+      12
+     ]
+    },
+    {
+     "id": "aldo",
+     "pos": [
+      -1.4,
+      1
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "bram",
+     "pos": [
+      1.4,
+      1
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      3
+     ],
+     "lookY": 1.2,
+     "move": "pull",
+     "zoom": 1.2
+    },
+    {
+     "shot": "medium",
+     "target": "aldo",
+     "move": "push",
+     "target2": "bram"
+    }
+   ]
+  },
+  {
+   "line": "Here's why it works, bro. An open right hand means no weapon.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "juno",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "give"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "juno",
+    "move": "push"
+   },
+   "text": "NO DAGGER"
+  },
+  {
+   "line": "And shaking it loose checks the sleeve.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aldo",
+     "pos": [
+      -0.6,
+      1.6
+     ],
+     "action": "give",
+     "face": "bram"
+    },
+    {
+     "id": "bram",
+     "pos": [
+      0.6,
+      1.6
+     ],
+     "action": "give",
+     "face": "aldo"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "aldo",
+    "move": "push",
+    "target2": "bram"
+   }
+  },
+  {
+   "line": "King Aldo made Juno captain of the guard.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aldo",
+     "pos": [
+      -1.2,
+      1.4
+     ],
+     "action": "give",
+     "face": "juno"
+    },
+    {
+     "id": "juno",
+     "pos": [
+      1.2,
+      1.6
+     ],
+     "action": "cheer",
+     "face": "aldo"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "aldo",
+     "move": "push",
+     "target2": "juno"
+    },
+    {
+     "shot": "close",
+     "target": "juno",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "Because two kings almost started a war, and one handshake stopped it.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aldo",
+     "pos": [
+      -1.3,
+      1.4
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "juno",
+     "pos": [
+      0,
+      2
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "bram",
+     "pos": [
+      1.3,
+      1.4
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "juno",
+    "move": "pull",
+    "zoom": 1.4
+   }
+  }
+ ]
+}

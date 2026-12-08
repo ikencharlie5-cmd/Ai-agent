@@ -303,6 +303,38 @@ export const PROPS = {
     for (let i = 0; i < 16; i++) { const a = r(i) * Math.PI * 2, z = -0.3 + r(i + 40) * 0.55, y = 0.6 + Math.sin(a) * 0.18, x = Math.cos(a) * 0.19;
       m.sphere({ r: 0.025 + r(i + 80) * 0.02, seg: 6, rings: 4, scale: [1, 1, 1.3], pos: [x, y, z], color: '#1e1a18' }); }
   }),
+  horse: (v = 0) => model('horse' + v, (m) => {      // ~2.3 long, back y ~1.55, head toward +z. v0 brown, v1 white, v2 black
+    const c = ['#8a5a32', '#ece6da', '#2e2622'][v % 3], d = ['#3a2416', '#b8ab98', '#141110'][v % 3];
+    m.mat('plastic').sphere({ r: 0.5, seg: 12, rings: 8, scale: [0.85, 0.85, 1.75], pos: [0, 1.35, 0], color: c });
+    m.cyl({ h: 0.9, rTop: 0.2, rBot: 0.32, seg: 10, pos: [0, 1.85, 0.78], rot: [38, 0, 0], color: c });
+    m.sphere({ r: 0.24, seg: 10, rings: 7, scale: [0.8, 0.85, 1.7], pos: [0, 2.2, 1.18], rot: [30, 0, 0], color: c });
+    m.sphere({ r: 0.15, seg: 8, rings: 6, scale: [0.9, 0.8, 1.0], pos: [0, 2.0, 1.48], color: d });
+    for (const e of [-1, 1]) { m.sphere({ r: 0.05, seg: 6, rings: 4, pos: [e * 0.18, 2.28, 1.2], color: '#141110' });
+      m.cone({ h: 0.24, r: 0.07, seg: 6, pos: [e * 0.11, 2.52, 1.02], color: c }); }
+    m.box({ size: [0.09, 0.55, 0.95], pos: [0, 2.08, 0.72], rot: [38, 0, 0], color: d });
+    for (const [x, z] of [[0.24, 0.6], [-0.24, 0.6], [0.24, -0.6], [-0.24, -0.6]]) { m.cyl({ h: 1.0, r: 0.1, seg: 8, pos: [x, 0.55, z], color: c });
+      m.cyl({ h: 0.14, r: 0.12, seg: 8, pos: [x, 0.07, z], color: d }); }
+    m.cyl({ h: 0.8, rTop: 0.16, rBot: 0.06, seg: 8, pos: [0, 1.2, -0.95], rot: [-25, 0, 0], color: d });
+  }),
+  firewagon: () => model('firewagon', (m) => {       // old horse-drawn fire wagon, ~3.6 long, faces +z (hitch pole out front), brass tank + ladder + bell
+    m.mat('wood').box({ size: [1.6, 0.3, 3.2], pos: [0, 0.95, 0], color: '#c8282b' });
+    m.box({ size: [1.66, 0.12, 3.26], pos: [0, 1.12, 0], color: '#f2c230' });
+    m.mat('metal').cyl({ h: 1.3, r: 0.5, seg: 14, pos: [0, 1.75, -0.6], color: '#d9a640' });
+    m.sphere({ r: 0.3, seg: 10, rings: 6, scale: [1, 0.6, 1], pos: [0, 2.45, -0.6], color: '#e8b850' });
+    m.mat('wood').box({ size: [1.3, 0.5, 0.9], pos: [0, 1.4, 1.0], color: '#c8282b' });
+    for (const x of [-0.85, 0.85]) { m.box({ size: [0.06, 0.06, 3.3], pos: [x, 2.0, 0], color: '#a87a48' });
+      for (let i = 0; i < 7; i++) m.box({ size: [0.06, 0.06, 0.06], pos: [x, 2.0, -1.5 + i * 0.5], color: '#a87a48' }); }
+    m.mat('metal').sphere({ r: 0.16, seg: 8, rings: 5, scale: [1, 1.1, 1], pos: [0, 2.0, 1.0], color: '#f2c230' });
+    for (const x of [-0.92, 0.92]) for (const z of [-1.1, 1.1]) m.mat('wood').cyl({ h: 0.12, r: 0.55, seg: 12, pos: [x, 0.55, z], rot: [0, 0, 90], color: '#f2c230' });
+    m.mat('wood').box({ size: [0.1, 0.1, 1.8], pos: [0, 0.8, 2.4], color: '#5a3a22' });
+  }),
+  dagger: () => model('dagger', (m) => {            // small dagger lying along x, ~0.55 long (drop it with y + toY)
+    m.mat('metal').box({ size: [0.34, 0.025, 0.07], pos: [0.12, 0.03, 0], color: '#d8dde4' });
+    m.cone({ h: 0.1, r: 0.04, seg: 4, pos: [0.34, 0.03, 0], rot: [0, 0, -90], color: '#d8dde4' });
+    m.box({ size: [0.04, 0.04, 0.2], pos: [-0.06, 0.03, 0], color: '#f2c230' });
+    m.mat('wood').cyl({ h: 0.14, r: 0.025, seg: 6, pos: [-0.15, 0.03, 0], rot: [0, 0, 90], color: '#5a3a22' });
+    m.mat('metal').sphere({ r: 0.035, seg: 6, rings: 4, pos: [-0.23, 0.03, 0], color: '#f2c230' });
+  }),
   sidewalk: (v = 0) => model('sidewalk' + v, (m) => {   // concrete path 2.4 wide x 9.6 long along z, top y 0.12
     // v0 smooth new, v1 neat cut lines every 1.2 (no cracks), v2 smooth + jagged heat cracks, v3 wet & fresh (darker)
     m.mat('concrete').box({ size: [2.4, 0.12, 9.6], pos: [0, 0.06, 0], color: v === 3 ? '#9da3a8' : '#c9c6bf' });
