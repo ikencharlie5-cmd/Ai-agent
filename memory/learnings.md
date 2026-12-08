@@ -41,7 +41,9 @@ Delete lines that later data proves wrong.
   Lesson: ~60% stayed + 0 shares got ~4 test waves (~1.1K views) then the feed stopped. To break out we need ~70%+ stayed and some shares.
 - 020 at ~1.5h: 509 views (220 engaged), 46.5% stayed, avg 0:28, 7 likes, 0 shares/subs; 303/311 last-hour views from the Shorts feed, 4 from search.
   vs 019 at ~3h: 467 engaged, 59.3% stayed, avg 0:35, 18 likes. Same format, both on synth music; main difference = narrator (Laura vs Mike Mills).
-  2 videos now point the same way: male narrator holds ~13 points more. Still 1 vs 1, confirm with 022 (Jessica).
+  UPDATE ~16h (Dec 8 11:48): 020 FLAT since ~midnight at 673 engaged (more than 019's 633), 55.4% stayed (rose from 46%), avg 0:30, 28 likes, 0 shares.
+  So both plateaued at the same size (~650 engaged, 4 test waves). 019 kept people longer (61% / 1:00 avg vs 55% / 0:30) but reach was equal.
+  Narrator gap is smaller than it looked early (6 pts, not 13). Still leans male, not proven.
 - Voice (Charlie's ear, 2026-12-08): hyped settings (style 0.78, stability 0.26, speed 1.2 + tempo + 0.18s pauses) = "so AI".
   He picked eleven_v3 + Mike Mills Natural, calm settings, real pauses. "Ok so" openers = always bad. 028-030 are the first with it.
 - 019 at ~3h10m: 825 views, stayed 59.4% (50.4 -> 52.4 -> 57.3 -> 59.4: keeps rising as the feed finds its audience), 18 likes
