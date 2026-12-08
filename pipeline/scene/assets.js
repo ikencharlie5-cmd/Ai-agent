@@ -402,6 +402,48 @@ export const PROPS = {
     m.mat('fabric').box({ size: [0.7, 0.006, 0.95], pos: [0, 0.003, 0], color: '#fbfaf6' });
     for (let i = 0; i < 9; i++) m.box({ size: [0.6, 0.002, 0.012], pos: [0, 0.007, -0.38 + i * 0.09], color: '#8fb4e0' });
   }),
+  lifetower: (v = 0) => model('lifetower' + v, (m) => {  // lifeguard tower: 4 stilts, platform at y 3.65 (stand actors there), open front faces -z (the sea), red back + ladder on +z, ~5.8 tall.
+    // v0 tall wooden tower with red/white parasol roof, v1 = short wooden step stool (~0.6, the 'old way')
+    if (v === 1) { m.mat('wood').box({ size: [0.9, 0.5, 0.7], bevel: 0.04, pos: [0, 0.25, 0], color: '#c89a62' }); return; }
+    for (const [x, z] of [[-0.8, -0.8], [0.8, -0.8], [-0.8, 0.8], [0.8, 0.8]]) m.mat('wood').box({ size: [0.16, 3.6, 0.16], pos: [x, 1.8, z], rot: [z * -3, 0, x * 3], color: '#d8b07a' });
+    for (const y of [1.2, 2.4]) { m.box({ size: [1.8, 0.1, 0.08], pos: [0, y, -0.8], color: '#c89a62' }); m.box({ size: [0.08, 0.1, 1.8], pos: [-0.8, y, 0], color: '#c89a62' }); m.box({ size: [0.08, 0.1, 1.8], pos: [0.8, y, 0], color: '#c89a62' }); }
+    m.box({ size: [2.1, 0.14, 2.1], pos: [0, 3.58, 0], color: '#e8c48a' });
+    for (const x of [-1.0, 1.0]) m.box({ size: [0.08, 0.7, 2.1], pos: [x, 3.95, 0], color: '#f4f1ea' });
+    m.box({ size: [2.1, 0.12, 0.08], pos: [0, 4.05, -1.02], color: '#f4f1ea' });
+    for (let i = 0; i < 7; i++) m.box({ size: [0.7, 0.06, 0.12], pos: [0, 0.35 + i * 0.5, 1.2 + i * 0.12], color: '#c89a62' });
+    for (const x of [-0.38, 0.38]) m.box({ size: [0.07, 3.7, 0.07], pos: [x, 1.85, 1.55], rot: [-8, 0, 0], color: '#b8864e' });
+    m.mat('wood').cyl({ h: 1.8, r: 0.05, seg: 6, pos: [0.7, 4.5, -0.7], color: '#f4f1ea' });
+    m.mat('fabric').cone({ h: 0.7, r: 1.35, seg: 8, pos: [0.7, 5.5, -0.7], color: '#d8262b' });
+    m.cone({ h: 0.35, r: 0.7, seg: 8, pos: [0.7, 5.72, -0.7], color: '#ffffff' });
+    m.box({ size: [1.4, 0.32, 0.05], pos: [0, 3.95, 1.07], color: '#d8262b' });
+  }),
+  parasol: (v = 0) => model('parasol' + v, (m) => {      // beach umbrella ~2.4 tall + towel; v = colour
+    const c = ['#2f8fd8', '#f2b81c', '#3aa06a', '#e2558a'][v % 4];
+    m.mat('wood').cyl({ h: 2.3, r: 0.04, seg: 6, pos: [0, 1.15, 0], color: '#f4f1ea' });
+    m.mat('fabric').cone({ h: 0.6, r: 1.2, seg: 10, pos: [0, 2.35, 0], color: c });
+    m.sphere({ r: 0.06, seg: 6, rings: 4, pos: [0, 2.68, 0], color: '#ffffff' });
+    m.box({ size: [0.8, 0.02, 1.7], pos: [0.5, 0.02, 0.6], color: ['#ffffff', '#e2558a', '#2f8fd8', '#f2b81c'][v % 4] });
+  }),
+  belltower: (v = 0) => model('belltower' + v, (m) => {  // tall stone bell tower ~14 tall, open belfry at y 10.5-12.5 with a big bronze bell (centre y ~11.4); door faces +z.
+    // v0 = with bell up top, v1 = empty belfry
+    m.mat('stone').box({ size: [3.2, 10.4, 3.2], pos: [0, 5.2, 0], color: '#b8ad9a' });
+    m.box({ size: [3.5, 0.4, 3.5], pos: [0, 0.2, 0], color: '#9a8f7c' });
+    m.box({ size: [3.5, 0.3, 3.5], pos: [0, 10.4, 0], color: '#9a8f7c' });
+    for (const [x, z] of [[-1.4, -1.4], [1.4, -1.4], [-1.4, 1.4], [1.4, 1.4]]) m.box({ size: [0.5, 2.4, 0.5], pos: [x, 11.7, z], color: '#b8ad9a' });
+    m.box({ size: [3.5, 0.4, 3.5], pos: [0, 13.0, 0], color: '#9a8f7c' });
+    m.mat('plastic').cone({ h: 2.6, r: 2.5, seg: 4, pos: [0, 14.5, 0], rot: [0, 45, 0], color: '#3a5a7a' });
+    m.mat('wood').box({ size: [1.1, 1.9, 0.1], pos: [0, 0.95, 1.62], color: '#5a3a22' });
+    for (const y of [4, 7.2]) m.mat('glass').box({ size: [0.5, 1.0, 0.06], pos: [0, y, 1.62], color: '#2a2a36' });
+    if (v === 0) { m.mat('metal').cyl({ h: 1.2, rTop: 0.45, rBot: 0.85, seg: 16, pos: [0, 11.6, 0], color: '#d4a23a' });
+      m.cyl({ h: 0.12, r: 0.9, seg: 16, pos: [0, 11.0, 0], color: '#b8862a' }); m.sphere({ r: 0.14, seg: 8, rings: 5, pos: [0, 10.85, 0], color: '#5a4a3a' });
+      m.mat('wood').box({ size: [2.8, 0.18, 0.2], pos: [0, 12.3, 0], color: '#5a3a22' }); }
+  }),
+  bigbell: () => model('bigbell', (m) => {             // big bronze bell on the ground (~1.8 tall), sits in a low wooden cradle
+    m.mat('wood').box({ size: [2.2, 0.3, 0.3], pos: [0, 0.15, 0.5], color: '#5a3a22' }); m.box({ size: [2.2, 0.3, 0.3], pos: [0, 0.15, -0.5], color: '#5a3a22' });
+    m.mat('metal').cyl({ h: 1.5, rTop: 0.55, rBot: 1.0, seg: 16, pos: [0, 1.05, 0], color: '#d4a23a' });
+    m.sphere({ r: 0.55, seg: 14, rings: 6, scale: [1, 0.5, 1], pos: [0, 1.8, 0], color: '#d4a23a' });
+    m.cyl({ h: 0.14, r: 1.05, seg: 16, pos: [0, 0.35, 0], color: '#b8862a' });
+  }),
   eraser: () => model('eraser', (m) => {            // pink rubber eraser block ~0.3 long
     m.mat('rubber').box({ size: [0.3, 0.1, 0.15], bevel: 0.03, pos: [0, 0.05, 0], color: '#f08aa0' });
   }),

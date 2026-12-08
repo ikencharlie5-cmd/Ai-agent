@@ -1,0 +1,1576 @@
+{
+ "slug": "033-the-bell-tower",
+ "title": "Why Are Bells Hung So High?",
+ "hook": "1 BELL SAVED A VALLEY",
+ "description": "The town bell used to sit right in the square, and the houses and trees swallowed the sound. Rosa hauled two tons of bronze to the top of the tallest tower. The mayor asked if it was for the birds.",
+ "moral": "Up high, sound travels.",
+ "narrator": "Mike Mills - Natural",
+ "look": "cartoon",
+ "tags": [
+  "bells",
+  "bell tower",
+  "history"
+ ],
+ "thumb": {
+  "scene": 16,
+  "shot": 1,
+  "text": "WHY SO HIGH?"
+ },
+ "cast": {
+  "rosa": {
+   "skin": "#c98e62",
+   "shirt": "#f4f1ea",
+   "jacket": "#8a4a2a",
+   "pants": "#3a3a40",
+   "hairStyle": "bun",
+   "hair": "#1e1a16",
+   "height": 0.98
+  },
+  "mayor": {
+   "skin": "#f2c9a0",
+   "shirt": "#f4f1ea",
+   "jacket": "#4a2a6a",
+   "pants": "#2d2f3a",
+   "hairStyle": "bald",
+   "hair": "#8a8a8a",
+   "beard": "#8a8a8a",
+   "height": 1.12
+  },
+  "v1": {
+   "skin": "#a86e4a",
+   "shirt": "#3d7dd6",
+   "pants": "#2f3b52",
+   "hairStyle": "cap",
+   "capColor": "#c8a060",
+   "hair": "#1e1a16"
+  },
+  "v2": {
+   "skin": "#f2c9a0",
+   "shirt": "#e2558a",
+   "dress": "#6b4a8a",
+   "hairStyle": "long",
+   "hair": "#c2552a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "One bell saved a whole sleeping valley.",
+   "set": "village",
+   "time": "storm",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      0.55,
+      -6.9
+     ],
+     "action": "shock",
+     "y": 10.6
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -8
+     ],
+     "move": "crash",
+     "lookY": 7,
+     "zoom": 1.3,
+     "angle": 20
+    },
+    {
+     "shot": "close",
+     "target": "rosa",
+     "move": "shake",
+     "angle": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "belltower",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ]
+  },
+  {
+   "line": "And it's why bells hang way up in towers.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -8
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "belltower",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ]
+  },
+  {
+   "line": "Back then, the town bell sat right in the square.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "lookY": 1.2,
+    "zoom": 0.5,
+    "angle": 30
+   },
+   "props": [
+    {
+     "type": "bigbell",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ]
+  },
+  {
+   "line": "You'd ring it, and only the people nearby would hear it.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -1.6,
+      0.8
+     ],
+     "action": "talk"
+    },
+    {
+     "id": "v1",
+     "pos": [
+      3,
+      3
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "rosa",
+     "move": "push",
+     "target2": "v1"
+    }
+   ],
+   "props": [
+    {
+     "type": "bigbell",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ]
+  },
+  {
+   "line": "The houses and trees just swallowed the sound.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "v2",
+     "pos": [
+      -8,
+      8
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "v2",
+     "move": "push"
+    },
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "pan",
+     "lookY": 1.5,
+     "zoom": 1.2,
+     "angle": 150
+    }
+   ],
+   "props": [
+    {
+     "type": "bigbell",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ]
+  },
+  {
+   "line": "Rosa, the town's bell maker, had an idea.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      0,
+      1.6
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "rosa",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "rosa",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "bigbell",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Hang the bell at the top of the tallest tower.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      0,
+      -3
+     ],
+     "action": "point",
+     "yaw": 3.1416
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -8
+    ],
+    "move": "rise",
+    "lookY": 7,
+    "zoom": 1.4,
+    "angle": 20
+   },
+   "props": [
+    {
+     "type": "belltower",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 1
+    },
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ]
+  },
+  {
+   "line": "So she hauled two tons of bronze all the way up there.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      0.55,
+      -6.9
+     ],
+     "action": "cheer",
+     "y": 10.6
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "at": [
+      0,
+      -8
+     ],
+     "move": "push",
+     "lookY": 11.4,
+     "zoom": 1.2,
+     "angle": 20
+    },
+    {
+     "shot": "close",
+     "target": "rosa",
+     "move": "push",
+     "angle": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "belltower",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "The mayor just laughed.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mayor",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "mayor",
+    "move": "crash"
+   },
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ]
+  },
+  {
+   "line": "A bell in the sky? Who's it for, the birds?",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mayor",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "mayor",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ],
+   "voice": "Wyman"
+  },
+  {
+   "line": "The whole town called it the bird bell.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "v1",
+     "pos": [
+      -3,
+      1
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "rosa",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "v2",
+     "pos": [
+      3,
+      1
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "rosa",
+    "move": "pan",
+    "zoom": 1.6
+   },
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ]
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "rosa",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "One spring night, a huge storm hit the mountains.",
+   "set": "village",
+   "time": "storm",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -8
+    ],
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "belltower",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ]
+  },
+  {
+   "line": "And the river started rising. Fast.",
+   "set": "village",
+   "time": "storm",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     4
+    ],
+    "move": "push",
+    "lookY": 0.5,
+    "zoom": 0.6,
+    "angle": 30
+   },
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    },
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ],
+     "scale": 6,
+     "y": -0.4,
+     "toY": 0.35
+    }
+   ],
+   "punch": [
+    "fast"
+   ]
+  },
+  {
+   "line": "And the whole valley was fast asleep.",
+   "set": "village",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -7,
+     -2
+    ],
+    "move": "push",
+    "lookY": 1.5,
+    "zoom": 0.6,
+    "angle": 40
+   },
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ]
+  },
+  {
+   "line": "So Rosa climbed the tower, and rang that bell as hard as she could.",
+   "set": "village",
+   "time": "storm",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      0.55,
+      -6.9
+     ],
+     "action": "angry",
+     "y": 10.6
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -8
+     ],
+     "move": "rise",
+     "lookY": 7,
+     "zoom": 1.3,
+     "angle": 20
+    },
+    {
+     "shot": "close",
+     "target": "rosa",
+     "move": "shake",
+     "angle": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "belltower",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 0
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "punch": [
+    "rang"
+   ]
+  },
+  {
+   "line": "Up there, nothing blocked the sound.",
+   "set": "village",
+   "time": "storm",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0,
+     -8
+    ],
+    "move": "shake",
+    "lookY": 11.4,
+    "zoom": 1.3,
+    "angle": 340
+   },
+   "props": [
+    {
+     "type": "belltower",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "It rolled over every roof, all the way down the valley.",
+   "set": "village",
+   "time": "storm",
+   "actors": [],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     -4
+    ],
+    "move": "pull"
+   },
+   "props": [
+    {
+     "type": "belltower",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ]
+  },
+  {
+   "line": "Everyone woke up and ran for the hills.",
+   "set": "village",
+   "time": "storm",
+   "actors": [
+    {
+     "id": "v1",
+     "pos": [
+      -2,
+      2
+     ],
+     "action": "run",
+     "to": [
+      -6,
+      8
+     ]
+    },
+    {
+     "id": "v2",
+     "pos": [
+      2,
+      3
+     ],
+     "action": "run",
+     "to": [
+      5,
+      9
+     ]
+    },
+    {
+     "id": "mayor",
+     "pos": [
+      0,
+      1
+     ],
+     "action": "run",
+     "to": [
+      0,
+      9
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     4
+    ],
+    "move": "pan",
+    "lookY": 1,
+    "zoom": 0.6,
+    "angle": 20
+   },
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "By morning, the town was underwater. But every single person was safe.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "v1",
+     "pos": [
+      -2,
+      10
+     ],
+     "action": "happy",
+     "y": 0.45
+    },
+    {
+     "id": "mayor",
+     "pos": [
+      0,
+      10.5
+     ],
+     "action": "sad",
+     "y": 0.45
+    },
+    {
+     "id": "v2",
+     "pos": [
+      2,
+      10
+     ],
+     "action": "happy",
+     "y": 0.45
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -4
+     ],
+     "move": "push",
+     "lookY": 2,
+     "zoom": 1.4,
+     "angle": 20,
+     "dur": 1.3
+    },
+    {
+     "shot": "medium",
+     "target": "mayor",
+     "move": "push",
+     "zoom": 1.4
+    }
+   ],
+   "props": [
+    {
+     "type": "belltower",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    },
+    {
+     "type": "river",
+     "pos": [
+      0,
+      0
+     ],
+     "scale": 6,
+     "y": 0.4,
+     "toY": 0.4
+    }
+   ]
+  },
+  {
+   "line": "Here's why it works. Down low, walls and trees soak up the sound.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "lookY": 1.5,
+    "zoom": 0.6,
+    "angle": 30
+   },
+   "props": [
+    {
+     "type": "bigbell",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ]
+  },
+  {
+   "line": "Up high, nothing's in the way, so it travels for miles.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -8
+    ],
+    "move": "pull"
+   },
+   "props": [
+    {
+     "type": "belltower",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ]
+  },
+  {
+   "line": "The mayor never laughed at the bird bell again.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mayor",
+     "pos": [
+      -1.3,
+      0.4
+     ],
+     "action": "give",
+     "face": "rosa"
+    },
+    {
+     "id": "rosa",
+     "pos": [
+      1.3,
+      0.6
+     ],
+     "action": "cheer",
+     "face": "mayor"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "mayor",
+     "move": "push",
+     "target2": "rosa"
+    },
+    {
+     "shot": "close",
+     "target": "rosa",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "Because one bell saved a whole sleeping valley.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      0.55,
+      -6.9
+     ],
+     "action": "happy",
+     "y": 10.6
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -8
+    ],
+    "move": "pull",
+    "lookY": 7,
+    "zoom": 1.5,
+    "angle": 20
+   },
+   "props": [
+    {
+     "type": "belltower",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "house",
+     "pos": [
+      -7,
+      -2
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      7,
+      -1
+     ],
+     "rot": -0.4
+    },
+    {
+     "type": "house",
+     "pos": [
+      -5,
+      6
+     ],
+     "rot": 2.6
+    },
+    {
+     "type": "house",
+     "pos": [
+      6,
+      7
+     ],
+     "rot": -2.6
+    }
+   ]
+  }
+ ]
+}

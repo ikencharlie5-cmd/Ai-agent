@@ -4,11 +4,11 @@
 import * as THREE from 'three';
 
 const CW = 400, CH = 600, PX = 200;          // canvas px; 200px = 1 world unit → card is 2 × 3 units, feet at the bottom
-const INK = '#1b1b22', LW = 7;
+const INK = '#1b1b22', LW = 7, SS = 2;
 
 export function makeCartoon(look = {}) {
   const L = { skin: '#f2c9a0', shirt: '#4a90e2', pants: '#2f3b52', hair: '#3b2a1e', shoes: '#2a2a2e', eyes: '#2a1d16', hairStyle: 'short', height: 1, ...look };
-  const canvas = document.createElement('canvas'); canvas.width = CW; canvas.height = CH;
+  const canvas = document.createElement('canvas'); canvas.width = CW * SS; canvas.height = CH * SS; // drawn at SS× for crisp close-ups at full res
   const tex = new THREE.CanvasTexture(canvas); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
   const mat = new THREE.MeshBasicMaterial({ map: tex, transparent: true, alphaTest: 0.5, side: THREE.DoubleSide });
   const card = new THREE.Mesh(new THREE.PlaneGeometry(CW / PX, CH / PX), mat);
@@ -17,7 +17,7 @@ export function makeCartoon(look = {}) {
   const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.45 * L.height, 20),
     new THREE.MeshBasicMaterial({ color: '#000', transparent: true, opacity: 0.28, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -16 }));
   shadow.rotation.x = -Math.PI / 2; shadow.position.y = 0.03; shadow.scale.set(1, 0.6, 1); root.add(shadow);
-  root.userData = { is2d: true, headH: ((285 - 12) / PX) * L.height, spin, mat, draw: (st) => { drawCharacter(canvas.getContext('2d'), L, st); tex.needsUpdate = true; } };
+  root.userData = { is2d: true, headH: ((285 - 12) / PX) * L.height, spin, mat, draw: (st) => { const g = canvas.getContext('2d'); g.setTransform(SS, 0, 0, SS, 0, 0); drawCharacter(g, L, st); tex.needsUpdate = true; } };
   return root;
 }
 

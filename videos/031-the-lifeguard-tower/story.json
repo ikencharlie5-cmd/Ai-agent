@@ -1,0 +1,1715 @@
+{
+ "slug": "031-the-lifeguard-tower",
+ "title": "Why Do Lifeguards Sit So High?",
+ "hook": "THIS CHAIR SAVED A KID",
+ "description": "Lifeguards used to stand on the sand, at eye level, and from down there you can't see past the first wave. June built a wooden chair taller than a house. Her boss called it a throne.",
+ "moral": "Higher = see farther.",
+ "narrator": "Mike Mills - Natural",
+ "look": "cartoon",
+ "tags": [
+  "lifeguard",
+  "beach",
+  "history"
+ ],
+ "thumb": {
+  "scene": 16,
+  "shot": 0,
+  "text": "WHY SO HIGH?"
+ },
+ "cast": {
+  "june": {
+   "skin": "#c98e62",
+   "shirt": "#d8262b",
+   "pants": "#d8262b",
+   "hairStyle": "long",
+   "hair": "#2a1a10",
+   "height": 0.95
+  },
+  "boss": {
+   "skin": "#f2c9a0",
+   "shirt": "#f2b81c",
+   "pants": "#2f5a8a",
+   "hairStyle": "cap",
+   "capColor": "#f4f1ea",
+   "hair": "#9a9a9a",
+   "beard": "#9a9a9a",
+   "glasses": true,
+   "height": 1.12
+  },
+  "kid": {
+   "skin": "#f2c9a0",
+   "shirt": "#3aa06a",
+   "pants": "#3aa06a",
+   "hairStyle": "short",
+   "hair": "#7a4a2a",
+   "height": 0.75
+  },
+  "p1": {
+   "skin": "#a86e4a",
+   "shirt": "#2f8fd8",
+   "pants": "#2f3b52",
+   "hairStyle": "short",
+   "hair": "#1e1a16"
+  },
+  "p2": {
+   "skin": "#f2c9a0",
+   "shirt": "#e2558a",
+   "dress": "#e2558a",
+   "hairStyle": "bun",
+   "hair": "#c2552a"
+  },
+  "p3": {
+   "skin": "#d9a77e",
+   "shirt": "#ffffff",
+   "pants": "#f2b81c",
+   "hairStyle": "cap",
+   "capColor": "#2f8fd8",
+   "hair": "#5a3a1a",
+   "height": 0.85
+  },
+  "p4": {
+   "skin": "#8a5a3a",
+   "shirt": "#3aa06a",
+   "pants": "#2f3b52",
+   "hairStyle": "bald",
+   "hair": "#1e1a16",
+   "beard": "#1e1a16"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This giant chair saved a kid's life.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      0,
+      -4
+     ],
+     "action": "point",
+     "y": 3.65,
+     "yaw": 3.1416
+    },
+    {
+     "id": "kid",
+     "pos": [
+      3,
+      -20
+     ],
+     "action": "wave",
+     "y": -0.2
+    }
+   ],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      0,
+      -4
+     ],
+     "move": "crash",
+     "lookY": 3,
+     "zoom": 1.5,
+     "angle": 20
+    },
+    {
+     "shot": "close",
+     "target": "june",
+     "move": "push",
+     "angle": 200
+    }
+   ],
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "And it's why lifeguards sit way up high.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "p1",
+     "pos": [
+      -3.5,
+      0.5
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      2.8,
+      1.5
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      -1.2,
+      3
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p4",
+     "pos": [
+      5,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -4
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "Back then, lifeguards just stood on the sand.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      0,
+      -4
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p1",
+     "pos": [
+      -3.5,
+      0.5
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      2.8,
+      1.5
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      -1.2,
+      3
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p4",
+     "pos": [
+      5,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "june",
+    "move": "push",
+    "zoom": 1.3
+   },
+   "props": [
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "lifetower",
+     "pos": [
+      1.2,
+      -4.2
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "Eye level. Same as every sunbather on the beach.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      0,
+      -4
+     ],
+     "action": "think"
+    },
+    {
+     "id": "p1",
+     "pos": [
+      -3.5,
+      0.5
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      2.8,
+      1.5
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      -1.2,
+      3
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p4",
+     "pos": [
+      5,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "move": "pan",
+    "lookY": 1.2,
+    "zoom": 0.8,
+    "angle": 20
+   },
+   "props": [
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "And from down there, you can't see past the first wave.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      0,
+      -4
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "low",
+    "at": [
+     0,
+     -16
+    ],
+    "move": "push",
+    "lookY": 1.0,
+    "zoom": 1.4,
+    "angle": 10
+   },
+   "props": [
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "June, the youngest lifeguard on the beach, had an idea.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      0,
+      -4
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "june",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "june",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "She built a wooden chair taller than a house.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      0,
+      -4
+     ],
+     "action": "cheer",
+     "y": 3.65
+    }
+   ],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      0,
+      -4
+     ],
+     "move": "rise",
+     "lookY": 3,
+     "zoom": 1.6,
+     "angle": 30
+    },
+    {
+     "shot": "close",
+     "target": "june",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "From up there, you could see the whole ocean.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      0,
+      -4
+     ],
+     "action": "happy",
+     "y": 3.65,
+     "yaw": 3.1416
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -30
+    ],
+    "move": "push",
+    "lookY": 0.3,
+    "y": 4,
+    "zoom": 1.4,
+    "angle": 0
+   },
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Her boss just laughed.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "boss",
+    "move": "crash"
+   },
+   "props": [
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "It's a beach, June, not a throne.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "boss",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    }
+   ],
+   "voice": "Wyman"
+  },
+  {
+   "line": "The whole beach called it the Queen's Chair.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      0,
+      -4
+     ],
+     "action": "sad",
+     "y": 3.65
+    },
+    {
+     "id": "p1",
+     "pos": [
+      -3.5,
+      0.5
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      2.8,
+      1.5
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      -1.2,
+      3
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "p4",
+     "pos": [
+      5,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -2
+    ],
+    "move": "pan",
+    "lookY": 2,
+    "zoom": 0.9,
+    "angle": 20
+   },
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      0,
+      -4
+     ],
+     "action": "think",
+     "y": 3.65
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "june",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "One hot afternoon, the beach was packed.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "p1",
+     "pos": [
+      -3.5,
+      0.5
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      2.8,
+      1.5
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      -1.2,
+      3
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "p4",
+     "pos": [
+      5,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     -2
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "And way out past the waves, a little kid got pulled out to sea.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "kid",
+     "pos": [
+      3,
+      -20
+     ],
+     "action": "shock",
+     "y": -0.2
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      3,
+      -20
+     ],
+     "move": "push",
+     "lookY": 1.2,
+     "zoom": 0.35,
+     "angle": 15
+    },
+    {
+     "shot": "close",
+     "at": [
+      3,
+      -20
+     ],
+     "move": "crash",
+     "lookY": 0.75,
+     "zoom": 1.0,
+     "angle": 10
+    }
+   ]
+  },
+  {
+   "line": "Nobody on the sand saw him. Not one person.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "p1",
+     "pos": [
+      -3.5,
+      0.5
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      2.8,
+      1.5
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      -1.2,
+      3
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "p4",
+     "pos": [
+      5,
+      0
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "boss",
+     "move": "pan",
+     "zoom": 1.5
+    },
+    {
+     "shot": "low",
+     "at": [
+      0,
+      0
+     ],
+     "move": "push",
+     "lookY": 1,
+     "zoom": 1.0,
+     "angle": 190
+    }
+   ],
+   "props": [
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "But June, way up in her chair, saw one tiny hand.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      0,
+      -4
+     ],
+     "action": "shock",
+     "y": 3.65,
+     "yaw": 3.1416
+    },
+    {
+     "id": "kid",
+     "pos": [
+      3,
+      -20
+     ],
+     "action": "shock",
+     "y": -0.2
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "june",
+     "move": "crash",
+     "angle": 200
+    },
+    {
+     "shot": "close",
+     "at": [
+      3,
+      -20
+     ],
+     "move": "crash",
+     "lookY": 0.75,
+     "zoom": 1.0,
+     "angle": 10
+    }
+   ],
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    }
+   ],
+   "punch": [
+    "hand"
+   ]
+  },
+  {
+   "line": "She jumped down and sprinted straight into the water.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      0,
+      -6
+     ],
+     "action": "run",
+     "to": [
+      2,
+      -14
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     1,
+     -10
+    ],
+    "move": "pan",
+    "lookY": 1,
+    "zoom": 0.6,
+    "angle": 25
+   },
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "And she pulled him out. Just in time.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      -0.8,
+      -13
+     ],
+     "action": "hug",
+     "face": "kid"
+    },
+    {
+     "id": "kid",
+     "pos": [
+      0.8,
+      -13
+     ],
+     "action": "cry",
+     "face": "june"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "june",
+    "move": "push",
+    "target2": "kid",
+    "zoom": 1.1
+   },
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Here's why it works. The higher you sit, the farther you see.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      0,
+      -4
+     ],
+     "action": "point",
+     "y": 3.65,
+     "yaw": 3.1416
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -4
+     ],
+     "move": "crane",
+     "lookY": 3,
+     "zoom": 0.9,
+     "angle": 25
+    },
+    {
+     "shot": "aerial",
+     "at": [
+      0,
+      -12
+     ],
+     "move": "push",
+     "zoom": 0.5,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Up high, the waves can't hide anything from you.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "kid",
+     "pos": [
+      -1.5,
+      -18
+     ],
+     "action": "wave",
+     "y": -0.2
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -1.5,
+     -18
+    ],
+    "move": "push",
+    "lookY": 0.6,
+    "y": 3,
+    "zoom": 0.6,
+    "angle": 0
+   },
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    }
+   ]
+  },
+  {
+   "line": "So her boss put a tall chair on every beach in town.",
+   "set": "beach",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     -4
+    ],
+    "move": "pull"
+   },
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    },
+    {
+     "type": "lifetower",
+     "pos": [
+      -16,
+      -5
+     ]
+    },
+    {
+     "type": "lifetower",
+     "pos": [
+      16,
+      -5
+     ]
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "And June got the best seat on the beach. Forever.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      0,
+      -4
+     ],
+     "action": "cheer",
+     "y": 3.65
+    },
+    {
+     "id": "boss",
+     "pos": [
+      3,
+      0
+     ],
+     "action": "give",
+     "face": "june"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "boss",
+     "move": "push",
+     "target2": "june",
+     "zoom": 1.2
+    },
+    {
+     "shot": "close",
+     "target": "june",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    }
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "All because this giant chair saved a kid's life.",
+   "set": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      0,
+      -4
+     ],
+     "action": "happy",
+     "y": 3.65
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -4
+    ],
+    "move": "pull",
+    "lookY": 3,
+    "zoom": 1.3,
+    "angle": 30
+   },
+   "props": [
+    {
+     "type": "lifetower",
+     "pos": [
+      0,
+      -4
+     ]
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -4.5,
+      1
+     ],
+     "variant": 0
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      4,
+      2.5
+     ],
+     "variant": 1
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -2,
+      5
+     ],
+     "variant": 2
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      6,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "parasol",
+     "pos": [
+      -6.5,
+      -2.5
+     ],
+     "variant": 1
+    }
+   ]
+  }
+ ]
+}

@@ -32,9 +32,9 @@ rt.depthTexture = new THREE.DepthTexture(LW, LH);
 let TOON = false, CARTOON = false; // cartoon = toon world + flat drawn 2D characters
 const postScene = new THREE.Scene(), postCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
 const postMat = new THREE.ShaderMaterial({
-  uniforms: { toon: { value: 0 }, dtex: { value: rt.depthTexture }, texel: { value: new THREE.Vector2(1 / LW, 1 / LH) }, tex: { value: rt.texture }, levels: { value: COLOR_LEVELS }, warm: { value: 0 }, mono: { value: 0 }, tint: { value: new THREE.Vector3(0, 0, 0) }, inkFade: { value: new THREE.Vector2(590, 600) } },
+  uniforms: { toon: { value: 0 }, dtex: { value: rt.depthTexture }, texel: { value: new THREE.Vector2(1 / LW, 1 / LH) }, tex: { value: rt.texture }, levels: { value: COLOR_LEVELS }, warm: { value: 0 }, mono: { value: 0 }, tint: { value: new THREE.Vector3(0, 0, 0) }, inkFade: { value: new THREE.Vector2(590, 600) }, inkW: { value: 1.5 }, glow: { value: 0 } },
   vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
-  fragmentShader: `uniform sampler2D tex, dtex; uniform float levels, warm, mono, toon; uniform vec2 texel; uniform vec3 tint; uniform vec2 inkFade; varying vec2 vUv;
+  fragmentShader: `uniform sampler2D tex, dtex; uniform float levels, warm, mono, toon; uniform vec2 texel; uniform vec3 tint; uniform vec2 inkFade; uniform float inkW, glow; varying vec2 vUv;
     float lin(vec2 uv){ float z = texture2D(dtex, uv).r; return 0.3 * 1200.0 / (1200.0 - z * (1200.0 - 0.3)); }
     float bayer(vec2 p){ int x = int(mod(p.x, 4.0)), y = int(mod(p.y, 4.0));
       float m[16] = float[16](0.,8.,2.,10.,12.,4.,14.,6.,3.,11.,1.,9.,15.,7.,13.,5.); return m[y*4+x] / 16.0 - 0.5; }
@@ -46,10 +46,18 @@ const postMat = new THREE.ShaderMaterial({
       if (toon > 0.5) {
         // ink outlines where depth jumps (relative, so far scenery gets lines too), then punchier colour
         float d0 = lin(vUv), e = 0.0;
-        for (int k = 0; k < 4; k++) { vec2 o = 1.5 * (k == 0 ? vec2(texel.x, 0.) : k == 1 ? vec2(-texel.x, 0.) : k == 2 ? vec2(0., texel.y) : vec2(0., -texel.y));
+        for (int k = 0; k < 4; k++) { vec2 o = inkW * (k == 0 ? vec2(texel.x, 0.) : k == 1 ? vec2(-texel.x, 0.) : k == 2 ? vec2(0., texel.y) : vec2(0., -texel.y));
           e = max(e, abs(lin(vUv + o) - d0) / d0); }
         float ink = smoothstep(0.05, 0.22, e) * (1.0 - smoothstep(inkFade.x, inkFade.y, d0)); // far lines fade out (fog: with the fog)
-        float l = dot(c, vec3(0.3, 0.59, 0.11)); c = mix(vec3(l), c, 1.45); c = (c - 0.5) * 1.1 + 0.55;
+        // soft bloom: bright parts (fire, lamps, sun on white) bleed a little light around them
+        vec3 b = vec3(0.0);
+        for (int k = 0; k < 12; k++) { float a = float(k) * 0.5236; for (int r = 1; r <= 2; r++) {
+          vec3 sm = toSRGB(max(texture2D(tex, vUv + vec2(cos(a), sin(a)) * texel * 7.0 * float(r) * inkW / 1.5).rgb, 0.0));
+          float sl = dot(sm, vec3(0.3, 0.59, 0.11)); b += sm * max(sl - 0.86, 0.0); } }
+        c += glow * b / 24.0 * 3.0;
+        float l = dot(c, vec3(0.3, 0.59, 0.11)); c = mix(vec3(l), c, 1.32); c = (c - 0.5) * 1.08 + 0.535;
+        // split tone: cool shadows, warm highlights (film look)
+        c += mix(vec3(-0.008, 0.0, 0.02), vec3(0.012, 0.006, -0.01), smoothstep(0.15, 0.85, l));
         c = mix(c, c * 0.18 + vec3(0.03, 0.02, 0.05), ink);
       } else
       c = floor(c * (levels - 1.0) + 0.5 + bayer(gl_FragCoord.xy)) / (levels - 1.0);
@@ -235,6 +243,9 @@ function terrain(color, r, room, texKind, road, water) {
       if (water && z < -12) y = Math.min(y, -0.4);                                // beach: the sea floor stays under the water
       pos.setY(i, Math.max(0, y)); }
     c.copy(base).multiplyScalar(0.9 + (Math.sin(x * 1.3) * Math.cos(z * 1.7) + 1) * 0.06 + r() * 0.04);
+    if (TOON && !room) { // big soft meadow patches: lighter/yellower and darker/bluer areas, so the ground isn't one flat colour
+      const k = Math.sin(x * 0.19 + 1.3) * Math.cos(z * 0.16 - 0.7) * 0.7 + Math.sin((x - z) * 0.31 + 2.1) * 0.3;
+      c.offsetHSL(k * 0.018, -Math.abs(k) * 0.04, k * 0.045); }
     cols.push(c.r, c.g, c.b);
   }
   geo.setAttribute('color', new THREE.Float32BufferAttribute(cols, 3));
@@ -245,7 +256,7 @@ function terrain(color, r, room, texKind, road, water) {
 
 // Footprint radius of each prop (at scale 1), so scattered scenery never overlaps.
 const FOOT = { house: 2.8, building: 4, tower: 4.8, castle: 9, mountain: 1, tree: 1.1, pine: 1.4, bush: 0.7, rock: 0.7,
-  bench: 1.1, lamp: 0.4, lighthouse: 2.8, ship: 3, lens: 0.8, firetower: 2.3, carriage: 2, sack: 0.4, bridge: 13, river: 4.5, spiral: 2.4, barn: 4.2, bucket: 0.3, oven: 1.7, loaf: 0.4, ring: 0.3, goblet: 0.15, sheep: 0.5, sidewalk: 1.3, chest: 0.6, chimney: 0.6, smoke: 0.3, fireplace: 1.4, hull: 2, siegetower: 1.6, sign: 0.4, dog: 0.5, horse: 1.1, firewagon: 1.8, bus: 3.2, glow: 0.3, hydrant: 0.4, train: 4, tracks: 13, pencil: 0.1, eraser: 0.1, paper: 0.1, bell: 0.8, basin: 0.4, pebbles: 0.3, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
+  bench: 1.1, lamp: 0.4, lighthouse: 2.8, ship: 3, lens: 0.8, firetower: 2.3, carriage: 2, sack: 0.4, bridge: 13, river: 4.5, spiral: 2.4, barn: 4.2, bucket: 0.3, oven: 1.7, loaf: 0.4, ring: 0.3, goblet: 0.15, sheep: 0.5, sidewalk: 1.3, chest: 0.6, chimney: 0.6, smoke: 0.3, fireplace: 1.4, hull: 2, siegetower: 1.6, sign: 0.4, dog: 0.5, horse: 1.1, firewagon: 1.8, bus: 3.2, glow: 0.3, hydrant: 0.4, train: 4, tracks: 13, pencil: 0.1, eraser: 0.1, paper: 0.1, lifetower: 1.5, parasol: 1, belltower: 2.4, bigbell: 1.1, bell: 0.8, basin: 0.4, pebbles: 0.3, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
 let taken = [], bobbers = [], movers = []; // bobbers: props that bounce (pr.bob), e.g. a dancing bridge
 // Is there room for a prop of radius rad at x,z? Mountains may overlap each other a little (ranges), nothing else may.
 function free(type, x, z, rad) {
@@ -651,9 +662,10 @@ function wrap(text, max) {
 window.setup = (s, tm) => {
   story = s; timing = tm; built = -1;
   CARTOON = s.look === 'cartoon'; TOON = s.look === 'toon' || CARTOON; LOWPOLY.on = !TOON; // toon = smooth round models
-  const lw = TOON ? 540 : LW, lh = TOON ? 960 : LH;
+  const lw = TOON ? 1080 : LW, lh = TOON ? 1920 : LH;
   gl.width = lw; gl.height = lh; renderer.setSize(lw, lh, false); rt.setSize(lw, lh);
   postMat.uniforms.texel.value.set(1 / lw, 1 / lh); postMat.uniforms.toon.value = TOON ? 1 : 0;
+  postMat.uniforms.inkW.value = TOON ? 1.5 * lw / 540 * 0.9 : 1.5; postMat.uniforms.glow.value = TOON ? 1 : 0;
   ctx.imageSmoothingEnabled = TOON;
   if (TOON) { renderer.shadowMap.type = THREE.PCFSoftShadowMap; }
   return true;
