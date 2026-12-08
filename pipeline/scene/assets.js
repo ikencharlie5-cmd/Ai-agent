@@ -248,7 +248,7 @@ export const PROPS = {
     const tilt = v === 2 ? 9 : 0, sag = v === 2 ? -0.8 : 0;
     m.group({ rot: [0, 0, tilt] }, (b) => {
       b.mat('wood').box({ size: [6, 3.6 + sag, 7], pos: [0, (3.6 + sag) / 2, 0], color: wall });
-      b.extrude({ points: [[-3.3, 0], [3.3, 0], [0, 2.4]], depth: 7.4, pos: [0, 3.6 + sag, -3.7], color: roof });
+      b.extrude({ points: [[-3.3, 0], [3.3, 0], [0, 2.4]], depth: 7.4, pos: [0, 3.6 + sag, 0], color: roof });
       b.extrude({ points: [[-3, 0], [3, 0], [0, 2.1]], depth: 0.1, pos: [0, 3.6 + sag, 3.45], color: wall });
       b.box({ size: [2.4, 2.6, 0.1], pos: [0, 1.3, 3.52], color: v === 0 ? '#a83226' : '#6f6a5c' });
       for (const s of [-1, 1]) b.box({ size: [0.16, 3.0, 0.12], pos: [s * 1.2, 1.4, 3.6], color: trim });
@@ -260,7 +260,7 @@ export const PROPS = {
   }),
   bucket: () => model('bucket', (m) => {          // paint bucket of red paint, ~0.5 tall
     m.mat('wood').cyl({ h: 0.5, rTop: 0.3, rBot: 0.24, seg: 12, pos: [0, 0.25, 0], color: '#8a6440' });
-    m.cyl({ h: 0.03, r: 0.27, seg: 12, pos: [0, 0.48, 0], color: '#c0392b' });
+    m.cyl({ h: 0.03, r: 0.27, seg: 12, pos: [0, 0.51, 0], color: '#c0392b' });
     m.mat('metal').box({ size: [0.04, 0.04, 0.62], pos: [0, 0.62, 0], color: '#3a3a44' });
   }),
   sheep: (v = 0) => model('sheep' + v, (m) => {   // fluffy sheep ~1.1 long, head toward +z; v1 = little lamb
