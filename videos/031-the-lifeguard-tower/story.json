@@ -625,24 +625,17 @@
           "y": 3.65
         }
       ],
-      "camera": [
-        {
-          "shot": "low",
-          "at": [
-            0,
-            -4
-          ],
-          "move": "rise",
-          "lookY": 3,
-          "zoom": 1.6,
-          "angle": 30
-        },
-        {
-          "shot": "close",
-          "target": "june",
-          "move": "push"
-        }
-      ],
+      "camera": {
+        "shot": "low",
+        "at": [
+          0,
+          -4
+        ],
+        "move": "rise",
+        "lookY": 3,
+        "zoom": 1.6,
+        "angle": 30
+      },
       "props": [
         {
           "type": "lifetower",
@@ -704,7 +697,7 @@
             0,
             -4
           ],
-          "action": "happy",
+          "action": "point",
           "y": 3.65,
           "yaw": 3.1416
         }
@@ -713,13 +706,13 @@
         "shot": "wide",
         "at": [
           0,
-          -30
+          -9
         ],
         "move": "push",
-        "lookY": 0.3,
-        "y": 4,
-        "zoom": 1.4,
-        "angle": 0
+        "angle": 0,
+        "zoom": 1.0,
+        "lookY": 3.5,
+        "y": 3
       },
       "props": [
         {
