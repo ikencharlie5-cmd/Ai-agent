@@ -40,6 +40,9 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
    row for every shot and flags pixels that flip and snap back. For each flagged shot look at `qa/<shot>_mask.png`
    (red = flipping pixels): red on a fast-moving body edge (a bounce, a jump) is fine; red on ground, walls, shadows,
    faces or whole objects is real flicker — fix it (move the camera/props, or fix the engine) before rendering.
+   **Hear + watch it:** `python3 pipeline/review.py <video or voice.mp3> [--out DIR]` → `transcript.txt` (ElevenLabs speech-to-text: what is
+   actually said, word timings), `audio.txt` (words/s per 5s, pauses, pitch, music level) and `sheet_N.jpg` (a frame every 0.5s labelled
+   with the words heard then). Use it on references Charlie sends too. Voice pauses are auto-trimmed to `max_gap` (0.18s) in voice.mjs.
 6. **Render:** `node pipeline/render.mjs videos/<slug>`. It takes **~2 min** (longer for long videos), so run it in the background and
    wait for it, never with a short timeout. Then check 3–4 frames
    (`ffmpeg -ss <t> -i final.mp4 -frames:v 1 /tmp/f.jpg`), and play the start to confirm audio is there.

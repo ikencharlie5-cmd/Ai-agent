@@ -91,9 +91,37 @@ export async function makeVoice(dir) {
     al.character_start_times_seconds = al.character_start_times_seconds.map((t) => t / tempo);
     al.character_end_times_seconds = al.character_end_times_seconds.map((t) => t / tempo);
   }
+  // tighten: cut dead air between words down to max_gap seconds (Ricks Clips talks non-stop: 1 pause in 58s; ours had 24 = ~13s of silence)
+  const maxGap = story.max_gap ?? cfg.voice.max_gap ?? 0.18;
+  if (maxGap > 0) tighten(path.join(dir, 'voice.mp3'), al, maxGap, tmp);
   fs.writeFileSync(path.join(dir, 'alignment.json'), JSON.stringify(al));
   fs.rmSync(tmp, { recursive: true, force: true });
   console.log(`voice: saved voice.mp3 + alignment.json (narrator: ${narrator.name}, ${new Set(groups.map((g) => g.voice.name)).size} voice(s))`);
+}
+
+function tighten(vf, al, maxGap, tmp) {
+  const S = al.character_start_times_seconds, E = al.character_end_times_seconds, C = al.characters;
+  // spoken spans = runs of non-space characters; gaps between them longer than maxGap get shortened
+  const cuts = []; let lastEnd = null;
+  for (let i = 0; i < C.length; i++) {
+    if (!/[\p{L}\p{N}]/u.test(C[i])) continue;   // only letters/digits count as speech (punctuation timings span the pause)
+    if (lastEnd != null && S[i] - lastEnd > maxGap) cuts.push([lastEnd + maxGap / 2, S[i] - maxGap / 2]);
+    lastEnd = Math.max(lastEnd ?? 0, E[i]);
+  }
+  if (!cuts.length) return;
+  const total = duration(vf), keep = []; let pos = 0;
+  for (const [a, b] of cuts) { if (a > pos) keep.push([pos, a]); pos = b; }
+  keep.push([pos, total]);
+  const parts = keep.map(([a, b], i) => `[0:a]atrim=${a.toFixed(3)}:${b.toFixed(3)},asetpts=PTS-STARTPTS,afade=t=in:d=0.01,afade=t=out:st=${Math.max(0, b - a - 0.01).toFixed(3)}:d=0.01[p${i}]`);
+  const fc = parts.join(';') + ';' + keep.map((_, i) => `[p${i}]`).join('') + `concat=n=${keep.length}:v=0:a=1[o]`;
+  const out = path.join(tmp, 'tight.mp3'), script = path.join(tmp, 'fc.txt');
+  fs.writeFileSync(script, fc);
+  execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', vf, '-filter_complex_script', script, '-map', '[o]', '-c:a', 'libmp3lame', '-b:a', '192k', out]);
+  fs.copyFileSync(out, vf);
+  const shift = (t) => { let s = 0; for (const [a, b] of cuts) { if (t >= b) s += b - a; else if (t > a) s += t - a; } return t - s; };
+  al.character_start_times_seconds = S.map(shift); al.character_end_times_seconds = E.map(shift);
+  const removed = cuts.reduce((s, [a, b]) => s + b - a, 0);
+  console.log(`voice: tightened ${cuts.length} pauses, cut ${removed.toFixed(1)}s of dead air`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
