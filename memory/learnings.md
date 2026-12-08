@@ -38,3 +38,4 @@ Delete lines that later data proves wrong.
   He picked eleven_v3 + Mike Mills Natural, calm settings, real pauses. "Ok so" openers = always bad. 028-030 are the first with it.
 - 019 at ~3h10m: 825 views, stayed 59.4% (50.4 -> 52.4 -> 57.3 -> 59.4: keeps rising as the feed finds its audience), 18 likes
   (2.2% like rate), 4.4h watch time, 0 subs. 4th wave: 425 views in the last 60 min, 377/424 from the Shorts feed.
+- 019 ~3h20m: engaged views 467, avg view 0:35 of 57s (~61%, up from 0:31/54%), 0 shares. Avg view rising with stayed-to-watch.
