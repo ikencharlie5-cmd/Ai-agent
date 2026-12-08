@@ -1,20 +1,23 @@
 {
-  "status": "rendered",
+  "status": "posted",
   "created": "2026-12-06T16:56:33.214504+00:00",
   "youtube_id": "",
   "url": "",
   "posted_at": "",
   "title_posted": "",
   "stats": {
-    "views": 197,
-    "likes": 5,
+    "views": 509,
+    "likes": 7,
     "comments": 0,
     "avg_view_pct": null,
-    "checked_at": "2026-12-08T03:38:50.575092+00:00",
-    "stayed_pct": 45.7,
+    "checked_at": "2026-12-08T04:35:19.156283+00:00",
+    "stayed_pct": 46.5,
     "watch_hours": 0.8,
     "subs": 0,
-    "note": "at 38 min"
+    "note": "at 38 min",
+    "engaged_views": 220,
+    "avg_view": "0:28",
+    "shares": 0
   },
   "notes": "Legend: round portholes (real reason: stress concentrates at corners; also why plane windows are rounded). Shorter batch (60-66s target). New hull prop (round / square / cracked window). Narrator Laura; Haytham = captain. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second."
 }

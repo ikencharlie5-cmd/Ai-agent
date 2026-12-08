@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:06:05.611Z",
+  "updated": "2026-12-08T04:36:27.652Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
@@ -10,9 +10,9 @@
     "time": "2026-12-08T03:23:41.759Z"
   },
   "totals": {
-    "views": 694,
-    "likes": 15,
-    "posted": 16
+    "views": 1349,
+    "likes": 26,
+    "posted": 20
   },
   "videos": [
     {
@@ -23,8 +23,8 @@
       "status": "scripted",
       "scenes": 24,
       "script": "One bell saved a whole sleeping valley. And it's why bells hang way up in towers. Back then, the town bell sat right in the square. You'd ring it, and only the people nearby would hear it. The houses and trees just swallowed the sound. Rosa, the town's bell maker, had an idea. Hang the bell at the top of the tallest tower. So she hauled two tons of bronze all the way up there. The mayor just laughed. A bell in the sky? Who's it for, the birds? The whole town called it the bird bell. But that's not even the crazy part. One spring night, a huge storm hit the mountains. And the river started rising. Fast. And the whole valley was fast asleep. So Rosa climbed the tower, and rang that bell as hard as she could. Up there, nothing blocked the sound. It rolled over every roof, all the way down the valley. Everyone woke up and ran for the hills. By morning, the town was underwater. But every single person was safe. Here's why it works. Down low, walls and trees soak up the sound. Up high, nothing's in the way, so it travels for miles. The mayor never laughed at the bird bell again. Because one bell saved a whole sleeping valley.",
-      "thumb": null,
-      "video": null,
+      "thumb": "videos/033-the-bell-tower/thumb.jpg",
+      "video": "videos/033-the-bell-tower/video.mp4",
       "stills": [
         "videos/033-the-bell-tower/scene01a.jpg",
         "videos/033-the-bell-tower/scene01b.jpg",
@@ -81,8 +81,8 @@
       "status": "scripted",
       "scenes": 23,
       "script": "This ugly red paint saved a whole farm. And it's why barns are red. Back then, barns were just bare grey wood. Rain soaks in. Snow sits on it. And the wood rots. Give it a few winters, and your barn falls down. Gus, the poorest farmer in the valley, had an idea. He scraped rust off his old tools and mixed it with milk. It made this thick, ugly red paint. So he painted his whole barn with it. His neighbor took one look and lost it. Your barn looks like a giant tomato. The whole valley laughed at the tomato barn. But that's not even the crazy part. That year came the wettest winter in fifty years. Rain, then snow, then rain again. For months. And one by one, the grey barns came crashing down. Except one. The ugly red one. Every cow and sheep in the valley ended up in Gus's barn. Here's why it works. The rust seals the wood, so water can't get in. And no water means no rot. By spring, every farmer in the valley was painting their barn red. Even the neighbor. Tomato and all. All because this ugly red paint saved a whole farm.",
-      "thumb": null,
-      "video": null,
+      "thumb": "videos/032-the-red-barn/thumb.jpg",
+      "video": "videos/032-the-red-barn/video.mp4",
       "stills": [
         "videos/032-the-red-barn/scene01a.jpg",
         "videos/032-the-red-barn/scene01b.jpg",
@@ -136,8 +136,8 @@
       "status": "scripted",
       "scenes": 23,
       "script": "This giant chair saved a kid's life. And it's why lifeguards sit way up high. Back then, lifeguards just stood on the sand. Eye level. Same as every sunbather on the beach. And from down there, you can't see past the first wave. June, the youngest lifeguard on the beach, had an idea. She built a wooden chair taller than a house. From up there, you could see the whole ocean. Her boss just laughed. It's a beach, June, not a throne. The whole beach called it the Queen's Chair. But that's not even the crazy part. One hot afternoon, the beach was packed. And way out past the waves, a little kid got pulled out to sea. Nobody on the sand saw him. Not one person. But June, way up in her chair, saw one tiny hand. She jumped down and sprinted straight into the water. And she pulled him out. Just in time. Here's why it works. The higher you sit, the farther you see. Up high, the waves can't hide anything from you. So her boss put a tall chair on every beach in town. And June got the best seat on the beach. Forever. All because this giant chair saved a kid's life.",
-      "thumb": null,
-      "video": null,
+      "thumb": "videos/031-the-lifeguard-tower/thumb.jpg",
+      "video": "videos/031-the-lifeguard-tower/video.mp4",
       "stills": [
         "videos/031-the-lifeguard-tower/scene01a.jpg",
         "videos/031-the-lifeguard-tower/scene01b.jpg",
@@ -191,7 +191,7 @@
       "title": "Why Do Pencils Have Erasers on Top?",
       "hook": "THIS SAVED HER EXAM",
       "moral": "Keep the fix where the mistake happens.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 25,
       "script": "This tiny pink thing saved her whole exam. And it's why pencils have erasers on top. Back then, a pencil and an eraser were two separate things. And you know what erasers love to do? Disappear. Under the desk. Behind the shelf. Gone forever. Nia lost her eraser every single day. So one night, she stuck an eraser right onto her pencil. With a little metal ring to hold it tight. Now you can't lose it. It's always right there. Her teacher just laughed. An eraser on a pencil? That's cheating. The whole class laughed at her weird pencil. But that's not even the crazy part. Then came the big final exam. One hour. No talking. Halfway through, a kid tripped into the teacher's desk. And every eraser in the room went flying. Thirty kids, crawling under desks, hunting for erasers. And the clock just kept ticking. But Nia? She just flipped her pencil, and fixed her mistake. She finished first. Perfect score. Here's why it works. The eraser rides on the pencil. So it goes wherever your hand goes. You never look for it. Next day, the teacher showed up with an eraser on his pencil too. And now almost every pencil in the world has one. All because this tiny pink thing saved her whole exam.",
       "thumb": "videos/030-the-pencil-eraser/thumb.jpg",
@@ -232,7 +232,7 @@
       "youtube_id": "",
       "url": "",
       "posted_at": "",
-      "title_posted": "",
+      "title_posted": "Why Do Pencils Have Erasers on Top?",
       "stats": {
         "views": 0,
         "likes": 0,
@@ -240,15 +240,15 @@
         "avg_view_pct": null,
         "checked_at": ""
       },
-      "notes": "Half-true legend: eraser-tipped pencil (real patent 1858). All notes applied: opens on THE THING (pencil + pink eraser insert), 8-word first line; one mockery line (teacher); second person; no stickers/booms; many top-down object inserts; pauses trimmed; no music. Narrator Mike Mills (Warm, Confident variant, to compare with Commercial on 028), Wyman = teacher. New props: pencil (v1 eraser tip), eraser. RE-VOICED 2026-12-08: Charlie said the voices sound 'so AI' and picked sample D -> narrator Mike Mills - Natural Conversations on eleven_v3 (stability 0.5, style 0, speed 1.0, tempo 1.06, max_gap 0.32), Wyman for the character line; 'Ok so' removed (Charlie: always bad).",
-      "status_label": "rendered"
+      "notes": "Half-true legend: eraser-tipped pencil (real patent 1858). All notes applied: opens on THE THING (pencil + pink eraser insert), 8-word first line; one mockery line (teacher); second person; no stickers/booms; many top-down object inserts; pauses trimmed; no music. Narrator Mike Mills (Warm, Confident variant, to compare with Commercial on 028), Wyman = teacher. New props: pencil (v1 eraser tip), eraser. RE-VOICED 2026-12-08: Charlie said the voices sound 'so AI' and picked sample D -> narrator Mike Mills - Natural Conversations on eleven_v3 (stability 0.5, style 0, speed 1.0, tempo 1.06, max_gap 0.32), Wyman for the character line; 'Ok so' removed (Charlie: always bad). POSTED VERSION = the first render (hyped Mike Mills Commercial/Warm + Wyman, eleven_multilingual_v2, 'Ok so' still in, 55-61s), NOT the v3 re-voice in this folder. Charlie posted it before the re-voice.",
+      "status_label": "posted"
     },
     {
       "slug": "029-the-train-horn",
       "title": "Why Do Trains Have Horns?",
       "hook": "1 HONK SAVED A WEDDING",
       "moral": "In fog, sound beats light.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 26,
       "script": "One loud honk saved a royal wedding. And it's why every train has a horn. The first trains were basically silent giants. A hundred tons of steel, rolling quietly through the fields. And you couldn't hear one coming till it was right next to you. Carts got stuck. Sheep wandered on. It was chaos. Otto, a young train driver, was sick of it. So he bolted a giant brass horn right onto his engine. One pull, and you could hear it three miles away. His boss lost it. It's a train, Otto, not a goose. The other drivers called him Honk Boy. But that's not even the crazy part. That spring, the princess was getting married across the valley. And her wedding carriage had to cross the railroad. Then the fog rolled in. You couldn't see your own hand. The carriage rolled onto the tracks. And stopped. And Otto's train was coming. Fast. He couldn't see them. They couldn't see him. So he pulled the horn. As hard as he could. The horses heard it, jumped, and yanked the carriage off the tracks. One second later, the train flew right past. Here's why it works. Light gets lost in fog. Sound goes right through it. That's why trains honk before every single crossing. The princess made every train in the kingdom get a horn. Because one loud honk saved a royal wedding.",
       "thumb": "videos/029-the-train-horn/thumb.jpg",
@@ -293,7 +293,7 @@
       "youtube_id": "",
       "url": "",
       "posted_at": "",
-      "title_posted": "",
+      "title_posted": "Why Do Trains Have Horns?",
       "stats": {
         "views": 0,
         "likes": 0,
@@ -301,15 +301,15 @@
         "avg_view_pct": null,
         "checked_at": ""
       },
-      "notes": "Half-true legend: train horns/whistles warn crossings; sound carries through fog where headlights don't. All notes applied: opens on THE THING (train bearing down on the wedding carriage in fog), 7-word first line; one mockery line (boss); second person; no stickers/booms; inserts of the horn; pauses trimmed; no music. Narrator Wyman (Storyteller, Voice Library id) and Mike Mills = boss, as Charlie asked. Compare Wyman vs Mike Mills narrators (028/030). New props: train (v1 = brass horn), tracks. RE-VOICED 2026-12-08: Charlie said the voices sound 'so AI' and picked sample D -> narrator Mike Mills - Natural Conversations on eleven_v3 (stability 0.5, style 0, speed 1.0, tempo 1.06, max_gap 0.32), Wyman for the character line; 'Ok so' removed (Charlie: always bad).",
-      "status_label": "rendered"
+      "notes": "Half-true legend: train horns/whistles warn crossings; sound carries through fog where headlights don't. All notes applied: opens on THE THING (train bearing down on the wedding carriage in fog), 7-word first line; one mockery line (boss); second person; no stickers/booms; inserts of the horn; pauses trimmed; no music. Narrator Wyman (Storyteller, Voice Library id) and Mike Mills = boss, as Charlie asked. Compare Wyman vs Mike Mills narrators (028/030). New props: train (v1 = brass horn), tracks. RE-VOICED 2026-12-08: Charlie said the voices sound 'so AI' and picked sample D -> narrator Mike Mills - Natural Conversations on eleven_v3 (stability 0.5, style 0, speed 1.0, tempo 1.06, max_gap 0.32), Wyman for the character line; 'Ok so' removed (Charlie: always bad). POSTED VERSION = the first render (hyped Mike Mills Commercial/Warm + Wyman, eleven_multilingual_v2, 'Ok so' still in, 55-61s), NOT the v3 re-voice in this folder. Charlie posted it before the re-voice.",
+      "status_label": "posted"
     },
     {
       "slug": "028-the-red-hydrant",
       "title": "Why Are Fire Hydrants Red?",
       "hook": "RED PAINT SAVED A TOWN",
       "moral": "Bright = found fast.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 26,
       "script": "This red paint saved a whole town. And it's why fire hydrants are bright red. Back then, hydrants were plain grey iron. Same color as the street. Same color as the rocks. Easy to miss. And in winter? Total disaster. One snowstorm, and every hydrant in town just vanished. You'd be a firefighter, digging random snow piles, looking for water. Then Mae, the newest firefighter, had an idea. Paint every hydrant bright red. With a tall flag on top. So you can spot it from across the street. Even in snow. The fire chief just laughed. It's a water pipe, not a birthday present. So Mae painted them herself. Every one. At night. But that's not even the crazy part. That winter, the biggest storm in years buried the town. And then, at midnight, the bakery caught fire. The fire wagon came flying down the street. And you couldn't see a single hydrant anywhere. Except one tiny red flag, sticking out of the snow. They dug it out, hooked up the hose, and hit the fire. The bakery was saved. Every single loaf. Here's why it works. Red pops against white snow and grey streets. Your eye finds it in under a second. So the chief had every hydrant in town painted red. And Mae got the chief's old helmet. All because this red paint saved a whole town.",
       "thumb": "videos/028-the-red-hydrant/thumb.jpg",
@@ -353,7 +353,7 @@
       "youtube_id": "",
       "url": "",
       "posted_at": "",
-      "title_posted": "",
+      "title_posted": "Why Are Fire Hydrants Red?",
       "stats": {
         "views": 0,
         "likes": 0,
@@ -361,8 +361,8 @@
         "avg_view_pct": null,
         "checked_at": ""
       },
-      "notes": "Half-true legend: hydrants painted bright (and snow flags/markers) so crews find them fast. All notes applied (Charlie 2026-12-08): opens on THE THING (red flagged hydrant in snow + burning bakery), 7-word first line; mockery cut to one line; second person ('you'd be a firefighter', 'your eye'); no meme stickers, no boom fx; object insert shots of the hydrant; pauses auto-trimmed; no music. Voices Charlie asked for: narrator Mike Mills (Commercial & Advertising, Voice Library id, not on the account), Wyman (Storyteller) = chief. New prop: hydrant (v0 red, v1 grey, v2 buried, v3 red + flag in drift). RE-VOICED 2026-12-08: Charlie said the voices sound 'so AI' and picked sample D -> narrator Mike Mills - Natural Conversations on eleven_v3 (stability 0.5, style 0, speed 1.0, tempo 1.06, max_gap 0.32), Wyman for the character line; 'Ok so' removed (Charlie: always bad).",
-      "status_label": "rendered"
+      "notes": "Half-true legend: hydrants painted bright (and snow flags/markers) so crews find them fast. All notes applied (Charlie 2026-12-08): opens on THE THING (red flagged hydrant in snow + burning bakery), 7-word first line; mockery cut to one line; second person ('you'd be a firefighter', 'your eye'); no meme stickers, no boom fx; object insert shots of the hydrant; pauses auto-trimmed; no music. Voices Charlie asked for: narrator Mike Mills (Commercial & Advertising, Voice Library id, not on the account), Wyman (Storyteller) = chief. New prop: hydrant (v0 red, v1 grey, v2 buried, v3 red + flag in drift). RE-VOICED 2026-12-08: Charlie said the voices sound 'so AI' and picked sample D -> narrator Mike Mills - Natural Conversations on eleven_v3 (stability 0.5, style 0, speed 1.0, tempo 1.06, max_gap 0.32), Wyman for the character line; 'Ok so' removed (Charlie: always bad). POSTED VERSION = the first render (hyped Mike Mills Commercial/Warm + Wyman, eleven_multilingual_v2, 'Ok so' still in, 55-61s), NOT the v3 re-voice in this folder. Charlie posted it before the re-voice.",
+      "status_label": "posted"
     },
     {
       "slug": "027-the-ship-lights",
@@ -772,7 +772,7 @@
       "title": "Why Are Ship Windows Round?",
       "hook": "KICKED OFF FOR ROUND WINDOWS",
       "moral": "Corners are weak spots.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 23,
       "script": "This guy got kicked off a ship for making the windows ROUND. And that's why every ship window on Earth is round. Ok so. The navy was building the biggest fleet in the world. Every ship got big square windows. Just like a house. But Ivo, the youngest builder, made his windows round. The captain took one look and lost it. Round windows? Is this a ship or a cheese? The whole dock laughed. So Ivo got stuck on the tiniest ship in the fleet. Then the fleet sailed into the biggest storm in a hundred years. Waves as tall as castles. And on the big ships, something started to crack. Right at the corners of every square window. Water sprayed in everywhere. The sailors grabbed buckets. The captain grabbed two. But on Ivo's tiny ship? Nothing. Not one crack. Not one drop. So the tiny ship towed the captain's ship all the way home. Here's why. A corner is a weak spot. All the pressure piles up there. A circle has no corners, so the pressure spreads out evenly. That's why ships, planes and rockets all have round windows. And the captain made Ivo build every ship in the navy. Even though this guy got kicked off a ship for making the windows ROUND.",
       "thumb": "videos/020-the-round-window/thumb.jpg",
@@ -817,18 +817,21 @@
       "posted_at": "",
       "title_posted": "",
       "stats": {
-        "views": 197,
-        "likes": 5,
+        "views": 509,
+        "likes": 7,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-08T03:38:50.575092+00:00",
-        "stayed_pct": 45.7,
+        "checked_at": "2026-12-08T04:35:19.156283+00:00",
+        "stayed_pct": 46.5,
         "watch_hours": 0.8,
         "subs": 0,
-        "note": "at 38 min"
+        "note": "at 38 min",
+        "engaged_views": 220,
+        "avg_view": "0:28",
+        "shares": 0
       },
       "notes": "Legend: round portholes (real reason: stress concentrates at corners; also why plane windows are rounded). Shorter batch (60-66s target). New hull prop (round / square / cracked window). Narrator Laura; Haytham = captain. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second.",
-      "status_label": "rendered"
+      "status_label": "posted"
     },
     {
       "slug": "019-the-middle-line",
@@ -884,16 +887,18 @@
       "posted_at": "",
       "title_posted": "Why Do Roads Have a Line Down the Middle?",
       "stats": {
-        "views": 482,
-        "likes": 9,
+        "views": 825,
+        "likes": 18,
         "comments": 0,
-        "avg_view_pct": 54,
-        "checked_at": "2026-12-08T03:35:20.533904+00:00",
-        "stayed_pct": 57.3,
-        "watch_hours": 2.4,
-        "engaged_views": 136,
+        "avg_view_pct": 61,
+        "checked_at": "2026-12-08T04:20:34.147302+00:00",
+        "stayed_pct": 59.4,
+        "watch_hours": 4.4,
+        "engaged_views": 467,
         "avg_view_sec": 31,
-        "subs": 0
+        "subs": 0,
+        "avg_view_s": 35,
+        "shares": 0
       },
       "notes": "Legend: the road centre line (kind of true: early 1900s painted centre lines after head-on crashes). First of the SHORTER batch: Charlie agreed to 60-66s after the Ricks Clips numbers (their legends are 40-67s, ours were 67-84s). ~220 words. New: moving props (carriages drive with 'to'), road variants 3-5 (wide road, painted line). Narrator Liam; Grant Gravitas = road warden. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second. | 2026-12-08: first upload on Charlie's never-used channel with the new opening: 19 views at 10 min, 57 at ~15 min, 72 at ~12 min after his first report (Charlie's numbers). Old channel's best feed push was 3 views. Early 'stayed to watch' 50.8% (swiped 49.2%) vs ~0 engaged on old 007. Views curve (Charlie's screenshot): 81 in first 49 min, flat ~40 min, then a second wave to 275 at ~80 min. ~80 min: Shorts feed 184 of last-60-min views, 6 likes, 0 subs, 1.2 watch-hours (~15s avg per view of 57s, ~27%), stayed 50.4%. ~85 min: 136 engaged views, avg view duration 0:31 of 57s (~54%) among people who stayed, 7 likes, 0 shares. Later: stayed-to-watch 52.4%.",
       "status_label": "posted"
@@ -2107,7 +2112,10 @@
     "028-030 (2026-12-08) apply every note at once: open on the thing, 6-8 word claim, one mockery line, second person, no stickers/booms,",
     "019 at ~2h20m: 482 views, stayed-to-watch up to 57.3% (from 50.4%), 9 likes, 2.4h watch time, 0 subs. Third wave: flat ~1h,",
     "020 at 38 min: 197 views (faster start than 019, which had ~80 at 49 min), but stayed-to-watch 45.7% vs 019's 50.4-57.3%,",
-    "Voice (Charlie's ear, 2026-12-08): hyped settings (style 0.78, stability 0.26, speed 1.2 + tempo + 0.18s pauses) = \"so AI\"."
+    "020 at ~1.5h: 509 views (220 engaged), 46.5% stayed, avg 0:28, 7 likes, 0 shares/subs; 303/311 last-hour views from the Shorts feed, 4 from search.",
+    "Voice (Charlie's ear, 2026-12-08): hyped settings (style 0.78, stability 0.26, speed 1.2 + tempo + 0.18s pauses) = \"so AI\".",
+    "019 at ~3h10m: 825 views, stayed 59.4% (50.4 -> 52.4 -> 57.3 -> 59.4: keeps rising as the feed finds its audience), 18 likes",
+    "019 ~3h20m: engaged views 467, avg view 0:35 of 57s (~61%, up from 0:31/54%), 0 shares. Avg view rising with stayed-to-watch."
   ],
   "log": [
     {
