@@ -1,18 +1,17 @@
 {
-  "updated": "2026-12-08T06:05:56.499Z",
+  "updated": "2026-12-08T06:28:20.749Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "render",
-    "video": "031-the-lifeguard-tower",
-    "msg": "Rendering 031–033 in parallel",
-    "time": "2026-12-08T05:21:27.311Z"
+    "step": "idle",
+    "msg": "031–033 rendered and sent (Mike Mills Natural v3, no music): lifeguard tower, red barn, bell tower",
+    "time": "2026-12-08T06:05:56.526Z"
   },
   "totals": {
-    "views": 1349,
-    "likes": 30,
+    "views": 1624,
+    "likes": 34,
     "posted": 20
   },
   "videos": [
@@ -887,14 +886,14 @@
       "posted_at": "",
       "title_posted": "Why Do Roads Have a Line Down the Middle?",
       "stats": {
-        "views": 825,
-        "likes": 22,
+        "views": 1100,
+        "likes": 26,
         "comments": 0,
         "avg_view_pct": 61,
-        "checked_at": "2026-12-08T05:33:17.850639+00:00",
-        "stayed_pct": 60,
+        "checked_at": "2026-12-08T06:07:27.187935+00:00",
+        "stayed_pct": 60.7,
         "watch_hours": 4.4,
-        "engaged_views": 540,
+        "engaged_views": 611,
         "avg_view_sec": 31,
         "subs": 0,
         "avg_view_s": 35,
@@ -2121,6 +2120,12 @@
   ],
   "log": [
     {
+      "time": "2026-12-08T06:05:56.526Z",
+      "step": null,
+      "video": null,
+      "msg": "031–033 rendered and sent (Mike Mills Natural v3, no music): lifeguard tower, red barn, bell tower"
+    },
+    {
       "time": "2026-12-08T05:21:27.311Z",
       "step": "render",
       "video": "031-the-lifeguard-tower",
@@ -2353,12 +2358,6 @@
       "step": "render",
       "video": "007-the-eye-patch",
       "msg": "Rendering (116s)"
-    },
-    {
-      "time": "2026-12-04T03:24:04.517Z",
-      "step": "render",
-      "video": "006-the-dancing-bridge",
-      "msg": "Rendering (107s)"
     }
   ]
 }
