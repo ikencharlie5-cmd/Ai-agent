@@ -49,4 +49,4 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [ ] **How One Bucket Line Saved a Whole City** — a baker lines the street up passing buckets hand to hand; everyone else runs back and forth. The great fire. Cutaway: the bucket brigade (nobody runs, water never stops).
 - [ ] **The Horn That Beat an Avalanche** — a shepherd blows a giant horn from the peak at the first rumble; the town says it's noise pollution. Cutaway: early warning beats speed.
 - [x] 023 Why Are Dalmatians Fire Dogs? Horses panic at fire; a spotted dog runs ahead and calms them; the fire chief laughs at the 'dog brigade'.
-- [ ] Why Do We Shake Hands? Two kings who hate each other; an open right hand proves no dagger; a sleeve-shake catches one.
+- [x] 024 Why Do We Shake Hands? Two kings who hate each other; an open right hand proves no dagger; a sleeve-shake catches one.

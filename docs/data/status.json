@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-08T01:00:55.439Z",
+  "updated": "2026-12-08T01:11:41.891Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
     "step": "render",
-    "video": "022-the-stop-sign",
-    "msg": "Rendering 022",
-    "time": "2026-12-08T00:54:07.234Z"
+    "video": "024-the-handshake",
+    "msg": "Rendering 024",
+    "time": "2026-12-08T01:07:08.973Z"
   },
   "totals": {
     "views": 15,
@@ -16,6 +16,122 @@
     "posted": 15
   },
   "videos": [
+    {
+      "slug": "024-the-handshake",
+      "title": "Why Do We Shake Hands?",
+      "hook": "A HANDSHAKE STOPPED A WAR",
+      "moral": "Show your hand.",
+      "status": "rendered",
+      "scenes": 25,
+      "script": "Two kings almost started a war. One handshake stopped it. And that's why we shake hands. Ok so. King Aldo and King Bram hated each other. Every time they met, everyone hid a dagger up their sleeve. Just in case. Every single time. So nobody trusted anybody, and peace talks never worked. Juno, the youngest guard in the castle, had an idea. Show your empty right hand, and grab theirs. Give it a shake, and anything hidden falls right out. Hold hands with Bram? I'd rather eat my crown. The whole court laughed at her. But that's not even the crazy part. At the next peace meeting, Bram's whole army waited outside. One wrong move, and it was war. So Juno stepped in. Right hands out. Both of you. The two kings grabbed hands, and shook. Nothing fell out. Both hands totally empty. Then Juno shook hands with Bram's advisor. And a dagger fell right out of his sleeve. No way. He was secretly planning to start the war himself. Bram threw him out, and the two kings made peace. Here's why it works, bro. An open right hand means no weapon. And shaking it loose checks the sleeve. King Aldo made Juno captain of the guard. Because two kings almost started a war, and one handshake stopped it.",
+      "thumb": "videos/024-the-handshake/thumb.jpg",
+      "video": "videos/024-the-handshake/video.mp4",
+      "stills": [
+        "videos/024-the-handshake/scene01a.jpg",
+        "videos/024-the-handshake/scene01b.jpg",
+        "videos/024-the-handshake/scene02.jpg",
+        "videos/024-the-handshake/scene03a.jpg",
+        "videos/024-the-handshake/scene03b.jpg",
+        "videos/024-the-handshake/scene04.jpg",
+        "videos/024-the-handshake/scene05.jpg",
+        "videos/024-the-handshake/scene06.jpg",
+        "videos/024-the-handshake/scene07a.jpg",
+        "videos/024-the-handshake/scene07b.jpg",
+        "videos/024-the-handshake/scene08.jpg",
+        "videos/024-the-handshake/scene09.jpg",
+        "videos/024-the-handshake/scene10.jpg",
+        "videos/024-the-handshake/scene11.jpg",
+        "videos/024-the-handshake/scene12.jpg",
+        "videos/024-the-handshake/scene13a.jpg",
+        "videos/024-the-handshake/scene13b.jpg",
+        "videos/024-the-handshake/scene14.jpg",
+        "videos/024-the-handshake/scene15.jpg",
+        "videos/024-the-handshake/scene16a.jpg",
+        "videos/024-the-handshake/scene16b.jpg",
+        "videos/024-the-handshake/scene17.jpg",
+        "videos/024-the-handshake/scene18.jpg",
+        "videos/024-the-handshake/scene19a.jpg",
+        "videos/024-the-handshake/scene19b.jpg",
+        "videos/024-the-handshake/scene20.jpg",
+        "videos/024-the-handshake/scene21a.jpg",
+        "videos/024-the-handshake/scene21b.jpg",
+        "videos/024-the-handshake/scene22.jpg",
+        "videos/024-the-handshake/scene23.jpg",
+        "videos/024-the-handshake/scene24a.jpg",
+        "videos/024-the-handshake/scene24b.jpg",
+        "videos/024-the-handshake/scene25.jpg"
+      ],
+      "created": "2026-12-08T01:04:52.680891+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Half-true legend: why we shake hands (popular explanation: an open right hand shows no weapon, and the shake loosens anything hidden in a sleeve). New opening: extreme close-up reaction + slam hook, first line = claim. Search-style 'Why...' title. Narrator Charlie, Brian = King Aldo. New prop: dagger (falls out of a sleeve with y/toY). Family friendly: no fighting, the advisor just gets thrown out.",
+      "status_label": "rendered"
+    },
+    {
+      "slug": "023-the-fire-dog",
+      "title": "Why Do Firefighters Have Dalmatians?",
+      "hook": "A DOG SAVED THE TOWN",
+      "moral": "Sometimes the hero has spots.",
+      "status": "rendered",
+      "scenes": 24,
+      "script": "A dog with spots saved an entire town. Bro, I'm serious. And that's why firefighters have dalmatians. Ok so. Back then, fire wagons were pulled by horses. And horses are terrified of fire. Get them near flames, and they panic and run the other way. Finn worked at the fire stables, with his spotted dog, Pip. And Finn noticed something weird. The horses loved Pip. Wherever Pip went, they calmly followed. So Finn had an idea. Put Pip on the fire crew. A dog? On my fire crew? Go sweep the stables, kid. The whole crew laughed at him. But that's not even the crazy part. That night, the bakery caught fire. Right in the middle of town. The crew raced out. But the horses saw the flames and froze. They wouldn't move. Not one single step. Then Pip ran out in front of them, barking. And the horses followed him. Straight past the flames. Pip ran ahead, barking everyone out of the road. The wagon made it. They put the fire out in minutes. The whole town was saved. Here's why it works. Dalmatians bond with horses and keep them calm. And they run ahead, clearing the road for the wagon. The chief gave Pip his very own fire helmet. Because a dog with spots saved an entire town.",
+      "thumb": "videos/023-the-fire-dog/thumb.jpg",
+      "video": "videos/023-the-fire-dog/video.mp4",
+      "stills": [
+        "videos/023-the-fire-dog/scene01a.jpg",
+        "videos/023-the-fire-dog/scene01b.jpg",
+        "videos/023-the-fire-dog/scene02.jpg",
+        "videos/023-the-fire-dog/scene03.jpg",
+        "videos/023-the-fire-dog/scene04.jpg",
+        "videos/023-the-fire-dog/scene05.jpg",
+        "videos/023-the-fire-dog/scene06a.jpg",
+        "videos/023-the-fire-dog/scene06b.jpg",
+        "videos/023-the-fire-dog/scene07.jpg",
+        "videos/023-the-fire-dog/scene08.jpg",
+        "videos/023-the-fire-dog/scene09a.jpg",
+        "videos/023-the-fire-dog/scene09b.jpg",
+        "videos/023-the-fire-dog/scene10.jpg",
+        "videos/023-the-fire-dog/scene11.jpg",
+        "videos/023-the-fire-dog/scene12.jpg",
+        "videos/023-the-fire-dog/scene13a.jpg",
+        "videos/023-the-fire-dog/scene13b.jpg",
+        "videos/023-the-fire-dog/scene14.jpg",
+        "videos/023-the-fire-dog/scene15.jpg",
+        "videos/023-the-fire-dog/scene16.jpg",
+        "videos/023-the-fire-dog/scene17.jpg",
+        "videos/023-the-fire-dog/scene18.jpg",
+        "videos/023-the-fire-dog/scene19.jpg",
+        "videos/023-the-fire-dog/scene20.jpg",
+        "videos/023-the-fire-dog/scene21.jpg",
+        "videos/023-the-fire-dog/scene22.jpg",
+        "videos/023-the-fire-dog/scene23a.jpg",
+        "videos/023-the-fire-dog/scene23b.jpg",
+        "videos/023-the-fire-dog/scene24.jpg"
+      ],
+      "created": "2026-12-08T01:02:22.029760+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Half-true legend: why firefighters have dalmatians (real reason: they bonded with and calmed carriage horses and ran ahead to clear the road). New opening: extreme close-up reaction + slam hook, first line = claim. Search-style 'Why...' title. Narrator Liam, Adam = fire chief. New props: horse, firewagon, dog (dalmatian). Family friendly: nobody hurt, the bakery fire goes out.",
+      "status_label": "rendered"
+    },
     {
       "slug": "022-the-stop-sign",
       "title": "Why Are Stop Signs Octagons?",
@@ -1444,9 +1560,7 @@
     "**Why Bells Hang in Church Towers** — a bell maker hauls a giant bell up a tower and the town calls him mad; a flood comes at night and only the tower bell wakes the valley. Cutaway: height = sound travels farther.",
     "**The Rope That Saved a Mountain Village** — a goat herder ties everyone together with one long rope before crossing the glacier; the elders call it a leash. Cutaway: roped teams (one falls, the others hold).",
     "**How One Bucket Line Saved a Whole City** — a baker lines the street up passing buckets hand to hand; everyone else runs back and forth. The great fire. Cutaway: the bucket brigade (nobody runs, water never stops).",
-    "**The Horn That Beat an Avalanche** — a shepherd blows a giant horn from the peak at the first rumble; the town says it's noise pollution. Cutaway: early warning beats speed.",
-    "Why Are Dalmatians Fire Dogs? Horses panic at fire; a spotted dog runs ahead and calms them; the fire chief laughs at the 'dog brigade'.",
-    "Why Do We Shake Hands? Two kings who hate each other; an open right hand proves no dagger; a sleeve-shake catches one."
+    "**The Horn That Beat an Avalanche** — a shepherd blows a giant horn from the peak at the first rumble; the town says it's noise pollution. Cutaway: early warning beats speed."
   ],
   "learnings": [
     "11 public (004–013, 015), 15 lifetime views total. 007 eye patch 10, 011 salute 3, 008 stairs 2, rest 0.",
@@ -1460,6 +1574,30 @@
     "Search is the only working source so far: titles should match what people literally type (\"Why do pirates wear eye patches\")."
   ],
   "log": [
+    {
+      "time": "2026-12-08T01:07:08.973Z",
+      "step": "render",
+      "video": "024-the-handshake",
+      "msg": "Rendering 024"
+    },
+    {
+      "time": "2026-12-08T01:04:58.308Z",
+      "step": "voice",
+      "video": "024-the-handshake",
+      "msg": "Voicing 024: Charlie narrates, Brian as King Aldo"
+    },
+    {
+      "time": "2026-12-08T01:04:06.263Z",
+      "step": "render",
+      "video": "023-the-fire-dog",
+      "msg": "Rendering 023"
+    },
+    {
+      "time": "2026-12-08T01:02:25.710Z",
+      "step": "voice",
+      "video": "023-the-fire-dog",
+      "msg": "Voicing 023: Liam narrates, Adam as the fire chief"
+    },
     {
       "time": "2026-12-08T00:54:07.234Z",
       "step": "render",
@@ -1675,30 +1813,6 @@
       "step": "post",
       "video": "002-the-janitor",
       "msg": "Uploading to YouTube"
-    },
-    {
-      "time": "2026-12-04T02:03:01.173Z",
-      "step": "post",
-      "video": "003-the-sandwich",
-      "msg": "Uploading to YouTube via Composio"
-    },
-    {
-      "time": "2026-12-04T01:45:40.669Z",
-      "step": null,
-      "video": null,
-      "msg": "003-the-sandwich re-rendered: shadow flicker fixed, motion QA added. Not posted: needs Composio."
-    },
-    {
-      "time": "2026-12-04T01:41:56.828Z",
-      "step": "render",
-      "video": "003-the-sandwich",
-      "msg": "Shadow flicker fixed + motion QA added; re-rendering"
-    },
-    {
-      "time": "2026-12-04T01:32:08.027Z",
-      "step": null,
-      "video": null,
-      "msg": "003-the-sandwich: 2-min version (127s), flicker + overlap fixed. Not posted: needs Composio."
     }
   ]
 }
