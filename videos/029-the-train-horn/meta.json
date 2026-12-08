@@ -1,10 +1,10 @@
 {
-  "status": "rendered",
+  "status": "posted",
   "created": "2026-12-08T03:03:00.465364+00:00",
   "youtube_id": "",
   "url": "",
   "posted_at": "",
-  "title_posted": "",
+  "title_posted": "Why Do Trains Have Horns?",
   "stats": {
     "views": 0,
     "likes": 0,
@@ -12,5 +12,5 @@
     "avg_view_pct": null,
     "checked_at": ""
   },
-  "notes": "Half-true legend: train horns/whistles warn crossings; sound carries through fog where headlights don't. All notes applied: opens on THE THING (train bearing down on the wedding carriage in fog), 7-word first line; one mockery line (boss); second person; no stickers/booms; inserts of the horn; pauses trimmed; no music. Narrator Wyman (Storyteller, Voice Library id) and Mike Mills = boss, as Charlie asked. Compare Wyman vs Mike Mills narrators (028/030). New props: train (v1 = brass horn), tracks. RE-VOICED 2026-12-08: Charlie said the voices sound 'so AI' and picked sample D -> narrator Mike Mills - Natural Conversations on eleven_v3 (stability 0.5, style 0, speed 1.0, tempo 1.06, max_gap 0.32), Wyman for the character line; 'Ok so' removed (Charlie: always bad)."
+  "notes": "Half-true legend: train horns/whistles warn crossings; sound carries through fog where headlights don't. All notes applied: opens on THE THING (train bearing down on the wedding carriage in fog), 7-word first line; one mockery line (boss); second person; no stickers/booms; inserts of the horn; pauses trimmed; no music. Narrator Wyman (Storyteller, Voice Library id) and Mike Mills = boss, as Charlie asked. Compare Wyman vs Mike Mills narrators (028/030). New props: train (v1 = brass horn), tracks. RE-VOICED 2026-12-08: Charlie said the voices sound 'so AI' and picked sample D -> narrator Mike Mills - Natural Conversations on eleven_v3 (stability 0.5, style 0, speed 1.0, tempo 1.06, max_gap 0.32), Wyman for the character line; 'Ok so' removed (Charlie: always bad). POSTED VERSION = the first render (hyped Mike Mills Commercial/Warm + Wyman, eleven_multilingual_v2, 'Ok so' still in, 55-61s), NOT the v3 re-voice in this folder. Charlie posted it before the re-voice."
 }
