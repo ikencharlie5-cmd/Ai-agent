@@ -1,18 +1,17 @@
 {
-  "updated": "2026-12-08T03:23:41.732Z",
+  "updated": "2026-12-08T03:36:21.424Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "render",
-    "video": "028-the-red-hydrant",
-    "msg": "Rendering 028–030",
-    "time": "2026-12-08T03:13:24.331Z"
+    "step": "idle",
+    "msg": "028–030 rendered (Mike Mills + Wyman voices, all notes applied)",
+    "time": "2026-12-08T03:23:41.759Z"
   },
   "totals": {
-    "views": 290,
-    "likes": 8,
+    "views": 497,
+    "likes": 10,
     "posted": 16
   },
   "videos": [
@@ -710,15 +709,16 @@
       "posted_at": "",
       "title_posted": "Why Do Roads Have a Line Down the Middle?",
       "stats": {
-        "views": 275,
-        "likes": 7,
+        "views": 482,
+        "likes": 9,
         "comments": 0,
         "avg_view_pct": 54,
-        "checked_at": "",
-        "stayed_pct": 52.4,
-        "watch_hours": 1.2,
+        "checked_at": "2026-12-08T03:35:20.533904+00:00",
+        "stayed_pct": 57.3,
+        "watch_hours": 2.4,
         "engaged_views": 136,
-        "avg_view_sec": 31
+        "avg_view_sec": 31,
+        "subs": 0
       },
       "notes": "Legend: the road centre line (kind of true: early 1900s painted centre lines after head-on crashes). First of the SHORTER batch: Charlie agreed to 60-66s after the Ricks Clips numbers (their legends are 40-67s, ours were 67-84s). ~220 words. New: moving props (carriages drive with 'to'), road variants 3-5 (wide road, painted line). Narrator Liam; Grant Gravitas = road warden. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second. | 2026-12-08: first upload on Charlie's never-used channel with the new opening: 19 views at 10 min, 57 at ~15 min, 72 at ~12 min after his first report (Charlie's numbers). Old channel's best feed push was 3 views. Early 'stayed to watch' 50.8% (swiped 49.2%) vs ~0 engaged on old 007. Views curve (Charlie's screenshot): 81 in first 49 min, flat ~40 min, then a second wave to 275 at ~80 min. ~80 min: Shorts feed 184 of last-60-min views, 6 likes, 0 subs, 1.2 watch-hours (~15s avg per view of 57s, ~27%), stayed 50.4%. ~85 min: 136 engaged views, avg view duration 0:31 of 57s (~54%) among people who stayed, 7 likes, 0 shares. Later: stayed-to-watch 52.4%.",
       "status_label": "posted"
@@ -1929,9 +1929,16 @@
     "019 on Charlie's never-used channel with the new opening: 275 views in ~80 min, Shorts feed = main source (184/hr),",
     "Natural test in the queue: 020 (Laura) and 022 (Jessica) have woman narrators + synth music; 019/021/023/024 male + synth music;",
     "Hypothesis to test next: viewers who stay leave around 0:30 (the \"everyone laughs\" beat) -> shorten the mockery to one line.",
-    "028-030 (2026-12-08) apply every note at once: open on the thing, 6-8 word claim, one mockery line, second person, no stickers/booms,"
+    "028-030 (2026-12-08) apply every note at once: open on the thing, 6-8 word claim, one mockery line, second person, no stickers/booms,",
+    "019 at ~2h20m: 482 views, stayed-to-watch up to 57.3% (from 50.4%), 9 likes, 2.4h watch time, 0 subs. Third wave: flat ~1h,"
   ],
   "log": [
+    {
+      "time": "2026-12-08T03:23:41.759Z",
+      "step": null,
+      "video": null,
+      "msg": "028–030 rendered (Mike Mills + Wyman voices, all notes applied)"
+    },
     {
       "time": "2026-12-08T03:13:24.331Z",
       "step": "render",
@@ -2165,12 +2172,6 @@
       "step": "render",
       "video": "005-the-salt-road",
       "msg": "Rendering (118s)"
-    },
-    {
-      "time": "2026-12-04T03:15:57.523Z",
-      "step": "voice",
-      "video": "005-the-salt-road",
-      "msg": "Recording voice (George narrator, Callum king)"
     }
   ]
 }

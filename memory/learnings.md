@@ -29,3 +29,6 @@ Delete lines that later data proves wrong.
 - 028-030 (2026-12-08) apply every note at once: open on the thing, 6-8 word claim, one mockery line, second person, no stickers/booms,
   object inserts, pauses trimmed to 0.18s (0 pauses >0.35s, ~3.9-4.2 words/s), no music. Narrators: Mike Mills (028 Commercial,
   030 Warm) vs Wyman (029). Compare their stayed-to-watch and avg view % with 019 (50.4%, 54%) and 025-027 once posted.
+- 019 at ~2h20m: 482 views, stayed-to-watch up to 57.3% (from 50.4%), 9 likes, 2.4h watch time, 0 subs. Third wave: flat ~1h,
+  then 230 views in the last 60 min (195 Shorts feed, 28 other features). The feed keeps re-testing it in waves — don't judge a video
+  in its first hour.
