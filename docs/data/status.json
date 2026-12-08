@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:36:27.652Z",
+  "updated": "2026-12-08T05:09:09.867Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
@@ -11,7 +11,7 @@
   },
   "totals": {
     "views": 1349,
-    "likes": 26,
+    "likes": 27,
     "posted": 20
   },
   "videos": [
@@ -888,17 +888,18 @@
       "title_posted": "Why Do Roads Have a Line Down the Middle?",
       "stats": {
         "views": 825,
-        "likes": 18,
+        "likes": 19,
         "comments": 0,
         "avg_view_pct": 61,
-        "checked_at": "2026-12-08T04:20:34.147302+00:00",
-        "stayed_pct": 59.4,
+        "checked_at": "2026-12-08T05:08:04.219319+00:00",
+        "stayed_pct": 60,
         "watch_hours": 4.4,
-        "engaged_views": 467,
+        "engaged_views": 484,
         "avg_view_sec": 31,
         "subs": 0,
         "avg_view_s": 35,
-        "shares": 0
+        "shares": 0,
+        "avg_view": "0:45"
       },
       "notes": "Legend: the road centre line (kind of true: early 1900s painted centre lines after head-on crashes). First of the SHORTER batch: Charlie agreed to 60-66s after the Ricks Clips numbers (their legends are 40-67s, ours were 67-84s). ~220 words. New: moving props (carriages drive with 'to'), road variants 3-5 (wide road, painted line). Narrator Liam; Grant Gravitas = road warden. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second. | 2026-12-08: first upload on Charlie's never-used channel with the new opening: 19 views at 10 min, 57 at ~15 min, 72 at ~12 min after his first report (Charlie's numbers). Old channel's best feed push was 3 views. Early 'stayed to watch' 50.8% (swiped 49.2%) vs ~0 engaged on old 007. Views curve (Charlie's screenshot): 81 in first 49 min, flat ~40 min, then a second wave to 275 at ~80 min. ~80 min: Shorts feed 184 of last-60-min views, 6 likes, 0 subs, 1.2 watch-hours (~15s avg per view of 57s, ~27%), stayed 50.4%. ~85 min: 136 engaged views, avg view duration 0:31 of 57s (~54%) among people who stayed, 7 likes, 0 shares. Later: stayed-to-watch 52.4%.",
       "status_label": "posted"
@@ -2112,6 +2113,7 @@
     "028-030 (2026-12-08) apply every note at once: open on the thing, 6-8 word claim, one mockery line, second person, no stickers/booms,",
     "019 at ~2h20m: 482 views, stayed-to-watch up to 57.3% (from 50.4%), 9 likes, 2.4h watch time, 0 subs. Third wave: flat ~1h,",
     "020 at 38 min: 197 views (faster start than 019, which had ~80 at 49 min), but stayed-to-watch 45.7% vs 019's 50.4-57.3%,",
+    "019 at ~4h: 484 engaged, 60.0% stayed, avg 0:45 (up from 0:35), 19 likes, 0 shares. Retention rose as it spread: still the model to copy.",
     "020 at ~1.5h: 509 views (220 engaged), 46.5% stayed, avg 0:28, 7 likes, 0 shares/subs; 303/311 last-hour views from the Shorts feed, 4 from search.",
     "Voice (Charlie's ear, 2026-12-08): hyped settings (style 0.78, stability 0.26, speed 1.2 + tempo + 0.18s pauses) = \"so AI\".",
     "019 at ~3h10m: 825 views, stayed 59.4% (50.4 -> 52.4 -> 57.3 -> 59.4: keeps rising as the feed finds its audience), 18 likes",
