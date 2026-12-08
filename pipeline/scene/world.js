@@ -113,7 +113,7 @@ function paint(kind, repeat = 1) {
   else if (kind === 'planks') { for (let y = 0; y < 64; y += 8) dot(0, y, 64, 1, 0.22); for (let i = 0; i < 80; i++) dot(r() * 64 | 0, r() * 64 | 0, 3, 1, 0.08); }
   else if (kind === 'wall') { for (let i = 0; i < 200; i++) dot(r() * 64 | 0, r() * 64 | 0, 2, 2, r() * 0.06); }
   else if (kind === 'sand') { for (let i = 0; i < 300; i++) dot(r() * 64 | 0, r() * 64 | 0, 1, 1, r() * 0.14); }
-  const t = new THREE.CanvasTexture(c); t.magFilter = t.minFilter = THREE.NearestFilter; t.generateMipmaps = false;
+  const t = new THREE.CanvasTexture(c); t.magFilter = THREE.NearestFilter; if (TOON) { t.minFilter = THREE.NearestMipmapLinearFilter; } else { t.minFilter = THREE.NearestFilter; t.generateMipmaps = false; } // toon: crisp up close, no far-off sparkle
   t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(repeat, repeat); t.colorSpace = THREE.SRGBColorSpace;
   return (texCache[key] = t);
 }
@@ -282,7 +282,7 @@ function buildScene(i) {
   scene = new THREE.Scene(); lights = []; taken = []; bobbers = []; movers = []; shotKey = ''; hidden.length = 0;
   const time = timeOf(sc), T = TIMES[time] || TIMES.day;
   scene.fog = new THREE.Fog(T.fog, T.fogNear ?? 70, T.fogFar ?? (set0(sc).room ? 120 : 420));
-  postMat.uniforms.inkFade.value.set(T.fogNear != null ? T.fogNear * 1.5 : 590, T.fogFar != null ? T.fogFar * 0.6 : 600);
+  postMat.uniforms.inkFade.value.set(T.fogNear != null ? T.fogNear * 1.5 : set0(sc).water ? 300 : 590, T.fogFar != null ? T.fogFar * 0.6 : set0(sc).water ? 380 : 600); // beach: no ink on the far sea edge (it shimmers)
   scene.add(skyDome(T.top, T.bot));
   // falling rain streaks (rain / storm): two stacked 18-high slabs of slanted lines riding in front of the camera
   if (camera.userData.rain) { camera.remove(camera.userData.rain); camera.userData.rain = null; }
