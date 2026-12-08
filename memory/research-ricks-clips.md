@@ -41,3 +41,15 @@ Their channel had three eras: long "#shorts #movie" clips (Jan–Feb 2026, 72–
   thing> Stopped an Entire <big thing>", "What the <object> Really Meant". Specific object + huge consequence. No emojis, no hashtags in title.
 - Likes ≈ 2.2% of views on the legend videos.
 - Caveat: their channel already had subscribers and a history; a new channel won't start at millions. Use this for *format*, not for odds.
+
+## Screen recording Charlie sent (2026-12-08): "The Job Nobody Wants in Japan" (~58s, 663K likes, 11K comments)
+Watched frame by frame (no transcript, couldn't run speech-to-text here). What it does differently from us:
+- **Topic:** a REAL, modern, weird thing (Japan's "oidashi-beya" / expulsion room), not a made-up legend. YouTube shows a
+  `Search "what is oidashibeya?"` chip under it, so the topic has search demand and YouTube links it to search.
+- **Second person:** the viewer IS the character: "you", "your new desk", "when you walk past your old desk", "your family", "boss".
+- **No hook text overlay.** Frame 1 is just a strange image (a man alone on a chair in an empty room, seen from above) + the first line.
+- **Captions:** ONE word at a time, smallish, plain white with black outline, lower-middle. Ours are 1–2 huge coloured words.
+- **No meme stickers, no booms/flash.** Calm and eerie; it's relatable (work, boss, family, being ignored), not slapstick.
+- **Object insert shots** between character shots: ticking clock, empty desk, calendar "FRI 25", fire-exit sign, the building at night.
+  A new shot about every 2 seconds; lit environments (night windows, desk lamp) do a lot of the mood.
+- Simple characters: round white heads, dot eyes, few colours.
