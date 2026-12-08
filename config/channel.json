@@ -36,5 +36,6 @@
   "handle": "@lowpolytwist",
   "channel_description": "Cartoon legends about the weird ideas that changed the world.\n\nA lighthouse keeper gets laughed out of the castle for bringing a piece of glass to a bonfire fight. Then the storm hits. Every short is a story that's kind of true, has a twist, and ends with how the thing actually works.\n\nNew legend every few days. Subscribe so you don't miss the twist.",
   "look": "cartoon",
-  "posts_per_day": 3
+  "posts_per_day": 3,
+  "music": false
 }

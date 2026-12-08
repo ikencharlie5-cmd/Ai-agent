@@ -49,7 +49,11 @@ export async function render(dir, { silent = false, preview = false } = {}) {
   // optional background music: music/*.mp3 (or story.music)
   const musicDir = 'music';
   const tracks = fs.existsSync(musicDir) ? fs.readdirSync(musicDir).filter((f) => /\.(mp3|wav|m4a)$/i.test(f)) : [];
-  const music = story.music ? path.join(musicDir, story.music) : tracks.length ? path.join(musicDir, tracks[story.slug.length % tracks.length]) : null;
+  // Charlie (2026-12-08): the generated synth beats sound "so AI" -> no music unless a story names a track (and not 'none'),
+  // or channel.json sets music: true to pick one automatically.
+  const autoMusic = JSON.parse(fs.readFileSync('config/channel.json', 'utf8')).music === true;
+  const music = story.music && story.music !== 'none' && !/^beat_/.test(story.music) ? path.join(musicDir, story.music)
+    : autoMusic && tracks.length ? path.join(musicDir, tracks[story.slug.length % tracks.length]) : null;
 
   // brainrot sound effects, synthesized with ffmpeg (no downloaded samples needed)
   const cues = hasVoice ? sfxCues(story, timing) : [];

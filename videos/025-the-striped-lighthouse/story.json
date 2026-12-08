@@ -4,9 +4,8 @@
  "hook": "STRIPES SAVED A FLEET",
  "description": "Every lighthouse was plain white, so in daylight sailors couldn't tell which bay they were sailing into. Ada painted red stripes on hers. The harbor master called it a candy cane.",
  "moral": "Look different on purpose.",
- "narrator": "Laura",
+ "narrator": "Charlie",
  "look": "cartoon",
- "music": "beat_chase.mp3",
  "tags": [
   "lighthouse",
   "history",

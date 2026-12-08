@@ -4,9 +4,8 @@
  "hook": "YELLOW SAVED THE KIDS",
  "description": "School buses used to be dark green, and on foggy mornings nobody could see them. Leo wanted to paint his yellow. The principal called it a banana on wheels.",
  "moral": "Be seen.",
- "narrator": "Jessica",
+ "narrator": "Liam",
  "look": "cartoon",
- "music": "beat_bounce.mp3",
  "tags": [
   "school bus",
   "history",
@@ -32,11 +31,11 @@
    "shirt": "#ffffff",
    "jacket": "#7a2f2a",
    "pants": "#3a3a44",
-   "hairStyle": "bun",
+   "hairStyle": "bald",
    "hair": "#8a8a8a",
+   "beard": "#8a8a8a",
    "glasses": true,
-   "dress": "#7a2f2a",
-   "height": 1.08
+   "height": 1.1
   },
   "drv": {
    "skin": "#c98e62",

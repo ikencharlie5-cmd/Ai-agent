@@ -70,7 +70,7 @@ actually works" payoff shot → loop ending back into the first line. **~55–66
 on 2026-12-06: @RicksClips3000's legends are 40–67s, median ~10M views at 60–69s; see `memory/research-ricks-clips.md`).
 Titles: try their pattern too — "The <thing> That Stopped an Entire Army" — not only "Why do…".
 **Pace (Charlie asked: more engaging voice, talk faster, shorter but not cut):** narrator = the liveliest, most
-excited voices (Liam, Laura, Charlie, Jessica), chatty and reacting ("bro.", "no way."). Leave `voice_speed` unset so
+excited MALE voices (Liam, Charlie; Charlie said on 2026-12-08 the woman narrator voices are "not it", so no Laura/Jessica as narrator), chatty and reacting ("bro.", "no way."). Leave `voice_speed` unset so
 config applies (ElevenLabs speed 1.2, style 0.78, stability 0.26) plus `tempo` 1.05 (ffmpeg speed-up after TTS, ≈3.9
 words/s; 1.12 was too fast). One voice per main character. Smooth camera,
 fewer stickers/fx than brainrot (save them for the 2–3 biggest beats). The brainrot rules below still apply to the
@@ -179,8 +179,8 @@ Captions stay crisp at full res in both.
 - `videos/<slug>/` story.json, meta.json, voice.mp3, alignment.json (final.mp4 + stills are git-ignored)
 - `ideas/bank.md`, `memory/learnings.md`, `memory/log.jsonl`, `memory/current.json`
 - `docs/` dashboard website (GitHub Pages). Only `pipeline/dashboard.mjs` writes `docs/data` and `docs/videos`.
-- `music/` background loops, mixed quietly under the voice. `python3 pipeline/music.py` makes original synth beats
-  (bounce, chase, sneaky); set `"music": "beat_chase.mp3"` in story.json to pick one that fits (else one is picked by slug).
+- `music/`: **no music by default** (Charlie, 2026-12-08: the generated synth beats sound "so AI"; `config/channel.json` → `music: false`,
+  and `beat_*` tracks are ignored). Only use a track Charlie provides (drop it in `music/`, set `"music": "<file>"`).
 
 ## Setup checks (start of every run)
 `npm install` if `node_modules` is missing (if Chrome isn't found, set `CHROME_PATH`).
