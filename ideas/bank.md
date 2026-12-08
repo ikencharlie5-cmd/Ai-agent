@@ -42,7 +42,7 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [x] **Why Brides Have Bridesmaids** (018) — the legend of friends dressed the same so the bandits couldn't tell who the bride was. Cutaway: decoys.
 - [x] **Why Roads Are Painted With a Middle Line** (019) — a cart driver paints a white stripe down the king's road; the guards call it vandalism; then two royal carriages meet head-on in the fog. Cutaway: one side each.
 - [ ] **The Jar That Warned a City** — a potter buries a ring of jars with balls balanced on top; the council laughs; an earthquake far away tips the balls and the city gets ready in time. Cutaway: the first seismometer.
-- [ ] **Why Bells Hang in Church Towers** — a bell maker hauls a giant bell up a tower and the town calls him mad; a flood comes at night and only the tower bell wakes the valley. Cutaway: height = sound travels farther.
+- [x] **Why Bells Hang in Church Towers** (033) — a bell maker hauls a giant bell up a tower and the town calls him mad; a flood comes at night and only the tower bell wakes the valley. Cutaway: height = sound travels farther.
 - [x] **The Ditch That Stopped an Entire Army** (021) — castle moat vs siege towers on wheels; the king calls it a hole around his castle. Cutaway: water keeps towers, ladders and tunnels away from the wall.
 - [x] 022 Why Are Stop Signs Octagons? Every sign was a white square; snow buried them; Nell cut the corners off one. Blizzard, mayor stops one inch short.
 - [ ] **The Rope That Saved a Mountain Village** — a goat herder ties everyone together with one long rope before crossing the glacier; the elders call it a leash. Cutaway: roped teams (one falls, the others hold).
@@ -57,5 +57,8 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [x] 028 Why Are Fire Hydrants Red? Grey hydrants vanish under snow; Mae paints them red with a flag; the bakery fire.
 - [x] 029 Why Do Trains Have Horns? Otto bolts on a brass horn ('not a goose'); a wedding carriage stuck on the tracks in fog.
 - [ ] Why Do Cars Have Rear-View Mirrors? A race driver straps a mirror on so he doesn't need a riding mechanic; everyone calls him vain; the pileup he sees coming.
-- [ ] Why Are Barns Red? A farmer mixes rust + milk into paint; the town mocks the ugly red barn; the only one still standing after the hard winter.
-- [ ] Why Do Lifeguard Towers Stand So High? A lifeguard builds a giant chair; the beach laughs; she spots the kid past the waves nobody on the sand could see.
+- [x] 032 Why Are Barns Red? A farmer mixes rust + milk into paint; the town mocks the ugly red barn; the only one still standing after the hard winter.
+- [x] 031 Why Do Lifeguard Towers Stand So High? A lifeguard builds a giant chair; the beach laughs; she spots the kid past the waves nobody on the sand could see.
+- [ ] Why Do Pirates Wear Eye Patches? A sailor keeps one eye covered so it's ready for the dark below deck; the crew calls him a show-off; the night battle in the hold where only he can see. Cutaway: dark-adapted eye.
+- [ ] Why Are School Buses Yellow? A driver paints her bus the ugliest yellow in town; everyone mocks the 'banana'; the foggy morning a truck sees it in time. Cutaway: yellow is seen fastest from the side of your eye.
+- [ ] Why Do Ships Have Round Lifebuoys? A deckhand ties cork into a ring instead of a plank; the captain laughs; the storm where you can throw a ring but not a plank. Cutaway: a ring flies straight and you can grab it from any side.

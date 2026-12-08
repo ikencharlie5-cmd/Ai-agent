@@ -1,5 +1,6 @@
 {
-  "step": "idle",
-  "msg": "028–030 rendered (Mike Mills + Wyman voices, all notes applied)",
-  "time": "2026-12-08T03:23:41.759Z"
+  "step": "render",
+  "video": "031-the-lifeguard-tower",
+  "msg": "Rendering 031–033 in parallel",
+  "time": "2026-12-08T05:21:27.311Z"
 }
