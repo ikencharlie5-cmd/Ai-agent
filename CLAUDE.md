@@ -32,7 +32,8 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
    brighter for funny). When a character says a line out loud, give that scene `"voice"` with a voice that fits them
    (old man → older male voice, kid → young voice). Use 1–3 voices per video, keep the same voice for the same
    character, and vary narrators across videos so you can learn which does best (note it in `meta.json`).
-   Then `node pipeline/voice.mjs videos/<slug>` (saves `voice.mp3` + word timings).
+   Then `node pipeline/voice.mjs videos/<slug>` (saves `voice.mp3` + word timings). Voice Library voices that aren't on the account
+   can be used by id: add them to `config/library_voices.json` (Mike Mills, Wyman are there; `--list` never overwrites it).
 5. **Scenes:** `node pipeline/render.mjs videos/<slug> --stills` then **look at every still** in
    `videos/<slug>/stills/`. Fix anything bad in story.json and re-run stills: faces hidden, camera in a wall,
    characters overlapping or off screen, night too dark, captions covering a face. Do at least one fix pass.
@@ -73,7 +74,7 @@ actually works" payoff shot → loop ending back into the first line. **~55–66
 on 2026-12-06: @RicksClips3000's legends are 40–67s, median ~10M views at 60–69s; see `memory/research-ricks-clips.md`).
 Titles: try their pattern too — "The <thing> That Stopped an Entire Army" — not only "Why do…".
 **Pace (Charlie asked: more engaging voice, talk faster, shorter but not cut):** narrator = the liveliest, most
-excited MALE voices (Liam, Charlie; Charlie said on 2026-12-08 the woman narrator voices are "not it", so no Laura/Jessica as narrator), chatty and reacting ("bro.", "no way."). Leave `voice_speed` unset so
+excited MALE voices (Liam, Charlie, and Charlie's picks Mike Mills + Wyman from the Voice Library; Charlie said on 2026-12-08 the woman narrator voices are "not it", so no Laura/Jessica as narrator), chatty and reacting ("bro.", "no way."). Leave `voice_speed` unset so
 config applies (ElevenLabs speed 1.2, style 0.78, stability 0.26) plus `tempo` 1.05 (ffmpeg speed-up after TTS, ≈3.9
 words/s; 1.12 was too fast). One voice per main character. Smooth camera,
 fewer stickers/fx than brainrot (save them for the 2–3 biggest beats). The brainrot rules below still apply to the
@@ -87,7 +88,7 @@ hook, mid-hooks, pacing and loop ending.
   2–3 seconds. Structure it in 3–4 escalating acts, each ending on a mid-hook, so a 2-minute story never sags.
 - **Narrator voice:** a chaotic internet storyteller, not a bedtime story. Talks *to* the viewer, reacts to the story
   ("bro.", "no way.", "and that's when it got crazy", "wait for it"), escalates absurdly, deadpan one-liners.
-  Use energetic voices (e.g. Adam, Liam, Charlie, Laura) and `voice_speed` 1.1–1.2. Short punchy words.
+  Use energetic male voices (e.g. Liam, Charlie, Mike Mills, Wyman) and `voice_speed` 1.1–1.2. Short punchy words.
 - **Fake-out mid-hooks** every ~15s ("but that's not even the crazy part") so nobody swipes. Twist at 70–80%,
   then a bigger second twist or a loop ending that leads back into the first line. The "moral" is optional and
   should land as a punchline, not a lecture.
@@ -139,7 +140,7 @@ hook, mid-hooks, pacing and loop ending.
   bigfire (glows), beam (light cone: `len`, `width`, `opacity`, `tilt`), carriage (`variant`), sack (salt/grain),
   road (16 long strip along z; `variant` 0 dirt, 1 ice, 2 salted, 3 wide stone road with a painted white middle line, 4 same without, 5 line painted on the z>0 half), bridge (26 long along x, deck top y 2.1), river (along z), spiral (spiral staircase: step k at angle k·30°,
   x=1.3cos, z=-1.3sin, top y=0.25k+0.3; aim stair shots from outside the spiral), barn (`variant` 0 red, 1 weathered,
-  2 broken), bucket, oven (glowing brick oven), loaf (`variant` 1 = cut open, raw), ring (bagel/donut), chest (treasure chest of gold), sidewalk (`variant` 0 smooth, 1 cut lines, 2 heat-cracked, 3 wet; 2.4×9.6 along z), chimney (`variant` 1 short), smoke (`variant` 1 thick dark; use `bob`), fireplace, goblet (`variant` 0 gold, 1 pewter, 2 mug), bell (ship bell in a frame, ~1.7 tall), basin (wash basin), pebbles, sheep (`variant` 1 = lamb, head toward +z), hull (ship's hull wall 4.4×3.2 facing +z, window centre y 1.8: `variant` 0 round brass porthole, 1 square window, 2 square cracked at the corners + water spraying), moat (square water ring around a castle: inner edge ±9, outer ±13; `variant` 1 dry ditch), siegetower (wooden tower on wheels ~9 tall). sign (street sign, plate centre y 2.3, faces +z: `variant` 0 red octagon STOP, 1 white square, 2 square snowed over, 3 octagon snowed over), dog (dalmatian, head toward +z, ~1 tall), horse (head toward +z, `variant` 0 brown, 1 white, 2 black; skip close-ups), firewagon (old red horse-drawn fire wagon with brass tank, faces +z; horses go ~4.2 in front), dagger (small, lying along x; `scale` ~2 and `y`+`toY` to drop it out of a sleeve). Tables are ~0.78 high.
+  2 broken), bucket, oven (glowing brick oven), loaf (`variant` 1 = cut open, raw), ring (bagel/donut), chest (treasure chest of gold), sidewalk (`variant` 0 smooth, 1 cut lines, 2 heat-cracked, 3 wet; 2.4×9.6 along z), chimney (`variant` 1 short), smoke (`variant` 1 thick dark; use `bob`), fireplace, goblet (`variant` 0 gold, 1 pewter, 2 mug), bell (ship bell in a frame, ~1.7 tall), basin (wash basin), pebbles, sheep (`variant` 1 = lamb, head toward +z), hull (ship's hull wall 4.4×3.2 facing +z, window centre y 1.8: `variant` 0 round brass porthole, 1 square window, 2 square cracked at the corners + water spraying), moat (square water ring around a castle: inner edge ±9, outer ±13; `variant` 1 dry ditch), siegetower (wooden tower on wheels ~9 tall). sign (street sign, plate centre y 2.3, faces +z: `variant` 0 red octagon STOP, 1 white square, 2 square snowed over, 3 octagon snowed over), dog (dalmatian, head toward +z, ~1 tall), horse (head toward +z, `variant` 0 brown, 1 white, 2 black; skip close-ups), firewagon (old red horse-drawn fire wagon with brass tank, faces +z; horses go ~4.2 in front), hydrant (`variant` 0 red, 1 grey iron, 2 grey buried in snow, 3 red + marker flag in a drift), train (steam loco + tender ~8 long along x, front +x; `variant` 1 = brass horn on the cab), tracks (40 long along x, rail top y 0.2), pencil (lying along x, ~1 long, `variant` 1 = eraser + metal band), eraser, paper (lined sheet). dagger (small, lying along x; `scale` ~2 and `y`+`toY` to drop it out of a sleeve). Table tops are at y 0.87: put desk props at `y` 0.87 and shoot object inserts with `aerial` + `lookY` 0.87 + `zoom` 0.04–0.11 (from the side away from the actor).
   Vertical frames are narrow: a 6-wide building needs a wide shot with zoom ≥1.4 to fit.
   `bob` (+`bobHz`, `grow`) makes a prop bounce (a dancing bridge). Props can move: `to: [x,z]` (eased over the scene, `from` = start fraction), `toY`, `toTilt` (radians about x: a tower tipping over); `tilt` leans a prop statically. Actors take `y` to stand on things (deck y 2.1,
   a 2.5× ship's deck y 2.75) and `bob: true` to ride a bouncing prop; the camera follows their height. Any prop takes `y` (height). Story props

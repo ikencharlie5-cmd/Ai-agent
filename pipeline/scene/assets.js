@@ -387,7 +387,7 @@ export const PROPS = {
   }),
   tracks: () => model('tracks', (m) => {            // railway: 2 steel rails on wooden sleepers, 40 long along x, rail top y 0.2
     m.mat('stone').box({ size: [40, 0.08, 2.8], pos: [0, 0.04, 0], color: '#7d756a' });
-    for (let i = 0; i < 50; i++) m.mat('wood').box({ size: [0.35, 0.1, 2.4], pos: [-19.6 + i * 0.8, 0.1, 0], color: '#5a3a22' });
+    for (let i = 0; i < 50; i++) m.mat('wood').box({ size: [0.35, 0.1, 2.4], pos: [-19.6 + i * 0.8, 0.1, 0], color: '#6e5c4a' });
     for (const z of [-0.78, 0.78]) m.mat('metal').box({ size: [40, 0.08, 0.1], pos: [0, 0.18, z], color: '#a8acb4' });
   }),
   pencil: (v = 0) => model('pencil' + v, (m) => {   // yellow pencil lying along x, ~1 long, point toward +x (scale it up for close-ups). v0 plain flat end, v1 metal band + pink eraser on the end

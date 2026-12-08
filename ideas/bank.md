@@ -53,6 +53,9 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [x] 025 Why Are Lighthouses Striped? Every lighthouse was plain white; Ada paints red stripes; the fleet nearly takes the wrong bay.
 - [x] 026 Why Are School Buses Yellow? Dark green buses vanish in fog; Leo paints his yellow; a truck stops one foot away.
 - [x] 027 Why Do Ships Have Red and Green Lights? One white lantern can't show heading; Kai adds red left, green right; head-on in the dark.
-- [ ] Why Do Pencils Have Erasers on Top? A kid glues the eraser on; the teacher calls it cheating; exam day.
-- [ ] Why Are Fire Hydrants Red/Yellow? Firemen can't find the water in the snow.
-- [ ] Why Do Trains Have Horns? A silent train, a foggy crossing, a cow.
+- [x] 030 Why Do Pencils Have Erasers on Top? Nia sticks the eraser on; the teacher calls it cheating; every eraser flies during the final exam.
+- [x] 028 Why Are Fire Hydrants Red? Grey hydrants vanish under snow; Mae paints them red with a flag; the bakery fire.
+- [x] 029 Why Do Trains Have Horns? Otto bolts on a brass horn ('not a goose'); a wedding carriage stuck on the tracks in fog.
+- [ ] Why Do Cars Have Rear-View Mirrors? A race driver straps a mirror on so he doesn't need a riding mechanic; everyone calls him vain; the pileup he sees coming.
+- [ ] Why Are Barns Red? A farmer mixes rust + milk into paint; the town mocks the ugly red barn; the only one still standing after the hard winter.
+- [ ] Why Do Lifeguard Towers Stand So High? A lifeguard builds a giant chair; the beach laughs; she spots the kid past the waves nobody on the sand could see.

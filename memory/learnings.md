@@ -26,3 +26,6 @@ Delete lines that later data proves wrong.
 - Natural test in the queue: 020 (Laura) and 022 (Jessica) have woman narrators + synth music; 019/021/023/024 male + synth music;
   025-027 male, no music, open on the thing instead of a face. Compare stayed-to-watch and avg view duration when the numbers come in.
 - Hypothesis to test next: viewers who stay leave around 0:30 (the "everyone laughs" beat) -> shorten the mockery to one line.
+- 028-030 (2026-12-08) apply every note at once: open on the thing, 6-8 word claim, one mockery line, second person, no stickers/booms,
+  object inserts, pauses trimmed to 0.18s (0 pauses >0.35s, ~3.9-4.2 words/s), no music. Narrators: Mike Mills (028 Commercial,
+  030 Warm) vs Wyman (029). Compare their stayed-to-watch and avg view % with 019 (50.4%, 54%) and 025-027 once posted.
