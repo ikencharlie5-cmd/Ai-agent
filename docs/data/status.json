@@ -1,13 +1,14 @@
 {
-  "updated": "2026-12-08T01:23:14.858Z",
+  "updated": "2026-12-08T01:49:51.775Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "idle",
-    "msg": "Re-cut 019-021 with the new opening; made 022-024 (stop signs, dalmatians, handshakes) with search titles",
-    "time": "2026-12-08T01:11:41.917Z"
+    "step": "voice",
+    "video": "027-the-ship-lights",
+    "msg": "Voicing 027: Liam narrates, Bill as the admiral",
+    "time": "2026-12-08T01:32:46.318Z"
   },
   "totals": {
     "views": 15,
@@ -15,6 +16,175 @@
     "posted": 16
   },
   "videos": [
+    {
+      "slug": "027-the-ship-lights",
+      "title": "Why Do Ships Have Red and Green Lights?",
+      "hook": "2 LIGHTS STOPPED A CRASH",
+      "moral": "Red left, green right.",
+      "status": "rendered",
+      "scenes": 25,
+      "script": "Two tiny lights stopped a giant crash. And that's why ships have a red and a green light. Ok so. Back then, ships at night had one white lantern. So you could see a ship was out there. But which way was it going? No clue. Left? Right? Straight at you? Nobody knew. So ships kept bonking into each other in the dark. Kai, the youngest sailor in the navy, had an idea. A red light on the left side. A green light on the right. Now one look tells you which way a ship is facing. The admiral took one look and lost it. Red and green? It's a warship, not a Christmas tree. The whole crew laughed at him. But that's not even the crazy part. One night, the whole fleet sailed into thick fog. And a giant ship came out of the dark, straight at them. The captain saw red and green. Both at once. Both colors means it's coming straight at you! Turn right! Both ships turned, and slid right past each other. They missed by the length of one tiny rowboat. Here's why it works. Red is always left. Green is always right. So from any angle, you know which way a ship is going. The admiral put the lights on every ship in the navy. And Kai got promoted. Twice. All because two tiny lights stopped a giant crash.",
+      "thumb": "videos/027-the-ship-lights/thumb.jpg",
+      "video": "videos/027-the-ship-lights/video.mp4",
+      "stills": [
+        "videos/027-the-ship-lights/scene01a.jpg",
+        "videos/027-the-ship-lights/scene01b.jpg",
+        "videos/027-the-ship-lights/scene02.jpg",
+        "videos/027-the-ship-lights/scene03.jpg",
+        "videos/027-the-ship-lights/scene04.jpg",
+        "videos/027-the-ship-lights/scene05.jpg",
+        "videos/027-the-ship-lights/scene06a.jpg",
+        "videos/027-the-ship-lights/scene06b.jpg",
+        "videos/027-the-ship-lights/scene07.jpg",
+        "videos/027-the-ship-lights/scene08a.jpg",
+        "videos/027-the-ship-lights/scene08b.jpg",
+        "videos/027-the-ship-lights/scene09.jpg",
+        "videos/027-the-ship-lights/scene10.jpg",
+        "videos/027-the-ship-lights/scene11.jpg",
+        "videos/027-the-ship-lights/scene12.jpg",
+        "videos/027-the-ship-lights/scene13.jpg",
+        "videos/027-the-ship-lights/scene14.jpg",
+        "videos/027-the-ship-lights/scene15.jpg",
+        "videos/027-the-ship-lights/scene16.jpg",
+        "videos/027-the-ship-lights/scene17a.jpg",
+        "videos/027-the-ship-lights/scene17b.jpg",
+        "videos/027-the-ship-lights/scene18.jpg",
+        "videos/027-the-ship-lights/scene19.jpg",
+        "videos/027-the-ship-lights/scene20.jpg",
+        "videos/027-the-ship-lights/scene21.jpg",
+        "videos/027-the-ship-lights/scene22.jpg",
+        "videos/027-the-ship-lights/scene23.jpg",
+        "videos/027-the-ship-lights/scene24a.jpg",
+        "videos/027-the-ship-lights/scene24b.jpg",
+        "videos/027-the-ship-lights/scene25.jpg"
+      ],
+      "created": "2026-12-08T01:32:43.383264+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Half-true legend: ship sidelights (real: red = port/left, green = starboard/right, so at night you can tell a ship's heading; both at once = head-on). Opening test v2: scene 1 opens on THE THING (two ships with glowing lights closing in at night), first line 7 words. Compare stayed-to-watch with 019's 50.8%. Narrator Liam, Bill = admiral. New prop: glow (v0 red, v1 green, v2 white; lights the scene). Family friendly: near miss only.",
+      "status_label": "rendered"
+    },
+    {
+      "slug": "026-the-yellow-bus",
+      "title": "Why Are School Buses Yellow?",
+      "hook": "YELLOW SAVED THE KIDS",
+      "moral": "Be seen.",
+      "status": "rendered",
+      "scenes": 25,
+      "script": "Yellow paint saved a busload of kids. And that's why school buses are yellow. Ok so. Back then, school buses were dark green. Dark green. Like a giant pickle. Looks fine in the sunshine. But on foggy mornings? You could barely see them. Cars kept almost crashing into them. Every single week. Leo rode that bus every day, and he was so over it. Then he noticed something. In fog, yellow pops out first. So he asked the principal if he could paint the bus yellow. A banana on wheels? Absolutely not. The whole school laughed at him. So Leo painted it at night anyway. All of it. But that's not even the crazy part. The next morning was the foggiest day of the year. The bus pulled out, full of kids. And a giant truck came flying around the corner. The driver saw a flash of yellow and slammed the brakes. He stopped one foot away from the bus. Every kid on that bus was totally fine. Here's why it works. Your eyes catch yellow faster than any color. Even in fog, or out of the corner of your eye. The principal had every bus in the city painted yellow. And Leo got the front seat. Forever. All because yellow paint saved a busload of kids.",
+      "thumb": "videos/026-the-yellow-bus/thumb.jpg",
+      "video": "videos/026-the-yellow-bus/video.mp4",
+      "stills": [
+        "videos/026-the-yellow-bus/scene01a.jpg",
+        "videos/026-the-yellow-bus/scene01b.jpg",
+        "videos/026-the-yellow-bus/scene02.jpg",
+        "videos/026-the-yellow-bus/scene03.jpg",
+        "videos/026-the-yellow-bus/scene04.jpg",
+        "videos/026-the-yellow-bus/scene05.jpg",
+        "videos/026-the-yellow-bus/scene06.jpg",
+        "videos/026-the-yellow-bus/scene07.jpg",
+        "videos/026-the-yellow-bus/scene08.jpg",
+        "videos/026-the-yellow-bus/scene09a.jpg",
+        "videos/026-the-yellow-bus/scene09b.jpg",
+        "videos/026-the-yellow-bus/scene10.jpg",
+        "videos/026-the-yellow-bus/scene11.jpg",
+        "videos/026-the-yellow-bus/scene12.jpg",
+        "videos/026-the-yellow-bus/scene13a.jpg",
+        "videos/026-the-yellow-bus/scene13b.jpg",
+        "videos/026-the-yellow-bus/scene14.jpg",
+        "videos/026-the-yellow-bus/scene15.jpg",
+        "videos/026-the-yellow-bus/scene16.jpg",
+        "videos/026-the-yellow-bus/scene17.jpg",
+        "videos/026-the-yellow-bus/scene18.jpg",
+        "videos/026-the-yellow-bus/scene19.jpg",
+        "videos/026-the-yellow-bus/scene20.jpg",
+        "videos/026-the-yellow-bus/scene21.jpg",
+        "videos/026-the-yellow-bus/scene22.jpg",
+        "videos/026-the-yellow-bus/scene23.jpg",
+        "videos/026-the-yellow-bus/scene24.jpg",
+        "videos/026-the-yellow-bus/scene25.jpg"
+      ],
+      "created": "2026-12-08T01:29:30.703863+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Half-true legend: why school buses are yellow (real: chosen in 1939 because yellow-orange is seen fastest, even in fog and peripheral vision, and black letters read well on it). Opening test v2: scene 1 opens on THE THING (truck braking in fog in front of the yellow bus), first line 7 words. Compare stayed-to-watch with 019's 50.8%. Narrator Jessica, Daniel = principal. New prop: bus (v0 yellow, v1 dark green). Family friendly: near miss only. | Re-voiced with a male narrator and no music: Charlie said the woman voice is 'not it' and the synth music sounds 'so AI' (2026-12-08).",
+      "status_label": "rendered"
+    },
+    {
+      "slug": "025-the-striped-lighthouse",
+      "title": "Why Are Lighthouses Striped?",
+      "hook": "STRIPES SAVED A FLEET",
+      "moral": "Look different on purpose.",
+      "status": "rendered",
+      "scenes": 25,
+      "script": "Two red stripes saved a whole fleet. And that's why lighthouses have stripes. Ok so. Back then, every lighthouse was plain white. At night, no problem. You just follow the bright light. But in the day? They all looked exactly the same. So sailors kept mixing up which bay they were sailing into. And one of those bays was full of giant, ship-eating rocks. Ships kept crashing. Every. Single. Month. Ada, the keeper's daughter, had an idea. So she grabbed a bucket and painted big red stripes on her lighthouse. The harbor master saw it and lost it. A candy cane lighthouse? You ruined it, kid. The whole town laughed at her. But bro, that's not even the crazy part. A week later, the whole fleet came sailing home. Twenty ships. Straight toward the bay with the rocks. The captain saw a white tower and thought, safe harbor, right? Then he saw the red stripes. No way. Stripes means Ada's lighthouse. Wrong bay! He spun the wheel, and every ship turned with him. They missed the rocks by one single boat length. Bro. Here's why it works. Every lighthouse gets its own pattern. So in daylight, sailors always know exactly where they are. The harbor master gave Ada a medal. And more paint. All because two red stripes saved a whole fleet.",
+      "thumb": "videos/025-the-striped-lighthouse/thumb.jpg",
+      "video": "videos/025-the-striped-lighthouse/video.mp4",
+      "stills": [
+        "videos/025-the-striped-lighthouse/scene01a.jpg",
+        "videos/025-the-striped-lighthouse/scene01b.jpg",
+        "videos/025-the-striped-lighthouse/scene02.jpg",
+        "videos/025-the-striped-lighthouse/scene03.jpg",
+        "videos/025-the-striped-lighthouse/scene04.jpg",
+        "videos/025-the-striped-lighthouse/scene05a.jpg",
+        "videos/025-the-striped-lighthouse/scene05b.jpg",
+        "videos/025-the-striped-lighthouse/scene06.jpg",
+        "videos/025-the-striped-lighthouse/scene07.jpg",
+        "videos/025-the-striped-lighthouse/scene08.jpg",
+        "videos/025-the-striped-lighthouse/scene09a.jpg",
+        "videos/025-the-striped-lighthouse/scene09b.jpg",
+        "videos/025-the-striped-lighthouse/scene10a.jpg",
+        "videos/025-the-striped-lighthouse/scene10b.jpg",
+        "videos/025-the-striped-lighthouse/scene11.jpg",
+        "videos/025-the-striped-lighthouse/scene12.jpg",
+        "videos/025-the-striped-lighthouse/scene13.jpg",
+        "videos/025-the-striped-lighthouse/scene14.jpg",
+        "videos/025-the-striped-lighthouse/scene15.jpg",
+        "videos/025-the-striped-lighthouse/scene16.jpg",
+        "videos/025-the-striped-lighthouse/scene17.jpg",
+        "videos/025-the-striped-lighthouse/scene18.jpg",
+        "videos/025-the-striped-lighthouse/scene19.jpg",
+        "videos/025-the-striped-lighthouse/scene20.jpg",
+        "videos/025-the-striped-lighthouse/scene21.jpg",
+        "videos/025-the-striped-lighthouse/scene22.jpg",
+        "videos/025-the-striped-lighthouse/scene23.jpg",
+        "videos/025-the-striped-lighthouse/scene24a.jpg",
+        "videos/025-the-striped-lighthouse/scene24b.jpg",
+        "videos/025-the-striped-lighthouse/scene25.jpg"
+      ],
+      "created": "2026-12-08T01:26:24.821759+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Half-true legend: lighthouse daymarks (real: each tower gets its own stripes/colors so sailors know which one it is in daylight). Opening test v2 (019 got 50.8% stayed-to-watch with a reaction-face first frame): scene 1 opens on THE THING (ship heading for rocks under the striped lighthouse), first line 7 words. Compare stayed-to-watch with 019-024. Narrator Laura, Roger = harbor master. Lighthouse variants added (v1 plain white, v2 black bands). | Re-voiced with a male narrator and no music: Charlie said the woman voice is 'not it' and the synth music sounds 'so AI' (2026-12-08).",
+      "status_label": "rendered"
+    },
     {
       "slug": "024-the-handshake",
       "title": "Why Do We Shake Hands?",
@@ -366,9 +536,10 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "",
+        "stayed_pct": 50.8
       },
-      "notes": "Legend: the road centre line (kind of true: early 1900s painted centre lines after head-on crashes). First of the SHORTER batch: Charlie agreed to 60-66s after the Ricks Clips numbers (their legends are 40-67s, ours were 67-84s). ~220 words. New: moving props (carriages drive with 'to'), road variants 3-5 (wide road, painted line). Narrator Liam; Grant Gravitas = road warden. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second. | 2026-12-08: first upload on Charlie's never-used channel with the new opening: 19 views at 10 min, 57 at ~15 min, 72 at ~12 min after his first report (Charlie's numbers). Old channel's best feed push was 3 views.",
+      "notes": "Legend: the road centre line (kind of true: early 1900s painted centre lines after head-on crashes). First of the SHORTER batch: Charlie agreed to 60-66s after the Ricks Clips numbers (their legends are 40-67s, ours were 67-84s). ~220 words. New: moving props (carriages drive with 'to'), road variants 3-5 (wide road, painted line). Narrator Liam; Grant Gravitas = road warden. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second. | 2026-12-08: first upload on Charlie's never-used channel with the new opening: 19 views at 10 min, 57 at ~15 min, 72 at ~12 min after his first report (Charlie's numbers). Old channel's best feed push was 3 views. Early 'stayed to watch' 50.8% (swiped 49.2%) vs ~0 engaged on old 007.",
       "status_label": "posted"
     },
     {
@@ -1559,7 +1730,10 @@
     "**Why Bells Hang in Church Towers** — a bell maker hauls a giant bell up a tower and the town calls him mad; a flood comes at night and only the tower bell wakes the valley. Cutaway: height = sound travels farther.",
     "**The Rope That Saved a Mountain Village** — a goat herder ties everyone together with one long rope before crossing the glacier; the elders call it a leash. Cutaway: roped teams (one falls, the others hold).",
     "**How One Bucket Line Saved a Whole City** — a baker lines the street up passing buckets hand to hand; everyone else runs back and forth. The great fire. Cutaway: the bucket brigade (nobody runs, water never stops).",
-    "**The Horn That Beat an Avalanche** — a shepherd blows a giant horn from the peak at the first rumble; the town says it's noise pollution. Cutaway: early warning beats speed."
+    "**The Horn That Beat an Avalanche** — a shepherd blows a giant horn from the peak at the first rumble; the town says it's noise pollution. Cutaway: early warning beats speed.",
+    "Why Do Pencils Have Erasers on Top? A kid glues the eraser on; the teacher calls it cheating; exam day.",
+    "Why Are Fire Hydrants Red/Yellow? Firemen can't find the water in the snow.",
+    "Why Do Trains Have Horns? A silent train, a foggy crossing, a cow."
   ],
   "learnings": [
     "11 public (004–013, 015), 15 lifetime views total. 007 eye patch 10, 011 salute 3, 008 stairs 2, rest 0.",
@@ -1573,6 +1747,36 @@
     "Search is the only working source so far: titles should match what people literally type (\"Why do pirates wear eye patches\")."
   ],
   "log": [
+    {
+      "time": "2026-12-08T01:32:46.318Z",
+      "step": "voice",
+      "video": "027-the-ship-lights",
+      "msg": "Voicing 027: Liam narrates, Bill as the admiral"
+    },
+    {
+      "time": "2026-12-08T01:31:30.736Z",
+      "step": "render",
+      "video": "026-the-yellow-bus",
+      "msg": "Rendering 026"
+    },
+    {
+      "time": "2026-12-08T01:29:34.837Z",
+      "step": "voice",
+      "video": "026-the-yellow-bus",
+      "msg": "Voicing 026: Jessica narrates, Daniel as the principal"
+    },
+    {
+      "time": "2026-12-08T01:28:47.307Z",
+      "step": "render",
+      "video": "025-the-striped-lighthouse",
+      "msg": "Rendering 025"
+    },
+    {
+      "time": "2026-12-08T01:26:33.765Z",
+      "step": "voice",
+      "video": "025-the-striped-lighthouse",
+      "msg": "Voicing 025: Laura narrates, Roger as the harbor master"
+    },
     {
       "time": "2026-12-08T01:11:41.917Z",
       "step": null,
@@ -1782,36 +1986,6 @@
       "step": null,
       "video": null,
       "msg": "004 The Glass That Beat a Bonfire rendered (cartoon look); new pfp, banner, description"
-    },
-    {
-      "time": "2026-12-04T03:01:54.277Z",
-      "step": "render",
-      "video": "004-the-lighthouse-glass",
-      "msg": "Rendering the first 2D-cartoon video"
-    },
-    {
-      "time": "2026-12-04T02:59:20.445Z",
-      "step": "scenes",
-      "video": "004-the-lighthouse-glass",
-      "msg": "Rendering stills to check every shot"
-    },
-    {
-      "time": "2026-12-04T02:59:04.888Z",
-      "step": "voice",
-      "video": "004-the-lighthouse-glass",
-      "msg": "Recording voice: Chris narrates, Eric = Elias, Callum = king"
-    },
-    {
-      "time": "2026-12-04T02:58:54.519Z",
-      "step": "script",
-      "video": "004-the-lighthouse-glass",
-      "msg": "Writing a Ricks-style legend: the glass that beat a bonfire"
-    },
-    {
-      "time": "2026-12-04T02:08:01.101Z",
-      "step": null,
-      "video": null,
-      "msg": "Posted 003 + 002 to YouTube; Lowpoly Lore pfp/banner made; music loops + lip sync added"
     }
   ]
 }
