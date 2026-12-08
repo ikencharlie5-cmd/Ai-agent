@@ -1,19 +1,18 @@
 {
-  "updated": "2026-12-08T01:11:41.891Z",
+  "updated": "2026-12-08T01:23:14.858Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "render",
-    "video": "024-the-handshake",
-    "msg": "Rendering 024",
-    "time": "2026-12-08T01:07:08.973Z"
+    "step": "idle",
+    "msg": "Re-cut 019-021 with the new opening; made 022-024 (stop signs, dalmatians, handshakes) with search titles",
+    "time": "2026-12-08T01:11:41.917Z"
   },
   "totals": {
     "views": 15,
     "likes": 1,
-    "posted": 15
+    "posted": 16
   },
   "videos": [
     {
@@ -314,7 +313,7 @@
       "title": "Why Do Roads Have a Line Down the Middle?",
       "hook": "FINED FOR ONE LINE",
       "moral": "Same rule for everyone.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 26,
       "script": "This girl got fined for painting ONE line on the king's road. And now every road on Earth has one. Ok so. Tess drove a cart over Dragon Pass every morning. The pass was so narrow, two carts barely fit. So every week, somebody crashed right in the middle. So one night, Tess grabbed a bucket of white paint. And painted a line straight down the middle of the road. Your side. My side. Easy. The next morning, the road warden lost his mind. Who scribbled all over the king's road? He fined her ten gold coins. In front of the whole town. Then one morning, the fog rolled in. And the king's carriage was flying down the pass. Straight toward the duke's carriage, coming up the other way. Full speed. Zero visibility. The drivers couldn't see the road. Or each other. They could only see one thing. The white line. Each driver kept to their own side. And the carriages passed by one inch. The king jumped out and asked who painted that line. The warden said it was his idea. Bro. But the whole town pointed at Tess. The king made her royal road painter. Here's the trick. One line, one rule, even when nobody can see. All because one girl got fined for painting ONE line on the king's road.",
       "thumb": "videos/019-the-middle-line/thumb.jpg",
@@ -361,7 +360,7 @@
       "youtube_id": "",
       "url": "",
       "posted_at": "",
-      "title_posted": "",
+      "title_posted": "Why Do Roads Have a Line Down the Middle?",
       "stats": {
         "views": 0,
         "likes": 0,
@@ -369,8 +368,8 @@
         "avg_view_pct": null,
         "checked_at": ""
       },
-      "notes": "Legend: the road centre line (kind of true: early 1900s painted centre lines after head-on crashes). First of the SHORTER batch: Charlie agreed to 60-66s after the Ricks Clips numbers (their legends are 40-67s, ours were 67-84s). ~220 words. New: moving props (carriages drive with 'to'), road variants 3-5 (wide road, painted line). Narrator Liam; Grant Gravitas = road warden. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second.",
-      "status_label": "rendered"
+      "notes": "Legend: the road centre line (kind of true: early 1900s painted centre lines after head-on crashes). First of the SHORTER batch: Charlie agreed to 60-66s after the Ricks Clips numbers (their legends are 40-67s, ours were 67-84s). ~220 words. New: moving props (carriages drive with 'to'), road variants 3-5 (wide road, painted line). Narrator Liam; Grant Gravitas = road warden. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second. | 2026-12-08: first upload on Charlie's never-used channel with the new opening: 19 views at 10 min, 57 at ~15 min, 72 at ~12 min after his first report (Charlie's numbers). Old channel's best feed push was 3 views.",
+      "status_label": "posted"
     },
     {
       "slug": "018-the-bridesmaids",
@@ -1575,6 +1574,12 @@
   ],
   "log": [
     {
+      "time": "2026-12-08T01:11:41.917Z",
+      "step": null,
+      "video": null,
+      "msg": "Re-cut 019-021 with the new opening; made 022-024 (stop signs, dalmatians, handshakes) with search titles"
+    },
+    {
       "time": "2026-12-08T01:07:08.973Z",
       "step": "render",
       "video": "024-the-handshake",
@@ -1807,12 +1812,6 @@
       "step": null,
       "video": null,
       "msg": "Posted 003 + 002 to YouTube; Lowpoly Lore pfp/banner made; music loops + lip sync added"
-    },
-    {
-      "time": "2026-12-04T02:06:10.646Z",
-      "step": "post",
-      "video": "002-the-janitor",
-      "msg": "Uploading to YouTube"
     }
   ]
 }
