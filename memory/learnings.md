@@ -36,3 +36,5 @@ Delete lines that later data proves wrong.
   5 likes. 020 = woman narrator (Laura) + synth music. 1 video: matches Charlie's "woman voice not it / music SO AI" call. Watch 022 (Jessica + music).
 - Voice (Charlie's ear, 2026-12-08): hyped settings (style 0.78, stability 0.26, speed 1.2 + tempo + 0.18s pauses) = "so AI".
   He picked eleven_v3 + Mike Mills Natural, calm settings, real pauses. "Ok so" openers = always bad. 028-030 are the first with it.
+- 019 at ~3h10m: 825 views, stayed 59.4% (50.4 -> 52.4 -> 57.3 -> 59.4: keeps rising as the feed finds its audience), 18 likes
+  (2.2% like rate), 4.4h watch time, 0 subs. 4th wave: 425 views in the last 60 min, 377/424 from the Shorts feed.
