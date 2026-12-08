@@ -1,0 +1,1449 @@
+{
+ "slug": "030-the-pencil-eraser",
+ "title": "Why Do Pencils Have Erasers on Top?",
+ "hook": "THIS SAVED HER EXAM",
+ "description": "Pencils and erasers used to be two separate things, and erasers always vanished. Nia stuck one right on the end of her pencil. Her teacher called it cheating. Then came the final exam.",
+ "moral": "Keep the fix where the mistake happens.",
+ "narrator": "Mike Mills - Warm",
+ "look": "cartoon",
+ "tags": [
+  "pencil",
+  "eraser",
+  "school"
+ ],
+ "thumb": {
+  "scene": 19,
+  "shot": 0,
+  "text": "WHY THE ERASER?"
+ },
+ "cast": {
+  "nia": {
+   "skin": "#8a5a3a",
+   "shirt": "#f08aa0",
+   "pants": "#2f3b52",
+   "hairStyle": "bun",
+   "hair": "#1e1a16",
+   "height": 0.82
+  },
+  "teach": {
+   "skin": "#f2c9a0",
+   "shirt": "#f4f1ea",
+   "jacket": "#6b4a3a",
+   "pants": "#3a3a40",
+   "hairStyle": "short",
+   "hair": "#9a9a9a",
+   "beard": "#9a9a9a",
+   "glasses": true,
+   "height": 1.12
+  },
+  "k1": {
+   "skin": "#f2c9a0",
+   "shirt": "#3d7dd6",
+   "pants": "#2f3b52",
+   "hairStyle": "spiky",
+   "hair": "#c2552a",
+   "height": 0.82
+  },
+  "k2": {
+   "skin": "#c98e62",
+   "shirt": "#3aa06a",
+   "pants": "#2f3b52",
+   "hairStyle": "short",
+   "hair": "#1e1a16",
+   "height": 0.82
+  },
+  "k3": {
+   "skin": "#f2c9a0",
+   "shirt": "#f2b81c",
+   "pants": "#2f3b52",
+   "hairStyle": "long",
+   "hair": "#e0c070",
+   "height": 0.82
+  },
+  "k4": {
+   "skin": "#a86e4a",
+   "shirt": "#8a4ac8",
+   "pants": "#2f3b52",
+   "hairStyle": "cap",
+   "capColor": "#d6453d",
+   "hair": "#1e1a16",
+   "height": 0.82
+  },
+  "k5": {
+   "skin": "#d9a77e",
+   "shirt": "#d6453d",
+   "pants": "#2f3b52",
+   "hairStyle": "short",
+   "hair": "#5a3a1a",
+   "height": 0.82
+  }
+ },
+ "scenes": [
+  {
+   "line": "This tiny pink thing saved her whole exam.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "aerial",
+     "at": [
+      -0.4,
+      0.35
+     ],
+     "lookY": 0.87,
+     "move": "crash",
+     "zoom": 0.05,
+     "angle": 200
+    },
+    {
+     "shot": "aerial",
+     "at": [
+      0,
+      0
+     ],
+     "lookY": 0.87,
+     "move": "push",
+     "zoom": 0.11,
+     "angle": 160
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "paper",
+     "pos": [
+      0,
+      0
+     ],
+     "y": 0.87,
+     "rot": 0.2
+    },
+    {
+     "type": "pencil",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1,
+     "y": 0.88,
+     "scale": 1.4,
+     "rot": 0.7
+    }
+   ]
+  },
+  {
+   "line": "And it's why pencils have erasers on top.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "nia",
+     "pos": [
+      0,
+      0.9
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "nia",
+    "move": "push",
+    "zoom": 1.2
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "paper",
+     "pos": [
+      0,
+      0
+     ],
+     "y": 0.87,
+     "rot": 0.2
+    },
+    {
+     "type": "pencil",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1,
+     "y": 0.88,
+     "scale": 1.4,
+     "rot": 0.7
+    }
+   ]
+  },
+  {
+   "line": "Ok so. Back then, a pencil and an eraser were two separate things.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     0,
+     0
+    ],
+    "lookY": 0.87,
+    "move": "push",
+    "zoom": 0.1,
+    "angle": 200
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "pencil",
+     "pos": [
+      -0.2,
+      0.1
+     ],
+     "variant": 0,
+     "y": 0.88,
+     "scale": 1.4,
+     "rot": 0.7
+    },
+    {
+     "type": "eraser",
+     "pos": [
+      0.6,
+      -0.3
+     ],
+     "y": 0.87,
+     "scale": 1.2
+    }
+   ]
+  },
+  {
+   "line": "And you know what erasers love to do? Disappear.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     0.4,
+     -0.2
+    ],
+    "lookY": 0.87,
+    "move": "push",
+    "zoom": 0.1,
+    "angle": 330
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "pencil",
+     "pos": [
+      -0.2,
+      0.1
+     ],
+     "variant": 0,
+     "y": 0.88,
+     "scale": 1.4,
+     "rot": 0.7
+    },
+    {
+     "type": "eraser",
+     "pos": [
+      0.6,
+      -0.3
+     ],
+     "y": 0.87,
+     "scale": 1.2,
+     "to": [
+      1.6,
+      -0.3
+     ],
+     "toY": 0
+    }
+   ]
+  },
+  {
+   "line": "Under the desk. Behind the shelf. Gone forever.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "aerial",
+     "at": [
+      1.4,
+      0.6
+     ],
+     "lookY": 0,
+     "move": "whip",
+     "zoom": 0.06,
+     "angle": 60
+    },
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "lookY": 0.5,
+     "move": "whip",
+     "zoom": 0.25,
+     "angle": 300
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "eraser",
+     "pos": [
+      1.4,
+      0.6
+     ],
+     "y": 0,
+     "scale": 1.2
+    }
+   ]
+  },
+  {
+   "line": "Nia lost her eraser every single day.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "nia",
+     "pos": [
+      0,
+      0.9
+     ],
+     "action": "sad"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "nia",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "pencil",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "y": 0.88,
+     "scale": 1.4,
+     "rot": 0.7
+    }
+   ]
+  },
+  {
+   "line": "So one night, she stuck an eraser right onto her pencil.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "nia",
+     "pos": [
+      0,
+      0.9
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "nia",
+     "move": "push",
+     "zoom": 1.1
+    },
+    {
+     "shot": "aerial",
+     "at": [
+      0,
+      0
+     ],
+     "lookY": 0.87,
+     "move": "crash",
+     "zoom": 0.09,
+     "angle": 200
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "paper",
+     "pos": [
+      0,
+      0
+     ],
+     "y": 0.87,
+     "rot": 0.2
+    },
+    {
+     "type": "pencil",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1,
+     "y": 0.88,
+     "scale": 1.4,
+     "rot": 0.7
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "With a little metal ring to hold it tight.",
+   "set": "room",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     -0.62,
+     0.52
+    ],
+    "lookY": 0.87,
+    "move": "push",
+    "zoom": 0.035,
+    "angle": 240
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "paper",
+     "pos": [
+      0,
+      0
+     ],
+     "y": 0.87,
+     "rot": 0.2
+    },
+    {
+     "type": "pencil",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1,
+     "y": 0.88,
+     "scale": 1.4,
+     "rot": 0.7
+    }
+   ]
+  },
+  {
+   "line": "Now you can't lose it. It's always right there.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "nia",
+     "pos": [
+      0,
+      0.9
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "nia",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "paper",
+     "pos": [
+      0,
+      0
+     ],
+     "y": 0.87,
+     "rot": 0.2
+    },
+    {
+     "type": "pencil",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1,
+     "y": 0.88,
+     "scale": 1.4,
+     "rot": 0.7
+    }
+   ]
+  },
+  {
+   "line": "Her teacher just laughed.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "teach",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "teach",
+    "move": "crash"
+   }
+  },
+  {
+   "line": "An eraser on a pencil? That's cheating.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "teach",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "teach",
+    "move": "push"
+   },
+   "voice": "Wyman"
+  },
+  {
+   "line": "The whole class laughed at her weird pencil.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "k1",
+     "pos": [
+      -3,
+      -0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "k2",
+     "pos": [
+      0,
+      -0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "k3",
+     "pos": [
+      3,
+      -0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "k4",
+     "pos": [
+      -3,
+      2.4
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "nia",
+     "pos": [
+      0,
+      2.4
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "k5",
+     "pos": [
+      3,
+      2.4
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "nia",
+    "move": "pan"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      -1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      -1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      1.5
+     ]
+    },
+    {
+     "type": "pencil",
+     "pos": [
+      0,
+      1.5
+     ],
+     "variant": 1,
+     "y": 0.88,
+     "scale": 1.4,
+     "rot": 0.7
+    }
+   ]
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "nia",
+     "pos": [
+      0,
+      0.9
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "nia",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "Then came the big final exam. One hour. No talking.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "k1",
+     "pos": [
+      -3,
+      -0.6
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "k2",
+     "pos": [
+      0,
+      -0.6
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "k3",
+     "pos": [
+      3,
+      -0.6
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "k4",
+     "pos": [
+      -3,
+      2.4
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "nia",
+     "pos": [
+      0,
+      2.4
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "k5",
+     "pos": [
+      3,
+      2.4
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "teach",
+     "pos": [
+      0,
+      -4.5
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "lookY": 1,
+    "move": "push",
+    "zoom": 0.55,
+    "angle": 0
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      -1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      -1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      1.5
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Halfway through, a kid tripped into the teacher's desk.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "k1",
+     "pos": [
+      -1,
+      -3.6
+     ],
+     "action": "fall"
+    },
+    {
+     "id": "teach",
+     "pos": [
+      1.4,
+      -4.2
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "k1",
+    "move": "shake",
+    "target2": "teach"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -4.5
+     ]
+    }
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": "And every eraser in the room went flying.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "k1",
+     "pos": [
+      -3,
+      -0.6
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "k2",
+     "pos": [
+      0,
+      -0.6
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "k3",
+     "pos": [
+      3,
+      -0.6
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "k4",
+     "pos": [
+      -3,
+      2.4
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "nia",
+     "pos": [
+      0,
+      2.4
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "k5",
+     "pos": [
+      3,
+      2.4
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "lookY": 1,
+    "move": "shake",
+    "zoom": 0.5,
+    "angle": 20
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      -1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      -1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      1.5
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      1.5
+     ]
+    },
+    {
+     "type": "eraser",
+     "pos": [
+      -2.7,
+      -1.5
+     ],
+     "y": 0.87,
+     "scale": 1.2,
+     "to": [
+      -1.6,
+      -2.3
+     ],
+     "toY": 0.0
+    },
+    {
+     "type": "eraser",
+     "pos": [
+      0.3,
+      -1.5
+     ],
+     "y": 0.87,
+     "scale": 1.2,
+     "to": [
+      1.4,
+      -2.3
+     ],
+     "toY": 0.0
+    },
+    {
+     "type": "eraser",
+     "pos": [
+      3.3,
+      -1.5
+     ],
+     "y": 0.87,
+     "scale": 1.2,
+     "to": [
+      4.4,
+      -2.3
+     ],
+     "toY": 0.0
+    },
+    {
+     "type": "eraser",
+     "pos": [
+      -2.7,
+      1.5
+     ],
+     "y": 0.87,
+     "scale": 1.2,
+     "to": [
+      -1.6,
+      0.7
+     ],
+     "toY": 0.0
+    },
+    {
+     "type": "eraser",
+     "pos": [
+      3.3,
+      1.5
+     ],
+     "y": 0.87,
+     "scale": 1.2,
+     "to": [
+      4.4,
+      0.7
+     ],
+     "toY": 0.0
+    }
+   ],
+   "punch": [
+    "flying"
+   ]
+  },
+  {
+   "line": "Thirty kids, crawling under desks, hunting for erasers.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "k2",
+     "pos": [
+      -1.5,
+      0
+     ],
+     "action": "sit_sad"
+    },
+    {
+     "id": "k3",
+     "pos": [
+      1.5,
+      0.5
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "k2",
+    "move": "pan",
+    "target2": "k3",
+    "zoom": 1.2
+   },
+   "props": [
+    {
+     "type": "eraser",
+     "pos": [
+      0.2,
+      -0.6
+     ],
+     "y": 0,
+     "scale": 1.2
+    }
+   ]
+  },
+  {
+   "line": "And the clock just kept ticking.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "teach",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "teach",
+    "move": "push"
+   },
+   "props": []
+  },
+  {
+   "line": "But Nia? She just flipped her pencil, and fixed her mistake.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "nia",
+     "pos": [
+      0,
+      0.9
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "nia",
+     "move": "push"
+    },
+    {
+     "shot": "aerial",
+     "at": [
+      0,
+      0
+     ],
+     "lookY": 0.87,
+     "move": "crash",
+     "zoom": 0.09,
+     "angle": 200
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "paper",
+     "pos": [
+      0,
+      0
+     ],
+     "y": 0.87,
+     "rot": 0.2
+    },
+    {
+     "type": "pencil",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1,
+     "y": 0.88,
+     "scale": 1.4,
+     "rot": 0.7
+    }
+   ]
+  },
+  {
+   "line": "She finished first. Perfect score.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "nia",
+     "pos": [
+      0,
+      0.9
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "nia",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    "flash"
+   ],
+   "punch": [
+    "perfect"
+   ]
+  },
+  {
+   "line": "Here's why it works. The eraser rides on the pencil.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     0,
+     0
+    ],
+    "lookY": 0.87,
+    "move": "push",
+    "zoom": 0.08,
+    "angle": 200
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "paper",
+     "pos": [
+      0,
+      0
+     ],
+     "y": 0.87,
+     "rot": 0.2
+    },
+    {
+     "type": "pencil",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1,
+     "y": 0.88,
+     "scale": 1.4,
+     "rot": 0.7
+    }
+   ]
+  },
+  {
+   "line": "So it goes wherever your hand goes. You never look for it.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": {
+    "shot": "aerial",
+    "at": [
+     0,
+     0
+    ],
+    "lookY": 0.87,
+    "move": "pull",
+    "zoom": 0.12,
+    "angle": 200
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "paper",
+     "pos": [
+      0,
+      0
+     ],
+     "y": 0.87,
+     "rot": 0.2
+    },
+    {
+     "type": "pencil",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1,
+     "y": 0.88,
+     "scale": 1.4,
+     "rot": 0.7
+    }
+   ]
+  },
+  {
+   "line": "Next day, the teacher showed up with an eraser on his pencil too.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "teach",
+     "pos": [
+      0,
+      0.9
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "teach",
+     "move": "push"
+    },
+    {
+     "shot": "aerial",
+     "at": [
+      0,
+      0
+     ],
+     "lookY": 0.87,
+     "move": "crash",
+     "zoom": 0.09,
+     "angle": 200
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "paper",
+     "pos": [
+      0,
+      0
+     ],
+     "y": 0.87,
+     "rot": 0.2
+    },
+    {
+     "type": "pencil",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1,
+     "y": 0.88,
+     "scale": 1.4,
+     "rot": 0.7
+    }
+   ]
+  },
+  {
+   "line": "And now almost every pencil in the world has one.",
+   "set": "school",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly"
+   }
+  },
+  {
+   "line": "All because this tiny pink thing saved her whole exam.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "nia",
+     "pos": [
+      0,
+      0.9
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "nia",
+    "move": "pull",
+    "zoom": 1.3
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "paper",
+     "pos": [
+      0,
+      0
+     ],
+     "y": 0.87,
+     "rot": 0.2
+    },
+    {
+     "type": "pencil",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1,
+     "y": 0.88,
+     "scale": 1.4,
+     "rot": 0.7
+    }
+   ]
+  }
+ ]
+}

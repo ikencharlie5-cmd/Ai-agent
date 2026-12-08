@@ -1,0 +1,6 @@
+[
+  { "id": "jWKQ9ZMaw9ANaDZRrimc", "name": "Mike Mills - Commercial & Advertising", "category": "library", "labels": { "gender": "male", "age": "middle_aged", "accent": "american" }, "description": "Confident, engaging American male voice built for advertising. Charlie picked Mike Mills on 2026-12-08." },
+  { "id": "OjjbeZ9fYwwQS6wNbJCJ", "name": "Mike Mills - Warm, Confident", "category": "library", "labels": { "gender": "male", "age": "middle_aged", "accent": "american" }, "description": "Warm, confident, conversational." },
+  { "id": "KYpkPJwl1dpLc9QpMwnO", "name": "Wyman - The Storyteller, Audiobooks", "category": "library", "labels": { "gender": "male", "age": "middle_aged", "accent": "american" }, "description": "Deep, warm, expressive narration. Charlie picked Wyman on 2026-12-08." },
+  { "id": "yjhmV9bIxNcqo19s7CHd", "name": "Wyman - Deep, Calm, Narration", "category": "library", "labels": { "gender": "male", "age": "middle_aged", "accent": "american" }, "description": "Velvety calm baritone." }
+]

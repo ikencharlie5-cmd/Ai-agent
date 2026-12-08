@@ -1,0 +1,1283 @@
+{
+ "slug": "028-the-red-hydrant",
+ "title": "Why Are Fire Hydrants Red?",
+ "hook": "RED PAINT SAVED A TOWN",
+ "description": "Fire hydrants used to be plain grey iron, the same color as the street, and in winter they vanished under the snow. Mae painted them bright red and stuck a flag on top. The chief called it a birthday present.",
+ "moral": "Bright = found fast.",
+ "narrator": "Mike Mills - Commercial",
+ "look": "cartoon",
+ "tags": [
+  "fire hydrant",
+  "firefighters",
+  "history"
+ ],
+ "thumb": {
+  "scene": 19,
+  "shot": 0,
+  "text": "WHY RED?"
+ },
+ "cast": {
+  "mae": {
+   "skin": "#f2c9a0",
+   "shirt": "#f4f1ea",
+   "jacket": "#c8282b",
+   "pants": "#2d2f3a",
+   "hairStyle": "long",
+   "hair": "#c2552a",
+   "height": 0.95
+  },
+  "chief": {
+   "skin": "#d9a77e",
+   "shirt": "#f4f1ea",
+   "jacket": "#2d2f3a",
+   "pants": "#2d2f3a",
+   "hairStyle": "cap",
+   "capColor": "#c8282b",
+   "hair": "#9a9a9a",
+   "beard": "#9a9a9a",
+   "height": 1.12
+  },
+  "f1": {
+   "skin": "#8a5a3a",
+   "shirt": "#f4f1ea",
+   "jacket": "#c8282b",
+   "pants": "#2d2f3a",
+   "hairStyle": "cap",
+   "capColor": "#2d2f3a",
+   "hair": "#1e1a16"
+  },
+  "f2": {
+   "skin": "#f2c9a0",
+   "shirt": "#f4f1ea",
+   "jacket": "#c8282b",
+   "pants": "#2d2f3a",
+   "hairStyle": "short",
+   "hair": "#5a3a1a"
+  },
+  "baker": {
+   "skin": "#c98e62",
+   "shirt": "#ffffff",
+   "jacket": "#ffffff",
+   "pants": "#6b5a48",
+   "hairStyle": "bald",
+   "hair": "#1e1a16",
+   "beard": "#1e1a16",
+   "height": 1.08
+  }
+ },
+ "scenes": [
+  {
+   "line": "This red paint saved a whole town.",
+   "set": "village",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "close",
+     "at": [
+      0,
+      0
+     ],
+     "move": "crash",
+     "lookY": 0.55,
+     "zoom": 0.9,
+     "angle": 20
+    },
+    {
+     "shot": "wide",
+     "at": [
+      -1.5,
+      -3
+     ],
+     "move": "push",
+     "lookY": 1.8,
+     "zoom": 0.8,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    },
+    {
+     "type": "house",
+     "pos": [
+      -4,
+      -9
+     ],
+     "scale": 1.2
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      -4,
+      -9
+     ],
+     "y": 2.4,
+     "scale": 1.6
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -4,
+      -9
+     ],
+     "y": 4,
+     "variant": 1,
+     "bob": true
+    }
+   ],
+   "snow": true
+  },
+  {
+   "line": "And it's why fire hydrants are bright red.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      -5,
+      4
+     ],
+     "variant": 0
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      6,
+      -3
+     ],
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "Ok so. Back then, hydrants were plain grey iron.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "lookY": 0.6,
+    "zoom": 0.9,
+    "angle": 30
+   },
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -0.9,
+      0.3
+     ],
+     "scale": 0.6
+    },
+    {
+     "type": "rock",
+     "pos": [
+      0.9,
+      -0.4
+     ],
+     "scale": 0.5
+    }
+   ]
+  },
+  {
+   "line": "Same color as the street. Same color as the rocks.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "move": "pan",
+    "lookY": 0.5,
+    "zoom": 0.8,
+    "angle": 320
+   },
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "rock",
+     "pos": [
+      -0.9,
+      0.3
+     ],
+     "scale": 0.6
+    },
+    {
+     "type": "rock",
+     "pos": [
+      0.9,
+      -0.4
+     ],
+     "scale": 0.5
+    },
+    {
+     "type": "road",
+     "pos": [
+      2.2,
+      0
+     ],
+     "variant": 3
+    }
+   ]
+  },
+  {
+   "line": "Easy to miss. And in winter? Total disaster.",
+   "set": "village",
+   "time": "snow",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "lookY": 0.6,
+    "zoom": 1.0,
+    "angle": 10
+   },
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "One snowstorm, and every hydrant in town just vanished.",
+   "set": "village",
+   "time": "snow",
+   "actors": [],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      -3,
+      -2
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      2.5,
+      -4
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      -1,
+      3
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      4,
+      1.5
+     ],
+     "variant": 2
+    }
+   ]
+  },
+  {
+   "line": "You'd be a firefighter, digging random snow piles, looking for water.",
+   "set": "village",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "f1",
+     "pos": [
+      -2,
+      -1
+     ],
+     "action": "think"
+    },
+    {
+     "id": "f2",
+     "pos": [
+      2,
+      0.5
+     ],
+     "action": "shock",
+     "face": "f1"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "f1",
+     "move": "pan",
+     "target2": "f2"
+    },
+    {
+     "shot": "close",
+     "at": [
+      2.5,
+      -4
+     ],
+     "move": "push",
+     "lookY": 0.5,
+     "zoom": 1.2,
+     "angle": 30
+    }
+   ],
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      -3,
+      -2
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      2.5,
+      -4
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      -1,
+      3
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      4,
+      1.5
+     ],
+     "variant": 2
+    }
+   ]
+  },
+  {
+   "line": "Then Mae, the newest firefighter, had an idea.",
+   "set": "village",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "mae",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "mae",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "mae",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      -3,
+      -2
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      2.5,
+      -4
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      -1,
+      3
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      4,
+      1.5
+     ],
+     "variant": 2
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "Paint every hydrant bright red. With a tall flag on top.",
+   "set": "village",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "mae",
+     "pos": [
+      -1.6,
+      0.4
+     ],
+     "action": "point"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "mae",
+     "move": "push",
+     "zoom": 1.2
+    },
+    {
+     "shot": "close",
+     "at": [
+      0.6,
+      0
+     ],
+     "move": "push",
+     "lookY": 1.2,
+     "zoom": 1.2
+    }
+   ],
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      0.6,
+      0
+     ],
+     "variant": 3
+    }
+   ]
+  },
+  {
+   "line": "So you can spot it from across the street. Even in snow.",
+   "set": "village",
+   "time": "snow",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "move": "pull",
+    "lookY": 1.2,
+    "zoom": 1.6,
+    "angle": 30
+   },
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      2.5,
+      -4
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      -1,
+      3
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      4,
+      1.5
+     ],
+     "variant": 2
+    }
+   ]
+  },
+  {
+   "line": "The fire chief just laughed.",
+   "set": "village",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "chief",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "chief",
+    "move": "crash"
+   }
+  },
+  {
+   "line": "It's a water pipe, not a birthday present.",
+   "set": "village",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "chief",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "chief",
+    "move": "push"
+   },
+   "voice": "Wyman"
+  },
+  {
+   "line": "So Mae painted them herself. Every one. At night.",
+   "set": "village",
+   "time": "night",
+   "actors": [
+    {
+     "id": "mae",
+     "pos": [
+      -0.9,
+      0.3
+     ],
+     "action": "give"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "mae",
+    "move": "push",
+    "zoom": 1.2
+   },
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      0.4,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "bucket",
+     "pos": [
+      -0.3,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "village",
+   "time": "night",
+   "actors": [
+    {
+     "id": "mae",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "mae",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "That winter, the biggest storm in years buried the town.",
+   "set": "village",
+   "time": "storm",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      -3,
+      -2
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      2.5,
+      -4
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      -1,
+      3
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      4,
+      1.5
+     ],
+     "variant": 2
+    }
+   ],
+   "snow": true
+  },
+  {
+   "line": "And then, at midnight, the bakery caught fire.",
+   "set": "village",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      4,
+      6
+     ],
+     "lookY": 2.5,
+     "move": "crash",
+     "zoom": 1.2
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      5,
+      6
+     ],
+     "rot": -1.5708,
+     "scale": 1.2
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      5,
+      6
+     ],
+     "y": 2.4,
+     "scale": 1.6
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      3.4,
+      7.6
+     ],
+     "scale": 1.0
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      5,
+      6
+     ],
+     "y": 4,
+     "variant": 1,
+     "bob": true
+    }
+   ],
+   "snow": true,
+   "fx": [
+    "flash"
+   ],
+   "punch": [
+    "fire"
+   ]
+  },
+  {
+   "line": "The fire wagon came flying down the street.",
+   "set": "village",
+   "time": "night",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -1,
+     -2
+    ],
+    "lookY": 1.5,
+    "move": "pan",
+    "zoom": 0.6,
+    "angle": 60
+   },
+   "props": [
+    {
+     "type": "firewagon",
+     "pos": [
+      -1,
+      -9
+     ],
+     "to": [
+      -1,
+      -4
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -1.6,
+      -4.8
+     ],
+     "to": [
+      -1.6,
+      0.20000000000000018
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -0.4,
+      -4.8
+     ],
+     "variant": 1,
+     "to": [
+      -0.4,
+      0.20000000000000018
+     ]
+    }
+   ],
+   "snow": true,
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "And you couldn't see a single hydrant anywhere.",
+   "set": "village",
+   "time": "night",
+   "actors": [
+    {
+     "id": "f1",
+     "pos": [
+      -2,
+      0
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "chief",
+     "pos": [
+      2,
+      0.5
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "chief",
+     "move": "push",
+     "target2": "f1"
+    },
+    {
+     "shot": "close",
+     "target": "chief",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      -3,
+      -2
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      2.5,
+      -4
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      -1,
+      3
+     ],
+     "variant": 2
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      5,
+      6
+     ],
+     "y": 4,
+     "variant": 1,
+     "bob": true
+    }
+   ],
+   "snow": true
+  },
+  {
+   "line": "Except one tiny red flag, sticking out of the snow.",
+   "set": "village",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "close",
+     "at": [
+      1.5,
+      -1
+     ],
+     "move": "crash",
+     "lookY": 1.6,
+     "zoom": 1.0,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      1.5,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      2.5,
+      -4
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      -1,
+      3
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      4,
+      1.5
+     ],
+     "variant": 2
+    }
+   ],
+   "snow": true,
+   "punch": [
+    "red"
+   ]
+  },
+  {
+   "line": "They dug it out, hooked up the hose, and hit the fire.",
+   "set": "village",
+   "time": "night",
+   "actors": [
+    {
+     "id": "f1",
+     "pos": [
+      0.6,
+      -0.4
+     ],
+     "action": "point"
+    },
+    {
+     "id": "mae",
+     "pos": [
+      -1.2,
+      0.6
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "mae",
+     "move": "push",
+     "target2": "f1"
+    },
+    {
+     "shot": "wide",
+     "at": [
+      4,
+      6
+     ],
+     "lookY": 2,
+     "move": "push",
+     "zoom": 1.2
+    }
+   ],
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      1.5,
+      -1
+     ],
+     "variant": 3
+    },
+    {
+     "type": "house",
+     "pos": [
+      5,
+      6
+     ],
+     "rot": -1.5708,
+     "scale": 1.2
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      5,
+      6
+     ],
+     "y": 4,
+     "variant": 1,
+     "bob": true
+    }
+   ],
+   "snow": true
+  },
+  {
+   "line": "The bakery was saved. Every single loaf.",
+   "set": "village",
+   "time": "night",
+   "actors": [
+    {
+     "id": "baker",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "baker",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "loaf",
+     "pos": [
+      1.5,
+      -0.8
+     ],
+     "y": 0.78
+    },
+    {
+     "type": "table",
+     "pos": [
+      1.5,
+      -0.8
+     ]
+    }
+   ],
+   "snow": true
+  },
+  {
+   "line": "Here's why it works. Red pops against white snow and grey streets.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "top",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "zoom": 0.7
+   },
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      -2.2,
+      1.2
+     ],
+     "variant": 2
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      2,
+      -1.5
+     ],
+     "variant": 2
+    }
+   ],
+   "snow": true
+  },
+  {
+   "line": "Your eye finds it in under a second.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     0,
+     0
+    ],
+    "move": "crash",
+    "lookY": 1.0,
+    "zoom": 0.9,
+    "angle": 330
+   },
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    }
+   ],
+   "snow": true
+  },
+  {
+   "line": "So the chief had every hydrant in town painted red.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     0
+    ],
+    "move": "pull"
+   },
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 3
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      -5,
+      4
+     ],
+     "variant": 3
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      6,
+      -3
+     ],
+     "variant": 3
+    },
+    {
+     "type": "hydrant",
+     "pos": [
+      -4,
+      -5
+     ],
+     "variant": 3
+    }
+   ],
+   "snow": true
+  },
+  {
+   "line": "And Mae got the chief's old helmet.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "chief",
+     "pos": [
+      -1.2,
+      0.4
+     ],
+     "action": "give",
+     "face": "mae"
+    },
+    {
+     "id": "mae",
+     "pos": [
+      1.2,
+      0.6
+     ],
+     "action": "cheer",
+     "face": "chief"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "chief",
+     "move": "push",
+     "target2": "mae"
+    },
+    {
+     "shot": "close",
+     "target": "mae",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "All because this red paint saved a whole town.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mae",
+     "pos": [
+      -1.0,
+      0.6
+     ],
+     "action": "smile"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "mae",
+    "move": "pull",
+    "zoom": 1.6
+   },
+   "props": [
+    {
+     "type": "hydrant",
+     "pos": [
+      0.6,
+      0
+     ],
+     "variant": 3
+    }
+   ]
+  }
+ ]
+}

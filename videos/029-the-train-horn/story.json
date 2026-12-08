@@ -1,0 +1,1381 @@
+{
+ "slug": "029-the-train-horn",
+ "title": "Why Do Trains Have Horns?",
+ "hook": "1 HONK SAVED A WEDDING",
+ "description": "The first trains were a hundred tons of quiet steel, and you couldn't hear one coming. Otto bolted a brass horn on his engine. His boss said it's a train, not a goose. Then came the fog.",
+ "moral": "In fog, sound beats light.",
+ "narrator": "Wyman",
+ "tempo": 1.0,
+ "look": "cartoon",
+ "tags": [
+  "trains",
+  "train horn",
+  "history"
+ ],
+ "thumb": {
+  "scene": 20,
+  "shot": 0,
+  "text": "WHY DO TRAINS HONK?"
+ },
+ "cast": {
+  "otto": {
+   "skin": "#f2c9a0",
+   "shirt": "#3a5a8a",
+   "jacket": "#2a3a5a",
+   "pants": "#2a3a5a",
+   "hairStyle": "cap",
+   "capColor": "#3a5a8a",
+   "hair": "#c2552a",
+   "height": 0.95
+  },
+  "boss": {
+   "skin": "#e0b090",
+   "shirt": "#f4f1ea",
+   "jacket": "#2d2f3a",
+   "pants": "#2d2f3a",
+   "hairStyle": "bald",
+   "hair": "#5a4a3a",
+   "beard": "#5a4a3a",
+   "glasses": true,
+   "height": 1.12
+  },
+  "bride": {
+   "skin": "#c98e62",
+   "shirt": "#ffffff",
+   "dress": "#ffffff",
+   "veil": true,
+   "crown": true,
+   "hairStyle": "long",
+   "hair": "#1e1a16",
+   "height": 1.0
+  },
+  "farmer": {
+   "skin": "#d9a77e",
+   "shirt": "#c8a060",
+   "pants": "#4a5a7a",
+   "hairStyle": "cap",
+   "capColor": "#c8a060",
+   "hair": "#5a3a1a",
+   "beard": "#5a3a1a"
+  },
+  "d1": {
+   "skin": "#8a5a3a",
+   "shirt": "#3a5a8a",
+   "pants": "#2a3a5a",
+   "hairStyle": "cap",
+   "capColor": "#3a5a8a",
+   "hair": "#1e1a16"
+  },
+  "d2": {
+   "skin": "#f2c9a0",
+   "shirt": "#3a5a8a",
+   "pants": "#2a3a5a",
+   "hairStyle": "short",
+   "hair": "#5a3a1a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "One loud honk saved a royal wedding.",
+   "set": "field",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "bride",
+     "pos": [
+      0,
+      3.2
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      -10,
+      0
+     ],
+     "move": "crash",
+     "lookY": 2,
+     "zoom": 1.6,
+     "angle": 90,
+     "dur": 1.2
+    },
+    {
+     "shot": "close",
+     "target": "bride",
+     "move": "shake"
+    }
+   ],
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "train",
+     "pos": [
+      -22,
+      0
+     ],
+     "variant": 1,
+     "to": [
+      -14,
+      0
+     ]
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -19.5,
+      0
+     ],
+     "y": 3.4,
+     "bob": true,
+     "to": [
+      -11.5,
+      0
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0,
+      1
+     ],
+     "rot": 3.1416,
+     "variant": 0
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -0.6,
+      -3.2
+     ],
+     "rot": 3.1416,
+     "variant": 1
+    },
+    {
+     "type": "horse",
+     "pos": [
+      0.6,
+      -3.2
+     ],
+     "rot": 3.1416,
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "And it's why every train has a horn.",
+   "set": "mountains",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "train",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 1,
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -3.5,
+      0
+     ],
+     "y": 3.4,
+     "bob": true,
+     "to": [
+      8.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Ok so. The first trains were basically silent giants.",
+   "set": "field",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "lookY": 1.8,
+    "zoom": 0.75,
+    "angle": 30
+   },
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "train",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      2.5,
+      0
+     ],
+     "y": 3.4,
+     "bob": true
+    }
+   ]
+  },
+  {
+   "line": "A hundred tons of steel, rolling quietly through the fields.",
+   "set": "field",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "move": "pan",
+    "lookY": 1.5,
+    "zoom": 1.9,
+    "angle": 80
+   },
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "train",
+     "pos": [
+      -10,
+      0
+     ],
+     "variant": 0,
+     "to": [
+      8,
+      0
+     ]
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -7.5,
+      0
+     ],
+     "y": 3.4,
+     "bob": true,
+     "to": [
+      10.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "line": "And you couldn't hear one coming till it was right next to you.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "farmer",
+     "pos": [
+      2.5,
+      3
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "farmer",
+     "move": "push"
+    },
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "whip",
+     "lookY": 1.5,
+     "zoom": 0.9,
+     "angle": 60
+    }
+   ],
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "train",
+     "pos": [
+      -12,
+      0
+     ],
+     "variant": 0,
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -9.5,
+      0
+     ],
+     "y": 3.4,
+     "bob": true,
+     "to": [
+      6.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Carts got stuck. Sheep wandered on. It was chaos.",
+   "set": "field",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push",
+    "lookY": 0.8,
+    "zoom": 0.6,
+    "angle": 20
+   },
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      -1,
+      0.3
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "sheep",
+     "pos": [
+      1.2,
+      -0.4
+     ],
+     "variant": 1,
+     "rot": -1
+    }
+   ]
+  },
+  {
+   "line": "Otto, a young train driver, was sick of it.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "otto",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "otto",
+     "move": "crash"
+    }
+   ]
+  },
+  {
+   "line": "So he bolted a giant brass horn right onto his engine.",
+   "set": "field",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "close",
+     "at": [
+      -1.2,
+      0
+     ],
+     "move": "crash",
+     "lookY": 3.3,
+     "zoom": 0.8,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "train",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "One pull, and you could hear it three miles away.",
+   "set": "mountains",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "pull"
+   },
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "train",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      2.5,
+      0
+     ],
+     "y": 3.4,
+     "bob": true
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "His boss lost it.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "boss",
+    "move": "crash"
+   }
+  },
+  {
+   "line": "It's a train, Otto, not a goose.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "boss",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "boss",
+    "move": "push"
+   },
+   "voice": "Mike Mills - Commercial"
+  },
+  {
+   "line": "The other drivers called him Honk Boy.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "d1",
+     "pos": [
+      -2.4,
+      0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "otto",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "d2",
+     "pos": [
+      2.4,
+      0.6
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "otto",
+    "move": "pan",
+    "zoom": 1.5
+   }
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "otto",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "That spring, the princess was getting married across the valley.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "bride",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "establishing",
+     "at": [
+      0,
+      0
+     ],
+     "move": "fly"
+    },
+    {
+     "shot": "close",
+     "target": "bride",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "line": "And her wedding carriage had to cross the railroad.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     2
+    ],
+    "move": "pan",
+    "lookY": 1.4,
+    "zoom": 1.3,
+    "angle": 60
+   },
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0,
+      9
+     ],
+     "rot": 3.1416,
+     "variant": 0,
+     "to": [
+      0,
+      3
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -0.6,
+      4.8
+     ],
+     "rot": 3.1416,
+     "variant": 1,
+     "to": [
+      -0.6,
+      -1.2000000000000002
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      0.6,
+      4.8
+     ],
+     "rot": 3.1416,
+     "variant": 1,
+     "to": [
+      0.6,
+      -1.2000000000000002
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Then the fog rolled in. You couldn't see your own hand.",
+   "set": "kingdom",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     2
+    ],
+    "move": "push",
+    "lookY": 1.4,
+    "zoom": 1.1,
+    "angle": 40
+   },
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0,
+      3
+     ],
+     "rot": 3.1416,
+     "variant": 0,
+     "to": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -0.6,
+      -1.2000000000000002
+     ],
+     "rot": 3.1416,
+     "variant": 1,
+     "to": [
+      -0.6,
+      -3.2
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      0.6,
+      -1.2000000000000002
+     ],
+     "rot": 3.1416,
+     "variant": 1,
+     "to": [
+      0.6,
+      -3.2
+     ]
+    }
+   ]
+  },
+  {
+   "line": "The carriage rolled onto the tracks. And stopped.",
+   "set": "kingdom",
+   "time": "fog",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "push",
+     "lookY": 1.4,
+     "zoom": 1.0,
+     "angle": 90
+    },
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -2
+     ],
+     "move": "crash",
+     "lookY": 1.4,
+     "zoom": 0.5,
+     "angle": 40
+    }
+   ],
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0,
+      0.2
+     ],
+     "rot": 3.1416,
+     "variant": 0
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -0.6,
+      -4.0
+     ],
+     "rot": 3.1416,
+     "variant": 1
+    },
+    {
+     "type": "horse",
+     "pos": [
+      0.6,
+      -4.0
+     ],
+     "rot": 3.1416,
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "And Otto's train was coming. Fast.",
+   "set": "kingdom",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "low",
+    "at": [
+     -10,
+     0
+    ],
+    "move": "push",
+    "lookY": 2,
+    "zoom": 1.6,
+    "angle": 90
+   },
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "train",
+     "pos": [
+      -22,
+      0
+     ],
+     "variant": 1,
+     "to": [
+      -13,
+      0
+     ]
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -19.5,
+      0
+     ],
+     "y": 3.4,
+     "bob": true,
+     "to": [
+      -10.5,
+      0
+     ]
+    }
+   ],
+   "punch": [
+    "fast"
+   ]
+  },
+  {
+   "line": "He couldn't see them. They couldn't see him.",
+   "set": "kingdom",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      -6,
+      3
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "otto",
+     "move": "push"
+    },
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "pan",
+     "lookY": 1.5,
+     "zoom": 0.7,
+     "angle": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0,
+      0.2
+     ],
+     "rot": 3.1416,
+     "variant": 0
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -0.6,
+      -4.0
+     ],
+     "rot": 3.1416,
+     "variant": 1
+    },
+    {
+     "type": "horse",
+     "pos": [
+      0.6,
+      -4.0
+     ],
+     "rot": 3.1416,
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "So he pulled the horn. As hard as he could.",
+   "set": "field",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      0,
+      1.6
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "otto",
+     "move": "crash"
+    },
+    {
+     "shot": "close",
+     "at": [
+      -1.2,
+      -1.5
+     ],
+     "move": "shake",
+     "lookY": 3.3,
+     "zoom": 0.8,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "train",
+     "pos": [
+      0,
+      -1.5
+     ],
+     "variant": 1
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "punch": [
+    "horn"
+   ]
+  },
+  {
+   "line": "The horses heard it, jumped, and yanked the carriage off the tracks.",
+   "set": "kingdom",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -2
+    ],
+    "move": "push",
+    "lookY": 1.4,
+    "zoom": 0.8,
+    "angle": 60
+   },
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0,
+      0.2
+     ],
+     "rot": 3.1416,
+     "variant": 0,
+     "to": [
+      0,
+      -7
+     ],
+     "from": 0
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -0.6,
+      -4.0
+     ],
+     "rot": 3.1416,
+     "variant": 1,
+     "to": [
+      -0.6,
+      -11.2
+     ],
+     "from": 0
+    },
+    {
+     "type": "horse",
+     "pos": [
+      0.6,
+      -4.0
+     ],
+     "rot": 3.1416,
+     "variant": 1,
+     "to": [
+      0.6,
+      -11.2
+     ],
+     "from": 0
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "One second later, the train flew right past.",
+   "set": "kingdom",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "move": "whip",
+    "lookY": 1.5,
+    "zoom": 0.9,
+    "angle": 25
+   },
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "train",
+     "pos": [
+      -10,
+      0
+     ],
+     "variant": 1,
+     "to": [
+      12,
+      0
+     ]
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -7.5,
+      0
+     ],
+     "y": 3.4,
+     "bob": true,
+     "to": [
+      14.5,
+      0
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0,
+      -7
+     ],
+     "rot": 3.1416,
+     "variant": 0
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -0.6,
+      -11.2
+     ],
+     "rot": 3.1416,
+     "variant": 1
+    },
+    {
+     "type": "horse",
+     "pos": [
+      0.6,
+      -11.2
+     ],
+     "rot": 3.1416,
+     "variant": 1
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Here's why it works. Light gets lost in fog. Sound goes right through it.",
+   "set": "kingdom",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "train",
+     "pos": [
+      -3,
+      0
+     ],
+     "variant": 1,
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -0.5,
+      0
+     ],
+     "y": 3.4,
+     "bob": true,
+     "to": [
+      5.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "line": "That's why trains honk before every single crossing.",
+   "set": "field",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "move": "pan",
+    "lookY": 1.2,
+    "zoom": 1.6,
+    "angle": 40
+   },
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "train",
+     "pos": [
+      -14,
+      0
+     ],
+     "variant": 1,
+     "to": [
+      -6,
+      0
+     ]
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -11.5,
+      0
+     ],
+     "y": 3.4,
+     "bob": true,
+     "to": [
+      -3.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "line": "The princess made every train in the kingdom get a horn.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "bride",
+     "pos": [
+      -1.2,
+      0.4
+     ],
+     "action": "give",
+     "face": "otto"
+    },
+    {
+     "id": "otto",
+     "pos": [
+      1.2,
+      0.6
+     ],
+     "action": "cheer",
+     "face": "bride"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "bride",
+     "move": "push",
+     "target2": "otto"
+    },
+    {
+     "shot": "close",
+     "target": "otto",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "Because one loud honk saved a royal wedding.",
+   "set": "kingdom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      -1.5,
+      2
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "otto",
+    "move": "pull",
+    "zoom": 1.5
+   },
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "train",
+     "pos": [
+      1.5,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      4.0,
+      0
+     ],
+     "y": 3.4,
+     "bob": true
+    }
+   ]
+  }
+ ]
+}

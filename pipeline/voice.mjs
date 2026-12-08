@@ -5,7 +5,7 @@
 //
 // story.json:  "narrator": "<voice name or id>"            (voice for every line)
 //              scenes[i].voice: "<voice name or id>"        (optional: that line in another voice, e.g. a character speaking)
-// Names are matched against config/voices.json (case-insensitive, partial match ok).
+// Names are matched against config/voices.json + config/library_voices.json (case-insensitive, partial match ok).
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
@@ -44,7 +44,9 @@ export async function makeVoice(dir) {
   if (!key) throw new Error('ELEVENLABS_API_KEY is not set (see README).');
   const story = JSON.parse(fs.readFileSync(path.join(dir, 'story.json'), 'utf8'));
   const cfg = JSON.parse(fs.readFileSync('config/channel.json', 'utf8'));
-  const voices = fs.existsSync('config/voices.json') ? JSON.parse(fs.readFileSync('config/voices.json', 'utf8')) : await listVoices(key);
+  const voices = (fs.existsSync('config/voices.json') ? JSON.parse(fs.readFileSync('config/voices.json', 'utf8')) : await listVoices(key))
+    // Voice Library voices used by id (not added to the account); --list never overwrites this file
+    .concat(fs.existsSync('config/library_voices.json') ? JSON.parse(fs.readFileSync('config/library_voices.json', 'utf8')) : []);
 
   const narrator = resolve(story.narrator || process.env.ELEVENLABS_VOICE_ID || cfg.voice.voice_id, voices) || defaultNarrator(voices);
   if (!narrator) throw new Error('No voices on this ElevenLabs account.');

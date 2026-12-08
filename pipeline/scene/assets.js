@@ -350,6 +350,61 @@ export const PROPS = {
     m.mat('metal').cyl({ h: 0.2, r: 0.32, seg: 10, pos: [0, -0.3, 0], color: '#2e2e36' });
     m.mat('neon').sphere({ r: 0.3, seg: 10, rings: 7, pos: [0, 0, 0], color: ['#b00000', '#00a030', '#d8cc90'][v % 3] });
   }),
+  hydrant: (v = 0) => model('hydrant' + v, (m) => {   // fire hydrant ~0.95 tall. v0 bright red, v1 dull grey iron, v2 grey buried in snow (only the cap pokes out),
+    // v3 red + tall marker flag on a spring rod, half in a snow drift (you can spot it)
+    const c = v === 0 || v === 3 ? '#d8262b' : '#6e7076', cap = v === 0 || v === 3 ? '#f2c230' : '#55575c';
+    m.mat('metal').cyl({ h: 0.12, r: 0.3, seg: 12, pos: [0, 0.06, 0], color: c });
+    m.cyl({ h: 0.62, r: 0.2, seg: 12, pos: [0, 0.43, 0], color: c });
+    m.cyl({ h: 0.08, r: 0.25, seg: 12, pos: [0, 0.76, 0], color: c });
+    m.sphere({ r: 0.2, seg: 12, rings: 6, scale: [1, 0.75, 1], pos: [0, 0.8, 0], color: cap });
+    m.cyl({ h: 0.1, r: 0.06, seg: 6, pos: [0, 0.96, 0], color: cap });
+    for (const e of [-1, 1]) m.cyl({ h: 0.16, r: 0.09, seg: 8, pos: [e * 0.26, 0.5, 0], rot: [0, 0, 90], color: cap });
+    m.cyl({ h: 0.12, r: 0.12, seg: 10, pos: [0, 0.48, 0.24], rot: [90, 0, 0], color: cap });
+    if (v === 2 || v === 3) m.mat('concrete').sphere({ r: 0.75, seg: 14, rings: 7, scale: [1.2, v === 2 ? 1.15 : 0.7, 1.1], pos: [0, 0.05, 0], color: '#ffffff' });
+    if (v === 3) { m.mat('metal').cyl({ h: 1.9, r: 0.025, seg: 6, pos: [0.22, 1.25, 0], color: '#2a2a2a' });
+      m.mat('fabric').box({ size: [0.42, 0.26, 0.02], pos: [0.43, 2.05, 0], color: '#d8262b' }); }
+  }),
+  train: (v = 0) => model('train' + v, (m) => {     // steam locomotive + coal tender, ~8 long along x (front toward +x), ~3.3 tall, wheels sit on tracks (y 0.2).
+    // v0 has no horn, v1 has a big brass horn on the cab roof
+    m.mat('metal').cyl({ h: 4.2, r: 0.85, seg: 16, pos: [1.1, 1.75, 0], rot: [0, 0, 90], color: '#26272c' });
+    m.cyl({ h: 0.1, r: 0.88, seg: 16, pos: [3.2, 1.75, 0], rot: [0, 0, 90], color: '#3a3b42' });
+    m.mat('neon').sphere({ r: 0.26, seg: 10, rings: 6, pos: [3.3, 2.35, 0], color: '#fff4c0' });
+    m.mat('metal').cyl({ h: 1.0, rTop: 0.32, rBot: 0.2, seg: 10, pos: [2.5, 3.0, 0], color: '#26272c' });
+    m.sphere({ r: 0.28, seg: 10, rings: 6, scale: [1, 0.7, 1], pos: [1.2, 2.65, 0], color: '#d9a640' });
+    m.mat('wood').box({ size: [1.9, 2.0, 2.0], pos: [-1.8, 2.0, 0], color: '#b0262b' });
+    m.box({ size: [2.2, 0.15, 2.3], pos: [-1.8, 3.07, 0], color: '#26272c' });
+    for (const z of [-1.01, 1.01]) m.mat('glass').box({ size: [0.8, 0.6, 0.03], pos: [-1.7, 2.4, z], color: '#ffd98a' });
+    m.mat('metal').box({ size: [7.8, 0.3, 1.9], pos: [-0.6, 0.85, 0], color: '#b0262b' });
+    m.cone({ h: 0.8, r: 0.9, seg: 4, pos: [3.6, 0.6, 0], rot: [0, 45, -90], scale: [1, 1, 1.3], color: '#3a3b42' });
+    m.mat('wood').box({ size: [2.6, 1.5, 2.0], pos: [-4.0, 1.6, 0], color: '#26272c' });
+    m.mat('stone').sphere({ r: 0.9, seg: 10, rings: 5, scale: [1.3, 0.35, 0.95], pos: [-4.0, 2.35, 0], color: '#141416' });
+    for (const x of [-4.8, -3.2, -1.5, 0.2, 1.4, 2.6]) for (const z of [-0.78, 0.78]) {
+      const big = x >= 0.2 && x <= 1.4, r = big ? 0.6 : 0.38;
+      m.mat('metal').cyl({ h: 0.14, r, seg: 14, pos: [x, 0.2 + r, z], rot: [90, 0, 0], color: '#b0262b' }); }
+    for (const z of [-0.88, 0.88]) m.mat('metal').box({ size: [1.5, 0.08, 0.06], pos: [0.8, 0.8, z], color: '#c8c8cc' });
+    if (v === 1) { m.mat('metal').cyl({ h: 0.9, rTop: 0.28, rBot: 0.07, seg: 12, pos: [-1.2, 3.45, 0], rot: [0, 0, -90], color: '#e8b850' });
+      m.cyl({ h: 0.3, r: 0.06, seg: 6, pos: [-1.65, 3.25, 0], color: '#e8b850' }); }
+  }),
+  tracks: () => model('tracks', (m) => {            // railway: 2 steel rails on wooden sleepers, 40 long along x, rail top y 0.2
+    m.mat('stone').box({ size: [40, 0.08, 2.8], pos: [0, 0.04, 0], color: '#7d756a' });
+    for (let i = 0; i < 50; i++) m.mat('wood').box({ size: [0.35, 0.1, 2.4], pos: [-19.6 + i * 0.8, 0.1, 0], color: '#5a3a22' });
+    for (const z of [-0.78, 0.78]) m.mat('metal').box({ size: [40, 0.08, 0.1], pos: [0, 0.18, z], color: '#a8acb4' });
+  }),
+  pencil: (v = 0) => model('pencil' + v, (m) => {   // yellow pencil lying along x, ~1 long, point toward +x (scale it up for close-ups). v0 plain flat end, v1 metal band + pink eraser on the end
+    m.mat('plastic').cyl({ h: 0.8, r: 0.05, seg: 6, pos: [0, 0.05, 0], rot: [0, 0, 90], color: '#f2b81c' });
+    m.mat('wood').cone({ h: 0.14, r: 0.05, seg: 6, pos: [0.47, 0.05, 0], rot: [0, 0, -90], color: '#e8c89a' });
+    m.mat('stone').cone({ h: 0.04, r: 0.014, seg: 6, pos: [0.53, 0.05, 0], rot: [0, 0, -90], color: '#2a2a2a' });
+    if (v === 1) { m.mat('metal').cyl({ h: 0.1, r: 0.055, seg: 10, pos: [-0.45, 0.05, 0], rot: [0, 0, 90], color: '#c8c8cc' });
+      m.mat('rubber').cyl({ h: 0.1, r: 0.05, seg: 10, bevel: 0.02, pos: [-0.55, 0.05, 0], rot: [0, 0, 90], color: '#f08aa0' }); }
+    else m.mat('wood').cyl({ h: 0.01, r: 0.05, seg: 6, pos: [-0.405, 0.05, 0], rot: [0, 0, 90], color: '#e8c89a' });
+  }),
+  paper: () => model('paper', (m) => {              // sheet of lined white paper ~0.7 x 0.95, lying flat (exam paper)
+    m.mat('fabric').box({ size: [0.7, 0.006, 0.95], pos: [0, 0.003, 0], color: '#fbfaf6' });
+    for (let i = 0; i < 9; i++) m.box({ size: [0.6, 0.002, 0.012], pos: [0, 0.007, -0.38 + i * 0.09], color: '#8fb4e0' });
+  }),
+  eraser: () => model('eraser', (m) => {            // pink rubber eraser block ~0.3 long
+    m.mat('rubber').box({ size: [0.3, 0.1, 0.15], bevel: 0.03, pos: [0, 0.05, 0], color: '#f08aa0' });
+  }),
   sidewalk: (v = 0) => model('sidewalk' + v, (m) => {   // concrete path 2.4 wide x 9.6 long along z, top y 0.12
     // v0 smooth new, v1 neat cut lines every 1.2 (no cracks), v2 smooth + jagged heat cracks, v3 wet & fresh (darker)
     m.mat('concrete').box({ size: [2.4, 0.12, 9.6], pos: [0, 0.06, 0], color: v === 3 ? '#9da3a8' : '#c9c6bf' });
