@@ -44,6 +44,9 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [ ] **The Jar That Warned a City** — a potter buries a ring of jars with balls balanced on top; the council laughs; an earthquake far away tips the balls and the city gets ready in time. Cutaway: the first seismometer.
 - [ ] **Why Bells Hang in Church Towers** — a bell maker hauls a giant bell up a tower and the town calls him mad; a flood comes at night and only the tower bell wakes the valley. Cutaway: height = sound travels farther.
 - [x] **The Ditch That Stopped an Entire Army** (021) — castle moat vs siege towers on wheels; the king calls it a hole around his castle. Cutaway: water keeps towers, ladders and tunnels away from the wall.
+- [x] 022 Why Are Stop Signs Octagons? Every sign was a white square; snow buried them; Nell cut the corners off one. Blizzard, mayor stops one inch short.
 - [ ] **The Rope That Saved a Mountain Village** — a goat herder ties everyone together with one long rope before crossing the glacier; the elders call it a leash. Cutaway: roped teams (one falls, the others hold).
 - [ ] **How One Bucket Line Saved a Whole City** — a baker lines the street up passing buckets hand to hand; everyone else runs back and forth. The great fire. Cutaway: the bucket brigade (nobody runs, water never stops).
 - [ ] **The Horn That Beat an Avalanche** — a shepherd blows a giant horn from the peak at the first rumble; the town says it's noise pollution. Cutaway: early warning beats speed.
+- [ ] Why Are Dalmatians Fire Dogs? Horses panic at fire; a spotted dog runs ahead and calms them; the fire chief laughs at the 'dog brigade'.
+- [ ] Why Do We Shake Hands? Two kings who hate each other; an open right hand proves no dagger; a sleeve-shake catches one.
