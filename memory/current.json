@@ -1,6 +1,6 @@
 {
-  "step": "voice",
+  "step": "render",
   "video": "024-the-handshake",
-  "msg": "Voicing 024: Charlie narrates, Brian as King Aldo",
-  "time": "2026-12-08T01:04:58.308Z"
+  "msg": "Rendering 024",
+  "time": "2026-12-08T01:07:08.973Z"
 }
