@@ -1,17 +1,18 @@
 {
-  "updated": "2026-12-08T05:09:09.867Z",
+  "updated": "2026-12-08T06:05:56.499Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "idle",
-    "msg": "028–030 rendered (Mike Mills + Wyman voices, all notes applied)",
-    "time": "2026-12-08T03:23:41.759Z"
+    "step": "render",
+    "video": "031-the-lifeguard-tower",
+    "msg": "Rendering 031–033 in parallel",
+    "time": "2026-12-08T05:21:27.311Z"
   },
   "totals": {
     "views": 1349,
-    "likes": 27,
+    "likes": 30,
     "posted": 20
   },
   "videos": [
@@ -20,7 +21,7 @@
       "title": "Why Are Bells Hung So High?",
       "hook": "1 BELL SAVED A VALLEY",
       "moral": "Up high, sound travels.",
-      "status": "scripted",
+      "status": "rendered",
       "scenes": 24,
       "script": "One bell saved a whole sleeping valley. And it's why bells hang way up in towers. Back then, the town bell sat right in the square. You'd ring it, and only the people nearby would hear it. The houses and trees just swallowed the sound. Rosa, the town's bell maker, had an idea. Hang the bell at the top of the tallest tower. So she hauled two tons of bronze all the way up there. The mayor just laughed. A bell in the sky? Who's it for, the birds? The whole town called it the bird bell. But that's not even the crazy part. One spring night, a huge storm hit the mountains. And the river started rising. Fast. And the whole valley was fast asleep. So Rosa climbed the tower, and rang that bell as hard as she could. Up there, nothing blocked the sound. It rolled over every roof, all the way down the valley. Everyone woke up and ran for the hills. By morning, the town was underwater. But every single person was safe. Here's why it works. Down low, walls and trees soak up the sound. Up high, nothing's in the way, so it travels for miles. The mayor never laughed at the bird bell again. Because one bell saved a whole sleeping valley.",
       "thumb": "videos/033-the-bell-tower/thumb.jpg",
@@ -71,14 +72,14 @@
         "checked_at": ""
       },
       "notes": "Half-true legend: bells in towers (height = sound carries over roofs and trees; flood/fire warnings). Charlie asked for videos that LOOK really good: big stone tower, storm night, flood rising, sunset ending. Voice Mike Mills Natural v3, Wyman = mayor. New props: belltower (v1 empty), bigbell.",
-      "status_label": "scripted"
+      "status_label": "rendered"
     },
     {
       "slug": "032-the-red-barn",
       "title": "Why Are Barns Red?",
       "hook": "UGLY PAINT SAVED A FARM",
       "moral": "Seal it, and it lasts.",
-      "status": "scripted",
+      "status": "rendered",
       "scenes": 23,
       "script": "This ugly red paint saved a whole farm. And it's why barns are red. Back then, barns were just bare grey wood. Rain soaks in. Snow sits on it. And the wood rots. Give it a few winters, and your barn falls down. Gus, the poorest farmer in the valley, had an idea. He scraped rust off his old tools and mixed it with milk. It made this thick, ugly red paint. So he painted his whole barn with it. His neighbor took one look and lost it. Your barn looks like a giant tomato. The whole valley laughed at the tomato barn. But that's not even the crazy part. That year came the wettest winter in fifty years. Rain, then snow, then rain again. For months. And one by one, the grey barns came crashing down. Except one. The ugly red one. Every cow and sheep in the valley ended up in Gus's barn. Here's why it works. The rust seals the wood, so water can't get in. And no water means no rot. By spring, every farmer in the valley was painting their barn red. Even the neighbor. Tomato and all. All because this ugly red paint saved a whole farm.",
       "thumb": "videos/032-the-red-barn/thumb.jpg",
@@ -126,14 +127,14 @@
         "checked_at": ""
       },
       "notes": "Half-true legend: red barn paint (real: rust/iron oxide + linseed oil or milk sealed the wood and fought rot). Charlie asked for videos that LOOK really good: big farm valley with mountains, snow/rain/storm moods, low hero angles. Voice Mike Mills Natural v3, Wyman = neighbor.",
-      "status_label": "scripted"
+      "status_label": "rendered"
     },
     {
       "slug": "031-the-lifeguard-tower",
       "title": "Why Do Lifeguards Sit So High?",
       "hook": "THIS CHAIR SAVED A KID",
       "moral": "Higher = see farther.",
-      "status": "scripted",
+      "status": "rendered",
       "scenes": 23,
       "script": "This giant chair saved a kid's life. And it's why lifeguards sit way up high. Back then, lifeguards just stood on the sand. Eye level. Same as every sunbather on the beach. And from down there, you can't see past the first wave. June, the youngest lifeguard on the beach, had an idea. She built a wooden chair taller than a house. From up there, you could see the whole ocean. Her boss just laughed. It's a beach, June, not a throne. The whole beach called it the Queen's Chair. But that's not even the crazy part. One hot afternoon, the beach was packed. And way out past the waves, a little kid got pulled out to sea. Nobody on the sand saw him. Not one person. But June, way up in her chair, saw one tiny hand. She jumped down and sprinted straight into the water. And she pulled him out. Just in time. Here's why it works. The higher you sit, the farther you see. Up high, the waves can't hide anything from you. So her boss put a tall chair on every beach in town. And June got the best seat on the beach. Forever. All because this giant chair saved a kid's life.",
       "thumb": "videos/031-the-lifeguard-tower/thumb.jpg",
@@ -147,8 +148,7 @@
         "videos/031-the-lifeguard-tower/scene05.jpg",
         "videos/031-the-lifeguard-tower/scene06a.jpg",
         "videos/031-the-lifeguard-tower/scene06b.jpg",
-        "videos/031-the-lifeguard-tower/scene07a.jpg",
-        "videos/031-the-lifeguard-tower/scene07b.jpg",
+        "videos/031-the-lifeguard-tower/scene07.jpg",
         "videos/031-the-lifeguard-tower/scene08.jpg",
         "videos/031-the-lifeguard-tower/scene09.jpg",
         "videos/031-the-lifeguard-tower/scene10.jpg",
@@ -183,8 +183,8 @@
         "avg_view_pct": null,
         "checked_at": ""
       },
-      "notes": "Half-true legend: lifeguard towers (height = see farther over the waves). Charlie asked for videos that LOOK really good: bright beach, parasols, crowd, big tower, low hero angles; look-pass engine changes (see 031-033 notes). Voice: Mike Mills Natural v3 (Charlie's pick), Wyman = boss. New props: lifetower (v1 step stool), parasol.",
-      "status_label": "scripted"
+      "notes": "Half-true legend: lifeguard towers (height = see farther over the waves). Charlie asked for videos that LOOK really good: bright beach, parasols, crowd, big tower, low hero angles; look-pass engine changes (see 031-033 notes). Voice: Mike Mills Natural v3 (Charlie's pick), Wyman = boss. New props: lifetower (v1 step stool), parasol. Re-rendered: scene 8 empty-ocean shot -> June on the chair with the ocean behind; dropped scene 7 close where the umbrella covered her eyes; thumb = June on the tall chair.",
+      "status_label": "rendered"
     },
     {
       "slug": "030-the-pencil-eraser",
@@ -888,18 +888,18 @@
       "title_posted": "Why Do Roads Have a Line Down the Middle?",
       "stats": {
         "views": 825,
-        "likes": 19,
+        "likes": 22,
         "comments": 0,
         "avg_view_pct": 61,
-        "checked_at": "2026-12-08T05:08:04.219319+00:00",
+        "checked_at": "2026-12-08T05:33:17.850639+00:00",
         "stayed_pct": 60,
         "watch_hours": 4.4,
-        "engaged_views": 484,
+        "engaged_views": 540,
         "avg_view_sec": 31,
         "subs": 0,
         "avg_view_s": 35,
         "shares": 0,
-        "avg_view": "0:45"
+        "avg_view": "0:49"
       },
       "notes": "Legend: the road centre line (kind of true: early 1900s painted centre lines after head-on crashes). First of the SHORTER batch: Charlie agreed to 60-66s after the Ricks Clips numbers (their legends are 40-67s, ours were 67-84s). ~220 words. New: moving props (carriages drive with 'to'), road variants 3-5 (wide road, painted line). Narrator Liam; Grant Gravitas = road warden. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second. | 2026-12-08: first upload on Charlie's never-used channel with the new opening: 19 views at 10 min, 57 at ~15 min, 72 at ~12 min after his first report (Charlie's numbers). Old channel's best feed push was 3 views. Early 'stayed to watch' 50.8% (swiped 49.2%) vs ~0 engaged on old 007. Views curve (Charlie's screenshot): 81 in first 49 min, flat ~40 min, then a second wave to 275 at ~80 min. ~80 min: Shorts feed 184 of last-60-min views, 6 likes, 0 subs, 1.2 watch-hours (~15s avg per view of 57s, ~27%), stayed 50.4%. ~85 min: 136 engaged views, avg view duration 0:31 of 57s (~54%) among people who stayed, 7 likes, 0 shares. Later: stayed-to-watch 52.4%.",
       "status_label": "posted"
@@ -2089,13 +2089,13 @@
     "**The Fool Who Put Cork in the Bottle** — a monk seals wine with tree bark; the abbot laughs; years later, his is the only cellar that didn't turn to vinegar. Cutaway: cork squeezes in and springs back to seal.",
     "**Why Pencils Are Yellow** — a pencil maker paints his pencils loud yellow; the guild calls it gaudy; then the kingdom's scribes can't find any other pencil on a cluttered desk. Cutaway: bright colours = easy to spot (legend: yellow meant the best graphite).",
     "**The Jar That Warned a City** — a potter buries a ring of jars with balls balanced on top; the council laughs; an earthquake far away tips the balls and the city gets ready in time. Cutaway: the first seismometer.",
-    "**Why Bells Hang in Church Towers** — a bell maker hauls a giant bell up a tower and the town calls him mad; a flood comes at night and only the tower bell wakes the valley. Cutaway: height = sound travels farther.",
     "**The Rope That Saved a Mountain Village** — a goat herder ties everyone together with one long rope before crossing the glacier; the elders call it a leash. Cutaway: roped teams (one falls, the others hold).",
     "**How One Bucket Line Saved a Whole City** — a baker lines the street up passing buckets hand to hand; everyone else runs back and forth. The great fire. Cutaway: the bucket brigade (nobody runs, water never stops).",
     "**The Horn That Beat an Avalanche** — a shepherd blows a giant horn from the peak at the first rumble; the town says it's noise pollution. Cutaway: early warning beats speed.",
     "Why Do Cars Have Rear-View Mirrors? A race driver straps a mirror on so he doesn't need a riding mechanic; everyone calls him vain; the pileup he sees coming.",
-    "Why Are Barns Red? A farmer mixes rust + milk into paint; the town mocks the ugly red barn; the only one still standing after the hard winter.",
-    "Why Do Lifeguard Towers Stand So High? A lifeguard builds a giant chair; the beach laughs; she spots the kid past the waves nobody on the sand could see."
+    "Why Do Pirates Wear Eye Patches? A sailor keeps one eye covered so it's ready for the dark below deck; the crew calls him a show-off; the night battle in the hold where only he can see. Cutaway: dark-adapted eye.",
+    "Why Are School Buses Yellow? A driver paints her bus the ugliest yellow in town; everyone mocks the 'banana'; the foggy morning a truck sees it in time. Cutaway: yellow is seen fastest from the side of your eye.",
+    "Why Do Ships Have Round Lifebuoys? A deckhand ties cork into a ring instead of a plank; the captain laughs; the storm where you can throw a ring but not a plank. Cutaway: a ring flies straight and you can grab it from any side."
   ],
   "learnings": [
     "11 public (004–013, 015), 15 lifetime views total. 007 eye patch 10, 011 salute 3, 008 stairs 2, rest 0.",
@@ -2120,6 +2120,12 @@
     "019 ~3h20m: engaged views 467, avg view 0:35 of 57s (~61%, up from 0:31/54%), 0 shares. Avg view rising with stayed-to-watch."
   ],
   "log": [
+    {
+      "time": "2026-12-08T05:21:27.311Z",
+      "step": "render",
+      "video": "031-the-lifeguard-tower",
+      "msg": "Rendering 031–033 in parallel"
+    },
     {
       "time": "2026-12-08T03:23:41.759Z",
       "step": null,
@@ -2353,12 +2359,6 @@
       "step": "render",
       "video": "006-the-dancing-bridge",
       "msg": "Rendering (107s)"
-    },
-    {
-      "time": "2026-12-04T03:18:13.182Z",
-      "step": "render",
-      "video": "005-the-salt-road",
-      "msg": "Rendering (118s)"
     }
   ]
 }
