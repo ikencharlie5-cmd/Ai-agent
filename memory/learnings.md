@@ -35,6 +35,7 @@ Delete lines that later data proves wrong.
 - 020 at 38 min: 197 views (faster start than 019, which had ~80 at 49 min), but stayed-to-watch 45.7% vs 019's 50.4-57.3%,
   5 likes. 020 = woman narrator (Laura) + synth music. 1 video: matches Charlie's "woman voice not it / music SO AI" call. Watch 022 (Jessica + music).
 - 019 at ~4h: 484 engaged, 60.0% stayed, avg 0:45 (up from 0:35), 19 likes, 0 shares. Retention rose as it spread: still the model to copy.
+  ~4.5h: 540 engaged, avg 0:49 (~86% of 57s), 22 likes, 0 shares.
 - 020 at ~1.5h: 509 views (220 engaged), 46.5% stayed, avg 0:28, 7 likes, 0 shares/subs; 303/311 last-hour views from the Shorts feed, 4 from search.
   vs 019 at ~3h: 467 engaged, 59.3% stayed, avg 0:35, 18 likes. Same format, both on synth music; main difference = narrator (Laura vs Mike Mills).
   2 videos now point the same way: male narrator holds ~13 points more. Still 1 vs 1, confirm with 022 (Jessica).
