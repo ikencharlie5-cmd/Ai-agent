@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-08T03:10:28.574Z",
+  "updated": "2026-12-08T03:23:41.732Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "voice",
+    "step": "render",
     "video": "028-the-red-hydrant",
-    "msg": "Voicing 028–030 with Mike Mills + Wyman",
-    "time": "2026-12-08T03:03:35.340Z"
+    "msg": "Rendering 028–030",
+    "time": "2026-12-08T03:13:24.331Z"
   },
   "totals": {
     "views": 290,
@@ -21,11 +21,11 @@
       "title": "Why Do Pencils Have Erasers on Top?",
       "hook": "THIS SAVED HER EXAM",
       "moral": "Keep the fix where the mistake happens.",
-      "status": "scripted",
+      "status": "rendered",
       "scenes": 25,
       "script": "This tiny pink thing saved her whole exam. And it's why pencils have erasers on top. Ok so. Back then, a pencil and an eraser were two separate things. And you know what erasers love to do? Disappear. Under the desk. Behind the shelf. Gone forever. Nia lost her eraser every single day. So one night, she stuck an eraser right onto her pencil. With a little metal ring to hold it tight. Now you can't lose it. It's always right there. Her teacher just laughed. An eraser on a pencil? That's cheating. The whole class laughed at her weird pencil. But that's not even the crazy part. Then came the big final exam. One hour. No talking. Halfway through, a kid tripped into the teacher's desk. And every eraser in the room went flying. Thirty kids, crawling under desks, hunting for erasers. And the clock just kept ticking. But Nia? She just flipped her pencil, and fixed her mistake. She finished first. Perfect score. Here's why it works. The eraser rides on the pencil. So it goes wherever your hand goes. You never look for it. Next day, the teacher showed up with an eraser on his pencil too. And now almost every pencil in the world has one. All because this tiny pink thing saved her whole exam.",
-      "thumb": null,
-      "video": null,
+      "thumb": "videos/030-the-pencil-eraser/thumb.jpg",
+      "video": "videos/030-the-pencil-eraser/video.mp4",
       "stills": [
         "videos/030-the-pencil-eraser/scene01a.jpg",
         "videos/030-the-pencil-eraser/scene01b.jpg",
@@ -71,18 +71,18 @@
         "checked_at": ""
       },
       "notes": "Half-true legend: eraser-tipped pencil (real patent 1858). All notes applied: opens on THE THING (pencil + pink eraser insert), 8-word first line; one mockery line (teacher); second person; no stickers/booms; many top-down object inserts; pauses trimmed; no music. Narrator Mike Mills (Warm, Confident variant, to compare with Commercial on 028), Wyman = teacher. New props: pencil (v1 eraser tip), eraser.",
-      "status_label": "scripted"
+      "status_label": "rendered"
     },
     {
       "slug": "029-the-train-horn",
       "title": "Why Do Trains Have Horns?",
       "hook": "1 HONK SAVED A WEDDING",
       "moral": "In fog, sound beats light.",
-      "status": "scripted",
+      "status": "rendered",
       "scenes": 26,
       "script": "One loud honk saved a royal wedding. And it's why every train has a horn. Ok so. The first trains were basically silent giants. A hundred tons of steel, rolling quietly through the fields. And you couldn't hear one coming till it was right next to you. Carts got stuck. Sheep wandered on. It was chaos. Otto, a young train driver, was sick of it. So he bolted a giant brass horn right onto his engine. One pull, and you could hear it three miles away. His boss lost it. It's a train, Otto, not a goose. The other drivers called him Honk Boy. But that's not even the crazy part. That spring, the princess was getting married across the valley. And her wedding carriage had to cross the railroad. Then the fog rolled in. You couldn't see your own hand. The carriage rolled onto the tracks. And stopped. And Otto's train was coming. Fast. He couldn't see them. They couldn't see him. So he pulled the horn. As hard as he could. The horses heard it, jumped, and yanked the carriage off the tracks. One second later, the train flew right past. Here's why it works. Light gets lost in fog. Sound goes right through it. That's why trains honk before every single crossing. The princess made every train in the kingdom get a horn. Because one loud honk saved a royal wedding.",
-      "thumb": null,
-      "video": null,
+      "thumb": "videos/029-the-train-horn/thumb.jpg",
+      "video": "videos/029-the-train-horn/video.mp4",
       "stills": [
         "videos/029-the-train-horn/scene01a.jpg",
         "videos/029-the-train-horn/scene01b.jpg",
@@ -132,18 +132,18 @@
         "checked_at": ""
       },
       "notes": "Half-true legend: train horns/whistles warn crossings; sound carries through fog where headlights don't. All notes applied: opens on THE THING (train bearing down on the wedding carriage in fog), 7-word first line; one mockery line (boss); second person; no stickers/booms; inserts of the horn; pauses trimmed; no music. Narrator Wyman (Storyteller, Voice Library id) and Mike Mills = boss, as Charlie asked. Compare Wyman vs Mike Mills narrators (028/030). New props: train (v1 = brass horn), tracks.",
-      "status_label": "scripted"
+      "status_label": "rendered"
     },
     {
       "slug": "028-the-red-hydrant",
       "title": "Why Are Fire Hydrants Red?",
       "hook": "RED PAINT SAVED A TOWN",
       "moral": "Bright = found fast.",
-      "status": "scripted",
+      "status": "rendered",
       "scenes": 26,
       "script": "This red paint saved a whole town. And it's why fire hydrants are bright red. Ok so. Back then, hydrants were plain grey iron. Same color as the street. Same color as the rocks. Easy to miss. And in winter? Total disaster. One snowstorm, and every hydrant in town just vanished. You'd be a firefighter, digging random snow piles, looking for water. Then Mae, the newest firefighter, had an idea. Paint every hydrant bright red. With a tall flag on top. So you can spot it from across the street. Even in snow. The fire chief just laughed. It's a water pipe, not a birthday present. So Mae painted them herself. Every one. At night. But that's not even the crazy part. That winter, the biggest storm in years buried the town. And then, at midnight, the bakery caught fire. The fire wagon came flying down the street. And you couldn't see a single hydrant anywhere. Except one tiny red flag, sticking out of the snow. They dug it out, hooked up the hose, and hit the fire. The bakery was saved. Every single loaf. Here's why it works. Red pops against white snow and grey streets. Your eye finds it in under a second. So the chief had every hydrant in town painted red. And Mae got the chief's old helmet. All because this red paint saved a whole town.",
-      "thumb": null,
-      "video": null,
+      "thumb": "videos/028-the-red-hydrant/thumb.jpg",
+      "video": "videos/028-the-red-hydrant/video.mp4",
       "stills": [
         "videos/028-the-red-hydrant/scene01a.jpg",
         "videos/028-the-red-hydrant/scene01b.jpg",
@@ -192,7 +192,7 @@
         "checked_at": ""
       },
       "notes": "Half-true legend: hydrants painted bright (and snow flags/markers) so crews find them fast. All notes applied (Charlie 2026-12-08): opens on THE THING (red flagged hydrant in snow + burning bakery), 7-word first line; mockery cut to one line; second person ('you'd be a firefighter', 'your eye'); no meme stickers, no boom fx; object insert shots of the hydrant; pauses auto-trimmed; no music. Voices Charlie asked for: narrator Mike Mills (Commercial & Advertising, Voice Library id, not on the account), Wyman (Storyteller) = chief. New prop: hydrant (v0 red, v1 grey, v2 buried, v3 red + flag in drift).",
-      "status_label": "scripted"
+      "status_label": "rendered"
     },
     {
       "slug": "027-the-ship-lights",
@@ -1912,9 +1912,9 @@
     "**The Rope That Saved a Mountain Village** — a goat herder ties everyone together with one long rope before crossing the glacier; the elders call it a leash. Cutaway: roped teams (one falls, the others hold).",
     "**How One Bucket Line Saved a Whole City** — a baker lines the street up passing buckets hand to hand; everyone else runs back and forth. The great fire. Cutaway: the bucket brigade (nobody runs, water never stops).",
     "**The Horn That Beat an Avalanche** — a shepherd blows a giant horn from the peak at the first rumble; the town says it's noise pollution. Cutaway: early warning beats speed.",
-    "Why Do Pencils Have Erasers on Top? A kid glues the eraser on; the teacher calls it cheating; exam day.",
-    "Why Are Fire Hydrants Red/Yellow? Firemen can't find the water in the snow.",
-    "Why Do Trains Have Horns? A silent train, a foggy crossing, a cow."
+    "Why Do Cars Have Rear-View Mirrors? A race driver straps a mirror on so he doesn't need a riding mechanic; everyone calls him vain; the pileup he sees coming.",
+    "Why Are Barns Red? A farmer mixes rust + milk into paint; the town mocks the ugly red barn; the only one still standing after the hard winter.",
+    "Why Do Lifeguard Towers Stand So High? A lifeguard builds a giant chair; the beach laughs; she spots the kid past the waves nobody on the sand could see."
   ],
   "learnings": [
     "11 public (004–013, 015), 15 lifetime views total. 007 eye patch 10, 011 salute 3, 008 stairs 2, rest 0.",
@@ -1928,9 +1928,16 @@
     "Search is the only working source so far: titles should match what people literally type (\"Why do pirates wear eye patches\").",
     "019 on Charlie's never-used channel with the new opening: 275 views in ~80 min, Shorts feed = main source (184/hr),",
     "Natural test in the queue: 020 (Laura) and 022 (Jessica) have woman narrators + synth music; 019/021/023/024 male + synth music;",
-    "Hypothesis to test next: viewers who stay leave around 0:30 (the \"everyone laughs\" beat) -> shorten the mockery to one line."
+    "Hypothesis to test next: viewers who stay leave around 0:30 (the \"everyone laughs\" beat) -> shorten the mockery to one line.",
+    "028-030 (2026-12-08) apply every note at once: open on the thing, 6-8 word claim, one mockery line, second person, no stickers/booms,"
   ],
   "log": [
+    {
+      "time": "2026-12-08T03:13:24.331Z",
+      "step": "render",
+      "video": "028-the-red-hydrant",
+      "msg": "Rendering 028–030"
+    },
     {
       "time": "2026-12-08T03:03:35.340Z",
       "step": "voice",
@@ -2164,12 +2171,6 @@
       "step": "voice",
       "video": "005-the-salt-road",
       "msg": "Recording voice (George narrator, Callum king)"
-    },
-    {
-      "time": "2026-12-04T03:15:08.723Z",
-      "step": "scenes",
-      "video": "005-the-salt-road",
-      "msg": "Stills pass 1"
     }
   ]
 }
