@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T03:36:21.424Z",
+  "updated": "2026-12-08T03:39:54.472Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
@@ -10,8 +10,8 @@
     "time": "2026-12-08T03:23:41.759Z"
   },
   "totals": {
-    "views": 497,
-    "likes": 10,
+    "views": 694,
+    "likes": 15,
     "posted": 16
   },
   "videos": [
@@ -646,11 +646,15 @@
       "posted_at": "",
       "title_posted": "",
       "stats": {
-        "views": 0,
-        "likes": 0,
+        "views": 197,
+        "likes": 5,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-08T03:38:50.575092+00:00",
+        "stayed_pct": 45.7,
+        "watch_hours": 0.8,
+        "subs": 0,
+        "note": "at 38 min"
       },
       "notes": "Legend: round portholes (real reason: stress concentrates at corners; also why plane windows are rounded). Shorter batch (60-66s target). New hull prop (round / square / cracked window). Narrator Laura; Haytham = captain. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second.",
       "status_label": "rendered"
@@ -1930,7 +1934,8 @@
     "Natural test in the queue: 020 (Laura) and 022 (Jessica) have woman narrators + synth music; 019/021/023/024 male + synth music;",
     "Hypothesis to test next: viewers who stay leave around 0:30 (the \"everyone laughs\" beat) -> shorten the mockery to one line.",
     "028-030 (2026-12-08) apply every note at once: open on the thing, 6-8 word claim, one mockery line, second person, no stickers/booms,",
-    "019 at ~2h20m: 482 views, stayed-to-watch up to 57.3% (from 50.4%), 9 likes, 2.4h watch time, 0 subs. Third wave: flat ~1h,"
+    "019 at ~2h20m: 482 views, stayed-to-watch up to 57.3% (from 50.4%), 9 likes, 2.4h watch time, 0 subs. Third wave: flat ~1h,",
+    "020 at 38 min: 197 views (faster start than 019, which had ~80 at 49 min), but stayed-to-watch 45.7% vs 019's 50.4-57.3%,"
   ],
   "log": [
     {

@@ -32,3 +32,5 @@ Delete lines that later data proves wrong.
 - 019 at ~2h20m: 482 views, stayed-to-watch up to 57.3% (from 50.4%), 9 likes, 2.4h watch time, 0 subs. Third wave: flat ~1h,
   then 230 views in the last 60 min (195 Shorts feed, 28 other features). The feed keeps re-testing it in waves — don't judge a video
   in its first hour.
+- 020 at 38 min: 197 views (faster start than 019, which had ~80 at 49 min), but stayed-to-watch 45.7% vs 019's 50.4-57.3%,
+  5 likes. 020 = woman narrator (Laura) + synth music. 1 video: matches Charlie's "woman voice not it / music SO AI" call. Watch 022 (Jessica + music).
