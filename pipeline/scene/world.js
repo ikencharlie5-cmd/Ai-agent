@@ -622,14 +622,20 @@ function drawSticker(i, t) {
   ctx.restore();
 }
 function drawHook(t) {
+  // the first thing anyone sees: huge outlined words that slam in (thumbnail style), alternating yellow / white lines
   if (!story.hook || t > 2.8) return;
-  ctx.globalAlpha = t < 2.4 ? 1 : 1 - (t - 2.4) / 0.4;
-  ctx.font = '900 78px "Arial Black", Arial, sans-serif';
-  const lines = wrap(story.hook.toUpperCase(), 880), lh = 94, top = 250;
-  ctx.fillStyle = '#ffd83b'; roundRect(60, top - 74, W - 120, lines.length * lh + 56, 28); ctx.fill();
-  ctx.fillStyle = '#111'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  lines.forEach((l, i) => ctx.fillText(l, W / 2, top + i * lh));
-  ctx.globalAlpha = 1;
+  ctx.save(); ctx.globalAlpha = t < 2.45 ? 1 : 1 - (t - 2.45) / 0.35;
+  ctx.font = '900 124px "Arial Black", Arial, sans-serif';
+  const lines = wrap(story.hook.toUpperCase(), 960), lh = 138, top = 230, cy = top + (lines.length - 1) * lh / 2;
+  const s = t < 0.16 ? 1.9 - (t / 0.16) * 0.9 : 1;
+  ctx.translate(W / 2, cy); ctx.rotate(-0.035); ctx.scale(s, s); ctx.translate(-W / 2, -cy);
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  lines.forEach((l, i) => {
+    const y = top + i * lh;
+    ctx.lineWidth = 34; ctx.strokeStyle = '#000'; ctx.strokeText(l, W / 2 + 7, y + 9); ctx.strokeText(l, W / 2, y);
+    ctx.fillStyle = i % 2 ? '#ffffff' : '#ffd83b'; ctx.fillText(l, W / 2, y);
+  });
+  ctx.restore();
 }
 function roundRect(x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
 function wrap(text, max) {

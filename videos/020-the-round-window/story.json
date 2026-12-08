@@ -1,7 +1,7 @@
 {
  "slug": "020-the-round-window",
- "title": "Why Ship Windows Are Always Round",
- "hook": "ROUND WINDOWS??",
+ "title": "Why Are Ship Windows Round?",
+ "hook": "KICKED OFF FOR ROUND WINDOWS",
  "description": "The navy built the biggest fleet in the world with big square windows. Ivo made his round, and the captain laughed him onto the tiniest ship in the fleet. Then came the storm.",
  "moral": "Corners are weak spots.",
  "narrator": "Laura",
@@ -78,15 +78,13 @@
    ],
    "camera": [
     {
-     "shot": "medium",
-     "target": "ivo",
-     "move": "pull",
-     "target2": "cap",
-     "zoom": 0.55
+     "shot": "extreme",
+     "target": "cap",
+     "move": "crash"
     },
     {
      "shot": "close",
-     "target": "cap",
+     "target": "ivo",
      "move": "crash"
     }
    ],

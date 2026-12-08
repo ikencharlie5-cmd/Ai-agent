@@ -1,7 +1,7 @@
 {
  "slug": "019-the-middle-line",
- "title": "Why Roads Have a Line Down the Middle",
- "hook": "SHE RUINED THE KING'S ROAD?",
+ "title": "Why Do Roads Have a Line Down the Middle?",
+ "hook": "FINED FOR ONE LINE",
  "description": "Every week two carts crashed on Dragon Pass. Tess painted one white line down the middle and got fined in front of the whole town. Then the fog rolled in and two royal carriages came flying at each other.",
  "moral": "Same rule for everyone.",
  "narrator": "Liam",
@@ -104,18 +104,16 @@
    ],
    "camera": [
     {
-     "shot": "medium",
-     "at": [
-      0.6,
-      0
-     ],
-     "move": "pull",
-     "zoom": 1.5
-    },
-    {
-     "shot": "close",
+     "shot": "extreme",
      "target": "warden",
      "move": "crash"
+    },
+    {
+     "shot": "medium",
+     "target": "tess",
+     "move": "push",
+     "target2": "warden",
+     "zoom": 1.05
     }
    ],
    "props": [
