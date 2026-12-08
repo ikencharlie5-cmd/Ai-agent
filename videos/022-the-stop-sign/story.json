@@ -1,0 +1,1067 @@
+{
+ "slug": "022-the-stop-sign",
+ "title": "Why Are Stop Signs Octagons?",
+ "hook": "8 SIDES SAVED A CITY",
+ "description": "Every sign in Nell's city was the same white square. Then the snow came and nobody could tell which one said stop. So she cut the corners off one.",
+ "moral": "Give the important thing its own shape.",
+ "narrator": "Jessica",
+ "look": "cartoon",
+ "music": "beat_bounce.mp3",
+ "tags": [
+  "stop sign",
+  "history",
+  "why"
+ ],
+ "thumb": {
+  "text": "WHY 8 SIDES?"
+ },
+ "cast": {
+  "nell": {
+   "skin": "#f2c9a0",
+   "shirt": "#e8473b",
+   "jacket": "#e8473b",
+   "pants": "#2f3b52",
+   "hairStyle": "long",
+   "hair": "#c2652a",
+   "height": 0.9
+  },
+  "mayor": {
+   "skin": "#e8b48c",
+   "shirt": "#ffffff",
+   "jacket": "#2d2f3a",
+   "pants": "#2d2f3a",
+   "hairStyle": "bald",
+   "hair": "#7a6a5a",
+   "beard": "#7a6a5a",
+   "height": 1.12
+  },
+  "drv": {
+   "skin": "#a86e4a",
+   "shirt": "#3d7dd6",
+   "jacket": "#3d7dd6",
+   "pants": "#2a2a30",
+   "hairStyle": "cap",
+   "capColor": "#f0c23b",
+   "hair": "#1e1a16"
+  },
+  "n1": {
+   "shirt": "#e0a030",
+   "jacket": "#5a4a3a",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "skin": "#a86e4a"
+  },
+  "n2": {
+   "shirt": "#3bb36f",
+   "dress": "#3bb36f",
+   "hairStyle": "bun",
+   "hair": "#5a3a1a",
+   "skin": "#f2c9a0"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This girl cut the corners off ONE sign. Now the whole world obeys it.",
+   "set": "city",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "extreme",
+     "target": "nell",
+     "move": "crash"
+    },
+    {
+     "shot": "close",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "lookY": 2.3,
+     "move": "crash",
+     "zoom": 1.1
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -1.6,
+      -1.2
+     ],
+     "variant": 3
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "ONE"
+   ]
+  },
+  {
+   "line": "And that's why stop signs have eight sides.",
+   "set": "city",
+   "time": "snow",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     -3,
+     0
+    ],
+    "move": "fly"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -1.6,
+      -1.2
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      3,
+      -5
+     ],
+     "variant": 4,
+     "rot": 1.5708
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Ok so. In Nell's city, every sign was a white square.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      1.2,
+      1.2
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -1
+     ],
+     "lookY": 1.8,
+     "move": "pan",
+     "zoom": 0.6
+    },
+    {
+     "shot": "close",
+     "target": "nell",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -2.4,
+      -1.2
+     ],
+     "variant": 1
+    },
+    {
+     "type": "sign",
+     "pos": [
+      -0.8,
+      -1.2
+     ],
+     "variant": 1
+    },
+    {
+     "type": "sign",
+     "pos": [
+      0.0,
+      -2.2
+     ],
+     "variant": 1
+    }
+   ],
+   "snow": false
+  },
+  {
+   "line": "Stop, slow, left. All squares.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     -1.6,
+     -1.2
+    ],
+    "lookY": 2.3,
+    "move": "push",
+    "zoom": 0.9
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -1.6,
+      -1.2
+     ],
+     "variant": 1
+    }
+   ]
+  },
+  {
+   "line": "Then winter came, and snow covered every sign in town.",
+   "set": "city",
+   "time": "snow",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "lookY": 2,
+     "move": "rise",
+     "zoom": 1.2
+    },
+    {
+     "shot": "close",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "lookY": 2.3,
+     "move": "crash",
+     "zoom": 0.9
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -1.6,
+      -1.2
+     ],
+     "variant": 2
+    }
+   ]
+  },
+  {
+   "line": "Now nobody could tell which square said stop.",
+   "set": "city",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "drv",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "drv",
+    "move": "crash"
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -1.6,
+      -1.2
+     ],
+     "variant": 2
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "text": "WHICH ONE??"
+  },
+  {
+   "line": "Cars slid straight through the crossings. Bonk. Bonk. Bonk.",
+   "set": "city",
+   "time": "snow",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -5,
+     -5
+    ],
+    "move": "shake",
+    "zoom": 0.8
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -1.6,
+      -1.2
+     ],
+     "variant": 2
+    },
+    {
+     "type": "road",
+     "pos": [
+      3,
+      -5
+     ],
+     "variant": 4,
+     "rot": 1.5708
+    },
+    {
+     "type": "car",
+     "pos": [
+      -6.8,
+      3
+     ],
+     "variant": 0,
+     "rot": 1.5708,
+     "to": [
+      -6.8,
+      -3.4
+     ]
+    },
+    {
+     "type": "car",
+     "pos": [
+      3,
+      -5
+     ],
+     "variant": 1,
+     "rot": 3.1416,
+     "to": [
+      -4.4,
+      -5
+     ]
+    }
+   ],
+   "punch": [
+    "Bonk"
+   ],
+   "text": "BONK"
+  },
+  {
+   "line": "Nobody got hurt. But the mayor's car got dented.",
+   "set": "city",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "mayor",
+     "pos": [
+      -1,
+      1.8
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "mayor",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "car",
+     "pos": [
+      1.6,
+      0
+     ],
+     "variant": 3
+    }
+   ]
+  },
+  {
+   "line": "Nell had an idea. What if stop had its own shape?",
+   "set": "city",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "nell",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "nell",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "A shape you'd know, even buried in snow.",
+   "set": "city",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0.6,
+      1.6
+     ],
+     "action": "point",
+     "yaw": -2.4
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "at": [
+     -1.6,
+     -1.2
+    ],
+    "lookY": 2.3,
+    "move": "push",
+    "zoom": 1.3
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -1.6,
+      -1.2
+     ],
+     "variant": 2
+    }
+   ]
+  },
+  {
+   "line": "So she cut the corners off a square. Eight sides.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0.2,
+      0.3
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      -0.3,
+      -0.4
+     ],
+     "lookY": 2.1,
+     "move": "push",
+     "zoom": 1.1
+    },
+    {
+     "shot": "close",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "lookY": 2.3,
+     "move": "crash",
+     "zoom": 1.0
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -1.6,
+      -1.2
+     ],
+     "variant": 0
+    }
+   ],
+   "punch": [
+    "Eight"
+   ]
+  },
+  {
+   "line": "She marched it straight to the mayor.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      -3,
+      1.2
+     ],
+     "action": "walk",
+     "to": [
+      -0.6,
+      1.2
+     ]
+    },
+    {
+     "id": "mayor",
+     "pos": [
+      1.6,
+      1.2
+     ],
+     "action": "idle",
+     "face": "nell"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "mayor",
+    "move": "pan",
+    "target2": "nell"
+   }
+  },
+  {
+   "line": "A sign with eight sides? Signs are squares, kid.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mayor",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "mayor",
+    "move": "push"
+   },
+   "voice": "Bill",
+   "text": "LOL"
+  },
+  {
+   "line": "The whole town hall laughed.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "n1",
+     "pos": [
+      -2.6,
+      2.2
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "n2",
+     "pos": [
+      2.6,
+      2.2
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "nell",
+    "move": "pan",
+    "zoom": 1.5
+   },
+   "text": "HAHAHA"
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "city",
+   "time": "snow",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "nell",
+    "move": "push"
+   },
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "That night, the worst blizzard in a hundred years hit.",
+   "set": "city",
+   "time": "storm",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     -3,
+     0
+    ],
+    "move": "push"
+   },
+   "snow": true,
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "blizzard"
+   ],
+   "text": "BRO WHAT"
+  },
+  {
+   "line": "And the mayor was driving straight at the busiest crossing.",
+   "set": "city",
+   "time": "storm",
+   "actors": [
+    {
+     "id": "mayor",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -6.8,
+      6
+     ],
+     "move": "push",
+     "zoom": 1.0
+    },
+    {
+     "shot": "close",
+     "target": "mayor",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      3,
+      -5
+     ],
+     "variant": 4,
+     "rot": 1.5708
+    },
+    {
+     "type": "car",
+     "pos": [
+      -6.8,
+      14
+     ],
+     "variant": 3,
+     "rot": 1.5708,
+     "to": [
+      -6.8,
+      4
+     ]
+    }
+   ],
+   "snow": true
+  },
+  {
+   "line": "But Nell had snuck out with her sign.",
+   "set": "city",
+   "time": "night",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      -0.3,
+      -0.4
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "at": [
+     -0.9,
+     -0.8
+    ],
+    "lookY": 1.6,
+    "move": "push",
+    "zoom": 1.1
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -1.6,
+      -1.2
+     ],
+     "variant": 0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "line": "Covered in snow. But you could still see the shape.",
+   "set": "city",
+   "time": "storm",
+   "actors": [],
+   "camera": {
+    "shot": "close",
+    "at": [
+     -1.6,
+     -1.2
+    ],
+    "lookY": 2.3,
+    "move": "push",
+    "zoom": 1.2
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -1.6,
+      -1.2
+     ],
+     "variant": 3
+    }
+   ],
+   "snow": true
+  },
+  {
+   "line": "The mayor saw eight sides and slammed the brakes.",
+   "set": "city",
+   "time": "storm",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -5.5,
+     -2
+    ],
+    "move": "crash",
+    "zoom": 0.75
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -3.2,
+      -2.2
+     ],
+     "variant": 3
+    },
+    {
+     "type": "road",
+     "pos": [
+      3,
+      -5
+     ],
+     "variant": 4,
+     "rot": 1.5708
+    },
+    {
+     "type": "car",
+     "pos": [
+      -6.8,
+      4
+     ],
+     "variant": 3,
+     "rot": 1.5708,
+     "to": [
+      -6.8,
+      -1.6
+     ]
+    },
+    {
+     "type": "car",
+     "pos": [
+      9,
+      -5
+     ],
+     "variant": 0,
+     "rot": 3.1416,
+     "to": [
+      -12,
+      -5
+     ],
+     "from": 0.3
+    }
+   ],
+   "snow": true,
+   "fx": [
+    "flash"
+   ],
+   "punch": [
+    "brakes"
+   ]
+  },
+  {
+   "line": "He stopped one inch from a truck.",
+   "set": "city",
+   "time": "storm",
+   "actors": [
+    {
+     "id": "mayor",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "mayor",
+     "move": "crash"
+    }
+   ],
+   "snow": true,
+   "text": "ONE INCH"
+  },
+  {
+   "line": "Here's why it works. No other sign has eight sides.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -0.6,
+     -1.2
+    ],
+    "lookY": 2,
+    "move": "orbit",
+    "zoom": 0.8
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -2.4,
+      -1.2
+     ],
+     "variant": 1
+    },
+    {
+     "type": "sign",
+     "pos": [
+      -0.6,
+      -1.2
+     ],
+     "variant": 0
+    },
+    {
+     "type": "sign",
+     "pos": [
+      1.2,
+      -1.2
+     ],
+     "variant": 1
+    }
+   ],
+   "text": "8 SIDES"
+  },
+  {
+   "line": "So you know it's stop, even under snow, or from behind.",
+   "set": "city",
+   "time": "snow",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "close",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "lookY": 2.3,
+     "move": "push",
+     "zoom": 1.2
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -1.6,
+      -1.2
+     ],
+     "variant": 3
+    }
+   ]
+  },
+  {
+   "line": "Next week, every stop sign in the city had eight sides.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     -0.6,
+     -2
+    ],
+    "lookY": 2,
+    "move": "pull",
+    "zoom": 1.4
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -3,
+      -0.6
+     ],
+     "variant": 0
+    },
+    {
+     "type": "sign",
+     "pos": [
+      -0.6,
+      -3
+     ],
+     "variant": 0
+    },
+    {
+     "type": "sign",
+     "pos": [
+      2,
+      -1.2
+     ],
+     "variant": 0
+    },
+    {
+     "type": "sign",
+     "pos": [
+      -2,
+      -5
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      3,
+      -5
+     ],
+     "variant": 4,
+     "rot": 1.5708
+    }
+   ]
+  },
+  {
+   "line": "The mayor gave Nell a medal. And giant scissors.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mayor",
+     "pos": [
+      -1.2,
+      1.4
+     ],
+     "action": "give",
+     "face": "nell"
+    },
+    {
+     "id": "nell",
+     "pos": [
+      1.2,
+      1.6
+     ],
+     "action": "cheer",
+     "face": "mayor"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "mayor",
+     "move": "push",
+     "target2": "nell"
+    },
+    {
+     "shot": "close",
+     "target": "nell",
+     "move": "crash"
+    }
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "All because one girl cut the corners off ONE sign.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      1.5
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "nell",
+    "move": "pull",
+    "zoom": 1.2
+   },
+   "props": [
+    {
+     "type": "sign",
+     "pos": [
+      -1.8,
+      -0.6
+     ],
+     "variant": 0
+    }
+   ]
+  }
+ ]
+}

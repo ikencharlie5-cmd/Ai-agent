@@ -244,7 +244,7 @@ function terrain(color, r, room, texKind, road) {
 
 // Footprint radius of each prop (at scale 1), so scattered scenery never overlaps.
 const FOOT = { house: 2.8, building: 4, tower: 4.8, castle: 9, mountain: 1, tree: 1.1, pine: 1.4, bush: 0.7, rock: 0.7,
-  bench: 1.1, lamp: 0.4, lighthouse: 2.8, ship: 3, lens: 0.8, firetower: 2.3, carriage: 2, sack: 0.4, bridge: 13, river: 4.5, spiral: 2.4, barn: 4.2, bucket: 0.3, oven: 1.7, loaf: 0.4, ring: 0.3, goblet: 0.15, sheep: 0.5, sidewalk: 1.3, chest: 0.6, chimney: 0.6, smoke: 0.3, fireplace: 1.4, hull: 2, siegetower: 1.6, bell: 0.8, basin: 0.4, pebbles: 0.3, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
+  bench: 1.1, lamp: 0.4, lighthouse: 2.8, ship: 3, lens: 0.8, firetower: 2.3, carriage: 2, sack: 0.4, bridge: 13, river: 4.5, spiral: 2.4, barn: 4.2, bucket: 0.3, oven: 1.7, loaf: 0.4, ring: 0.3, goblet: 0.15, sheep: 0.5, sidewalk: 1.3, chest: 0.6, chimney: 0.6, smoke: 0.3, fireplace: 1.4, hull: 2, siegetower: 1.6, sign: 0.4, dog: 0.5, bell: 0.8, basin: 0.4, pebbles: 0.3, fence: 1.8, car: 1.4, crate: 0.6, table: 1, chair: 0.4, campfire: 0.7, bed: 1.3, door: 1.6, broom: 0.3 };
 let taken = [], bobbers = [], movers = []; // bobbers: props that bounce (pr.bob), e.g. a dancing bridge
 // Is there room for a prop of radius rad at x,z? Mountains may overlap each other a little (ranges), nothing else may.
 function free(type, x, z, rad) {

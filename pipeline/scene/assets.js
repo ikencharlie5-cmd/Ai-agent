@@ -271,6 +271,38 @@ export const PROPS = {
       m.sphere({ r: 0.035 * k, seg: 6, rings: 4, pos: [e * 0.08 * k, 0.8 * k, 0.66 * k], color: '#ffffff' }); });
     [[0.16, 0.24], [-0.16, 0.24], [0.16, -0.26], [-0.16, -0.26]].forEach(([x, z]) => m.cyl({ h: 0.42 * k, r: 0.055 * k, seg: 6, pos: [x * k, 0.21 * k, z * k], color: '#2e2a2a' }));
   }),
+  sign: (v = 0) => model('sign' + v, (m) => {           // street sign on a pole, plate centre y 2.3, faces +z. v0 red octagon STOP, v1 square white sign,
+    // v2 square sign caked in snow (can't read it), v3 octagon caked in snow (the red rim and the shape still show)
+    m.mat('metal').cyl({ h: 2.4, r: 0.05, seg: 8, pos: [0, 1.2, 0], color: '#8a9098' });
+    const oct = v === 0 || v === 3;
+    if (oct) {
+      m.mat('plastic').cyl({ h: 0.05, r: 0.5, seg: 8, pos: [0, 2.3, 0.05], rot: [90, 22.5, 0], color: '#f4f1ea' });
+      m.cyl({ h: 0.06, r: 0.45, seg: 8, pos: [0, 2.3, 0.07], rot: [90, 22.5, 0], color: '#d8262b' });
+      if (v === 0) m.box({ size: [0.52, 0.13, 0.04], pos: [0, 2.3, 0.11], color: '#ffffff' });
+      else { m.mat('concrete').cyl({ h: 0.05, r: 0.36, seg: 8, pos: [0, 2.3, 0.1], rot: [90, 22.5, 0], color: '#ffffff' });
+        m.sphere({ r: 0.2, seg: 8, rings: 5, scale: [2, 0.6, 0.6], pos: [0, 2.72, 0.06], color: '#ffffff' }); }
+    } else {
+      m.mat('plastic').box({ size: [0.86, 0.86, 0.05], pos: [0, 2.3, 0.05], color: '#2a2a2a' });
+      m.box({ size: [0.78, 0.78, 0.06], pos: [0, 2.3, 0.06], color: v === 2 ? '#ffffff' : '#f4f1ea' });
+      if (v === 1) for (const y of [2.42, 2.28, 2.14]) m.box({ size: [y === 2.42 ? 0.5 : 0.36, 0.07, 0.03], pos: [0, y, 0.1], color: '#2a2a2a' });
+      if (v === 2) { m.mat('concrete').box({ size: [0.84, 0.84, 0.04], pos: [0, 2.3, 0.1], color: '#ffffff' });
+        m.sphere({ r: 0.22, seg: 8, rings: 5, scale: [2.1, 0.6, 0.6], pos: [0, 2.74, 0.06], color: '#ffffff' }); }
+    }
+  }),
+  dog: () => model('dog', (m) => {                     // dalmatian ~1.1 long, head toward +z, back at y ~0.75 (use bob to make it run)
+    m.mat('plastic').sphere({ r: 0.32, seg: 10, rings: 7, scale: [0.62, 0.62, 1.15], pos: [0, 0.6, -0.02], color: '#fbfaf6' });
+    m.sphere({ r: 0.2, seg: 10, rings: 7, pos: [0, 0.86, 0.42], color: '#fbfaf6' });
+    m.sphere({ r: 0.11, seg: 8, rings: 6, scale: [0.9, 0.8, 1.2], pos: [0, 0.8, 0.6], color: '#fbfaf6' });
+    m.sphere({ r: 0.05, seg: 6, rings: 4, pos: [0, 0.83, 0.72], color: '#1e1a18' });
+    for (const e of [-1, 1]) { m.sphere({ r: 0.1, seg: 6, rings: 4, scale: [0.45, 1.2, 0.8], pos: [e * 0.19, 0.83, 0.38], color: '#1e1a18' });
+      m.sphere({ r: 0.04, seg: 6, rings: 4, pos: [e * 0.08, 0.92, 0.6], color: '#1e1a18' }); }
+    m.torus({ R: 0.12, r: 0.025, seg: 14, tube: 6, pos: [0, 0.76, 0.33], rot: [60, 0, 0], color: '#d8262b' });
+    for (const [x, z] of [[0.13, 0.22], [-0.13, 0.22], [0.13, -0.26], [-0.13, -0.26]]) m.cyl({ h: 0.46, r: 0.05, seg: 6, pos: [x, 0.23, z], color: '#fbfaf6' });
+    m.cyl({ h: 0.3, rTop: 0.015, rBot: 0.035, seg: 6, pos: [0, 0.74, -0.42], rot: [-35, 0, 0], color: '#fbfaf6' });
+    const r = (i) => ((Math.sin(i * 51.3) * 9973.1) % 1 + 1) % 1;
+    for (let i = 0; i < 16; i++) { const a = r(i) * Math.PI * 2, z = -0.3 + r(i + 40) * 0.55, y = 0.6 + Math.sin(a) * 0.18, x = Math.cos(a) * 0.19;
+      m.sphere({ r: 0.025 + r(i + 80) * 0.02, seg: 6, rings: 4, scale: [1, 1, 1.3], pos: [x, y, z], color: '#1e1a18' }); }
+  }),
   sidewalk: (v = 0) => model('sidewalk' + v, (m) => {   // concrete path 2.4 wide x 9.6 long along z, top y 0.12
     // v0 smooth new, v1 neat cut lines every 1.2 (no cracks), v2 smooth + jagged heat cracks, v3 wet & fresh (darker)
     m.mat('concrete').box({ size: [2.4, 0.12, 9.6], pos: [0, 0.06, 0], color: v === 3 ? '#9da3a8' : '#c9c6bf' });

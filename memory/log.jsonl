@@ -56,3 +56,6 @@
 {"time":"2026-12-06T17:23:38.102Z","step":null,"video":null,"msg":"Made 019 middle line, 020 round window, 021 moat (shorter 54-60s batch)"}
 {"time":"2026-12-06T18:00:44.291Z","step":"stats","video":null,"msg":"Sunday stats check"}
 {"time":"2026-12-06T18:02:19.024Z","step":null,"video":null,"msg":"Sunday stats: 15 views across 11 public videos; 007 leads with 10"}
+{"time":"2026-12-08T00:51:49.172Z","step":"voice","video":"022-the-stop-sign","msg":"Voicing 022: Jessica narrates, Bill as the mayor"}
+{"time":"2026-12-08T00:53:06.499Z","step":"scenes","video":"022-the-stop-sign","msg":"Stills fixed; motion QA"}
+{"time":"2026-12-08T00:54:07.234Z","step":"render","video":"022-the-stop-sign","msg":"Rendering 022"}
