@@ -44,6 +44,8 @@ Delete lines that later data proves wrong.
   UPDATE ~16h (Dec 8 11:48): 020 FLAT since ~midnight at 673 engaged (more than 019's 633), 55.4% stayed (rose from 46%), avg 0:30, 28 likes, 0 shares.
   So both plateaued at the same size (~650 engaged, 4 test waves). 019 kept people longer (61% / 1:00 avg vs 55% / 0:30) but reach was equal.
   Narrator gap is smaller than it looked early (6 pts, not 13). Still leans male, not proven.
+- 021 (assumed; posted 11:45 PM, 'The Ditch That Stopped an Entire Army' title pattern, narrator Charlie + music): ~12h = 45 engaged, 47.9% stayed, 6 likes.
+  Died in the first test batch. Late-night post + the non-search 'army' title + weaker stayed. 1 video: avoid posting after ~10 PM; favour 'Why…?' search titles.
 - Voice (Charlie's ear, 2026-12-08): hyped settings (style 0.78, stability 0.26, speed 1.2 + tempo + 0.18s pauses) = "so AI".
   He picked eleven_v3 + Mike Mills Natural, calm settings, real pauses. "Ok so" openers = always bad. 028-030 are the first with it.
 - 019 at ~3h10m: 825 views, stayed 59.4% (50.4 -> 52.4 -> 57.3 -> 59.4: keeps rising as the feed finds its audience), 18 likes
