@@ -401,7 +401,7 @@ export const PROPS = {
   bicycle: (v = 0) => model('bicycle' + v, (m) => {   // old bicycle, ~1.75 long along x, front wheel +x, seat y ~1.0, handlebar y ~1.15. v0 red + brass bell, v1 blue no bell, v2 green no bell
     const c = ['#d6453d', '#3d7dd6', '#4aa86a'][v % 3];
     m.mat('rubber'); for (const x of [-0.6, 0.6]) {
-      m.torus({ R: 0.36, r: 0.045, seg: 22, tube: 6, pos: [x, 0.4, 0], rot: [0, 0, 0], color: '#222' });
+      m.torus({ R: 0.36, r: 0.045, seg: 22, tube: 6, pos: [x, 0.4, 0], rot: [90, 0, 0], color: '#222' });
       m.mat('metal'); for (let k = 0; k < 4; k++) m.box({ size: [0.7, 0.02, 0.02], pos: [x, 0.4, 0], rot: [0, 0, k * 45], color: '#b8bcc4' });
       m.cyl({ h: 0.1, r: 0.05, seg: 8, pos: [x, 0.4, 0], rot: [90, 0, 0], color: '#b8bcc4' }); m.mat('rubber'); }
     m.mat('metal');
