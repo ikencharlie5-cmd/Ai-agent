@@ -1,0 +1,2087 @@
+{
+ "slug": "035-the-rearview-mirror",
+ "title": "Why Do Cars Have Rear-View Mirrors?",
+ "hook": "1 MIRROR WON A RACE",
+ "description": "Race cars used to carry two people: a driver, and a mechanic who sat backwards just to watch behind. Rudy wanted to race alone, so he bolted a little mirror in front of his face. Everyone called him mirror boy. Then came race day.",
+ "moral": "One glance, and you see everything behind you.",
+ "narrator": "Mike Mills - Natural",
+ "look": "cartoon",
+ "tags": [
+  "rear view mirror",
+  "cars",
+  "history"
+ ],
+ "thumb": {
+  "scene": 1,
+  "shot": 0,
+  "text": "WHY A MIRROR?"
+ },
+ "cast": {
+  "rudy": {
+   "skin": "#f0c8a0",
+   "shirt": "#ffffff",
+   "jacket": "#d6453d",
+   "pants": "#2a2a2e",
+   "hairStyle": "cap",
+   "capColor": "#ffffff",
+   "hair": "#a8452a"
+  },
+  "ted": {
+   "skin": "#d9a77e",
+   "shirt": "#ffffff",
+   "jacket": "#3d7dd6",
+   "pants": "#2a2a2e",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "beard": "#1e1a16",
+   "height": 1.1
+  },
+  "mech": {
+   "skin": "#a86e4a",
+   "shirt": "#c8a060",
+   "pants": "#3a3a3a",
+   "hairStyle": "cap",
+   "capColor": "#3a3a3a",
+   "hair": "#1e1a16"
+  },
+  "d2": {
+   "skin": "#f2c9a0",
+   "shirt": "#ffffff",
+   "jacket": "#f0c23b",
+   "pants": "#2a2a2e",
+   "hairStyle": "short",
+   "hair": "#e0c070"
+  },
+  "c1": {
+   "skin": "#c98e62",
+   "shirt": "#4aa86a",
+   "pants": "#3a2a20",
+   "hairStyle": "bun",
+   "hair": "#1e1a16",
+   "dress": "#4aa86a"
+  },
+  "c2": {
+   "skin": "#f2c9a0",
+   "shirt": "#e0a020",
+   "pants": "#2f3b52",
+   "hairStyle": "bald",
+   "hair": "#9a9a9a",
+   "beard": "#9a9a9a"
+  },
+  "c3": {
+   "skin": "#8d5a3b",
+   "shirt": "#e05fa8",
+   "pants": "#2f3b52",
+   "hairStyle": "long",
+   "hair": "#2a1a12"
+  },
+  "c4": {
+   "skin": "#f2c9a0",
+   "shirt": "#7a4ab0",
+   "pants": "#2f3b52",
+   "hairStyle": "short",
+   "hair": "#3b2a1e",
+   "height": 0.85
+  }
+ },
+ "scenes": [
+  {
+   "line": "This tiny mirror won the biggest race of the year.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rudy",
+     "pos": [
+      0,
+      -0.35
+     ],
+     "action": "shock",
+     "y": 0.12,
+     "yaw": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "extreme",
+     "target": "rudy",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 4,
+     "rot": -1.5708
+    }
+   ],
+   "fx": [
+    "boom"
+   ]
+  },
+  {
+   "line": "And it's why every car has a rear-view mirror.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rudy",
+     "pos": [
+      0,
+      -10.35
+     ],
+     "action": "happy",
+     "y": 0.12,
+     "yaw": 0,
+     "to": [
+      0,
+      5.65
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     -2
+    ],
+    "move": "fly",
+    "zoom": 0.9
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      -10
+     ],
+     "variant": 4,
+     "rot": -1.5708,
+     "to": [
+      0,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Back then, race cars carried two people.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ted",
+     "pos": [
+      -0.18,
+      -0.2
+     ],
+     "action": "idle",
+     "y": 0.12,
+     "yaw": 0
+    },
+    {
+     "id": "mech",
+     "pos": [
+      0.22,
+      -0.7
+     ],
+     "action": "idle",
+     "y": 0.12,
+     "yaw": 3.14
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      -0.4
+     ],
+     "move": "push",
+     "lookY": 0.9,
+     "zoom": 1.1,
+     "angle": 60
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "A driver, and a mechanic who sat backwards, just to watch behind.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ted",
+     "pos": [
+      -0.18,
+      -0.2
+     ],
+     "action": "idle",
+     "y": 0.12,
+     "yaw": 0
+    },
+    {
+     "id": "mech",
+     "pos": [
+      0.22,
+      -0.7
+     ],
+     "action": "think",
+     "y": 0.12,
+     "yaw": 3.14
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "mech",
+     "move": "push",
+     "angle": 200
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "He'd yell when another car was coming.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ted",
+     "pos": [
+      -0.18,
+      -0.2
+     ],
+     "action": "idle",
+     "y": 0.12,
+     "yaw": 0
+    },
+    {
+     "id": "mech",
+     "pos": [
+      0.22,
+      -0.7
+     ],
+     "action": "shock",
+     "y": 0.12,
+     "yaw": 3.14
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "mech",
+     "move": "crash",
+     "angle": 190
+    },
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -4
+     ],
+     "move": "whip",
+     "lookY": 0.8,
+     "zoom": 1.0,
+     "angle": 170
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1,
+     "rot": -1.5708
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      -7
+     ],
+     "variant": 3,
+     "rot": -1.5708,
+     "to": [
+      0,
+      -3
+     ]
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Rudy wanted to race alone. Lighter car. Faster car.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rudy",
+     "pos": [
+      1.6,
+      0.6
+     ],
+     "action": "think",
+     "yaw": -0.6
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "rudy",
+     "move": "push",
+     "zoom": 1.2
+    },
+    {
+     "shot": "close",
+     "target": "rudy",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "So he bolted a little mirror on a stick, right in front of his face.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rudy",
+     "pos": [
+      0,
+      -0.35
+     ],
+     "action": "idle",
+     "y": 0.12,
+     "yaw": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      0
+     ],
+     "move": "push",
+     "lookY": 1.0,
+     "zoom": 0.8,
+     "angle": 40
+    },
+    {
+     "shot": "close",
+     "at": [
+      -0.22,
+      0.28
+     ],
+     "move": "crash",
+     "lookY": 1.36,
+     "zoom": 0.5,
+     "angle": 25
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 4,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "The other drivers lost it.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ted",
+     "pos": [
+      -1.6,
+      1.4
+     ],
+     "action": "happy",
+     "face": "rudy"
+    },
+    {
+     "id": "d2",
+     "pos": [
+      1.8,
+      1.6
+     ],
+     "action": "cheer",
+     "face": "rudy"
+    },
+    {
+     "id": "rudy",
+     "pos": [
+      0,
+      -0.35
+     ],
+     "action": "sad",
+     "y": 0.12,
+     "yaw": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0.6
+     ],
+     "move": "pan",
+     "lookY": 1.0,
+     "zoom": 1.4,
+     "angle": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 4,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "He's not racing. He's fixing his hair.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ted",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "ted",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    }
+   ],
+   "voice": "Wyman"
+  },
+  {
+   "line": "Even the crowd called him mirror boy.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "c1",
+     "pos": [
+      -5,
+      -1
+     ],
+     "action": "cheer",
+     "face": "rudy"
+    },
+    {
+     "id": "c2",
+     "pos": [
+      -5.6,
+      1.2
+     ],
+     "action": "happy",
+     "face": "rudy"
+    },
+    {
+     "id": "c3",
+     "pos": [
+      5.2,
+      0
+     ],
+     "action": "cheer",
+     "face": "rudy"
+    },
+    {
+     "id": "c4",
+     "pos": [
+      5.8,
+      -2
+     ],
+     "action": "happy",
+     "face": "rudy"
+    },
+    {
+     "id": "rudy",
+     "pos": [
+      0,
+      -0.35
+     ],
+     "action": "sad",
+     "y": 0.12,
+     "yaw": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "pan",
+     "lookY": 1.2,
+     "zoom": 1.5,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 4,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rudy",
+     "pos": [
+      0,
+      -0.35
+     ],
+     "action": "think",
+     "y": 0.12,
+     "yaw": 0
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "rudy",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 4,
+     "rot": -1.5708
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "Race day. Forty cars. Five hundred miles.",
+   "set": "field",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      -1.2,
+      -6
+     ],
+     "variant": 1,
+     "rot": -1.5708,
+     "to": [
+      -1.2,
+      10
+     ]
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      1.2,
+      -3
+     ],
+     "variant": 4,
+     "rot": -1.5708,
+     "to": [
+      1.2,
+      13
+     ]
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      -1.2,
+      -1
+     ],
+     "variant": 2,
+     "rot": -1.5708,
+     "to": [
+      -1.2,
+      15
+     ]
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      1.2,
+      2
+     ],
+     "variant": 3,
+     "rot": -1.5708,
+     "to": [
+      1.2,
+      18
+     ]
+    }
+   ],
+   "punch": [
+    "Forty"
+   ]
+  },
+  {
+   "line": "Then a tire blew, on the car right behind him.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rudy",
+     "pos": [
+      1.0,
+      2.65
+     ],
+     "action": "idle",
+     "y": 0.12,
+     "yaw": 0,
+     "to": [
+      1.0,
+      7.65
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      1
+     ],
+     "move": "crash",
+     "lookY": 0.7,
+     "zoom": 1.5,
+     "angle": 60
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      1.0,
+      3
+     ],
+     "variant": 4,
+     "rot": -1.5708,
+     "to": [
+      1.0,
+      8
+     ]
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      -1,
+      -1
+     ],
+     "variant": 3,
+     "rot": -1.5708,
+     "to": [
+      -1.4,
+      0
+     ],
+     "tilt": 0.35
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -1,
+      -1.4
+     ],
+     "variant": 1,
+     "bob": true
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "blew"
+   ]
+  },
+  {
+   "line": "And three cars spun into a giant pileup.",
+   "set": "field",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -2
+     ],
+     "move": "shake",
+     "lookY": 0.6,
+     "zoom": 1.3,
+     "angle": 30
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      -0.8,
+      -1.5
+     ],
+     "variant": 3,
+     "rot": 0.4,
+     "tilt": 0.3
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0.6,
+      -2.6
+     ],
+     "variant": 1,
+     "rot": -2.2,
+     "tilt": -0.25
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      -0.3
+     ],
+     "variant": 2,
+     "rot": 1.2
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0,
+      -1.6
+     ],
+     "variant": 1,
+     "bob": true
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -1,
+      -2.6
+     ],
+     "variant": 1,
+     "bob": true
+    }
+   ],
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "text": "BRO WHAT"
+  },
+  {
+   "line": "Every other driver had to turn all the way around to look.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ted",
+     "pos": [
+      -1.2,
+      3.65
+     ],
+     "action": "shock",
+     "y": 0.12,
+     "yaw": 3.14
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ted",
+     "move": "crash",
+     "angle": 330
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      -1.2,
+      4
+     ],
+     "variant": 1,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "Rudy just glanced up. He saw the whole thing in the mirror.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rudy",
+     "pos": [
+      0,
+      -0.35
+     ],
+     "action": "shock",
+     "y": 0.12,
+     "yaw": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "rudy",
+     "move": "push",
+     "angle": 20
+    },
+    {
+     "shot": "close",
+     "at": [
+      -0.22,
+      0.28
+     ],
+     "move": "crash",
+     "lookY": 1.36,
+     "zoom": 0.5,
+     "angle": 25
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 4,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "He swerved left, straight through the gap.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rudy",
+     "pos": [
+      1.2,
+      -6.35
+     ],
+     "action": "idle",
+     "y": 0.12,
+     "yaw": 0,
+     "to": [
+      -1.8,
+      5.65
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      1
+     ],
+     "move": "whip",
+     "lookY": 0.8,
+     "zoom": 1.1,
+     "angle": 50
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      1.2,
+      -6
+     ],
+     "variant": 4,
+     "rot": -1.5708,
+     "to": [
+      -1.8,
+      6
+     ]
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      1.2,
+      1.5
+     ],
+     "variant": 3,
+     "rot": 0.6,
+     "tilt": 0.3
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0.4,
+      3
+     ],
+     "variant": 2,
+     "rot": 1.4
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0.8,
+      2.2
+     ],
+     "variant": 1,
+     "bob": true
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ],
+   "punch": [
+    "swerved"
+   ]
+  },
+  {
+   "line": "And he crossed the line first.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "c1",
+     "pos": [
+      -5,
+      -1
+     ],
+     "action": "cheer",
+     "face": "rudy"
+    },
+    {
+     "id": "c2",
+     "pos": [
+      -5.6,
+      1.2
+     ],
+     "action": "happy",
+     "face": "rudy"
+    },
+    {
+     "id": "c3",
+     "pos": [
+      5.2,
+      0
+     ],
+     "action": "cheer",
+     "face": "rudy"
+    },
+    {
+     "id": "c4",
+     "pos": [
+      5.8,
+      -2
+     ],
+     "action": "happy",
+     "face": "rudy"
+    },
+    {
+     "id": "rudy",
+     "pos": [
+      0,
+      -5.35
+     ],
+     "action": "cheer",
+     "y": 0.12,
+     "yaw": 0,
+     "to": [
+      0,
+      2.65
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "push",
+     "lookY": 1.0,
+     "zoom": 1.6,
+     "angle": 10
+    },
+    {
+     "shot": "close",
+     "target": "rudy",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      -5
+     ],
+     "variant": 4,
+     "rot": -1.5708,
+     "to": [
+      0,
+      3
+     ]
+    }
+   ],
+   "fx": [
+    "flash"
+   ],
+   "text": "HE DID IT"
+  },
+  {
+   "line": "Here's why it works. A mirror shows you what's behind, without turning your head.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rudy",
+     "pos": [
+      0,
+      -0.35
+     ],
+     "action": "idle",
+     "y": 0.12,
+     "yaw": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "aerial",
+     "at": [
+      0,
+      -0.3
+     ],
+     "move": "push",
+     "lookY": 1.0,
+     "zoom": 0.35,
+     "angle": 190
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 4,
+     "rot": -1.5708
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      -6
+     ],
+     "variant": 1,
+     "rot": -1.5708,
+     "to": [
+      0,
+      -3
+     ]
+    }
+   ]
+  },
+  {
+   "line": "One look. Half a second. Eyes back on the road.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rudy",
+     "pos": [
+      0,
+      -0.35
+     ],
+     "action": "smile",
+     "y": 0.12,
+     "yaw": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "rudy",
+     "move": "push"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 4,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "Today, every car on Earth has at least three of them.",
+   "set": "field",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     0
+    ],
+    "move": "orbit",
+    "zoom": 0.9
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      -1.2,
+      -4
+     ],
+     "variant": 5,
+     "rot": -1.5708
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      1.2,
+      -1
+     ],
+     "variant": 6,
+     "rot": -1.5708
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      -1.2,
+      2
+     ],
+     "variant": 7,
+     "rot": -1.5708
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      1.2,
+      5
+     ],
+     "variant": 4,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "And the guy who laughed? He bolted one on the very next week.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ted",
+     "pos": [
+      0,
+      -0.35
+     ],
+     "action": "smile",
+     "y": 0.12,
+     "yaw": 0
+    },
+    {
+     "id": "rudy",
+     "pos": [
+      1.8,
+      0.8
+     ],
+     "action": "cheer",
+     "face": "ted"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ted",
+     "move": "push",
+     "target2": "rudy"
+    },
+    {
+     "shot": "close",
+     "target": "rudy",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 5,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "All because this tiny mirror won the biggest race of the year.",
+   "set": "field",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rudy",
+     "pos": [
+      0,
+      -4.35
+     ],
+     "action": "happy",
+     "y": 0.12,
+     "yaw": 0,
+     "to": [
+      0,
+      9.65
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     2
+    ],
+    "move": "pull",
+    "zoom": 1.1
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      -8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      8
+     ],
+     "variant": 4
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      24
+     ],
+     "variant": 4
+    },
+    {
+     "type": "racecar",
+     "pos": [
+      0,
+      -4
+     ],
+     "variant": 4,
+     "rot": -1.5708,
+     "to": [
+      0,
+      10
+     ]
+    }
+   ]
+  }
+ ]
+}
