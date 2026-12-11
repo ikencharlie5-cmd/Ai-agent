@@ -62,3 +62,9 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [ ] Why Do Pirates Wear Eye Patches? A sailor keeps one eye covered so it's ready for the dark below deck; the crew calls him a show-off; the night battle in the hold where only he can see. Cutaway: dark-adapted eye.
 - [ ] Why Are School Buses Yellow? A driver paints her bus the ugliest yellow in town; everyone mocks the 'banana'; the foggy morning a truck sees it in time. Cutaway: yellow is seen fastest from the side of your eye.
 - [ ] Why Do Ships Have Round Lifebuoys? A deckhand ties cork into a ring instead of a plank; the captain laughs; the storm where you can throw a ring but not a plank. Cutaway: a ring flies straight and you can grab it from any side.
+- [x] 034 Why Are Traffic Lights Red, Yellow and Green? Lena hangs the railway's red/green lanterns at the crossroads; the chief calls it a Christmas tree; the fog night with the fire wagon.
+- [x] 035 Why Do Cars Have Rear-View Mirrors? Rudy races alone with a mirror on a stick ('mirror boy'); sees the pileup behind and swerves through.
+- [x] 036 Why Do Bikes Have Bells? Milo bolts the bakery door bell on his bike ('Ding Ding'); the runaway melon cart and the crowd that parts.
+- [ ] Why Do Zebra Crossings Have Stripes? (everyday) A crossing guard paints white stripes; drivers mock the 'piano road'; the rainy dusk when a driver sees them in time.
+- [ ] Why Do Shopping Carts Exist? A grocer bolts wheels to two baskets on a folding chair; shoppers mock it; the day the store sells out in an hour.
+- [ ] Why Are Exit Signs Green (or red)? A theatre usher paints the door; laughed at; the smoky night everyone finds the door.

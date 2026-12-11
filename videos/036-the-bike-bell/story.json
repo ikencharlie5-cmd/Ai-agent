@@ -1,0 +1,3446 @@
+{
+ "slug": "036-the-bike-bell",
+ "title": "Why Do Bikes Have Bells?",
+ "hook": "1 BELL SAVED A MARKET",
+ "description": "Milo delivered bread on his bike through the busiest market in town, and people stepped in front of him every day. Yelling didn't work, so he took the little bell off the bakery door and bolted it to his handlebars. The market called him Ding Ding. Then a cart broke loose.",
+ "moral": "A bell cuts through noise a voice can't.",
+ "narrator": "Mike Mills - Natural",
+ "look": "cartoon",
+ "tags": [
+  "bike bell",
+  "bicycle",
+  "history"
+ ],
+ "thumb": {
+  "scene": 1,
+  "shot": 0,
+  "text": "WHY A BELL?"
+ },
+ "cast": {
+  "milo": {
+   "skin": "#f2c9a0",
+   "shirt": "#ffffff",
+   "jacket": "#3d7dd6",
+   "pants": "#3a2a20",
+   "hairStyle": "spiky",
+   "hair": "#3b2a1e",
+   "height": 0.88
+  },
+  "sal": {
+   "skin": "#c98e62",
+   "shirt": "#ffffff",
+   "jacket": "#4aa86a",
+   "pants": "#2a2a2e",
+   "hairStyle": "bald",
+   "hair": "#2a1a12",
+   "beard": "#2a1a12",
+   "height": 1.1
+  },
+  "p1": {
+   "skin": "#a86e4a",
+   "shirt": "#c8a060",
+   "pants": "#3a5a8a",
+   "hairStyle": "cap",
+   "capColor": "#7a4a2a",
+   "hair": "#1e1a16"
+  },
+  "p2": {
+   "skin": "#f2c9a0",
+   "shirt": "#e2558a",
+   "dress": "#6b4a8a",
+   "hairStyle": "long",
+   "hair": "#e0c070"
+  },
+  "p3": {
+   "skin": "#f0c8a0",
+   "shirt": "#4aa86a",
+   "pants": "#3a2a20",
+   "hairStyle": "short",
+   "hair": "#a8452a"
+  },
+  "p4": {
+   "skin": "#f2c9a0",
+   "shirt": "#e0a020",
+   "pants": "#2f3b52",
+   "hairStyle": "bald",
+   "hair": "#9a9a9a",
+   "beard": "#9a9a9a",
+   "glasses": true
+  },
+  "p5": {
+   "skin": "#8d5a3b",
+   "shirt": "#7a4ab0",
+   "pants": "#2f3b52",
+   "hairStyle": "long",
+   "hair": "#2a1a12"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This tiny bell saved a whole market.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "sal",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "extreme",
+     "target": "sal",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    }
+   ],
+   "fx": [
+    "boom"
+   ]
+  },
+  {
+   "line": "And it's why every bike has a bell.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      -6.17,
+      0
+     ],
+     "action": "sit",
+     "y": 0.42,
+     "yaw": 1.5708,
+     "to": [
+      5.83,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly",
+    "zoom": 0.9
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    },
+    {
+     "type": "bicycle",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0,
+     "to": [
+      6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Milo delivered bread on his bike, through the busiest market in town.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      -4.17,
+      0
+     ],
+     "action": "sit",
+     "y": 0.42,
+     "yaw": 1.5708,
+     "to": [
+      1.83,
+      0
+     ]
+    },
+    {
+     "id": "p1",
+     "pos": [
+      -3,
+      0.6
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      -0.5,
+      -1
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      1.8,
+      0.9
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p4",
+     "pos": [
+      4.2,
+      -0.6
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p5",
+     "pos": [
+      -5.4,
+      -0.8
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -1,
+      0
+     ],
+     "move": "pan",
+     "lookY": 1.0,
+     "zoom": 0.85,
+     "angle": 10
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    },
+    {
+     "type": "bicycle",
+     "pos": [
+      -4,
+      0
+     ],
+     "variant": 0,
+     "to": [
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "line": "And every single day, people stepped right in front of him.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      -2.17,
+      0
+     ],
+     "action": "sit",
+     "y": 0.42,
+     "yaw": 1.5708,
+     "to": [
+      -0.77,
+      0
+     ]
+    },
+    {
+     "id": "p2",
+     "pos": [
+      0.8,
+      -1.2
+     ],
+     "action": "walk",
+     "to": [
+      0.8,
+      0.2
+     ],
+     "then": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      0,
+      0
+     ],
+     "move": "push",
+     "lookY": 1.0,
+     "zoom": 1.0,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    },
+    {
+     "type": "bicycle",
+     "pos": [
+      -2,
+      0
+     ],
+     "variant": 0,
+     "to": [
+      -0.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Crash. Bread everywhere.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      0,
+      0.6
+     ],
+     "action": "fall"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      1.6,
+      -0.4
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0.4,
+      0.8
+     ],
+     "move": "shake",
+     "lookY": 0.5,
+     "zoom": 0.6,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    },
+    {
+     "type": "bicycle",
+     "pos": [
+      0,
+      -0.3
+     ],
+     "variant": 0,
+     "tilt": 1.4
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -0.8,
+      1.2
+     ]
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      0.9,
+      0.8
+     ]
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      1.6,
+      1.6
+     ]
+    },
+    {
+     "type": "loaf",
+     "pos": [
+      -0.2,
+      1.9
+     ]
+    }
+   ],
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "punch": [
+    "Crash"
+   ],
+   "text": "NOT THE BREAD"
+  },
+  {
+   "line": "He yelled, but nobody could hear him over the crowd.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "angry"
+    },
+    {
+     "id": "p1",
+     "pos": [
+      -3,
+      0.6
+     ],
+     "action": "talk"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      -0.5,
+      -1
+     ],
+     "action": "talk"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      1.8,
+      0.9
+     ],
+     "action": "talk"
+    },
+    {
+     "id": "p4",
+     "pos": [
+      4.2,
+      -0.6
+     ],
+     "action": "talk"
+    },
+    {
+     "id": "p5",
+     "pos": [
+      -5.4,
+      -0.8
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "milo",
+     "move": "crash"
+    },
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "whip",
+     "lookY": 1.2,
+     "zoom": 1.5,
+     "angle": 330
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    }
+   ]
+  },
+  {
+   "line": "So Milo took the little bell off the bakery door.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      0.6,
+      1.6
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "milo",
+     "move": "push",
+     "zoom": 1.1
+    },
+    {
+     "shot": "close",
+     "target": "milo",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "house",
+     "pos": [
+      0,
+      -2
+     ]
+    },
+    {
+     "type": "door",
+     "pos": [
+      0,
+      0.6
+     ]
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "And bolted it right onto his handlebars.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "close",
+     "at": [
+      0.43,
+      0.14
+     ],
+     "move": "crash",
+     "lookY": 1.2,
+     "zoom": 0.4,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "bicycle",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "The whole market thought it was hilarious.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "p1",
+     "pos": [
+      -3,
+      0.6
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      -0.5,
+      -1
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      1.8,
+      0.9
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "p4",
+     "pos": [
+      4.2,
+      -0.6
+     ],
+     "action": "happy"
+    },
+    {
+     "id": "p5",
+     "pos": [
+      -5.4,
+      -0.8
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "pan",
+     "lookY": 1.2,
+     "zoom": 0.85,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Ding ding! Here comes the ice cream boy!",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "sal",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "sal",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    }
+   ],
+   "voice": "Wyman",
+   "speaker": "sal"
+  },
+  {
+   "line": "From then on, everyone called him Ding Ding.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "p1",
+     "pos": [
+      -2.4,
+      1.2
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "milo",
+     "pos": [
+      -0.17,
+      0
+     ],
+     "action": "sit",
+     "y": 0.42,
+     "yaw": 1.5708
+    },
+    {
+     "id": "p3",
+     "pos": [
+      2.4,
+      1.4
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "milo",
+     "move": "pan",
+     "zoom": 1.6
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    },
+    {
+     "type": "bicycle",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      -0.17,
+      0
+     ],
+     "action": "think",
+     "y": 0.42,
+     "yaw": 1.5708
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "milo",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "bicycle",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "One morning, a cart full of melons broke loose at the top of the hill.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -10
+     ],
+     "move": "crash",
+     "lookY": 1.4,
+     "zoom": 1.0,
+     "angle": 30
+    }
+   ],
+   "props": [
+    {
+     "type": "carriage",
+     "pos": [
+      0,
+      -16
+     ],
+     "rot": -1.5708,
+     "variant": 3,
+     "to": [
+      0,
+      -9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ],
+   "punch": [
+    "loose"
+   ]
+  },
+  {
+   "line": "And it came rolling straight for the market. Full speed.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "p1",
+     "pos": [
+      -3,
+      0.6
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      -0.5,
+      -1
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      1.8,
+      0.9
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p4",
+     "pos": [
+      4.2,
+      -0.6
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p5",
+     "pos": [
+      -5.4,
+      -0.8
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -5
+     ],
+     "move": "push",
+     "lookY": 1.0,
+     "zoom": 1.3,
+     "angle": 200
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0,
+      -14
+     ],
+     "rot": -1.5708,
+     "variant": 3,
+     "to": [
+      0,
+      -5
+     ]
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "punch": [
+    "Full"
+   ]
+  },
+  {
+   "line": "Milo saw it first. Way too far away to shout.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      -6.17,
+      0
+     ],
+     "action": "sit",
+     "y": 0.42,
+     "yaw": 1.5708
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "milo",
+     "move": "crash",
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    },
+    {
+     "type": "bicycle",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "So he rode straight down the middle, ringing like crazy.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      -6.17,
+      0
+     ],
+     "action": "sit",
+     "y": 0.42,
+     "yaw": 1.5708,
+     "to": [
+      3.83,
+      0
+     ]
+    },
+    {
+     "id": "p1",
+     "pos": [
+      -3,
+      0.6
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      -0.5,
+      -1
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      1.8,
+      0.9
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p4",
+     "pos": [
+      4.2,
+      -0.6
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "p5",
+     "pos": [
+      -5.4,
+      -0.8
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -1,
+      0
+     ],
+     "move": "whip",
+     "lookY": 1.0,
+     "zoom": 0.9,
+     "angle": 15
+    },
+    {
+     "shot": "close",
+     "target": "milo",
+     "move": "crash",
+     "angle": 30
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    },
+    {
+     "type": "bicycle",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0,
+     "to": [
+      4,
+      0
+     ]
+    }
+   ],
+   "punch": [
+    "ringing"
+   ]
+  },
+  {
+   "line": "And the whole crowd jumped out of the way.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "p1",
+     "pos": [
+      -3,
+      0.6
+     ],
+     "action": "jump",
+     "to": [
+      -3,
+      2.4
+     ]
+    },
+    {
+     "id": "p2",
+     "pos": [
+      -0.5,
+      -1
+     ],
+     "action": "jump",
+     "to": [
+      -0.5,
+      -2.4
+     ]
+    },
+    {
+     "id": "p3",
+     "pos": [
+      1.8,
+      0.9
+     ],
+     "action": "jump",
+     "to": [
+      1.8,
+      2.4
+     ]
+    },
+    {
+     "id": "p4",
+     "pos": [
+      4.2,
+      -0.6
+     ],
+     "action": "jump",
+     "to": [
+      4.2,
+      -2.2
+     ]
+    },
+    {
+     "id": "milo",
+     "pos": [
+      -4.17,
+      0
+     ],
+     "action": "sit",
+     "y": 0.42,
+     "yaw": 1.5708,
+     "to": [
+      4.83,
+      0
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "drone",
+     "at": [
+      0,
+      0
+     ],
+     "move": "push",
+     "zoom": 0.6
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    },
+    {
+     "type": "bicycle",
+     "pos": [
+      -4,
+      0
+     ],
+     "variant": 0,
+     "to": [
+      5,
+      0
+     ]
+    }
+   ],
+   "text": "MOVE MOVE MOVE"
+  },
+  {
+   "line": "The cart smashed into an empty stall. Nobody got hurt.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "sal",
+     "pos": [
+      3,
+      1.6
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -3
+     ],
+     "move": "shake",
+     "lookY": 1.0,
+     "zoom": 0.85,
+     "angle": 30
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0,
+      -8
+     ],
+     "rot": -1.5708,
+     "variant": 3,
+     "to": [
+      0,
+      -3.4
+     ],
+     "tilt": 0.2
+    }
+   ],
+   "fx": [
+    "boom",
+    "flash"
+   ],
+   "punch": [
+    "smashed"
+   ]
+  },
+  {
+   "line": "Here's why it works. A bell cuts through noise that a voice can't.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "close",
+     "at": [
+      0.43,
+      0.14
+     ],
+     "move": "crash",
+     "lookY": 1.2,
+     "zoom": 0.4,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "bicycle",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Your ears catch it before your eyes even see what's coming.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "p3",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "p3",
+     "move": "crash",
+     "angle": 300
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Today, almost every bike in the world has one.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     0
+    ],
+    "move": "orbit",
+    "zoom": 0.5
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    },
+    {
+     "type": "bicycle",
+     "pos": [
+      -3,
+      0.4
+     ],
+     "variant": 0
+    },
+    {
+     "type": "bicycle",
+     "pos": [
+      -1,
+      -0.8
+     ],
+     "variant": 0,
+     "rot": 0.4
+    },
+    {
+     "type": "bicycle",
+     "pos": [
+      1.6,
+      0.6
+     ],
+     "variant": 0,
+     "rot": -0.3
+    },
+    {
+     "type": "bicycle",
+     "pos": [
+      3.6,
+      -0.4
+     ],
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "And the fruit seller? He rings it every time he rides by.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "sal",
+     "pos": [
+      0.6,
+      1.4
+     ],
+     "action": "happy",
+     "face": "milo"
+    },
+    {
+     "id": "milo",
+     "pos": [
+      -1.5699999999999998,
+      0
+     ],
+     "action": "sit",
+     "y": 0.42,
+     "yaw": 1.5708
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "sal",
+     "move": "push",
+     "target2": "milo"
+    },
+    {
+     "shot": "close",
+     "target": "sal",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    },
+    {
+     "type": "bicycle",
+     "pos": [
+      -1.4,
+      0
+     ],
+     "variant": 0
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "All because this tiny bell saved a whole market.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "milo",
+     "pos": [
+      -4.17,
+      0
+     ],
+     "action": "sit",
+     "y": 0.42,
+     "yaw": 1.5708,
+     "to": [
+      4.83,
+      0
+     ]
+    },
+    {
+     "id": "p1",
+     "pos": [
+      -3,
+      0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      -0.5,
+      -1
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "p3",
+     "pos": [
+      1.8,
+      0.9
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "p4",
+     "pos": [
+      4.2,
+      -0.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "p5",
+     "pos": [
+      -5.4,
+      -0.8
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     0
+    ],
+    "move": "pull",
+    "zoom": 1.0
+   },
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -5.9,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -4.1,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      0,
+      -3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -0.9,
+      -3.0
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      0.9,
+      -3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      5,
+      -3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      4.1,
+      -2.8
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      5.9,
+      -2.9
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3,
+      3
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      -3.9,
+      3.2
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      -2.1,
+      3.1
+     ]
+    },
+    {
+     "type": "table",
+     "pos": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "crate",
+     "pos": [
+      2.1,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "sack",
+     "pos": [
+      3.9,
+      3.3000000000000003
+     ]
+    },
+    {
+     "type": "bicycle",
+     "pos": [
+      -4,
+      0
+     ],
+     "variant": 0,
+     "to": [
+      5,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}
