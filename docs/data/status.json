@@ -1,20 +1,185 @@
 {
-  "updated": "2026-12-08T06:28:20.749Z",
+  "updated": "2026-12-11T08:22:27.248Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "idle",
-    "msg": "031–033 rendered and sent (Mike Mills Natural v3, no music): lifeguard tower, red barn, bell tower",
-    "time": "2026-12-08T06:05:56.526Z"
+    "step": "render",
+    "video": "034-the-traffic-light",
+    "msg": "Rendering 034",
+    "time": "2026-12-11T07:41:05.399Z"
   },
   "totals": {
-    "views": 1624,
-    "likes": 34,
-    "posted": 20
+    "views": 5068,
+    "likes": 61,
+    "posted": 27
   },
   "videos": [
+    {
+      "slug": "036-the-bike-bell",
+      "title": "Why Do Bikes Have Bells?",
+      "hook": "1 BELL SAVED A MARKET",
+      "moral": "A bell cuts through noise a voice can't.",
+      "status": "rendered",
+      "scenes": 23,
+      "script": "This tiny bell saved a whole market. And it's why every bike has a bell. Milo delivered bread on his bike, through the busiest market in town. And every single day, people stepped right in front of him. Crash. Bread everywhere. He yelled, but nobody could hear him over the crowd. So Milo took the little bell off the bakery door. And bolted it right onto his handlebars. The whole market thought it was hilarious. Ding ding! Here comes the ice cream boy! From then on, everyone called him Ding Ding. But that's not even the crazy part. One morning, a cart full of melons broke loose at the top of the hill. And it came rolling straight for the market. Full speed. Milo saw it first. Way too far away to shout. So he rode straight down the middle, ringing like crazy. And the whole crowd jumped out of the way. The cart smashed into an empty stall. Nobody got hurt. Here's why it works. A bell cuts through noise that a voice can't. Your ears catch it before your eyes even see what's coming. Today, almost every bike in the world has one. And the fruit seller? He rings it every time he rides by. All because this tiny bell saved a whole market.",
+      "thumb": "videos/036-the-bike-bell/thumb.jpg",
+      "video": "videos/036-the-bike-bell/video.mp4",
+      "stills": [
+        "videos/036-the-bike-bell/scene01.jpg",
+        "videos/036-the-bike-bell/scene02.jpg",
+        "videos/036-the-bike-bell/scene03.jpg",
+        "videos/036-the-bike-bell/scene04.jpg",
+        "videos/036-the-bike-bell/scene05.jpg",
+        "videos/036-the-bike-bell/scene06a.jpg",
+        "videos/036-the-bike-bell/scene06b.jpg",
+        "videos/036-the-bike-bell/scene07a.jpg",
+        "videos/036-the-bike-bell/scene07b.jpg",
+        "videos/036-the-bike-bell/scene08.jpg",
+        "videos/036-the-bike-bell/scene09.jpg",
+        "videos/036-the-bike-bell/scene10.jpg",
+        "videos/036-the-bike-bell/scene11.jpg",
+        "videos/036-the-bike-bell/scene12.jpg",
+        "videos/036-the-bike-bell/scene13.jpg",
+        "videos/036-the-bike-bell/scene14.jpg",
+        "videos/036-the-bike-bell/scene15.jpg",
+        "videos/036-the-bike-bell/scene16a.jpg",
+        "videos/036-the-bike-bell/scene16b.jpg",
+        "videos/036-the-bike-bell/scene17.jpg",
+        "videos/036-the-bike-bell/scene18.jpg",
+        "videos/036-the-bike-bell/scene19.jpg",
+        "videos/036-the-bike-bell/scene20.jpg",
+        "videos/036-the-bike-bell/scene21.jpg",
+        "videos/036-the-bike-bell/scene22a.jpg",
+        "videos/036-the-bike-bell/scene22b.jpg",
+        "videos/036-the-bike-bell/scene23.jpg"
+      ],
+      "created": "2026-12-11T07:45:03.340234+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Half-true legend: bicycle bells (real: bells/'alarms' were added in the late 1800s to warn walkers; a bell's sharp tone carries over crowd noise). Everyday object, per the 28-day data. Kid hero, market setting. New prop: bicycle (v0 has the bell). Voice Mike Mills Natural v3, Wyman = fruit seller's line (male voices only rule), speaker = rosa.",
+      "status_label": "rendered"
+    },
+    {
+      "slug": "035-the-rearview-mirror",
+      "title": "Why Do Cars Have Rear-View Mirrors?",
+      "hook": "1 MIRROR WON A RACE",
+      "moral": "One glance, and you see everything behind you.",
+      "status": "rendered",
+      "scenes": 23,
+      "script": "This tiny mirror won the biggest race of the year. And it's why every car has a rear-view mirror. Back then, race cars carried two people. A driver, and a mechanic who sat backwards, just to watch behind. He'd yell when another car was coming. Rudy wanted to race alone. Lighter car. Faster car. So he bolted a little mirror on a stick, right in front of his face. The other drivers lost it. He's not racing. He's fixing his hair. Even the crowd called him mirror boy. But that's not even the crazy part. Race day. Forty cars. Five hundred miles. Then a tire blew, on the car right behind him. And three cars spun into a giant pileup. Every other driver had to turn all the way around to look. Rudy just glanced up. He saw the whole thing in the mirror. He swerved left, straight through the gap. And he crossed the line first. Here's why it works. A mirror shows you what's behind, without turning your head. One look. Half a second. Eyes back on the road. Today, every car on Earth has at least three of them. And the guy who laughed? He bolted one on the very next week. All because this tiny mirror won the biggest race of the year.",
+      "thumb": "videos/035-the-rearview-mirror/thumb.jpg",
+      "video": "videos/035-the-rearview-mirror/video.mp4",
+      "stills": [
+        "videos/035-the-rearview-mirror/scene01.jpg",
+        "videos/035-the-rearview-mirror/scene02.jpg",
+        "videos/035-the-rearview-mirror/scene03.jpg",
+        "videos/035-the-rearview-mirror/scene04.jpg",
+        "videos/035-the-rearview-mirror/scene05a.jpg",
+        "videos/035-the-rearview-mirror/scene05b.jpg",
+        "videos/035-the-rearview-mirror/scene06a.jpg",
+        "videos/035-the-rearview-mirror/scene06b.jpg",
+        "videos/035-the-rearview-mirror/scene07a.jpg",
+        "videos/035-the-rearview-mirror/scene07b.jpg",
+        "videos/035-the-rearview-mirror/scene08.jpg",
+        "videos/035-the-rearview-mirror/scene09.jpg",
+        "videos/035-the-rearview-mirror/scene10.jpg",
+        "videos/035-the-rearview-mirror/scene11.jpg",
+        "videos/035-the-rearview-mirror/scene12.jpg",
+        "videos/035-the-rearview-mirror/scene13.jpg",
+        "videos/035-the-rearview-mirror/scene14.jpg",
+        "videos/035-the-rearview-mirror/scene15.jpg",
+        "videos/035-the-rearview-mirror/scene16a.jpg",
+        "videos/035-the-rearview-mirror/scene16b.jpg",
+        "videos/035-the-rearview-mirror/scene17.jpg",
+        "videos/035-the-rearview-mirror/scene18a.jpg",
+        "videos/035-the-rearview-mirror/scene18b.jpg",
+        "videos/035-the-rearview-mirror/scene19.jpg",
+        "videos/035-the-rearview-mirror/scene20.jpg",
+        "videos/035-the-rearview-mirror/scene21.jpg",
+        "videos/035-the-rearview-mirror/scene22a.jpg",
+        "videos/035-the-rearview-mirror/scene22b.jpg",
+        "videos/035-the-rearview-mirror/scene23.jpg"
+      ],
+      "created": "2026-12-11T07:42:14.016025+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Half-true legend of the first rear-view mirror in racing (real: a 1911 race winner drove alone with a mirror instead of a riding mechanic; names changed). Everyday object (every car), per the 28-day data. Opens on the driver's shocked face, first line = the claim. New prop: racecar (v4+ has the mirror). Voice Mike Mills Natural v3, Wyman = rival driver.",
+      "status_label": "rendered"
+    },
+    {
+      "slug": "034-the-traffic-light",
+      "title": "Why Are Traffic Lights Red, Yellow and Green?",
+      "hook": "THIS LIGHT SAVED A CITY",
+      "moral": "Red cuts through fog the farthest.",
+      "status": "rendered",
+      "scenes": 24,
+      "script": "This lantern stopped a whole city from crashing. And it's why traffic lights are red, yellow and green. Back then, the busiest crossroads in the city had no rules at all. Carriages, horses and wagons just went. All at once. Crashes. Every. Single. Day. Lena worked on the railway, and trains already had a trick. A red lantern meant stop. A green one meant go. So she hung them on a pole, right in the middle of the crossroads. The police chief walked over and laughed. Lanterns? This is a street, not a train station. The whole city called it Lena's Christmas tree. But that's not even the crazy part. One night, the thickest fog in fifty years rolled in. And a fire wagon came flying down the hill. Full speed. From the other street, a carriage full of kids. Nobody could see anybody. Except one thing. A glowing red light. The carriage stopped. And the fire wagon thundered past. An inch away. Here's why it works. Red light cuts through fog farther than any other color. That's why stop is red. On every road on Earth. Later they added yellow, so drivers had time to slow down. And the police chief put one on every corner in town. All because this lantern stopped a whole city from crashing.",
+      "thumb": "videos/034-the-traffic-light/thumb.jpg",
+      "video": "videos/034-the-traffic-light/video.mp4",
+      "stills": [
+        "videos/034-the-traffic-light/scene01.jpg",
+        "videos/034-the-traffic-light/scene02.jpg",
+        "videos/034-the-traffic-light/scene03.jpg",
+        "videos/034-the-traffic-light/scene04a.jpg",
+        "videos/034-the-traffic-light/scene04b.jpg",
+        "videos/034-the-traffic-light/scene05.jpg",
+        "videos/034-the-traffic-light/scene06a.jpg",
+        "videos/034-the-traffic-light/scene06b.jpg",
+        "videos/034-the-traffic-light/scene07.jpg",
+        "videos/034-the-traffic-light/scene08.jpg",
+        "videos/034-the-traffic-light/scene09.jpg",
+        "videos/034-the-traffic-light/scene10.jpg",
+        "videos/034-the-traffic-light/scene11.jpg",
+        "videos/034-the-traffic-light/scene12.jpg",
+        "videos/034-the-traffic-light/scene13.jpg",
+        "videos/034-the-traffic-light/scene14.jpg",
+        "videos/034-the-traffic-light/scene15.jpg",
+        "videos/034-the-traffic-light/scene16.jpg",
+        "videos/034-the-traffic-light/scene17.jpg",
+        "videos/034-the-traffic-light/scene18.jpg",
+        "videos/034-the-traffic-light/scene19.jpg",
+        "videos/034-the-traffic-light/scene20.jpg",
+        "videos/034-the-traffic-light/scene21.jpg",
+        "videos/034-the-traffic-light/scene22.jpg",
+        "videos/034-the-traffic-light/scene23a.jpg",
+        "videos/034-the-traffic-light/scene23b.jpg",
+        "videos/034-the-traffic-light/scene24.jpg"
+      ],
+      "created": "2026-12-11T07:34:10.576246+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Half-true legend: traffic lights came from railway signals (real: first gas-lit signal London 1868; red = stop since railways; red scatters least so it carries far). Chosen because the 28-day data says EVERYDAY objects win (road line, school bus, handshake ~1k+ each). Opens on the chief's shocked face in the fog (the disaster), first line = the claim. New props: trafficlight (lantern post), engine: art fixes (arms/ears/hair). Voice Mike Mills Natural v3, Wyman = police chief.",
+      "status_label": "rendered"
+    },
     {
       "slug": "033-the-bell-tower",
       "title": "Why Are Bells Hung So High?",
@@ -368,7 +533,7 @@
       "title": "Why Do Ships Have Red and Green Lights?",
       "hook": "2 LIGHTS STOPPED A CRASH",
       "moral": "Red left, green right.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 25,
       "script": "Two tiny lights stopped a giant crash. And that's why ships have a red and a green light. Ok so. Back then, ships at night had one white lantern. So you could see a ship was out there. But which way was it going? No clue. Left? Right? Straight at you? Nobody knew. So ships kept bonking into each other in the dark. Kai, the youngest sailor in the navy, had an idea. A red light on the left side. A green light on the right. Now one look tells you which way a ship is facing. The admiral took one look and lost it. Red and green? It's a warship, not a Christmas tree. The whole crew laughed at him. But that's not even the crazy part. One night, the whole fleet sailed into thick fog. And a giant ship came out of the dark, straight at them. The captain saw red and green. Both at once. Both colors means it's coming straight at you! Turn right! Both ships turned, and slid right past each other. They missed by the length of one tiny rowboat. Here's why it works. Red is always left. Green is always right. So from any angle, you know which way a ship is going. The admiral put the lights on every ship in the navy. And Kai got promoted. Twice. All because two tiny lights stopped a giant crash.",
       "thumb": "videos/027-the-ship-lights/thumb.jpg",
@@ -411,21 +576,22 @@
       "posted_at": "",
       "title_posted": "",
       "stats": {
-        "views": 0,
+        "views": 132,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-11T07:26:20.043049+00:00",
+        "avg_view": "0:40"
       },
       "notes": "Half-true legend: ship sidelights (real: red = port/left, green = starboard/right, so at night you can tell a ship's heading; both at once = head-on). Opening test v2: scene 1 opens on THE THING (two ships with glowing lights closing in at night), first line 7 words. Compare stayed-to-watch with 019's 50.8%. Narrator Liam, Bill = admiral. New prop: glow (v0 red, v1 green, v2 white; lights the scene). Family friendly: near miss only.",
-      "status_label": "rendered"
+      "status_label": "posted"
     },
     {
       "slug": "026-the-yellow-bus",
       "title": "Why Are School Buses Yellow?",
       "hook": "YELLOW SAVED THE KIDS",
       "moral": "Be seen.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 25,
       "script": "Yellow paint saved a busload of kids. And that's why school buses are yellow. Ok so. Back then, school buses were dark green. Dark green. Like a giant pickle. Looks fine in the sunshine. But on foggy mornings? You could barely see them. Cars kept almost crashing into them. Every single week. Leo rode that bus every day, and he was so over it. Then he noticed something. In fog, yellow pops out first. So he asked the principal if he could paint the bus yellow. A banana on wheels? Absolutely not. The whole school laughed at him. So Leo painted it at night anyway. All of it. But that's not even the crazy part. The next morning was the foggiest day of the year. The bus pulled out, full of kids. And a giant truck came flying around the corner. The driver saw a flash of yellow and slammed the brakes. He stopped one foot away from the bus. Every kid on that bus was totally fine. Here's why it works. Your eyes catch yellow faster than any color. Even in fog, or out of the corner of your eye. The principal had every bus in the city painted yellow. And Leo got the front seat. Forever. All because yellow paint saved a busload of kids.",
       "thumb": "videos/026-the-yellow-bus/thumb.jpg",
@@ -466,21 +632,22 @@
       "posted_at": "",
       "title_posted": "",
       "stats": {
-        "views": 0,
+        "views": 1049,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-11T07:26:20.043049+00:00",
+        "avg_view": "0:38"
       },
       "notes": "Half-true legend: why school buses are yellow (real: chosen in 1939 because yellow-orange is seen fastest, even in fog and peripheral vision, and black letters read well on it). Opening test v2: scene 1 opens on THE THING (truck braking in fog in front of the yellow bus), first line 7 words. Compare stayed-to-watch with 019's 50.8%. Narrator Jessica, Daniel = principal. New prop: bus (v0 yellow, v1 dark green). Family friendly: near miss only. | Re-voiced with a male narrator and no music: Charlie said the woman voice is 'not it' and the synth music sounds 'so AI' (2026-12-08).",
-      "status_label": "rendered"
+      "status_label": "posted"
     },
     {
       "slug": "025-the-striped-lighthouse",
       "title": "Why Are Lighthouses Striped?",
       "hook": "STRIPES SAVED A FLEET",
       "moral": "Look different on purpose.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 25,
       "script": "Two red stripes saved a whole fleet. And that's why lighthouses have stripes. Ok so. Back then, every lighthouse was plain white. At night, no problem. You just follow the bright light. But in the day? They all looked exactly the same. So sailors kept mixing up which bay they were sailing into. And one of those bays was full of giant, ship-eating rocks. Ships kept crashing. Every. Single. Month. Ada, the keeper's daughter, had an idea. So she grabbed a bucket and painted big red stripes on her lighthouse. The harbor master saw it and lost it. A candy cane lighthouse? You ruined it, kid. The whole town laughed at her. But bro, that's not even the crazy part. A week later, the whole fleet came sailing home. Twenty ships. Straight toward the bay with the rocks. The captain saw a white tower and thought, safe harbor, right? Then he saw the red stripes. No way. Stripes means Ada's lighthouse. Wrong bay! He spun the wheel, and every ship turned with him. They missed the rocks by one single boat length. Bro. Here's why it works. Every lighthouse gets its own pattern. So in daylight, sailors always know exactly where they are. The harbor master gave Ada a medal. And more paint. All because two red stripes saved a whole fleet.",
       "thumb": "videos/025-the-striped-lighthouse/thumb.jpg",
@@ -523,21 +690,22 @@
       "posted_at": "",
       "title_posted": "",
       "stats": {
-        "views": 0,
+        "views": 61,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-11T07:26:20.043049+00:00",
+        "avg_view": "1:05"
       },
       "notes": "Half-true legend: lighthouse daymarks (real: each tower gets its own stripes/colors so sailors know which one it is in daylight). Opening test v2 (019 got 50.8% stayed-to-watch with a reaction-face first frame): scene 1 opens on THE THING (ship heading for rocks under the striped lighthouse), first line 7 words. Compare stayed-to-watch with 019-024. Narrator Laura, Roger = harbor master. Lighthouse variants added (v1 plain white, v2 black bands). | Re-voiced with a male narrator and no music: Charlie said the woman voice is 'not it' and the synth music sounds 'so AI' (2026-12-08).",
-      "status_label": "rendered"
+      "status_label": "posted"
     },
     {
       "slug": "024-the-handshake",
       "title": "Why Do We Shake Hands?",
       "hook": "A HANDSHAKE STOPPED A WAR",
       "moral": "Show your hand.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 25,
       "script": "Two kings almost started a war. One handshake stopped it. And that's why we shake hands. Ok so. King Aldo and King Bram hated each other. Every time they met, everyone hid a dagger up their sleeve. Just in case. Every single time. So nobody trusted anybody, and peace talks never worked. Juno, the youngest guard in the castle, had an idea. Show your empty right hand, and grab theirs. Give it a shake, and anything hidden falls right out. Hold hands with Bram? I'd rather eat my crown. The whole court laughed at her. But that's not even the crazy part. At the next peace meeting, Bram's whole army waited outside. One wrong move, and it was war. So Juno stepped in. Right hands out. Both of you. The two kings grabbed hands, and shook. Nothing fell out. Both hands totally empty. Then Juno shook hands with Bram's advisor. And a dagger fell right out of his sleeve. No way. He was secretly planning to start the war himself. Bram threw him out, and the two kings made peace. Here's why it works, bro. An open right hand means no weapon. And shaking it loose checks the sleeve. King Aldo made Juno captain of the guard. Because two kings almost started a war, and one handshake stopped it.",
       "thumb": "videos/024-the-handshake/thumb.jpg",
@@ -583,21 +751,22 @@
       "posted_at": "",
       "title_posted": "",
       "stats": {
-        "views": 0,
+        "views": 1045,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-11T07:26:20.043049+00:00",
+        "avg_view": "0:28"
       },
       "notes": "Half-true legend: why we shake hands (popular explanation: an open right hand shows no weapon, and the shake loosens anything hidden in a sleeve). New opening: extreme close-up reaction + slam hook, first line = claim. Search-style 'Why...' title. Narrator Charlie, Brian = King Aldo. New prop: dagger (falls out of a sleeve with y/toY). Family friendly: no fighting, the advisor just gets thrown out.",
-      "status_label": "rendered"
+      "status_label": "posted"
     },
     {
       "slug": "023-the-fire-dog",
       "title": "Why Do Firefighters Have Dalmatians?",
       "hook": "A DOG SAVED THE TOWN",
       "moral": "Sometimes the hero has spots.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 24,
       "script": "A dog with spots saved an entire town. Bro, I'm serious. And that's why firefighters have dalmatians. Ok so. Back then, fire wagons were pulled by horses. And horses are terrified of fire. Get them near flames, and they panic and run the other way. Finn worked at the fire stables, with his spotted dog, Pip. And Finn noticed something weird. The horses loved Pip. Wherever Pip went, they calmly followed. So Finn had an idea. Put Pip on the fire crew. A dog? On my fire crew? Go sweep the stables, kid. The whole crew laughed at him. But that's not even the crazy part. That night, the bakery caught fire. Right in the middle of town. The crew raced out. But the horses saw the flames and froze. They wouldn't move. Not one single step. Then Pip ran out in front of them, barking. And the horses followed him. Straight past the flames. Pip ran ahead, barking everyone out of the road. The wagon made it. They put the fire out in minutes. The whole town was saved. Here's why it works. Dalmatians bond with horses and keep them calm. And they run ahead, clearing the road for the wagon. The chief gave Pip his very own fire helmet. Because a dog with spots saved an entire town.",
       "thumb": "videos/023-the-fire-dog/thumb.jpg",
@@ -639,21 +808,22 @@
       "posted_at": "",
       "title_posted": "",
       "stats": {
-        "views": 0,
+        "views": 4,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-11T07:26:20.043049+00:00",
+        "avg_view": "0:26"
       },
       "notes": "Half-true legend: why firefighters have dalmatians (real reason: they bonded with and calmed carriage horses and ran ahead to clear the road). New opening: extreme close-up reaction + slam hook, first line = claim. Search-style 'Why...' title. Narrator Liam, Adam = fire chief. New props: horse, firewagon, dog (dalmatian). Family friendly: nobody hurt, the bakery fire goes out.",
-      "status_label": "rendered"
+      "status_label": "posted"
     },
     {
       "slug": "022-the-stop-sign",
       "title": "Why Are Stop Signs Octagons?",
       "hook": "8 SIDES SAVED A CITY",
       "moral": "Give the important thing its own shape.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 26,
       "script": "This girl cut the corners off ONE sign. Now the whole world obeys it. And that's why stop signs have eight sides. Ok so. In Nell's city, every sign was a white square. Stop, slow, left. All squares. Then winter came, and snow covered every sign in town. Now nobody could tell which square said stop. Cars slid straight through the crossings. Bonk. Bonk. Bonk. Nobody got hurt. But the mayor's car got dented. Nell had an idea. What if stop had its own shape? A shape you'd know, even buried in snow. So she cut the corners off a square. Eight sides. She marched it straight to the mayor. A sign with eight sides? Signs are squares, kid. The whole town hall laughed. But that's not even the crazy part. That night, the worst blizzard in a hundred years hit. And the mayor was driving straight at the busiest crossing. But Nell had snuck out with her sign. Covered in snow. But you could still see the shape. The mayor saw eight sides and slammed the brakes. He stopped one inch from a truck. Here's why it works. No other sign has eight sides. So you know it's stop, even under snow, or from behind. Next week, every stop sign in the city had eight sides. The mayor gave Nell a medal. And giant scissors. All because one girl cut the corners off ONE sign.",
       "thumb": "videos/022-the-stop-sign/thumb.jpg",
@@ -699,21 +869,22 @@
       "posted_at": "",
       "title_posted": "",
       "stats": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-11T07:26:20.043049+00:00",
+        "avg_view": "0:12"
       },
       "notes": "Half-true legend: why stop signs are octagons (real reason: a unique shape drivers know even from behind or under snow). New opening (2026-12-08): scene 1 = extreme close-up crash on a reaction + big slam-in hook, first line = the claim. Search-style 'Why...' title because analytics show search brings most views. Narrator Jessica (first time as a legend narrator), Bill = mayor. New props: sign (v0 octagon, v1 square, v2 square snowed over, v3 octagon snowed over), cars moving with to. Family friendly: fender-benders only, nobody hurt.",
-      "status_label": "rendered"
+      "status_label": "posted"
     },
     {
       "slug": "021-the-moat",
       "title": "The Ditch That Stopped an Entire Army",
       "hook": "A DITCH BEAT AN ARMY",
       "moral": "Keep them away from the wall.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 24,
       "script": "This girl stopped an entire army with a DITCH. And that's why castles have moats. Ok so. Mira heard that an army was coming, with giant towers on wheels. Towers so tall, they roll right up to the castle wall. So Mira started digging. All the way around the castle. The king thought she had lost her mind. You're digging a hole around my castle? The whole court laughed at her. Mira didn't care. She dug for forty days, then filled it with river water. Three days later, the army showed up. Ten giant towers, rolling straight at the walls. Roll them right up to the wall! And the first tower rolled forward. Right into the moat. Turns out you can't roll a tower across water. Next tower. Splash. Then the third one. Splash. But that's not even the crazy part. So they tried digging a tunnel under it instead. The tunnel filled up with water too. The army packed up and went home without firing a single arrow. Here's why it works. Water keeps towers, ladders and even tunnels away from the walls. The king was speechless. The king gave Mira a medal. And a brand new shovel. Because one girl stopped an entire army with a DITCH.",
       "thumb": "videos/021-the-moat/thumb.jpg",
@@ -754,17 +925,21 @@
       "created": "2026-12-06T16:57:20.999020+00:00",
       "youtube_id": "",
       "url": "",
-      "posted_at": "",
+      "posted_at": "2026-12-07T23:45 (Charlie local)",
       "title_posted": "",
       "stats": {
-        "views": 0,
-        "likes": 0,
+        "views": 110,
+        "likes": 6,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-11T07:26:20.043049+00:00",
+        "engaged_views": 45,
+        "stayed_pct": 47.9,
+        "avg_view": "2:38",
+        "shares": 0
       },
-      "notes": "Legend: castle moats vs siege towers and tunnels (true function). Title follows the Ricks Clips top pattern ('The <thing> That Stopped an Entire Army', their 'How One Cart Stopped an Entire Army' did 10.6M) instead of a 'Why...' question, to compare. Shorter batch. New props: moat, siegetower (rolling + tipping via to/toY/toTilt). Narrator Charlie; Brian = king, Harry = general. Family friendly: nobody hurt, towers just fall in the water. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second.",
-      "status_label": "rendered"
+      "notes": "Legend: castle moats vs siege towers and tunnels (true function). Title follows the Ricks Clips top pattern ('The <thing> That Stopped an Entire Army', their 'How One Cart Stopped an Entire Army' did 10.6M) instead of a 'Why...' question, to compare. Shorter batch. New props: moat, siegetower (rolling + tipping via to/toY/toTilt). Narrator Charlie; Brian = king, Harry = general. Family friendly: nobody hurt, towers just fall in the water. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second. Assumed to be the 3rd posted (11:45 PM) from Charlie's screenshot.",
+      "status_label": "posted"
     },
     {
       "slug": "020-the-round-window",
@@ -816,17 +991,17 @@
       "posted_at": "",
       "title_posted": "",
       "stats": {
-        "views": 509,
-        "likes": 7,
+        "views": 1288,
+        "likes": 28,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": "2026-12-08T04:35:19.156283+00:00",
-        "stayed_pct": 46.5,
+        "checked_at": "2026-12-11T07:26:20.043049+00:00",
+        "stayed_pct": 55.4,
         "watch_hours": 0.8,
         "subs": 0,
         "note": "at 38 min",
-        "engaged_views": 220,
-        "avg_view": "0:28",
+        "engaged_views": 673,
+        "avg_view": "0:30",
         "shares": 0
       },
       "notes": "Legend: round portholes (real reason: stress concentrates at corners; also why plane windows are rounded). Shorter batch (60-66s target). New hull prop (round / square / cracked window). Narrator Laura; Haytham = captain. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second.",
@@ -886,19 +1061,19 @@
       "posted_at": "",
       "title_posted": "Why Do Roads Have a Line Down the Middle?",
       "stats": {
-        "views": 1100,
+        "views": 1363,
         "likes": 26,
         "comments": 0,
         "avg_view_pct": 61,
-        "checked_at": "2026-12-08T06:07:27.187935+00:00",
-        "stayed_pct": 60.7,
+        "checked_at": "2026-12-11T07:26:20.043049+00:00",
+        "stayed_pct": 61,
         "watch_hours": 4.4,
-        "engaged_views": 611,
+        "engaged_views": 633,
         "avg_view_sec": 31,
         "subs": 0,
         "avg_view_s": 35,
         "shares": 0,
-        "avg_view": "0:49"
+        "avg_view": "0:54"
       },
       "notes": "Legend: the road centre line (kind of true: early 1900s painted centre lines after head-on crashes). First of the SHORTER batch: Charlie agreed to 60-66s after the Ricks Clips numbers (their legends are 40-67s, ours were 67-84s). ~220 words. New: moving props (carriages drive with 'to'), road variants 3-5 (wide road, painted line). Narrator Liam; Grant Gravitas = road warden. | 2026-12-08 re-cut: new opening (extreme close-up reaction first + big slam-in hook) after analytics showed viewers leaving in the first second. | 2026-12-08: first upload on Charlie's never-used channel with the new opening: 19 views at 10 min, 57 at ~15 min, 72 at ~12 min after his first report (Charlie's numbers). Old channel's best feed push was 3 views. Early 'stayed to watch' 50.8% (swiped 49.2%) vs ~0 engaged on old 007. Views curve (Charlie's screenshot): 81 in first 49 min, flat ~40 min, then a second wave to 275 at ~80 min. ~80 min: Shorts feed 184 of last-60-min views, 6 likes, 0 subs, 1.2 watch-hours (~15s avg per view of 57s, ~27%), stayed 50.4%. ~85 min: 136 engaged views, avg view duration 0:31 of 57s (~54%) among people who stayed, 7 likes, 0 shares. Later: stayed-to-watch 52.4%.",
       "status_label": "posted"
@@ -2094,7 +2269,10 @@
     "Why Do Cars Have Rear-View Mirrors? A race driver straps a mirror on so he doesn't need a riding mechanic; everyone calls him vain; the pileup he sees coming.",
     "Why Do Pirates Wear Eye Patches? A sailor keeps one eye covered so it's ready for the dark below deck; the crew calls him a show-off; the night battle in the hold where only he can see. Cutaway: dark-adapted eye.",
     "Why Are School Buses Yellow? A driver paints her bus the ugliest yellow in town; everyone mocks the 'banana'; the foggy morning a truck sees it in time. Cutaway: yellow is seen fastest from the side of your eye.",
-    "Why Do Ships Have Round Lifebuoys? A deckhand ties cork into a ring instead of a plank; the captain laughs; the storm where you can throw a ring but not a plank. Cutaway: a ring flies straight and you can grab it from any side."
+    "Why Do Ships Have Round Lifebuoys? A deckhand ties cork into a ring instead of a plank; the captain laughs; the storm where you can throw a ring but not a plank. Cutaway: a ring flies straight and you can grab it from any side.",
+    "Why Do Zebra Crossings Have Stripes? (everyday) A crossing guard paints white stripes; drivers mock the 'piano road'; the rainy dusk when a driver sees them in time.",
+    "Why Do Shopping Carts Exist? A grocer bolts wheels to two baskets on a folding chair; shoppers mock it; the day the store sells out in an hour.",
+    "Why Are Exit Signs Green (or red)? A theatre usher paints the door; laughed at; the smoky night everyone finds the door."
   ],
   "learnings": [
     "11 public (004–013, 015), 15 lifetime views total. 007 eye patch 10, 011 salute 3, 008 stairs 2, rest 0.",
@@ -2114,11 +2292,36 @@
     "020 at 38 min: 197 views (faster start than 019, which had ~80 at 49 min), but stayed-to-watch 45.7% vs 019's 50.4-57.3%,",
     "019 at ~4h: 484 engaged, 60.0% stayed, avg 0:45 (up from 0:35), 19 likes, 0 shares. Retention rose as it spread: still the model to copy.",
     "020 at ~1.5h: 509 views (220 engaged), 46.5% stayed, avg 0:28, 7 likes, 0 shares/subs; 303/311 last-hour views from the Shorts feed, 4 from search.",
+    "021 (assumed; posted 11:45 PM, 'The Ditch That Stopped an Entire Army' title pattern, narrator Charlie + music): ~12h = 45 engaged, 47.9% stayed, 6 likes.",
     "Voice (Charlie's ear, 2026-12-08): hyped settings (style 0.78, stability 0.26, speed 1.2 + tempo + 0.18s pauses) = \"so AI\".",
     "019 at ~3h10m: 825 views, stayed 59.4% (50.4 -> 52.4 -> 57.3 -> 59.4: keeps rising as the feed finds its audience), 18 likes",
-    "019 ~3h20m: engaged views 467, avg view 0:35 of 57s (~61%, up from 0:31/54%), 0 shares. Avg view rising with stayed-to-watch."
+    "019 ~3h20m: engaged views 467, avg view 0:35 of 57s (~61%, up from 0:31/54%), 0 shares. Avg view rising with stayed-to-watch.",
+    "Channel: 5,053 views, 31.1 watch hours, **+7 subscribers**, stayed-to-watch 47.9%, Shorts feed 97.3%, search 1.8%.",
+    "Per video (views, avg view): 019 roads 1,363 (0:54/58s), 020 ship windows 1,288 (0:30/54s), 026 school buses 1,049 (0:38/61s),",
+    "LEARNING (4 videos): the ~1k+ hits are all **things every viewer sees daily** (road line, school bus, handshake, ship window",
+    "Narrator is NOT the deciding factor: hits had Liam, Laura, Liam, Charlie. Hook + topic matter more.",
+    "Every hit stalls at ~650 engaged / 1–1.4k views with 0 shares. Next lever: first 1s (stayed 48% → 70%) and a fact worth sending.",
+    "Charlie (2026-12-11): the art must look great — hair looked bad, arms glitched long, ears came off on pans. Fixed in cartoon2d.js"
   ],
   "log": [
+    {
+      "time": "2026-12-11T07:41:05.399Z",
+      "step": "render",
+      "video": "034-the-traffic-light",
+      "msg": "Rendering 034"
+    },
+    {
+      "time": "2026-12-11T07:35:33.450Z",
+      "step": "voice",
+      "video": "034-the-traffic-light",
+      "msg": "Voicing 034 (Mike Mills Natural v3, Wyman = chief)"
+    },
+    {
+      "time": "2026-12-11T07:34:16.020Z",
+      "step": "scenes",
+      "video": "034-the-traffic-light",
+      "msg": "Stills pass for 034 (traffic lights) with the new character art"
+    },
     {
       "time": "2026-12-08T06:05:56.526Z",
       "step": null,
@@ -2340,24 +2543,6 @@
       "step": "render",
       "video": "008-the-backwards-stairs",
       "msg": "Rendering (106s)"
-    },
-    {
-      "time": "2026-12-04T03:59:43.415Z",
-      "step": "scenes",
-      "video": "008-the-backwards-stairs",
-      "msg": "Stills pass 1"
-    },
-    {
-      "time": "2026-12-04T03:36:49.960Z",
-      "step": null,
-      "video": null,
-      "msg": "005-007 rendered: salt road, dancing bridge, eye patch"
-    },
-    {
-      "time": "2026-12-04T03:30:02.084Z",
-      "step": "render",
-      "video": "007-the-eye-patch",
-      "msg": "Rendering (116s)"
     }
   ]
 }
