@@ -593,7 +593,7 @@
      "move": "push",
      "lookY": 1.0,
      "zoom": 1.0,
-     "angle": 20
+     "angle": 60
     }
    ],
    "props": [
@@ -1140,13 +1140,13 @@
     {
      "shot": "close",
      "at": [
-      0.43,
-      0.14
+      -0.14,
+      0.43
      ],
      "move": "crash",
      "lookY": 1.2,
      "zoom": 0.4,
-     "angle": 20
+     "angle": 25
     }
    ],
    "props": [
@@ -1156,7 +1156,8 @@
       0,
       0
      ],
-     "variant": 0
+     "variant": 0,
+     "rot": -1.5708
     }
    ]
   },
@@ -1472,12 +1473,12 @@
     {
      "id": "milo",
      "pos": [
-      -0.17,
-      0
+      0,
+      -0.17
      ],
      "action": "sit",
      "y": 0.42,
-     "yaw": 1.5708
+     "yaw": 0
     },
     {
      "id": "p3",
@@ -1608,7 +1609,8 @@
       0,
       0
      ],
-     "variant": 0
+     "variant": 0,
+     "rot": -1.5708
     }
    ]
   },
@@ -1620,12 +1622,12 @@
     {
      "id": "milo",
      "pos": [
-      -0.17,
-      0
+      0,
+      -0.17
      ],
      "action": "think",
      "y": 0.42,
-     "yaw": 1.5708
+     "yaw": 0
     }
    ],
    "camera": {
@@ -1640,7 +1642,8 @@
       0,
       0
      ],
-     "variant": 0
+     "variant": 0,
+     "rot": -1.5708
     }
    ],
    "fx": [
@@ -1986,20 +1989,19 @@
     {
      "id": "milo",
      "pos": [
-      -6.17,
-      0
+      -6,
+      -0.17
      ],
      "action": "sit",
      "y": 0.42,
-     "yaw": 1.5708
+     "yaw": 0
     }
    ],
    "camera": [
     {
      "shot": "close",
      "target": "milo",
-     "move": "crash",
-     "angle": 20
+     "move": "crash"
     }
    ],
    "props": [
@@ -2114,7 +2116,8 @@
       -6,
       0
      ],
-     "variant": 0
+     "variant": 0,
+     "rot": -1.5708
     }
    ]
   },
@@ -2194,7 +2197,7 @@
      "shot": "close",
      "target": "milo",
      "move": "crash",
-     "angle": 30
+     "angle": 80
     }
    ],
    "props": [
@@ -2685,13 +2688,13 @@
     {
      "shot": "close",
      "at": [
-      0.43,
-      0.14
+      -0.14,
+      0.43
      ],
      "move": "crash",
      "lookY": 1.2,
      "zoom": 0.4,
-     "angle": 20
+     "angle": 25
     }
    ],
    "props": [
@@ -2701,7 +2704,8 @@
       0,
       0
      ],
-     "variant": 0
+     "variant": 0,
+     "rot": -1.5708
     },
     {
      "type": "table",
@@ -3113,12 +3117,12 @@
     {
      "id": "milo",
      "pos": [
-      -1.5699999999999998,
-      0
+      -1.4,
+      -0.17
      ],
      "action": "sit",
      "y": 0.42,
-     "yaw": 1.5708
+     "yaw": 0
     }
    ],
    "camera": [
@@ -3246,7 +3250,8 @@
       -1.4,
       0
      ],
-     "variant": 0
+     "variant": 0,
+     "rot": -1.5708
     }
    ],
    "fx": [
