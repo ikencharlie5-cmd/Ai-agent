@@ -1,0 +1,1599 @@
+{
+ "slug": "034-the-traffic-light",
+ "title": "Why Are Traffic Lights Red, Yellow and Green?",
+ "hook": "THIS LIGHT SAVED A CITY",
+ "description": "The busiest crossroads in the city had no rules, and carriages crashed every day. Lena, a railway worker, hung the train's red and green lanterns on a pole in the middle. The police chief laughed. Then came the fog.",
+ "moral": "Red cuts through fog the farthest.",
+ "narrator": "Mike Mills - Natural",
+ "look": "cartoon",
+ "tags": [
+  "traffic lights",
+  "traffic light colors",
+  "history"
+ ],
+ "thumb": {
+  "scene": 1,
+  "shot": 0,
+  "text": "WHY RED?"
+ },
+ "cast": {
+  "lena": {
+   "skin": "#f2c9a0",
+   "shirt": "#ffffff",
+   "jacket": "#2f5a8a",
+   "pants": "#2a2f3a",
+   "dress": "#2f5a8a",
+   "hairStyle": "bun",
+   "hair": "#a8452a",
+   "tie": "#e2455a"
+  },
+  "brock": {
+   "skin": "#e8b48a",
+   "shirt": "#ffffff",
+   "jacket": "#1f3466",
+   "pants": "#1f3466",
+   "hairStyle": "cap",
+   "capColor": "#1f3466",
+   "hair": "#3b2a1e",
+   "beard": "#5a3a22",
+   "height": 1.12
+  },
+  "m1": {
+   "skin": "#a86e4a",
+   "shirt": "#c8a060",
+   "pants": "#3a5a8a",
+   "hairStyle": "cap",
+   "capColor": "#7a4a2a",
+   "hair": "#1e1a16"
+  },
+  "m2": {
+   "skin": "#f2c9a0",
+   "shirt": "#e2558a",
+   "dress": "#6b4a8a",
+   "hairStyle": "long",
+   "hair": "#e0c070"
+  },
+  "t1": {
+   "skin": "#c98e62",
+   "shirt": "#4aa86a",
+   "pants": "#3a2a20",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16"
+  },
+  "t2": {
+   "skin": "#f2c9a0",
+   "shirt": "#e0a020",
+   "pants": "#2f3b52",
+   "hairStyle": "bald",
+   "hair": "#9a9a9a",
+   "beard": "#9a9a9a"
+  },
+  "k1": {
+   "skin": "#f2c9a0",
+   "shirt": "#e05fa8",
+   "pants": "#2f3b52",
+   "hairStyle": "long",
+   "hair": "#3b2a1e",
+   "height": 0.8
+  },
+  "driver": {
+   "skin": "#d9a77e",
+   "shirt": "#ffffff",
+   "jacket": "#6b3a2a",
+   "pants": "#2a2a2e",
+   "hairStyle": "cap",
+   "capColor": "#2a2a2e",
+   "hair": "#5a3a22",
+   "beard": "#5a3a22"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This lantern stopped a whole city from crashing.",
+   "set": "village",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "brock",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "extreme",
+     "target": "brock",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 3
+    }
+   ],
+   "fx": [
+    "boom"
+   ]
+  },
+  {
+   "line": "And it's why traffic lights are red, yellow and green.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "low",
+     "at": [
+      1.7,
+      1.7
+     ],
+     "move": "rise",
+     "lookY": 2.6,
+     "zoom": 0.9,
+     "angle": 200
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 5
+    }
+   ]
+  },
+  {
+   "line": "Back then, the busiest crossroads in the city had no rules at all.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     0
+    ],
+    "move": "fly",
+    "zoom": 0.9
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -7,
+      0.9
+     ],
+     "rot": 1.5708,
+     "variant": 0,
+     "to": [
+      3,
+      0.9
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -4.6,
+      0.9
+     ],
+     "rot": 1.5708,
+     "variant": 0,
+     "to": [
+      5.4,
+      0.9
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -0.9,
+      8
+     ],
+     "rot": 3.1416,
+     "variant": 1,
+     "to": [
+      -0.9,
+      -3
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -0.9,
+      5.6
+     ],
+     "rot": 3.1416,
+     "variant": 1,
+     "to": [
+      -0.9,
+      -5.4
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0.9,
+      -8
+     ],
+     "rot": 0,
+     "variant": 2,
+     "to": [
+      0.9,
+      4
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      0.9,
+      -5.6
+     ],
+     "rot": 0,
+     "variant": 2,
+     "to": [
+      0.9,
+      6.4
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Carriages, horses and wagons just went. All at once.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "whip",
+     "lookY": 1.2,
+     "zoom": 1.1,
+     "angle": 30
+    },
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "shake",
+     "lookY": 1.2,
+     "zoom": 0.9,
+     "angle": 300
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -7,
+      0.9
+     ],
+     "rot": 1.5708,
+     "variant": 0,
+     "to": [
+      3,
+      0.9
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -4.6,
+      0.9
+     ],
+     "rot": 1.5708,
+     "variant": 0,
+     "to": [
+      5.4,
+      0.9
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -0.9,
+      8
+     ],
+     "rot": 3.1416,
+     "variant": 1,
+     "to": [
+      -0.9,
+      -3
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -0.9,
+      5.6
+     ],
+     "rot": 3.1416,
+     "variant": 1,
+     "to": [
+      -0.9,
+      -5.4
+     ]
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0.9,
+      -8
+     ],
+     "rot": 0,
+     "variant": 2,
+     "to": [
+      0.9,
+      4
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      0.9,
+      -5.6
+     ],
+     "rot": 0,
+     "variant": 2,
+     "to": [
+      0.9,
+      6.4
+     ]
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Crashes. Every. Single. Day.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "m1",
+     "pos": [
+      -2.5,
+      2.6
+     ],
+     "action": "angry"
+    },
+    {
+     "id": "m2",
+     "pos": [
+      2.6,
+      2.4
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "m1",
+     "move": "crash",
+     "target2": "m2"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -0.4,
+      0.6
+     ],
+     "rot": 0.9,
+     "variant": 0,
+     "tilt": 0.25
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      0.8,
+      -0.4
+     ],
+     "rot": -0.7,
+     "variant": 1
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "punch": [
+    "Crashes"
+   ],
+   "text": "BRO WHAT"
+  },
+  {
+   "line": "Lena worked on the railway, and trains already had a trick.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "lena",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "lena",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "lena",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "tracks",
+     "pos": [
+      0,
+      -2.5
+     ]
+    },
+    {
+     "type": "train",
+     "pos": [
+      -3,
+      -2.5
+     ]
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "A red lantern meant stop.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      1.7,
+      1.7
+     ],
+     "move": "push",
+     "lookY": 2.5,
+     "zoom": 0.75,
+     "angle": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 3
+    }
+   ],
+   "punch": [
+    "stop"
+   ]
+  },
+  {
+   "line": "A green one meant go.",
+   "set": "village",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      1.7,
+      1.7
+     ],
+     "move": "crash",
+     "lookY": 2.5,
+     "zoom": 0.75,
+     "angle": 10
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 5
+    }
+   ]
+  },
+  {
+   "line": "So she hung them on a pole, right in the middle of the crossroads.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "lena",
+     "pos": [
+      0.2,
+      2.8
+     ],
+     "action": "point",
+     "yaw": 0.8
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      1.0,
+      2.4
+     ],
+     "move": "push",
+     "lookY": 1.9,
+     "zoom": 1.15,
+     "angle": 340
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 5
+    }
+   ]
+  },
+  {
+   "line": "The police chief walked over and laughed.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "brock",
+     "pos": [
+      -2.5,
+      2.4
+     ],
+     "action": "walk",
+     "to": [
+      -0.6,
+      2.4
+     ],
+     "then": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "brock",
+    "move": "pan",
+    "zoom": 1.2
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 5
+    }
+   ]
+  },
+  {
+   "line": "Lanterns? This is a street, not a train station.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "brock",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "brock",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 5
+    }
+   ],
+   "voice": "Wyman"
+  },
+  {
+   "line": "The whole city called it Lena's Christmas tree.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "t1",
+     "pos": [
+      -2.6,
+      2.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "lena",
+     "pos": [
+      0,
+      2.4
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "t2",
+     "pos": [
+      2.8,
+      2.8
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "lena",
+    "move": "pan",
+    "zoom": 1.7
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 3
+    }
+   ]
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "village",
+   "time": "day",
+   "actors": [
+    {
+     "id": "lena",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "lena",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 3
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "One night, the thickest fog in fifty years rolled in.",
+   "set": "village",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     0,
+     0
+    ],
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 5
+    }
+   ]
+  },
+  {
+   "line": "And a fire wagon came flying down the hill. Full speed.",
+   "set": "village",
+   "time": "fog",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0.9,
+      -4
+     ],
+     "move": "crash",
+     "lookY": 1.4,
+     "zoom": 1.7,
+     "angle": 70
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 5
+    },
+    {
+     "type": "firewagon",
+     "pos": [
+      0.9,
+      -14
+     ],
+     "rot": 0,
+     "to": [
+      0.9,
+      -3
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      0.9,
+      -9.8
+     ],
+     "rot": 0,
+     "variant": 0,
+     "to": [
+      0.9,
+      1.2
+     ]
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ],
+   "punch": [
+    "flying"
+   ]
+  },
+  {
+   "line": "From the other street, a carriage full of kids.",
+   "set": "village",
+   "time": "fog",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -3,
+      0.9
+     ],
+     "move": "pan",
+     "lookY": 1.2,
+     "zoom": 1.6,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 5
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -5,
+      0.9
+     ],
+     "rot": 1.5708,
+     "variant": 0,
+     "to": [
+      -3,
+      0.9
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -2.6,
+      0.9
+     ],
+     "rot": 1.5708,
+     "variant": 0,
+     "to": [
+      -0.6,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Nobody could see anybody. Except one thing.",
+   "set": "village",
+   "time": "fog",
+   "actors": [],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     1.7,
+     1.7
+    ],
+    "move": "push",
+    "lookY": 2.4,
+    "zoom": 1.1,
+    "angle": 250
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 3
+    }
+   ]
+  },
+  {
+   "line": "A glowing red light.",
+   "set": "village",
+   "time": "fog",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      1.7,
+      1.7
+     ],
+     "move": "crash",
+     "lookY": 2.5,
+     "zoom": 0.9,
+     "angle": 280
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 3
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -4,
+      0.9
+     ],
+     "rot": 1.5708,
+     "variant": 0
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -1.6,
+      0.9
+     ],
+     "rot": 1.5708,
+     "variant": 0
+    }
+   ],
+   "punch": [
+    "red"
+   ]
+  },
+  {
+   "line": "The carriage stopped. And the fire wagon thundered past. An inch away.",
+   "set": "village",
+   "time": "fog",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0.9
+     ],
+     "move": "shake",
+     "lookY": 1.0,
+     "zoom": 1.7,
+     "angle": 300
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 3
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -4,
+      0.9
+     ],
+     "rot": 1.5708,
+     "variant": 0
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -1.6,
+      0.9
+     ],
+     "rot": 1.5708,
+     "variant": 0
+    },
+    {
+     "type": "firewagon",
+     "pos": [
+      0.9,
+      -6
+     ],
+     "rot": 0,
+     "to": [
+      0.9,
+      12
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      0.9,
+      -1.8
+     ],
+     "rot": 0,
+     "variant": 0,
+     "to": [
+      0.9,
+      16
+     ]
+    }
+   ],
+   "fx": [
+    "flash",
+    "whoosh"
+   ],
+   "punch": [
+    "thundered"
+   ]
+  },
+  {
+   "line": "Here's why it works. Red light cuts through fog farther than any other color.",
+   "set": "village",
+   "time": "fog",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      1.7,
+      1.7
+     ],
+     "move": "pull",
+     "lookY": 2.5,
+     "zoom": 0.9,
+     "angle": 200
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 3
+    }
+   ]
+  },
+  {
+   "line": "That's why stop is red. On every road on Earth.",
+   "set": "village",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     0
+    ],
+    "move": "orbit",
+    "zoom": 0.8
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 3
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      -1.7,
+      -1.7
+     ],
+     "variant": 3,
+     "rot": 3.1416
+    }
+   ]
+  },
+  {
+   "line": "Later they added yellow, so drivers had time to slow down.",
+   "set": "village",
+   "time": "sunset",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      1.7,
+      1.7
+     ],
+     "move": "push",
+     "lookY": 2.5,
+     "zoom": 0.75,
+     "angle": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 4
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "And the police chief put one on every corner in town.",
+   "set": "village",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "brock",
+     "pos": [
+      -0.6,
+      2.6
+     ],
+     "action": "smile",
+     "face": "lena"
+    },
+    {
+     "id": "lena",
+     "pos": [
+      1.0,
+      2.7
+     ],
+     "action": "cheer",
+     "face": "brock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "brock",
+     "move": "push",
+     "target2": "lena"
+    },
+    {
+     "shot": "close",
+     "target": "lena",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 5
+    }
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "All because this lantern stopped a whole city from crashing.",
+   "set": "village",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     0,
+     0
+    ],
+    "move": "pull",
+    "zoom": 1.1
+   },
+   "props": [
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "road",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 0,
+     "rot": 1.5708
+    },
+    {
+     "type": "trafficlight",
+     "pos": [
+      1.7,
+      1.7
+     ],
+     "variant": 5
+    },
+    {
+     "type": "carriage",
+     "pos": [
+      -6,
+      0.9
+     ],
+     "rot": 1.5708,
+     "variant": 0,
+     "to": [
+      -2.5,
+      0.9
+     ]
+    },
+    {
+     "type": "horse",
+     "pos": [
+      -3.6,
+      0.9
+     ],
+     "rot": 1.5708,
+     "variant": 0,
+     "to": [
+      -0.1,
+      0.9
+     ]
+    }
+   ]
+  }
+ ]
+}

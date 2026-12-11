@@ -350,6 +350,72 @@ export const PROPS = {
     m.mat('metal').cyl({ h: 0.2, r: 0.32, seg: 10, pos: [0, -0.3, 0], color: '#2e2e36' });
     m.mat('neon').sphere({ r: 0.3, seg: 10, rings: 7, pos: [0, 0, 0], color: ['#b00000', '#00a030', '#d8cc90'][v % 3] });
   }),
+  trafficlight: (v = 0) => model('trafficlight' + v, (m) => {   // faces +z. v0/1/2 = modern 3-lamp light with red/yellow/green lit (~4.3 tall, box centre y 3.6),
+    // v3/4/5 = old iron lantern post (~3.6 tall) with red/yellow/green lantern lit, v6 = old post with every lantern dark
+    const DARK = ['#4a1a1a', '#4a3e12', '#123a1e'], LIT = ['#ff3b30', '#ffc21a', '#2bd96a'];
+    if (v < 3) {
+      m.mat('metal').cyl({ h: 3.0, r: 0.09, seg: 10, pos: [0, 1.5, 0], color: '#2e3238' });
+      m.cyl({ h: 0.18, r: 0.25, seg: 10, pos: [0, 0.09, 0], color: '#2e3238' });
+      m.box({ size: [0.62, 1.7, 0.5], bevel: 0.1, pos: [0, 3.6, 0.05], color: '#e0b020' });
+      m.box({ size: [0.7, 1.82, 0.06], bevel: 0.03, pos: [0, 3.6, -0.22], color: '#23262b' });
+      [4.12, 3.6, 3.08].forEach((y, k) => {
+        m.mat(k === v ? 'neon' : 'plastic').cyl({ h: 0.08, r: 0.2, seg: 16, pos: [0, y, 0.32], rot: [90, 0, 0], color: k === v ? LIT[k] : DARK[k] });
+        m.mat('metal').box({ size: [0.5, 0.05, 0.3], pos: [0, y + 0.24, 0.42], rot: [-15, 0, 0], color: '#23262b' });
+      });
+    } else {
+      const lit = v - 3;
+      m.mat('metal').cyl({ h: 3.0, rBot: 0.11, rTop: 0.07, seg: 8, pos: [0, 1.5, 0], color: '#1f2226' });
+      m.cyl({ h: 0.3, r: 0.22, seg: 8, pos: [0, 0.15, 0], color: '#1f2226' });
+      m.box({ size: [1.3, 0.08, 0.08], pos: [0, 3.0, 0], color: '#1f2226' });
+      [-0.5, 0, 0.5].forEach((x, k) => {
+        const y = 2.55, on = k === lit;
+        m.mat('metal').cyl({ h: 0.1, r: 0.03, seg: 6, pos: [x, 2.95, 0], color: '#1f2226' });
+        m.box({ size: [0.36, 0.06, 0.36], pos: [x, y + 0.3, 0], color: '#1f2226' });
+        m.cone({ r: 0.24, h: 0.18, seg: 4, pos: [x, y + 0.42, 0], rot: [0, 45, 0], color: '#1f2226' });
+        m.mat(on ? 'neon' : 'glass').box({ size: [0.28, 0.48, 0.28], pos: [x, y, 0], color: on ? LIT[k] : DARK[k] });
+        m.mat('metal').box({ size: [0.36, 0.06, 0.36], pos: [x, y - 0.27, 0], color: '#1f2226' });
+      });
+    }
+  }),
+  racecar: (v = 0) => model('racecar' + v, (m) => {   // old open-wheel race car, ~3.3 long along x, nose +x, cockpit at x -0.35 (seat y ~0.35: put the driver there).
+    // v0 red, v1 blue, v2 yellow, v3 green; v4–7 = same colours WITH a rear-view mirror on a stalk in front of the driver
+    const c = ['#d6453d', '#3d7dd6', '#f0c23b', '#4aa86a'][v % 4], mirror = v >= 4;
+    m.mat('metal').box({ size: [2.3, 0.5, 0.78], bevel: 0.22, pos: [0, 0.55, 0], color: c });
+    m.cone({ r: 0.36, h: 0.9, seg: 12, pos: [1.55, 0.55, 0], rot: [0, 0, -90], color: c });
+    m.box({ size: [0.7, 0.42, 0.6], bevel: 0.18, pos: [-1.25, 0.6, 0], color: c });
+    m.mat('plastic').cyl({ h: 0.05, r: 0.24, seg: 16, pos: [0.25, 0.58, 0.4], rot: [90, 0, 0], color: '#ffffff' });
+    m.cyl({ h: 0.05, r: 0.24, seg: 16, pos: [0.25, 0.58, -0.4], rot: [90, 0, 0], color: '#ffffff' });
+    m.box({ size: [0.16, 0.06, 0.06], pos: [0.25, 0.64, 0.43], color: '#1b1b22' }); m.box({ size: [0.06, 0.2, 0.06], pos: [0.25, 0.56, 0.43], color: '#1b1b22' });
+    m.mat('rubber').box({ size: [0.62, 0.1, 0.56], bevel: 0.04, pos: [-0.35, 0.82, 0], color: '#1e1e22' });
+    m.mat('metal').cyl({ h: 0.04, r: 0.2, seg: 14, pos: [0.05, 0.98, 0], rot: [0, 0, 70], color: '#2a2a2e' });
+    m.box({ size: [0.05, 0.22, 0.05], pos: [0.12, 0.88, 0], rot: [0, 0, -20], color: '#2a2a2e' });
+    m.mat('glass').box({ size: [0.05, 0.22, 0.5], pos: [0.3, 0.92, 0], rot: [0, 0, -25], color: '#a8d8f0' });
+    m.mat('rubber'); for (const [x, z] of [[1.0, 0.55], [1.0, -0.55], [-1.0, 0.55], [-1.0, -0.55]]) {
+      m.cyl({ h: 0.26, r: 0.42, seg: 18, bevel: 0.06, pos: [x, 0.42, z], rot: [90, 0, 0], color: '#222' });
+      m.mat('metal').cyl({ h: 0.28, r: 0.18, seg: 12, pos: [x, 0.42, z], rot: [90, 0, 0], color: '#c8ccd4' }); m.mat('rubber'); }
+    m.mat('metal').cyl({ h: 1.3, r: 0.07, seg: 8, pos: [-1.0, 0.62, 0.36], rot: [0, 0, 90], color: '#8a8e96' });
+    if (mirror) { m.box({ size: [0.04, 0.42, 0.04], pos: [0.28, 1.12, 0.22], color: '#2a2a2e' });
+      m.box({ size: [0.08, 0.2, 0.34], bevel: 0.04, pos: [0.28, 1.36, 0.22], color: '#2a2a2e' });
+      m.mat('glass').box({ size: [0.02, 0.15, 0.28], pos: [0.23, 1.36, 0.22], color: '#e8f6ff' }); }
+  }),
+  bicycle: (v = 0) => model('bicycle' + v, (m) => {   // old bicycle, ~1.75 long along x, front wheel +x, seat y ~1.0, handlebar y ~1.15. v0 red + brass bell, v1 blue no bell, v2 green no bell
+    const c = ['#d6453d', '#3d7dd6', '#4aa86a'][v % 3];
+    m.mat('rubber'); for (const x of [-0.6, 0.6]) {
+      m.torus({ R: 0.36, r: 0.045, seg: 22, tube: 6, pos: [x, 0.4, 0], rot: [0, 0, 0], color: '#222' });
+      m.mat('metal'); for (let k = 0; k < 4; k++) m.box({ size: [0.7, 0.02, 0.02], pos: [x, 0.4, 0], rot: [0, 0, k * 45], color: '#b8bcc4' });
+      m.cyl({ h: 0.1, r: 0.05, seg: 8, pos: [x, 0.4, 0], rot: [90, 0, 0], color: '#b8bcc4' }); m.mat('rubber'); }
+    m.mat('metal');
+    const tube = (x0, y0, x1, y1, r = 0.035) => { const dx = x1 - x0, dy = y1 - y0, L = Math.hypot(dx, dy);
+      m.cyl({ h: L, r, seg: 8, pos: [(x0 + x1) / 2, (y0 + y1) / 2, 0], rot: [0, 0, Math.atan2(dx, dy) * -180 / Math.PI], color: c }); };
+    tube(-0.6, 0.4, -0.05, 0.42); tube(-0.05, 0.42, 0.45, 0.95); tube(-0.15, 0.95, 0.45, 0.95); tube(-0.05, 0.42, -0.15, 0.95);
+    tube(-0.6, 0.4, -0.15, 0.95); tube(0.6, 0.4, 0.45, 1.12);
+    m.box({ size: [0.05, 0.05, 0.6], bevel: 0.02, pos: [0.43, 1.14, 0], color: '#2a2a2e' });
+    m.mat('rubber').box({ size: [0.07, 0.07, 0.12], bevel: 0.02, pos: [0.43, 1.14, 0.28], color: '#2a2a2e' }); m.box({ size: [0.07, 0.07, 0.12], bevel: 0.02, pos: [0.43, 1.14, -0.28], color: '#2a2a2e' });
+    m.mat('fabric').box({ size: [0.3, 0.07, 0.17], bevel: 0.03, pos: [-0.17, 1.0, 0], color: '#3a2a20' });
+    m.mat('metal').cyl({ h: 0.12, r: 0.09, seg: 10, pos: [-0.05, 0.42, 0.06], rot: [90, 0, 0], color: '#8a8e96' });
+    if (v === 0) { m.sphere({ r: 0.08, seg: 12, rings: 6, scale: [1, 0.7, 1], pos: [0.43, 1.22, 0.14], color: '#e8b830' });
+      m.cyl({ h: 0.04, r: 0.02, seg: 6, pos: [0.43, 1.17, 0.14], color: '#e8b830' }); }
+  }),
   hydrant: (v = 0) => model('hydrant' + v, (m) => {   // fire hydrant ~0.95 tall. v0 bright red, v1 dull grey iron, v2 grey buried in snow (only the cap pokes out),
     // v3 red + tall marker flag on a spring rod, half in a snow drift (you can spot it)
     const c = v === 0 || v === 3 ? '#d8262b' : '#6e7076', cap = v === 0 || v === 3 ? '#f2c230' : '#55575c';

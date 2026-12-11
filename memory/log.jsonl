@@ -75,3 +75,6 @@
 {"time":"2026-12-08T03:23:41.759Z","step":null,"video":null,"msg":"028–030 rendered (Mike Mills + Wyman voices, all notes applied)"}
 {"time":"2026-12-08T05:21:27.311Z","step":"render","video":"031-the-lifeguard-tower","msg":"Rendering 031–033 in parallel"}
 {"time":"2026-12-08T06:05:56.526Z","step":null,"video":null,"msg":"031–033 rendered and sent (Mike Mills Natural v3, no music): lifeguard tower, red barn, bell tower"}
+{"time":"2026-12-11T07:34:16.020Z","step":"scenes","video":"034-the-traffic-light","msg":"Stills pass for 034 (traffic lights) with the new character art"}
+{"time":"2026-12-11T07:35:33.450Z","step":"voice","video":"034-the-traffic-light","msg":"Voicing 034 (Mike Mills Natural v3, Wyman = chief)"}
+{"time":"2026-12-11T07:41:05.399Z","step":"render","video":"034-the-traffic-light","msg":"Rendering 034"}
