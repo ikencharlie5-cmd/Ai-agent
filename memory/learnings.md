@@ -51,3 +51,16 @@ Delete lines that later data proves wrong.
 - 019 at ~3h10m: 825 views, stayed 59.4% (50.4 -> 52.4 -> 57.3 -> 59.4: keeps rising as the feed finds its audience), 18 likes
   (2.2% like rate), 4.4h watch time, 0 subs. 4th wave: 425 views in the last 60 min, 377/424 from the Shorts feed.
 - 019 ~3h20m: engaged views 467, avg view 0:35 of 57s (~61%, up from 0:31/54%), 0 shares. Avg view rising with stayed-to-watch.
+
+## Status 2026-12-11 (28-day channel analytics, from Charlie's screenshots)
+- Channel: 5,053 views, 31.1 watch hours, **+7 subscribers**, stayed-to-watch 47.9%, Shorts feed 97.3%, search 1.8%.
+- Per video (views, avg view): 019 roads 1,363 (0:54/58s), 020 ship windows 1,288 (0:30/54s), 026 school buses 1,049 (0:38/61s),
+  024 handshake 1,045 (0:28/65s) | 027 ship lights 132, 021 moat 110, 025 striped lighthouse 61, 023 dalmatians 4, 022 stop signs 1
+  (028–033 not in the list yet = not public / too new).
+- LEARNING (4 videos): the ~1k+ hits are all **things every viewer sees daily** (road line, school bus, handshake, ship window
+  is the exception). The flops are niche/old-timey or a non-question title (lighthouse stripes, ship lights, "The Ditch That
+  Stopped an Entire Army"). → Pick everyday objects the viewer has personally noticed; title = the exact "Why …?" question.
+- Narrator is NOT the deciding factor: hits had Liam, Laura, Liam, Charlie. Hook + topic matter more.
+- Every hit stalls at ~650 engaged / 1–1.4k views with 0 shares. Next lever: first 1s (stayed 48% → 70%) and a fact worth sending.
+- Charlie (2026-12-11): the art must look great — hair looked bad, arms glitched long, ears came off on pans. Fixed in cartoon2d.js
+  (elbowed arms + correct hand coords, ears behind head, redrawn hair, sticky facing). Check with `node pipeline/charsheet.mjs`.
