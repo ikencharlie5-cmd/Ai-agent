@@ -579,7 +579,11 @@ function updateScene(i, t, p, probe = false) {
   for (const id in actors) { const { obj } = actors[id], q = obj.userData.pending; if (!q) continue;
     const cy = Math.atan2(camera.position.x - obj.position.x, camera.position.z - obj.position.z);
     obj.userData.spin.rotation.y = cy;
-    const turn = Math.max(-1, Math.min(1, Math.sin(q.yaw - cy) * 1.2));
+    let turn = Math.max(-1, Math.min(1, Math.sin(q.yaw - cy) * 1.2));
+    // sticky side: near face-on, keep the side the character was last drawn facing, so a slow pan past the front
+    // doesn't flip the pointing arm / profile back and forth (it only flips once the turn is clearly the other way)
+    const ud = obj.userData; if (turn > 0.18) ud.side = 1; else if (turn < -0.18) ud.side = -1;
+    if (ud.side && Math.sign(turn) !== ud.side) turn = ud.side * Math.max(Math.abs(turn) * 0.2, 1e-3);
     obj.userData.draw(poseFor(q.action, q.t, q.p, q.seed, turn, q.talk)); }
   postMat.uniforms.mono.value = fx.includes('mono') ? 1 : 0;
   postMat.uniforms.tint.value.set(...(fx.includes('red') ? [1, 0.05, 0.05] : fx.includes('blue') ? [0.1, 0.3, 1] : [0, 0, 0]));

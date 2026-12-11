@@ -46,10 +46,10 @@ export function poseFor(action, t, local, seed, turn, talk) {
     case 'sit_sad': p.sit = true; p.brow = -0.45; p.mouth = 'frown'; p.eyes = 'droopy'; p.headDy = 10; break;
     case 'lie': p.rot = -Math.PI / 2 * side; p.eyes = 'shut'; p.mouth = 'line'; break;
     case 'point': if (side > 0) p.armR = Math.PI / 2; else p.armL = Math.PI / 2; p.brow = 0.25; p.mouth = 'open'; p.open = 0.35; break;
-    case 'give': p.handL = [-24, 430]; p.handR = [24, 430]; p.mouth = 'smile'; break;
-    case 'hug': p.handL = [-62, 420]; p.handR = [62, 420]; p.eyes = 'happy'; p.mouth = 'smile'; break;
-    case 'think': p.handR = [18, 352]; p.brow = 0.25; p.eyes = 'side'; p.mouth = 'line'; break;
-    case 'shock': p.armL = p.armR = 2.0; p.eyes = 'wide'; p.mouth = 'open'; p.open = 1.2; p.browY = -12; p.sweat = true;
+    case 'give': p.handL = [-34, -150]; p.handR = [34, -150]; p.mouth = 'smile'; break;
+    case 'hug': p.handL = [-74, -168]; p.handR = [74, -168]; p.eyes = 'happy'; p.mouth = 'smile'; break;
+    case 'think': p.handR = [30, -214]; p.brow = 0.25; p.eyes = 'side'; p.mouth = 'line'; break;
+    case 'shock': p.armL = p.armR = 2.35; p.eyes = 'wide'; p.mouth = 'open'; p.open = 1.2; p.browY = -12; p.sweat = true;
       p.bob = local < 0.15 ? Math.sin(local * 60) * 8 : 0; break;
     case 'angry': p.armL = p.armR = 0.55; p.brow = 0.55; p.mouth = 'teeth'; p.rage = Math.min(1, local * 3); p.steam = true;
       p.bob = Math.sin(t * 30) * 2; break;
@@ -74,7 +74,7 @@ function limb(g, x0, y0, x1, y1, w, color) {
   g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.lineWidth = w; g.strokeStyle = color; g.stroke();
 }
 
-function drawCharacter(g, L, p) {
+export function drawCharacter(g, L, p) {
   g.clearRect(0, 0, CW, CH);
   g.save(); g.lineJoin = 'round'; // miter joins make spikes at sharp corners
   const s = L.height, cx = CW / 2, feet = CH - 12;
@@ -95,24 +95,39 @@ function drawCharacter(g, L, p) {
   leg(-22, p.legL); leg(22, p.legR);
 
   // long hair goes behind the body/head
-  if (L.hairStyle === 'long') shape(g, L.hair, () => roundRect(g, -R - 8 + tx, headY - R * 0.6, 2 * R + 16, R * 2.1, 40));
 
   if (L.veil) { const vx = tx * 1.4, vy = headY, w = R * 1.18;      // bridal veil hangs BEHIND the head and body
     gloss(g, typeof L.veil === 'string' ? L.veil : '#ffffff', () => { g.moveTo(vx - R * 0.6, vy - R * 0.85); g.bezierCurveTo(vx - w * 1.2, vy - R * 0.2, vx - w, vy + R * 1.2, vx - w * 1.05, vy + R * 2.3);
       g.quadraticCurveTo(vx, vy + R * 2.45, vx + w * 1.05, vy + R * 2.3); g.bezierCurveTo(vx + w, vy + R * 1.2, vx + w * 1.2, vy - R * 0.2, vx + R * 0.6, vy - R * 0.85); g.closePath(); }, vx - w, vy - R, 2 * w, R * 3.3, 6, 0.14); }
 
+  if (L.hairStyle === 'long') hairBack(g, L, tx * 1.4, headY, R, turn);   // long hair hangs BEHIND the body
   // arms behind? (drawn after torso so hands read)
+  const UA = 42, FA = 40;                                     // upper arm + forearm (a short cartoon arm with an elbow)
   const arm = (sx, a, hand) => {
-    const x0 = sx * 52, y0 = shY + 14;
-    const [hx, hy] = hand || [x0 + sx * Math.sin(a) * 92, y0 + Math.cos(a) * 92];
+    const x0 = sx * 48, y0 = shY + 16;
+    let hx, hy, ex, ey;
+    if (hand) {                                               // reach for a point: 2-bone IK, elbow bends outward
+      let dx = hand[0] - x0, dy = hand[1] - y0, d = Math.hypot(dx, dy) || 1; const m = Math.min(d, UA + FA - 1); dx *= m / d; dy *= m / d; d = m;
+      hx = x0 + dx; hy = y0 + dy; const k = (UA * UA - FA * FA + d * d) / (2 * d), h = Math.sqrt(Math.max(0, UA * UA - k * k));
+      ex = x0 + dx * k / d + sx * Math.abs(dy / d) * h; ey = y0 + dy * k / d - sx * (dx / d) * h * (sx * dx > 0 ? -1 : 1) * 0.6;
+    } else {                                                  // swing by angle a (0 = down, π = up); the forearm bends a little toward the body when down, outward when up
+      const b = a + (a > 1.4 ? 0.35 : -0.3);
+      ex = x0 + sx * Math.sin(a) * UA; ey = y0 + Math.cos(a) * UA; hx = ex + sx * Math.sin(b) * FA; hy = ey + Math.cos(b) * FA;
+    }
     const sword = L.sword && sx > 0; // sword: true → a cartoon sword in the right hand, pointing along the arm
-    return () => { limb(g, x0, y0, hx, hy, 24, L.jacket || L.shirt);
+    return () => { const col = L.jacket || L.shirt;
+      g.lineCap = 'round'; g.lineJoin = 'round';
+      const path = () => { g.beginPath(); g.moveTo(x0, y0); g.lineTo(ex, ey); g.lineTo(hx, hy); };
+      path(); g.lineWidth = 22 + LW * 2; g.strokeStyle = INK; g.stroke(); path(); g.lineWidth = 22; g.strokeStyle = col; g.stroke();
+      g.beginPath(); g.moveTo(x0, y0); g.lineTo(ex, ey); g.lineWidth = 8; g.strokeStyle = 'rgba(255,255,255,0.16)'; g.stroke();
       if (sword) { const d = Math.hypot(hx - x0, hy - y0) || 1, ux = (hx - x0) / d, uy = (hy - y0) / d;
         shape(g, '#d9dee6', () => { g.moveTo(hx + uy * 9, hy - ux * 9); g.lineTo(hx + ux * 95 + uy * 7, hy + uy * 95 - ux * 7); g.lineTo(hx + ux * 112, hy + uy * 112);
           g.lineTo(hx + ux * 95 - uy * 7, hy + uy * 95 + ux * 7); g.lineTo(hx - uy * 9, hy + ux * 9); g.closePath(); }, 5);
         g.strokeStyle = 'rgba(255,255,255,0.9)'; g.lineWidth = 3; g.beginPath(); g.moveTo(hx + ux * 14 + uy * 2, hy + uy * 14 - ux * 2); g.lineTo(hx + ux * 92 + uy * 2, hy + uy * 92 - ux * 2); g.stroke();
         limb(g, hx + ux * 8 - uy * 22, hy + uy * 8 + ux * 22, hx + ux * 8 + uy * 22, hy + uy * 8 - ux * 22, 10, '#b8923a'); }
-      shape(g, L.skin, () => g.arc(hx, hy, 14, 0, Math.PI * 2)); };
+      const ux = (hx - ex) / FA, uy = (hy - ey) / FA;            // mitten hand + thumb, along the forearm
+      shape(g, L.skin, () => g.ellipse(hx + ux * 6, hy + uy * 6, 15, 17, Math.atan2(uy, ux) - Math.PI / 2, 0, Math.PI * 2), 6);
+    };
   };
   const armL = arm(-1, p.armL, p.handL), armR = arm(1, p.armR, p.handR);
 
@@ -130,10 +145,14 @@ function drawCharacter(g, L, p) {
   // head
   const hx = tx * 1.4, hy = headY, face = mix(L.skin, '#8e3fb0', 0.75 * (p.rage || 0));
   const fx = turn * 26; // face features shift toward where they look
-  if (L.hairStyle === 'bun') shape(g, L.hair, () => g.arc(hx, hy - R - 10, 30, 0, Math.PI * 2));
+  if (L.hairStyle !== 'long') hairBack(g, L, hx, hy, R, turn);
+  // ears sit BEHIND the head circle, so they can never float off it: the ear on the side the face turns toward
+  // slides in behind the head as the head turns (smoothly, no popping)
+  if (L.hairStyle !== 'long' || Math.abs(turn) > 0.25) [-1, 1].forEach((e) => {
+    const far = e * turn > 0 ? Math.abs(turn) : 0, ex = hx + e * (R * 0.96 - far * R * 0.55), ey = hy + 6;
+    shape(g, face, () => g.ellipse(ex, ey, 13, 18, 0, 0, Math.PI * 2), 5);
+    g.strokeStyle = mix(face, '#1b1b22', 0.3); g.lineWidth = 3; g.beginPath(); g.arc(ex + e * 2, ey, 7, e > 0 ? -1.2 : Math.PI - 1.2 + 2.4 - 2.4, e > 0 ? 1.2 : Math.PI + 1.2); g.stroke(); });
   shape(g, face, () => g.arc(hx, hy, R, 0, Math.PI * 2));
-  // ears
-  if (Math.abs(turn) < 0.7) [-1, 1].forEach((e) => shape(g, face, () => g.ellipse(hx + e * (R - 2) - turn * 10, hy + 4, 12, 17, 0, 0, Math.PI * 2), 5));
   hair(g, L, hx, hy, R, turn);
   if (L.beard) beard(g, L.beard, hx + fx, hy, R);          // locked to the face (mouth sits at fx), so it never slides
   if (L.crown) crown(g, hx, hy - R * 0.78, fx);
@@ -167,9 +186,36 @@ function drawCharacter(g, L, p) {
 
 function roundRect(g, x, y, w, h, r) { g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
 
+// hair shading: base fill, a darker band under the fringe, and a glossy shine streak across the crown
+function hairFill(g, c, fn, x, y, R, turn) {
+  g.save(); g.beginPath(); fn(); g.fillStyle = c; g.fill(); g.clip();
+  g.fillStyle = mix(c, '#1b1b22', 0.28); g.beginPath(); g.ellipse(x + R * 0.35, y + R * 0.15, R * 1.2, R * 0.75, 0, 0, Math.PI * 2); g.fill();
+  g.fillStyle = c; g.beginPath(); g.ellipse(x - R * 0.15, y - R * 0.55, R * 1.05, R * 0.62, 0, 0, Math.PI * 2); g.fill();
+  g.strokeStyle = 'rgba(255,255,255,0.3)'; g.lineWidth = 8; g.lineCap = 'round';
+  g.beginPath(); g.arc(x - turn * 8, y + 8, R * 0.84, Math.PI * 1.27, Math.PI * 1.5); g.stroke();
+  g.restore(); g.beginPath(); fn(); g.lineWidth = 6; g.strokeStyle = INK; g.lineJoin = 'round'; g.stroke();
+}
+function hairBack(g, L, x, y, R, turn) {
+  const c = L.hair, st = L.hairStyle, bx = x - turn * 12;
+  if (st === 'long') hairFill(g, c, () => {               // flowing hair behind the head, down past the shoulders, flipped-out ends
+    g.moveTo(bx - R * 1.02, y - R * 0.2);
+    g.bezierCurveTo(bx - R * 1.12, y + R * 0.5, bx - R * 1.05, y + R * 1.05, bx - R * 1.25, y + R * 1.42);
+    g.quadraticCurveTo(bx - R * 0.6, y + R * 1.62, bx, y + R * 1.5);
+    g.quadraticCurveTo(bx + R * 0.6, y + R * 1.62, bx + R * 1.25, y + R * 1.42);
+    g.bezierCurveTo(bx + R * 1.05, y + R * 1.05, bx + R * 1.12, y + R * 0.5, bx + R * 1.02, y - R * 0.2);
+    g.arc(bx, y - 2, R + 10, -0.06 * Math.PI, -0.94 * Math.PI, true); g.closePath(); }, bx, y + R * 0.6, R * 1.1, turn);
+  if (st === 'bun') {                                      // top-knot bun with a hair tie
+    const ux = x - turn * 20, uy = y - R - 4;
+    hairFill(g, c, () => g.arc(ux, uy, 32, 0, Math.PI * 2), ux, uy + 10, 36, turn);
+    shape(g, L.tie || '#e2455a', () => g.ellipse(ux, uy + 26, 20, 7, 0, 0, Math.PI * 2), 5);
+  }
+  if (st === 'bald') [-1, 1].forEach((e) => {              // fluffy side tufts, attached above the ears
+    const far = e * turn > 0 ? Math.abs(turn) : 0, tx = x + e * (R * 0.9 - far * R * 0.55);
+    shape(g, c, () => { g.arc(tx, y - 18, 16, 0, Math.PI * 2); g.moveTo(tx + e * 8 + 14, y - 2); g.arc(tx + e * 8, y - 2, 14, 0, Math.PI * 2); }, 5); });
+}
 function hair(g, L, x, y, R, turn) {
-  const c = L.hair, st = L.hairStyle;
-  if (st === 'bald') { [-1, 1].forEach((e) => shape(g, c, () => g.ellipse(x + e * (R - 10), y - 22, 8, 14, e * 0.3, 0, Math.PI * 2), 4)); return; }
+  const c = L.hair, st = L.hairStyle, pt = turn * 20;
+  if (st === 'bald') { g.fillStyle = 'rgba(255,255,255,0.35)'; g.beginPath(); g.ellipse(x - R * 0.3 - turn * 10, y - R * 0.62, 18, 9, -0.5, 0, Math.PI * 2); g.fill(); return; }
   if (st === 'cap') {
     const cc = L.capColor || '#d6453d';
     gloss(g, cc, () => { g.arc(x, y - 30, R + 2, Math.PI * 1.02, Math.PI * 1.98); g.closePath(); }, x - R, y - R - 34, 2 * R, R);
@@ -177,16 +223,38 @@ function hair(g, L, x, y, R, turn) {
     shape(g, mix(cc, '#1b1b22', 0.25), () => g.ellipse(x + (turn >= 0 ? 1 : -1) * 40 + turn * 20, y - 38, 58, 12, 0, 0, Math.PI * 2), 6);   // brim sits above the eyes
     return;
   }
-  // top hair: a cap of hair over the top of the head with a wavy fringe
-  shape(g, c, () => {
-    g.arc(x, y, R + 5, Math.PI * 1.05, Math.PI * 1.95);
-    const n = 5, x0 = x + Math.cos(Math.PI * 1.95) * (R + 5), x1 = x + Math.cos(Math.PI * 1.05) * (R + 5), yb = y - R * 0.32;
-    for (let i = 0; i <= n; i++) { const xx = x0 + (x1 - x0) * i / n + (i > 0 && i < n ? turn * 14 : 0); g.lineTo(xx, yb + (i % 2 ? -14 : 8)); }
-    g.closePath();
-  });
-  if (st === 'spiky') for (let i = -2; i <= 2; i++) shape(g, c, () => { const bx = x + i * 26 + turn * 8, by = y - R * 0.85 + Math.abs(i) * 8;
-    g.moveTo(bx - 16, by + 10); g.lineTo(bx + i * 6, by - 40 + Math.abs(i) * 6); g.lineTo(bx + 16, by + 10); g.closePath(); }, 6);
-  if (st === 'long') [-1, 1].forEach((e) => shape(g, c, () => roundRect(g, x + e * (R - 4) - 14, y - 30, 28, R * 1.25, 12), 6));
+  const r = R + 7, a0 = Math.PI * 1.04, a1 = Math.PI * 1.96;
+  const P = (a, rr = r) => [x + Math.cos(a) * rr, y + Math.sin(a) * rr];
+  const [lx, ly] = P(a0), [rx, ry] = P(a1);
+  let fn;
+  if (st === 'spiky') fn = () => {                        // one solid shape: crown spikes + jagged bangs (not separate triangles)
+    g.moveTo(lx, ly); const n = 7;
+    for (let i = 0; i < n; i++) { const am = a0 + (a1 - a0) * (i + 0.5) / n, ae = a0 + (a1 - a0) * (i + 1) / n, lean = 0.12 + turn * 0.1;
+      const [tx, ty] = P(am + lean * (i < n / 2 ? -1 : 1) * 0.3 + turn * 0.08, r + 26 + (i === 3 ? 10 : 0) - Math.abs(i - 3) * 3); g.lineTo(tx, ty); g.lineTo(...P(ae)); }
+    const yb = y - R * 0.42; [[0.92, 0.1], [0.62, -0.05], [0.4, 0.14], [0.12, -0.02], [-0.18, 0.15], [-0.45, -0.04], [-0.72, 0.12], [-0.95, 0]]
+      .forEach(([fx, dy]) => g.lineTo(x + fx * R + pt * (1 - Math.abs(fx)), yb + dy * R)); g.closePath(); };
+  else if (st === 'long') fn = () => {                    // curtain bangs from a centre part + side locks framing the face
+    g.moveTo(lx, ly); g.arc(x, y, r, a0, a1);
+    g.bezierCurveTo(x + R * 1.08, y - R * 0.1, x + R * 1.02, y + R * 0.4, x + R * 0.98, y + R * 0.62);
+    g.quadraticCurveTo(x + R * 0.8, y + R * 0.2, x + R * 0.74, y - R * 0.12);
+    g.quadraticCurveTo(x + R * 0.5 + pt * 0.5, y - R * 0.42, x + pt, y - R * 0.66);
+    g.quadraticCurveTo(x - R * 0.5 + pt * 0.5, y - R * 0.42, x - R * 0.74, y - R * 0.12);
+    g.quadraticCurveTo(x - R * 0.8, y + R * 0.2, x - R * 0.98, y + R * 0.62);
+    g.bezierCurveTo(x - R * 1.02, y + R * 0.4, x - R * 1.08, y - R * 0.1, lx, ly); g.closePath(); };
+  else if (st === 'bun') fn = () => {                     // pulled back: smooth hairline with a gentle widow's peak
+    g.moveTo(lx, ly); g.arc(x, y, r, a0, a1);
+    g.quadraticCurveTo(x + R * 0.7, y - R * 0.48, x + pt, y - R * 0.6); g.quadraticCurveTo(x - R * 0.7, y - R * 0.48, lx, ly); g.closePath(); };
+  else fn = () => {                                       // short: side-swept fringe with a part
+    g.moveTo(lx, ly); g.arc(x, y, r, a0, a1);
+    g.bezierCurveTo(x + R * 0.98, y - R * 0.25, x + R * 0.62, y - R * 0.32, x + R * 0.42 + pt, y - R * 0.58);
+    g.bezierCurveTo(x + R * 0.05 + pt, y - R * 0.38, x - R * 0.5, y - R * 0.42, x - R * 0.78, y - R * 0.3);
+    g.quadraticCurveTo(x - R * 0.95, y - R * 0.22, lx, ly); g.closePath(); };
+  hairFill(g, c, fn, x, y, R, turn);
+  if (st === 'short' || st === 'bun') { g.strokeStyle = mix(c, '#1b1b22', 0.45); g.lineWidth = 3.5; g.lineCap = 'round';      // a few strand lines
+    g.beginPath(); g.moveTo(x + R * 0.42 + pt, y - R * 0.6); g.quadraticCurveTo(x + R * 0.3 + pt * 0.5, y - R * 0.85, x + R * 0.05, y - R * 1.0); g.stroke();
+    g.beginPath(); g.moveTo(x - R * 0.2 + pt * 0.5, y - R * 0.5); g.quadraticCurveTo(x - R * 0.35, y - R * 0.8, x - R * 0.55, y - R * 0.85); g.stroke(); }
+  if (st === 'long') { g.strokeStyle = mix(c, '#1b1b22', 0.45); g.lineWidth = 3.5; g.lineCap = 'round';
+    g.beginPath(); g.moveTo(x + pt, y - R * 0.66); g.lineTo(x + pt * 0.5, y - R * 1.02); g.stroke(); }
 }
 
 function eyes(g, L, x, y, p) {
