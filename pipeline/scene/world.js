@@ -321,6 +321,7 @@ function buildScene(i) {
     const wallM = new THREE.MeshLambertMaterial({ color: '#efe2cc', map: paint('wall', 3) });
     const addWall = (w, h, x, y, z, ry) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.3), wallM); m.position.set(x, y, z); m.rotation.y = ry; m.receiveShadow = true; m.castShadow = true; scene.add(m); };
     addWall(16, 6, 0, 3, -6, 0); addWall(16, 6, -7, 3, 0, Math.PI / 2); addWall(16, 6, 7, 3, 0, Math.PI / 2);
+    if (!sc.noCeiling) { const ceil = new THREE.Mesh(new THREE.PlaneGeometry(16, 44), new THREE.MeshLambertMaterial({ color: '#e9dcc4', map: paint('wall', 3) })); ceil.rotation.x = Math.PI / 2; ceil.position.set(0, 6, 14); scene.add(ceil); } // faces down only: invisible from aerial shots
     const rug = new THREE.Mesh(new THREE.CylinderGeometry(2.2, 2.2, 0.03, 32), new THREE.MeshLambertMaterial({ color: '#a8464a' })); rug.position.y = 0.02; rug.receiveShadow = true; scene.add(rug);
     const win = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 1.6), new THREE.MeshBasicMaterial({ color: time === 'night' ? '#30407a' : '#cfe8ff' })); win.position.set(2.5, 3.2, -5.84); scene.add(win);
     const lamp = new THREE.PointLight('#ffd9a0', time === 'night' ? 14 : 6, 14, 1.6); lamp.position.set(-1.5, 4.5, 1); scene.add(lamp);
