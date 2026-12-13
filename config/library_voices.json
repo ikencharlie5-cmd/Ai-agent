@@ -93,5 +93,16 @@
       "accent": "american"
     },
     "description": "Fast, punchy viral narrator, deep."
+  },
+  {
+    "id": "SYnlsZzyWoEWknEaaYIx",
+    "name": "Alan",
+    "category": "library",
+    "labels": {
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "american"
+    },
+    "description": "Warm, articulate, friendly, authoritative. Charlie picked Alan (#1) on 2026-12-13 \u2014 use him sped up (tempo ~1.18)."
   }
 ]

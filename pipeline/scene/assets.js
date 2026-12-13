@@ -496,6 +496,10 @@ export const PROPS = {
       m.mat('fabric').cyl({ h: 5.2, r: 0.3, seg: 8, pos: [x, 3.6, -0.5 - (i % 2) * 0.08], color: i % 2 ? '#b0262b' : '#9a1e2a' }); }
     m.mat('metal').box({ size: [10.4, 0.15, 0.15], pos: [0, 1.06, 0.02], color: '#d9a640' });
   }),
+  speedbump: (v = 0) => model('speedbump' + v, (m) => {   // speed bump across a road: 5 long along x, ~0.25 tall, ~1 deep. v0 yellow/black stripes, v1 the first one: a hump of red bricks
+    if (v === 1) { for (let i = 0; i < 10; i++) for (const [z, y] of [[-0.3, 0.07], [0.3, 0.07], [0, 0.07], [-0.15, 0.2], [0.15, 0.2]]) m.mat('brick').box({ size: [0.46, 0.13, 0.26], bevel: 0.02, pos: [-2.25 + i * 0.5 + (y > 0.1 ? 0.12 : 0), y, z], rot: [0, (i * 37 % 9) - 4, 0], color: (i + z * 10) % 3 > 1 ? '#a8452a' : '#b8583a' }); return; }
+    for (let i = 0; i < 8; i++) m.mat('plastic').cyl({ h: 0.62, r: 0.55, seg: 20, pos: [-2.17 + i * 0.62, -0.3, 0], rot: [0, 0, 90], color: i % 2 ? '#2a2a2e' : '#f2c230' });
+  }),
   hydrant: (v = 0) => model('hydrant' + v, (m) => {   // fire hydrant ~0.95 tall. v0 bright red, v1 dull grey iron, v2 grey buried in snow (only the cap pokes out),
     // v3 red + tall marker flag on a spring rod, half in a snow drift (you can spot it)
     const c = v === 0 || v === 3 ? '#d8262b' : '#6e7076', cap = v === 0 || v === 3 ? '#f2c230' : '#55575c';
