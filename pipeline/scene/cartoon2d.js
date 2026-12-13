@@ -23,17 +23,37 @@ export function makeCartoon(look = {}) {
 
 // ---------- pose from action ----------
 // returns everything drawCharacter needs; t = seconds, local = 0..1 through the scene, turn = -1 (facing screen-left) … 1 (right)
-export function poseFor(action, t, local, seed, turn, talk) {
+export function poseFor(action, t, local, seed, turn, talk, phase) {
   const p = { armL: 0.18, armR: 0.18, handL: null, handR: null, legL: 0, legR: 0, bob: Math.sin(t * 2.2 + seed) * 2, tilt: 0, rot: 0,
     eyes: 'normal', brow: 0, browY: 0, mouth: 'smile', open: 0, rage: 0, sweat: false, tears: false, steam: false, headDy: 0, sit: false, turn };
   const side = turn >= 0 ? 1 : -1;
   switch (action) {
-    case 'walk': case 'run': {
-      const sp = action === 'run' ? 11 : 7.5, sw = Math.sin(t * sp) * (action === 'run' ? 0.7 : 0.45);
-      p.legL = sw; p.legR = -sw; p.armL = 0.25 - sw * 0.8; p.armR = 0.25 + sw * 0.8;
-      p.bob = Math.abs(Math.cos(t * sp)) * (action === 'run' ? 12 : 5); if (action === 'run') { p.tilt = 0.12 * side; p.mouth = 'open'; p.open = 0.5; }
+    case 'walk': case 'run': case 'panic': {
+      // ph = stride phase: driven by the distance actually travelled (feet plant instead of sliding), else by time
+      const run = action !== 'walk', ph = phase ?? t * (run ? 11 : 7.5), sw = Math.sin(ph) * (run ? 0.75 : 0.45);
+      p.legL = sw; p.legR = -sw; p.armL = 0.25 - sw * 0.9; p.armR = 0.25 + sw * 0.9;
+      p.liftL = Math.max(0, Math.cos(ph)) * (run ? 26 : 13); p.liftR = Math.max(0, -Math.cos(ph)) * (run ? 26 : 13);   // knee lift on the swing leg
+      p.bob = Math.abs(Math.cos(ph)) * (run ? 14 : 6); p.headDy = Math.abs(Math.sin(ph)) * (run ? 5 : 3);
+      p.tilt = (run ? 0.13 : 0.04) * side;
+      if (action === 'run') { p.mouth = 'open'; p.open = 0.5; p.brow = 0.2; }
+      if (action === 'panic') { p.armL = 2.5 + Math.sin(ph * 1.7) * 0.5; p.armR = 2.5 - Math.sin(ph * 1.7) * 0.5; p.eyes = 'wide'; p.mouth = 'wail'; p.open = 1; p.sweat = true; p.browY = -10; p.tilt = 0.05 * side; }
       break;
     }
+    case 'duck': { const k = Math.min(1, local * 6); p.legL = 0.9 * k; p.legR = -0.9 * k; p.bob = -36 * k; p.handL = [-46, -320]; p.handR = [46, -320];
+      p.eyes = 'shut'; p.mouth = 'wail'; p.open = 0.6; p.headDy = 14 * k; p.bob += Math.sin(t * 40) * 1.5; break; }
+    case 'scared': p.armL = p.armR = 0.7; p.handL = [-30, -175]; p.handR = [30, -175]; p.eyes = 'wide'; p.mouth = 'wail'; p.open = 0.4; p.sweat = true;
+      p.bob = Math.sin(t * 45) * 2.5; p.tilt = Math.sin(t * 37) * 0.02; p.browY = -8; break;
+    case 'knocked': { // flies backwards spinning, lands flat (give it a `to` a few units back; world adds the arc)
+      const k = Math.min(1, local * 1.25), land = k >= 1; p.rot = -side * (land ? Math.PI / 2 : k * Math.PI * 2.5);
+      p.eyes = land ? 'shut' : 'wide'; p.mouth = 'open'; p.open = land ? 0.3 : 1.2; p.armL = p.armR = 2.6; p.legL = 0.5; p.legR = -0.5; break; }
+    case 'stumble': { const w = Math.sin(t * 9); p.tilt = side * (0.18 + w * 0.08); p.armL = 2.2 + Math.sin(t * 14) * 0.8; p.armR = 2.2 - Math.sin(t * 14) * 0.8;
+      p.legL = 0.3 + w * 0.2; p.legR = -0.2; p.eyes = 'wide'; p.mouth = 'open'; p.open = 0.8; break; }
+    case 'dance': { const b = Math.sin(t * 9); p.armL = 1.6 + b * 1.1; p.armR = 1.6 - b * 1.1; p.legL = Math.max(0, b) * 0.4; p.legR = Math.min(0, b) * 0.4;
+      p.tilt = b * 0.1; p.bob = Math.abs(b) * 10; p.eyes = 'happy'; p.mouth = 'grin'; break; }
+    case 'laugh': p.handL = [-36, -140]; p.handR = [36, -140]; p.eyes = 'happy'; p.mouth = 'open'; p.open = 0.6 + Math.abs(Math.sin(t * 16)) * 0.5;
+      p.bob = Math.abs(Math.sin(t * 16)) * 5; p.tilt = Math.sin(t * 3) * 0.06 - 0.06; break;
+    case 'facepalm': p.handR = [22, -288]; p.mouth = 'frown'; p.brow = 0.3; p.eyes = 'shut'; p.headDy = 6; break;
+    case 'push': p.handL = [side * 70 - 30, -190]; p.handR = [side * 70 + 30, -190]; p.tilt = side * 0.16; p.brow = 0.45; p.mouth = 'teeth'; p.legL = -0.35 * side; p.legR = 0.2 * side; break;
     case 'wave': p.armR = 2.6 + Math.sin(t * 10) * 0.35; p.mouth = 'grin'; break;
     case 'talk': p.armR = 1.0 + Math.sin(t * 3) * 0.35; p.mouth = 'open'; p.open = 0.3 + Math.abs(Math.sin(t * 13)) * 0.7; p.brow = Math.max(0, Math.sin(t * 2)) * 0.2; break;
     case 'sad': p.brow = -0.45; p.mouth = 'frown'; p.eyes = 'droopy'; p.headDy = 8; p.armL = p.armR = 0.08; break;
@@ -54,7 +74,7 @@ export function poseFor(action, t, local, seed, turn, talk) {
     case 'angry': p.armL = p.armR = 0.55; p.brow = 0.55; p.mouth = 'teeth'; p.rage = Math.min(1, local * 3); p.steam = true;
       p.bob = Math.sin(t * 30) * 2; break;
     case 'fall': { const k = Math.min(1, local * 2.5); p.rot = -Math.PI / 2 * side * k; p.eyes = 'wide'; p.mouth = 'open'; p.open = 1; break; }
-    default: break;
+    default: p.tilt = Math.sin(t * 1.1 + seed * 3) * 0.025; p.headDy = Math.sin(t * 2.2 + seed) * 1.5; break;
   }
   if (talk != null) { // lip sync from the voice overrides the mouth
     if (talk > 0.12) { p.mouth = p.mouth === 'teeth' ? 'teeth' : 'open'; p.open = 0.25 + talk * 0.9; }
@@ -88,7 +108,7 @@ export function drawCharacter(g, L, p) {
   const leg = (dx, a) => {
     if (p.sit) { limb(g, dx, hipY + 4, dx + 46 * (turn >= 0 ? 1 : -1), hipY + 8, 30, L.pants); limb(g, dx + 46 * (turn >= 0 ? 1 : -1), hipY + 8, dx + 50 * (turn >= 0 ? 1 : -1), -10, 28, L.pants);
       shape(g, L.shoes, () => g.ellipse(dx + 56 * (turn >= 0 ? 1 : -1), -8, 22, 12, 0, 0, Math.PI * 2)); return; }
-    const fx = dx + Math.sin(a) * 85, fy = hipY + Math.cos(a) * 85;
+    const lift = dx < 0 ? (p.liftL || 0) : (p.liftR || 0), fx = dx + Math.sin(a) * 85, fy = hipY + Math.cos(a) * 85 - lift;
     limb(g, dx, hipY, fx, fy - 6, 30, L.pants);
     shape(g, L.shoes, () => g.ellipse(fx + turn * 8, fy, 23, 12, 0, 0, Math.PI * 2));
   };

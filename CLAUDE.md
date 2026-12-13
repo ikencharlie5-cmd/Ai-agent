@@ -79,6 +79,10 @@ hook, mid-hooks, pacing and loop ending.
 
 ## Writing stories that hold attention (brainrot style — NOT a gentle kids' drama)
 - **Opening (since 2026-12-08, analytics showed viewers swipe in the first second):** scene 1 = `extreme` close-up `crash` on a big reaction face, `hook` = 3–5 huge words (it slams in), and the first line IS the claim ("This girl cut the corners off ONE sign."). Titles = what people search: "Why Are Stop Signs Octagons?" (search brings most of our views).
+- **Opening motion (2026-12-13: on 037, 54% stayed past the start; the rest swiped):** frame 1 must already be MOVING and show a FACE:
+  scene 1 = 2 shots, the first `dur` ≤ 0.4 (an `extreme`/`close` `crash` on a reacting face WITH action behind it: a truck flying,
+  someone `knocked`/`panic`-running), then the big payoff image. No wide/establishing/drone shot as the very first shot; the
+  world reveal comes in scene 2–3. Someone should be walking/running/reacting in nearly every scene (standing still = dead air).
 - **Hook in the first second.** `hook` = big on-screen text over scene 1, and the first line must be an absurd/shocking
   claim that makes you need the ending ("This man got fired for eating ONE sandwich").
 - **Long:** about 2 minutes (110–130s, ~330–380 words), 32–42 scenes, one sentence each (4–14 words). Something new every
@@ -125,8 +129,11 @@ hook, mid-hooks, pacing and loop ending.
 - **look** (in `cast`, or per-actor `look` to override, e.g. older = `height: 1.15`):
   skin, shirt, pants, shoes, hair, eyes, `hairStyle` (short, spiky, long, bun, bald, cap), `capColor`, `beard` (color, full jaw beard + moustache),
   `glasses` (true), `jacket` (color), `height` (0.8 kid … 1.15 adult)
-- **actions:** idle, walk, run (+`to`, `then`), wave, talk, sad, cry, happy, cheer, smile, jump, sit, sit_sad, lie,
-  point, give, hug, think, shock, angry, fall
+- **actions:** idle, walk, run, panic (run with flailing arms) (+`to`, `then`), wave, talk, sad, cry, happy, cheer, smile, jump (with `to` = a real
+  arc across the gap, `arc` height), sit, sit_sad, lie, point, give, hug, think, shock, angry, fall, duck (crouch, hands on head), scared
+  (trembling), knocked (with `to` a few units back: flies backwards spinning and lands flat), stumble, dance, laugh, facepalm, push.
+  Movement: walkers/runners go at a steady speed with feet planted (stride follows distance), so give them a sensible distance
+  (walk ≈2–3 units/s, run ≈5–7). `from`/`until` (0–1 of the scene) start/stop the move mid-line; `before` = action until it starts.
 - `voice` (per scene, optional): voice name for that line, e.g. when a character speaks. Default = `narrator`.
   `speaker` (per scene, optional): actor id whose mouth lip-syncs to the line (defaults to the `talk` actor in a line with its own `voice`).
   `voice_speed` (story, optional, 0.7–1.2): talking speed; default from `config/channel.json` (1.1).

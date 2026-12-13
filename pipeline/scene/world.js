@@ -451,8 +451,15 @@ function findBlockers(from, to) {
   return out;
 }
 
+// actor movement: `to` over the scene, or over [from, until] (fractions of the scene). Walkers/runners move at a steady
+// speed with a short speed-up/slow-down (no gliding ease); others ease. Knocked actors fly back fast and land.
+const LOCO = ['walk', 'run', 'panic'];
+const cruise = (q) => { const a = 0.12; if (q <= 0) return 0; if (q >= 1) return 1; const v = 1 / (1 - a);   // trapezoid speed profile
+  return q < a ? v * q * q / (2 * a) : q > 1 - a ? 1 - v * (1 - q) * (1 - q) / (2 * a) : v * (q - a / 2); };
+function actorQ(spec, p) { const f = spec.from ?? 0, u = spec.until ?? 1; return Math.max(0, Math.min(1, (p - f) / Math.max(0.05, u - f))); }
+function actorK(spec, q) { const act = spec.action; return LOCO.includes(act) ? cruise(q) : act === 'knocked' ? 1 - Math.pow(1 - Math.min(1, q * 1.25), 2) : ease(q); }
 function actorPos(spec, p) {
-  const a = spec.pos || [0, 0], b = spec.to || a, k = spec.to ? ease(Math.min(1, p)) : 0;
+  const a = spec.pos || [0, 0], b = spec.to || a, k = spec.to ? actorK(spec, actorQ(spec, p)) : 0;
   return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
 }
 
@@ -495,15 +502,22 @@ function updateScene(i, t, p, probe = false) {
   for (const id in actors) {
     const { obj, spec, seed } = actors[id];
     const [x, z] = actorPos(spec, p);
-    obj.position.x = x; obj.position.z = z; obj.position.y = (spec.y ?? 0) + (spec.bob ? bobOff : 0);
-    let action = spec.action || 'idle';
-    const moving = spec.to && p < 1 && (action === 'walk' || action === 'run');
-    if (spec.to && p >= 1 && (action === 'walk' || action === 'run')) action = spec.then || 'idle';
+    const q = actorQ(spec, p);
+    let action = spec.action || 'idle', arc = 0;
+    if (spec.to && (action === 'jump' || action === 'knocked')) arc = Math.sin(Math.PI * Math.min(1, q * (action === 'knocked' ? 1.25 : 1))) * (spec.arc ?? (action === 'knocked' ? 1.4 : 1.6));
+    obj.position.x = x; obj.position.z = z; obj.position.y = (spec.y ?? 0) + (spec.bob ? bobOff : 0) + arc;
+    const loco = LOCO.includes(action), moving = spec.to && loco && q > 0 && q < 1;
+    if (spec.to && q >= 1 && (loco || action === 'jump')) action = spec.then || 'idle';
+    else if (spec.to && q <= 0 && (spec.from ?? 0) > 0 && loco) action = spec.before || 'idle';
+    // stride phase from distance walked so feet plant (≈0.9 units per walk cycle, 1.7 per run cycle)
+    let phase;
+    if (moving) { const a = spec.pos || [0, 0], d = Math.hypot(spec.to[0] - a[0], spec.to[1] - a[1]) * actorK(spec, q); phase = d / (action === 'walk' ? 0.9 : 1.7) * Math.PI * 2 + seed; }
     let yaw;
-    if (moving) yaw = Math.atan2(spec.to[0] - spec.pos[0], spec.to[1] - spec.pos[1]);
+    if (moving || (spec.to && action === 'jump' && q < 1)) yaw = Math.atan2(spec.to[0] - spec.pos[0], spec.to[1] - spec.pos[1]);
+    else if (spec.to && action === 'knocked') yaw = Math.atan2(spec.pos[0] - spec.to[0], spec.pos[1] - spec.to[1]);   // faces where the hit came from
     else if (spec.face && actors[spec.face]) { const o = actors[spec.face].obj.position; yaw = Math.atan2(o.x - x, o.z - z); }
     else yaw = spec.yaw ?? 0;
-    if (obj.userData.is2d) { obj.userData.pending = { action, t, p, seed, yaw, talk: id === speakerOf(sc) ? talkLevel(t) : null }; continue; }
+    if (obj.userData.is2d) { obj.userData.pending = { action, t, p: spec.to ? q : p, phase, seed, yaw, talk: id === speakerOf(sc) ? talkLevel(t) : null }; continue; }
     obj.rotation.y = yaw;
     animate(obj, action, t, p, seed);
     if (id === speakerOf(sc)) lipSync(obj, t);
@@ -597,7 +611,7 @@ function updateScene(i, t, p, probe = false) {
     // doesn't flip the pointing arm / profile back and forth (it only flips once the turn is clearly the other way)
     const ud = obj.userData; if (turn > 0.18) ud.side = 1; else if (turn < -0.18) ud.side = -1;
     if (ud.side && Math.sign(turn) !== ud.side) turn = ud.side * Math.max(Math.abs(turn) * 0.2, 1e-3);
-    obj.userData.draw(poseFor(q.action, q.t, q.p, q.seed, turn, q.talk)); }
+    obj.userData.draw(poseFor(q.action, q.t, q.p, q.seed, turn, q.talk, q.phase)); }
   postMat.uniforms.mono.value = fx.includes('mono') ? 1 : 0;
   postMat.uniforms.tint.value.set(...(fx.includes('red') ? [1, 0.05, 0.05] : fx.includes('blue') ? [0.1, 0.3, 1] : [0, 0, 0]));
 
