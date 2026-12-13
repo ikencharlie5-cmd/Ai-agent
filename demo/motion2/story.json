@@ -1,0 +1,2283 @@
+{
+ "slug": "motion-demo-2",
+ "title": "motion demo 2",
+ "hook": "",
+ "narrator": "Alan",
+ "cast": {
+  "max": {
+   "shirt": "#e2473b",
+   "pants": "#2f3b52",
+   "hair": "#1e1a16",
+   "hairStyle": "cap",
+   "capColor": "#d33",
+   "skin": "#c98e62",
+   "height": 0.85
+  },
+  "lia": {
+   "shirt": "#f3a7d0",
+   "pants": "#5b3d8f",
+   "hair": "#f2d16b",
+   "hairStyle": "long",
+   "skin": "#f2c9a0",
+   "height": 0.85
+  },
+  "holt": {
+   "shirt": "#7a5230",
+   "jacket": "#7a5230",
+   "pants": "#222",
+   "hair": "#5b3a1e",
+   "beard": "#5b3a1e",
+   "glasses": true,
+   "skin": "#f2c9a0"
+  },
+  "max2": {
+   "shirt": "#3b7de2",
+   "pants": "#2f3b52",
+   "hair": "#1e1a16",
+   "hairStyle": "cap",
+   "capColor": "#d33",
+   "skin": "#c98e62",
+   "height": 0.85
+  }
+ },
+ "scenes": [
+  {
+   "line": "Walking past with his arms swinging the right way now, left then right.",
+   "set": "kitcity",
+   "time": "day",
+   "actors": [
+    {
+     "id": "holt",
+     "pos": [
+      -2.5,
+      -5
+     ],
+     "to": [
+      -2.5,
+      4
+     ],
+     "action": "walk",
+     "y": 0.12
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -25
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -20
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -15
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -10
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -5
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      5
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      10
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      15
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      20
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      25
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      0
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      0
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      -10,
+      -25
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      -10,
+      -20
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      -10,
+      -15
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      -10,
+      -10
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      -10,
+      -5
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      -10,
+      0
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      -10,
+      5
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      -10,
+      10
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      -10,
+      15
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      -10,
+      20
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      -10,
+      25
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      10,
+      -25
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      10,
+      -20
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      10,
+      -15
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      10,
+      -10
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      10,
+      -5
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      10,
+      0
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      10,
+      5
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      10,
+      10
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      10,
+      15
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      10,
+      20
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      10,
+      25
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "target": "holt",
+    "angle": 90,
+    "zoom": 1.25
+   }
+  },
+  {
+   "line": "Running too, opposite arm and leg every single step.",
+   "set": "kitcity",
+   "time": "day",
+   "actors": [
+    {
+     "id": "max",
+     "pos": [
+      2,
+      -9
+     ],
+     "to": [
+      2,
+      6
+     ],
+     "action": "run",
+     "y": 0.12
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -25
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -20
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -15
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -10
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -5
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      5
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      10
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      15
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      20
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      25
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      0
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      0
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      -10,
+      -25
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      -10,
+      -20
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      -10,
+      -15
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      -10,
+      -10
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      -10,
+      -5
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      -10,
+      0
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      -10,
+      5
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      -10,
+      10
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      -10,
+      15
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      -10,
+      20
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      -10,
+      25
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      10,
+      -25
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      10,
+      -20
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      10,
+      -15
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      10,
+      -10
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      10,
+      -5
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      10,
+      0
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      10,
+      5
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      10,
+      10
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      10,
+      15
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      10,
+      20
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      10,
+      25
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "max",
+    "angle": -90,
+    "zoom": 0.45
+   }
+  },
+  {
+   "line": "And then he gets knocked clean off his feet and lands flat on his back.",
+   "set": "kitcity",
+   "time": "day",
+   "actors": [
+    {
+     "id": "holt",
+     "pos": [
+      2.5,
+      0
+     ],
+     "to": [
+      -2.5,
+      0
+     ],
+     "action": "knocked",
+     "y": 0.12,
+     "face": "max"
+    },
+    {
+     "id": "max",
+     "pos": [
+      5,
+      0
+     ],
+     "action": "shock",
+     "y": 0.12
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -25
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -20
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -15
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -10
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -5
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      5
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      10
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      15
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      20
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      25
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      0
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      0
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      -10,
+      -25
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      -10,
+      -20
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      -10,
+      -15
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      -10,
+      -10
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      -10,
+      -5
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      -10,
+      0
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      -10,
+      5
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      -10,
+      10
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      -10,
+      15
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      -10,
+      20
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      -10,
+      25
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      10,
+      -25
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      10,
+      -20
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      10,
+      -15
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      10,
+      -10
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      10,
+      -5
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      10,
+      0
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      10,
+      5
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      10,
+      10
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      10,
+      15
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      10,
+      20
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      10,
+      25
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     0
+    ],
+    "angle": 0,
+    "zoom": 0.5
+   }
+  },
+  {
+   "line": "Close up on the beard, which finally looks like a real beard.",
+   "set": "kitcity",
+   "time": "day",
+   "actors": [
+    {
+     "id": "holt",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "talk",
+     "y": 0.12
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -25
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -20
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -15
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -10
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      -5
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      5
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      10
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      15
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      20
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/road-straight",
+     "pos": [
+      0,
+      25
+     ],
+     "rot": 0,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      -5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      0
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      -5,
+      25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      -5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      0
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      5
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      10
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      15
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      20
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/pavement",
+     "pos": [
+      5,
+      25
+     ],
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      -10,
+      -25
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      -10,
+      -20
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      -10,
+      -15
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      -10,
+      -10
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      -10,
+      -5
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      -10,
+      0
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      -10,
+      5
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      -10,
+      10
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      -10,
+      15
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      -10,
+      20
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      -10,
+      25
+     ],
+     "rot": 1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      10,
+      -25
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      10,
+      -20
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      10,
+      -15
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      10,
+      -10
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      10,
+      -5
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      10,
+      0
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      10,
+      5
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-d",
+     "pos": [
+      10,
+      10
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-a",
+     "pos": [
+      10,
+      15
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-b",
+     "pos": [
+      10,
+      20
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    },
+    {
+     "type": "kit",
+     "model": "city/building-small-c",
+     "pos": [
+      10,
+      25
+     ],
+     "rot": -1.5708,
+     "scale": 5
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "holt"
+    },
+    {
+     "shot": "close",
+     "target": "holt",
+     "angle": 45
+    }
+   ]
+  }
+ ]
+}

@@ -12,12 +12,15 @@ export function makeCartoon(look = {}) {
   const tex = new THREE.CanvasTexture(canvas); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
   const mat = new THREE.MeshBasicMaterial({ map: tex, transparent: true, alphaTest: 0.5, side: THREE.DoubleSide });
   const card = new THREE.Mesh(new THREE.PlaneGeometry(CW / PX, CH / PX), mat);
-  card.position.y = CH / PX / 2;
-  const root = new THREE.Group(), spin = new THREE.Group(); spin.add(card); root.add(spin);
+  const PY = (12 + 84 * L.height) / PX;                  // pivot (hip-ish, ~body half-width up): lying/falling rotates the whole card here,
+  card.position.y = CH / PX / 2 - PY;                     // so a lying body is never clipped by the canvas
+  const root = new THREE.Group(), spin = new THREE.Group(), pivot = new THREE.Group(); pivot.position.y = PY; pivot.add(card); spin.add(pivot); root.add(spin);
   const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.45 * L.height, 20),
     new THREE.MeshBasicMaterial({ color: '#000', transparent: true, opacity: 0.28, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -16 }));
-  shadow.rotation.x = -Math.PI / 2; shadow.position.y = 0.03; shadow.scale.set(1, 0.6, 1); root.add(shadow);
-  root.userData = { is2d: true, headH: ((285 - 12) / PX) * L.height, spin, mat, draw: (st) => { const g = canvas.getContext('2d'); g.setTransform(SS, 0, 0, SS, 0, 0); drawCharacter(g, L, st); tex.needsUpdate = true; } };
+  shadow.rotation.x = -Math.PI / 2; shadow.position.y = 0.03; shadow.scale.set(1, 0.6, 1); spin.add(shadow);   // in the camera-facing group, so a lying body's shadow stretches along it
+  root.userData = { is2d: true, headH: ((285 - 12) / PX) * L.height, spin, mat, draw: (st) => { const r3 = -(st.rot || 0); pivot.rotation.z = r3;
+    shadow.position.x = 0; shadow.scale.x = 1 + Math.abs(Math.sin(r3)) * 2.4; shadow.position.x = -Math.sin(r3) * 1.0 * L.height;
+    const g = canvas.getContext('2d'); g.setTransform(SS, 0, 0, SS, 0, 0); drawCharacter(g, L, st); tex.needsUpdate = true; } };
   return root;
 }
 
@@ -31,7 +34,8 @@ export function poseFor(action, t, local, seed, turn, talk, phase) {
     case 'walk': case 'run': case 'panic': {
       // ph = stride phase: driven by the distance actually travelled (feet plant instead of sliding), else by time
       const run = action !== 'walk', ph = phase ?? t * (run ? 11 : 7.5), sw = Math.sin(ph) * (run ? 0.75 : 0.45);
-      p.legL = sw; p.legR = -sw; p.armL = 0.25 - sw * 0.9; p.armR = 0.25 + sw * 0.9;
+      const side3 = 0.3 + 0.7 * Math.min(1, Math.abs(turn) * 1.3);   // seen from the front a stride is mostly lift, from the side it's swing
+      p.legL = sw * side3; p.legR = -sw * side3; p.armL = 0.22 + sw * 0.95 * side3; p.armR = 0.22 + sw * 0.95 * side3;   // arms mirror-mapped: same angle = opposite swing
       p.liftL = Math.max(0, Math.cos(ph)) * (run ? 26 : 13); p.liftR = Math.max(0, -Math.cos(ph)) * (run ? 26 : 13);   // knee lift on the swing leg
       p.bob = Math.abs(Math.cos(ph)) * (run ? 14 : 6); p.headDy = Math.abs(Math.sin(ph)) * (run ? 5 : 3);
       p.tilt = (run ? 0.13 : 0.04) * side;
@@ -43,9 +47,14 @@ export function poseFor(action, t, local, seed, turn, talk, phase) {
       p.eyes = 'shut'; p.mouth = 'wail'; p.open = 0.6; p.headDy = 14 * k; p.bob += Math.sin(t * 40) * 1.5; break; }
     case 'scared': p.armL = p.armR = 0.7; p.handL = [-30, -175]; p.handR = [30, -175]; p.eyes = 'wide'; p.mouth = 'wail'; p.open = 0.4; p.sweat = true;
       p.bob = Math.sin(t * 45) * 2.5; p.tilt = Math.sin(t * 37) * 0.02; p.browY = -8; break;
-    case 'knocked': { // flies backwards spinning, lands flat (give it a `to` a few units back; world adds the arc)
-      const k = Math.min(1, local * 1.25), land = k >= 1; p.rot = -side * (land ? Math.PI / 2 : k * Math.PI * 2.5);
-      p.eyes = land ? 'shut' : 'wide'; p.mouth = 'open'; p.open = land ? 0.3 : 1.2; p.armL = p.armR = 2.6; p.legL = 0.5; p.legR = -0.5; break; }
+    case 'knocked': { // hit → leans back → flies (world arc) → lands flat with a bounce → dizzy. Give it a `to` 3–5 units back.
+      const k = local, air = Math.min(1, k / 0.8), sm = air * air * (3 - 2 * air);
+      p.rot = -side * (k < 0.08 ? (k / 0.08) * 0.35 : 0.35 + (Math.PI / 2 - 0.35) * Math.min(1, (k - 0.08) / 0.72 * 1.15));
+      if (k < 0.8) { p.eyes = 'wide'; p.mouth = 'wail'; p.open = 1; p.browY = -12; p.sweat = true;
+        p.armL = 2.4 + Math.sin(t * 22) * 0.35; p.armR = 2.4 - Math.sin(t * 22) * 0.35; p.legL = 0.35 * side; p.legR = 0.6 * side; }
+      else { const u = (k - 0.8) / 0.2; p.bob = Math.abs(Math.sin(u * Math.PI * 2)) * 18 * (1 - u); p.eyes = u > 0.25 ? 'dizzy' : 'shut'; p.mouth = 'open'; p.open = 0.35;
+        p.armL = 1.4; p.armR = 1.1; p.legL = 0.15; p.legR = -0.1; }
+      p.flat = true; break; }
     case 'stumble': { const w = Math.sin(t * 9); p.tilt = side * (0.18 + w * 0.08); p.armL = 2.2 + Math.sin(t * 14) * 0.8; p.armR = 2.2 - Math.sin(t * 14) * 0.8;
       p.legL = 0.3 + w * 0.2; p.legR = -0.2; p.eyes = 'wide'; p.mouth = 'open'; p.open = 0.8; break; }
     case 'dance': { const b = Math.sin(t * 9); p.armL = 1.6 + b * 1.1; p.armR = 1.6 - b * 1.1; p.legL = Math.max(0, b) * 0.4; p.legR = Math.min(0, b) * 0.4;
@@ -99,7 +108,7 @@ export function drawCharacter(g, L, p) {
   g.save(); g.lineJoin = 'round'; // miter joins make spikes at sharp corners
   const s = L.height, cx = CW / 2, feet = CH - 12;
   // everything is laid out for height 1 around the feet, then scaled
-  g.translate(cx, feet); if (p.rot) { g.translate(0, -40); g.rotate(p.rot); g.translate(0, 40); }
+  g.translate(cx, feet);
   g.scale(s, s); g.translate(0, -p.bob - (p.sit ? -40 : 0)); g.rotate(p.tilt);
   const turn = p.turn || 0, tx = turn * 10;
   const hipY = -95, shY = -205, headY = -285 + (p.headDy || 0), R = 74;
@@ -174,7 +183,7 @@ export function drawCharacter(g, L, p) {
     g.strokeStyle = mix(face, '#1b1b22', 0.3); g.lineWidth = 3; g.beginPath(); g.arc(ex + e * 2, ey, 7, e > 0 ? -1.2 : Math.PI - 1.2 + 2.4 - 2.4, e > 0 ? 1.2 : Math.PI + 1.2); g.stroke(); });
   shape(g, face, () => g.arc(hx, hy, R, 0, Math.PI * 2));
   hair(g, L, hx, hy, R, turn);
-  if (L.beard) beard(g, L.beard, hx + fx, hy, R);          // locked to the face (mouth sits at fx), so it never slides
+  if (L.beard) beard(g, L.beard, hx, hy, R, fx);          // locked to the face (mouth sits at fx), so it never slides
   if (L.crown) crown(g, hx, hy - R * 0.78, fx);
   // blush
   g.fillStyle = 'rgba(255,120,120,0.45)'; [-1, 1].forEach((e) => { g.beginPath(); g.ellipse(hx + fx + e * 44, hy + 22, 15, 9, 0, 0, Math.PI * 2); g.fill(); });
@@ -283,6 +292,8 @@ function eyes(g, L, x, y, p) {
     const ex = x + e * 28, ey = y;
     g.lineWidth = 6; g.strokeStyle = INK; g.lineCap = 'round';
     if (p.eyes === 'happy') { g.beginPath(); g.arc(ex, ey + 8, 14, Math.PI * 1.15, Math.PI * 1.85); g.stroke(); continue; }
+    if (p.eyes === 'dizzy') { shape(g, '#fff', () => g.ellipse(ex, ey, 18, 21, 0, 0, Math.PI * 2), 5); g.lineWidth = 3.5; g.beginPath();   // spiral eyes
+      for (let a = 0; a < Math.PI * 5; a += 0.2) { const r = 1.5 + a * 0.95, aa = a * e + (p.t || 0) * 6 * e; g.lineTo(ex + Math.cos(aa) * r, ey + Math.sin(aa) * r * 1.1); } g.stroke(); continue; }
     if (p.eyes === 'shut' || p.eyes === 'blink') { g.beginPath(); g.moveTo(ex - 14, ey); g.quadraticCurveTo(ex, ey + 8, ex + 14, ey); g.stroke(); continue; }
     const rx = p.eyes === 'wide' ? 22 : 17, ry = p.eyes === 'wide' ? 28 : 21, pr = p.eyes === 'wide' ? 7 : 10;
     shape(g, '#ffffff', () => g.ellipse(ex, ey, rx, ry, 0, 0, Math.PI * 2), 5);
@@ -338,16 +349,22 @@ function crown(g, hx, by, fx) {
   [-1, 1].forEach((e) => { shape(g, '#3d8bff', () => g.arc(gx + e * 36, gy, 7, 0, Math.PI * 2), 4); spark(g, gx + e * 36, gy, 7); });
 }
 
-function beard(g, c, bx, hy, R) {          // jaw beard that hugs around the mouth (mouth stays readable), + moustache
-  const yb = hy + R * 1.12, n = 4, w = R * 0.84, r = w / n;     // hangs below the chin
-  const path = () => { g.moveTo(bx - w, hy + 6); g.lineTo(bx - w, yb - r * 0.3);
-    for (let i = 0; i < n; i++) g.arc(bx - w + r + i * 2 * r, yb + (i === 1 || i === 2 ? 10 : 0), r, Math.PI, 0, true);
-    g.lineTo(bx + w, hy + 6); g.quadraticCurveTo(bx + w * 0.5, hy + 26, bx + 30, hy + 60); g.quadraticCurveTo(bx, hy + 74, bx - 30, hy + 60);
-    g.quadraticCurveTo(bx - w * 0.5, hy + 26, bx - w, hy + 6); g.closePath(); };
-  gloss(g, c, path, bx - w, hy + 6, 2 * w, yb - hy + r, 6, 0.18, 0);
-  g.strokeStyle = mix(c, '#1b1b22', 0.3); g.lineWidth = 3;
-  for (const e of [-1, 1]) { g.beginPath(); g.moveTo(bx + e * 46, yb - 22); g.quadraticCurveTo(bx + e * 50, yb - 4, bx + e * 44, yb + 10); g.stroke(); }
-  [-1, 1].forEach((e) => shape(g, c, () => { g.moveTo(bx, hy + 20); g.quadraticCurveTo(bx + e * 30, hy + 8, bx + e * 44, hy + 26); g.quadraticCurveTo(bx + e * 24, hy + 30, bx, hy + 26); g.closePath(); }, 5));
+function beard(g, c, hx, hy, R, fx) {     // full jaw beard that follows the head outline: sideburns → round chin, skin around the mouth, curled moustache
+  const bx = hx + fx * 0.8, o = R * 1.02, top = hy - 10, dark = mix(c, '#1b1b22', 0.35);
+  const outer = () => { g.moveTo(hx - o, top);
+    g.bezierCurveTo(hx - o * 1.02, hy + R * 0.75, bx - R * 0.62, hy + R * 1.32, bx, hy + R * 1.36);
+    g.bezierCurveTo(bx + R * 0.62, hy + R * 1.32, hx + o * 1.02, hy + R * 0.75, hx + o, top);
+    g.lineTo(hx + R * 0.8, top); g.quadraticCurveTo(hx + R * 0.74, hy + 26, bx + 34, hy + 32);      // inner edge: cheek → around the mouth
+    g.bezierCurveTo(bx + 30, hy + 62, bx - 30, hy + 62, bx - 34, hy + 32);
+    g.quadraticCurveTo(hx - R * 0.74, hy + 26, hx - R * 0.8, top); g.closePath(); };
+  gloss(g, c, outer, hx - o, top, 2 * o, R * 1.5, 6, 0.22, 0.25);
+  g.strokeStyle = dark; g.lineWidth = 3.5; g.lineCap = 'round';                                     // a few hair strands
+  for (const [dx, y0, y1] of [[-0.62, 0.55, 0.95], [-0.3, 0.95, 1.2], [0.3, 0.95, 1.2], [0.62, 0.55, 0.95], [0, 1.0, 1.25]]) {
+    g.beginPath(); g.moveTo(bx + dx * R, hy + y0 * R); g.quadraticCurveTo(bx + dx * R * 0.9 - 4, hy + (y0 + y1) / 2 * R, bx + dx * R * 0.8, hy + y1 * R); g.stroke(); }
+  [-1, 1].forEach((e) => shape(g, c, () => { g.moveTo(bx + e * 2, hy + 20);                         // moustache: two lobes curling out
+    g.bezierCurveTo(bx + e * 20, hy + 10, bx + e * 40, hy + 14, bx + e * 46, hy + 28);
+    g.quadraticCurveTo(bx + e * 50, hy + 34, bx + e * 54, hy + 26);
+    g.bezierCurveTo(bx + e * 50, hy + 42, bx + e * 24, hy + 34, bx + e * 2, hy + 30); g.closePath(); }, 5));
 }
 
 // knight helmet: helmet: steel colour, visor: 'down' (full faceplate) | 'up' (open face, nose guard), plume: colour
