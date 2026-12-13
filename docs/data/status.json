@@ -1,21 +1,73 @@
 {
-  "updated": "2026-12-13T04:03:36.028Z",
+  "updated": "2026-12-13T20:44:53.522Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "voice",
-    "video": "037-the-zebra-crossing",
-    "msg": "voice: Mike Mills + Wyman",
-    "time": "2026-12-13T03:14:50.868Z"
+    "step": "idle",
+    "msg": "037 crosswalk, 038 shopping cart, 039 exit sign rendered, each with a share line",
+    "time": "2026-12-13T04:03:36.071Z"
   },
   "totals": {
     "views": 5068,
-    "likes": 61,
-    "posted": 27
+    "likes": 95,
+    "posted": 29
   },
   "videos": [
+    {
+      "slug": "040-the-speed-bump",
+      "title": "Why Do Roads Have Speed Bumps?",
+      "hook": "1 BUMP SLOWED A CITY",
+      "moral": "You don't have to read a bump. You feel it.",
+      "status": "rendered",
+      "scenes": 22,
+      "script": "This little bump slowed down an entire city. And it's why roads have speed bumps. Back then, drivers treated this street like a racetrack. Right in front of a school. Mr. Holt, the science teacher, watched them fly by every day. If drivers won't slow down for a sign, make the road do it. So one night, he laid a hump of bricks right across the street. The next morning, the first truck hit it. Full speed. Coffee everywhere. Who put a mountain in the road? The whole city called it Holt's camel. But that's not even the crazy part. A week later, a little kid ran into the street after his ball. And a truck came flying down the road. It slammed over the bump, slowed right down, and stopped. One inch from the kid. Here's why it works. You don't have to read a bump. You feel it. Hit it fast, and your whole truck jumps. Today, they're on streets all over the world. And the guy who yelled about the mountain? He crawls over every single one. Send this to a femboy who didn't know that. All because this little bump slowed down an entire city.",
+      "thumb": "videos/040-the-speed-bump/thumb.jpg",
+      "video": "videos/040-the-speed-bump/video.mp4",
+      "stills": [
+        "videos/040-the-speed-bump/scene01a.jpg",
+        "videos/040-the-speed-bump/scene01b.jpg",
+        "videos/040-the-speed-bump/scene02.jpg",
+        "videos/040-the-speed-bump/scene03a.jpg",
+        "videos/040-the-speed-bump/scene03b.jpg",
+        "videos/040-the-speed-bump/scene04.jpg",
+        "videos/040-the-speed-bump/scene05a.jpg",
+        "videos/040-the-speed-bump/scene05b.jpg",
+        "videos/040-the-speed-bump/scene06.jpg",
+        "videos/040-the-speed-bump/scene07a.jpg",
+        "videos/040-the-speed-bump/scene07b.jpg",
+        "videos/040-the-speed-bump/scene08.jpg",
+        "videos/040-the-speed-bump/scene09.jpg",
+        "videos/040-the-speed-bump/scene10.jpg",
+        "videos/040-the-speed-bump/scene11.jpg",
+        "videos/040-the-speed-bump/scene12.jpg",
+        "videos/040-the-speed-bump/scene13.jpg",
+        "videos/040-the-speed-bump/scene14.jpg",
+        "videos/040-the-speed-bump/scene15.jpg",
+        "videos/040-the-speed-bump/scene16.jpg",
+        "videos/040-the-speed-bump/scene17.jpg",
+        "videos/040-the-speed-bump/scene18.jpg",
+        "videos/040-the-speed-bump/scene19.jpg",
+        "videos/040-the-speed-bump/scene20.jpg",
+        "videos/040-the-speed-bump/scene21.jpg",
+        "videos/040-the-speed-bump/scene22.jpg"
+      ],
+      "created": "2026-12-13T20:12:57.662180+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "FIRST video in the new look (Charlie liked the street demo 2026-12-13): artist-made Kenney city + truck models (kit props, kitcity set, 3 rows of buildings each side, 200 long so the city never ends), trucks scaled 1.15 so they fit their lane, everything moves (traffic both ways, people walk/run). Narrator = Alan (Charlie picked #1) sped up: tempo 1.18, max_gap 0.2. Opener = action (truck flying over the bump at camera), not a shocked-face close-up. Half-true legend: speed bumps (real: physicist Arthur Holly Compton's 1953 'traffic control bumps' by a university; raised crossings earlier). Share line kept (Charlie's request).",
+      "status_label": "rendered"
+    },
     {
       "slug": "039-the-exit-sign",
       "title": "Why Do Exit Signs Glow Green?",
@@ -130,7 +182,7 @@
       "title": "Why Do Crosswalks Have Stripes?",
       "hook": "THIS PAINT SAVED KIDS",
       "moral": "White on black is the easiest thing to spot.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 24,
       "script": "This paint saved a whole street full of kids. And it's why every crosswalk has stripes. Back then, crossing a big city street was basically a video game. Cars flew past. Nobody stopped. Nobody even slowed down. Ida was the crossing guard, and she was done. So one night, she grabbed a bucket of white paint. And painted big fat stripes right across the road. The next morning, a driver stopped and leaned out his window. It's a road, lady. Not a piano. The whole city started calling it Ida's piano. But that's not even the crazy part. One night, the worst storm of the year rolled in. The streetlights went out. You couldn't see a thing. And a whole class of kids stepped onto the road. Right as a car came flying around the corner. The driver couldn't see the kids. But he saw the stripes. Bright white bars, glowing in his headlights. He slammed the brakes. And stopped an inch from the kids. Here's why it works. White on black is the easiest thing for your eyes to catch. Today, almost every crosswalk on Earth has them. And the driver? Same guy who called it a piano. Now he stops at every single one. Send this to a femboy who didn't know that. All because this paint saved a whole street full of kids.",
       "thumb": "videos/037-the-zebra-crossing/thumb.jpg",
@@ -168,24 +220,29 @@
       "created": "2026-12-13T03:13:16.868595+00:00",
       "youtube_id": "",
       "url": "",
-      "posted_at": "",
-      "title_posted": "",
+      "posted_at": "2026-12-13T09:00",
+      "title_posted": "Why Do Crosswalks Have Stripes?",
       "stats": {
         "views": 0,
-        "likes": 0,
+        "likes": 34,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-13 (Charlie screenshot, last-48h views)",
+        "engaged_views": 613,
+        "shares": 0,
+        "avg_view": "0:47/1:11",
+        "stayed_pct": 54.2,
+        "views_48h": 1100
       },
       "notes": "Half-true legend: zebra crossings (real: UK 1951; high-contrast white bars on dark asphalt are the easiest thing to see, even in rain/headlights). Everyday object per the 28-day data. Charlie asked for a share line: 'Send this to a femboy who didn't know that.' + sticker, placed right before the loop line (first test of a share prompt — hits stalled at 0 shares). New props: crosswalk, roadster. Voice Mike Mills Natural v3, Wyman = driver.",
-      "status_label": "rendered"
+      "status_label": "posted"
     },
     {
       "slug": "036-the-bike-bell",
       "title": "Why Do Bikes Have Bells?",
       "hook": "1 BELL SAVED A MARKET",
       "moral": "A bell cuts through noise a voice can't.",
-      "status": "rendered",
+      "status": "posted",
       "scenes": 23,
       "script": "This tiny bell saved a whole market. And it's why every bike has a bell. Milo delivered bread on his bike, through the busiest market in town. And every single day, people stepped right in front of him. Crash. Bread everywhere. He yelled, but nobody could hear him over the crowd. So Milo took the little bell off the bakery door. And bolted it right onto his handlebars. The whole market thought it was hilarious. Ding ding! Here comes the ice cream boy! From then on, everyone called him Ding Ding. But that's not even the crazy part. One morning, a cart full of melons broke loose at the top of the hill. And it came rolling straight for the market. Full speed. Milo saw it first. Way too far away to shout. So he rode straight down the middle, ringing like crazy. And the whole crowd jumped out of the way. The cart smashed into an empty stall. Nobody got hurt. Here's why it works. A bell cuts through noise that a voice can't. Your ears catch it before your eyes even see what's coming. Today, almost every bike in the world has one. And the fruit seller? He rings it every time he rides by. All because this tiny bell saved a whole market.",
       "thumb": "videos/036-the-bike-bell/thumb.jpg",
@@ -229,10 +286,11 @@
         "likes": 0,
         "comments": 0,
         "avg_view_pct": null,
-        "checked_at": ""
+        "checked_at": "2026-12-13 (Charlie screenshot, last-48h views)",
+        "views_48h": 434
       },
       "notes": "Half-true legend: bicycle bells (real: bells/'alarms' were added in the late 1800s to warn walkers; a bell's sharp tone carries over crowd noise). Everyday object, per the 28-day data. Kid hero, market setting. New prop: bicycle (v0 has the bell). Voice Mike Mills Natural v3, Wyman = fruit seller's line (male voices only rule), speaker = rosa.",
-      "status_label": "rendered"
+      "status_label": "posted"
     },
     {
       "slug": "035-the-rearview-mirror",
@@ -2436,7 +2494,9 @@
     "Why Do Ships Have Round Lifebuoys? A deckhand ties cork into a ring instead of a plank; the captain laughs; the storm where you can throw a ring but not a plank. Cutaway: a ring flies straight and you can grab it from any side.",
     "Why Are Pencil Erasers Pink? (everyday) A schoolteacher dyes rubber pink so kids stop chewing the grey ones; the class mocks it; exam day.",
     "Why Do Elevators Have Mirrors? (everyday) A hotel owner hangs a mirror so guests stop complaining the lift is slow; it works because they look at themselves.",
-    "Why Do Fire Trucks Have Ladders on Top? (everyday) A firefighter straps a ladder to the wagon roof; the chief says it'll fall off; the tower fire."
+    "Why Do Fire Trucks Have Ladders on Top? (everyday) A firefighter straps a ladder to the wagon roof; the chief says it'll fall off; the tower fire.",
+    "Why Do Traffic Cones Have Stripes? (street kit)",
+    "Why Are Taxis Yellow? (street kit, yellow truck)"
   ],
   "learnings": [
     "11 public (004–013, 015), 15 lifetime views total. 007 eye patch 10, 011 salute 3, 008 stairs 2, rest 0.",
@@ -2465,9 +2525,17 @@
     "LEARNING (4 videos): the ~1k+ hits are all **things every viewer sees daily** (road line, school bus, handshake, ship window",
     "Narrator is NOT the deciding factor: hits had Liam, Laura, Liam, Charlie. Hook + topic matter more.",
     "Every hit stalls at ~650 engaged / 1–1.4k views with 0 shares. Next lever: first 1s (stayed 48% → 70%) and a fact worth sending.",
-    "Charlie (2026-12-11): the art must look great — hair looked bad, arms glitched long, ears came off on pans. Fixed in cartoon2d.js"
+    "Charlie (2026-12-11): the art must look great — hair looked bad, arms glitched long, ears came off on pans. Fixed in cartoon2d.js",
+    "037 crosswalk (2026-12-13, 3h19m): 613 engaged, avg 0:47 of 1:11 (66%), 34 likes (5.5% — best like rate yet), stayed 54.2% (up from 47.9% channel avg),",
+    "2026-12-13 channel (28 days): 8.8K views, 57.8 watch hours, 13 subs (+9). Last 48h: crosswalk 1.1K (broke the ~600 plateau, best start since 019), bike bells 434, pencil erasers 264. Everyday-object + new art (arms/hair/ears fixed) is working; keep everyday 'Why do X have Y?' titles."
   ],
   "log": [
+    {
+      "time": "2026-12-13T04:03:36.071Z",
+      "step": null,
+      "video": null,
+      "msg": "037 crosswalk, 038 shopping cart, 039 exit sign rendered, each with a share line"
+    },
     {
       "time": "2026-12-13T03:14:50.868Z",
       "step": "voice",
@@ -2701,12 +2769,6 @@
       "step": null,
       "video": null,
       "msg": "012-015 rendered: clink glasses, soap doctor, pebble count, fog bell; shaded accessories locked to head"
-    },
-    {
-      "time": "2026-12-04T04:39:46.760Z",
-      "step": "voice",
-      "video": "012-the-first-toast",
-      "msg": "Laura narrates the clinking-glasses legend"
     }
   ]
 }

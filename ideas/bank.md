@@ -71,3 +71,7 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [ ] Why Are Pencil Erasers Pink? (everyday) A schoolteacher dyes rubber pink so kids stop chewing the grey ones; the class mocks it; exam day.
 - [ ] Why Do Elevators Have Mirrors? (everyday) A hotel owner hangs a mirror so guests stop complaining the lift is slow; it works because they look at themselves.
 - [ ] Why Do Fire Trucks Have Ladders on Top? (everyday) A firefighter straps a ladder to the wagon roof; the chief says it'll fall off; the tower fire.
+- [x] Why Do Roads Have Speed Bumps? (040, first video in the model-pack street look)
+- [ ] Why Do Traffic Cones Have Stripes? (street kit)
+- [ ] Why Are Taxis Yellow? (street kit, yellow truck)
+
