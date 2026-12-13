@@ -35,7 +35,7 @@ export function poseFor(action, t, local, seed, turn, talk, phase) {
       // ph = stride phase: driven by the distance actually travelled (feet plant instead of sliding), else by time
       const run = action !== 'walk', ph = phase ?? t * (run ? 11 : 7.5), sw = Math.sin(ph) * (run ? 0.75 : 0.45);
       const side3 = 0.3 + 0.7 * Math.min(1, Math.abs(turn) * 1.3);   // seen from the front a stride is mostly lift, from the side it's swing
-      p.legL = sw * side3; p.legR = -sw * side3; p.armL = 0.22 + sw * 0.95 * side3; p.armR = 0.22 + sw * 0.95 * side3;   // arms mirror-mapped: same angle = opposite swing
+      p.legL = sw * side3; p.legR = -sw * side3; const aw = Math.sin(ph) * (run ? 1.05 : 0.8) * side3; p.armL = 0.18 + aw; p.armR = 0.18 + aw;   // arms mirror-mapped: same angle = opposite swing
       p.liftL = Math.max(0, Math.cos(ph)) * (run ? 26 : 13); p.liftR = Math.max(0, -Math.cos(ph)) * (run ? 26 : 13);   // knee lift on the swing leg
       p.bob = Math.abs(Math.cos(ph)) * (run ? 14 : 6); p.headDy = Math.abs(Math.sin(ph)) * (run ? 5 : 3);
       p.tilt = (run ? 0.13 : 0.04) * side;
