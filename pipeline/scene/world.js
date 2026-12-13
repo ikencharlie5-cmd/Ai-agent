@@ -385,8 +385,8 @@ function buildScene(i) {
       const src = KIT[pr.model]; if (!src) { console.log('kit: missing ' + pr.model); continue; }
       const o = src.clone(true); toonAll(o); const flat = /road|pavement|grass\b|track-(straight|corner|finish|bump)/.test(pr.model); o.traverse((m) => { if (m.isMesh) { m.castShadow = !flat; m.receiveShadow = true; } });
       o.scale.setScalar(pr.scale ?? 1); o.position.set(x, pr.y ?? (flat ? 0.1 : 0), z); o.rotation.y = pr.rot ?? 0; scene.add(o);   // flat tiles sit just above the bumpy ground
-      if (pr.to) movers.push({ o, a: [x, z], b: pr.to, from: pr.from ?? 0, tilt: 0 });
-      if (pr.bob) bobbers.push({ o, base: o.position.y, amp: +pr.bob || 0.15, hz: pr.bobHz ?? 3, grow: pr.grow });   // a truck bouncing over a bump
+      if (pr.to) movers.push({ o, a: [x, z], b: pr.to, from: pr.from ?? 0, tilt: 0, hopZ: pr.hopZ, hopAmp: pr.hop ?? 0.25 });   // hopZ: bounce once while driving over z (a speed bump)
+      else if (pr.bob) bobbers.push({ o, base: o.position.y, amp: +pr.bob || 0.15, hz: pr.bobHz ?? 3, grow: pr.grow });
       continue;
     }
     if (!PROPS[pr.type]) continue;
@@ -489,6 +489,7 @@ function updateScene(i, t, p, probe = false) {
     const k = ease(Math.max(0, Math.min(1, (p - mv.from) / Math.max(0.05, 1 - mv.from))));
     mv.o.position.x = mv.a[0] + (mv.b[0] - mv.a[0]) * k; mv.o.position.z = mv.a[1] + (mv.b[1] - mv.a[1]) * k;
     if (mv.y1 != null) mv.o.position.y = mv.y0 + (mv.y1 - mv.y0) * k;
+    if (mv.hopZ != null) { const d = Math.abs(mv.o.position.z - mv.hopZ); mv.o.position.y = mv.y0 + (d < 1.3 ? mv.hopAmp * Math.cos(d / 1.3 * Math.PI / 2) : 0); mv.o.rotation.x = d < 1.3 ? -0.12 * Math.sin((mv.o.position.z - mv.hopZ) / 1.3 * Math.PI) : 0; }
     if (mv.tilt) mv.o.rotation.x = mv.tilt * k;
   }
   for (const id in actors) {
