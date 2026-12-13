@@ -60,5 +60,38 @@
       "gender": "male"
     },
     "description": "Ultra-natural, relaxed"
+  },
+  {
+    "id": "gnPxliFHTp6OK6tcoA6i",
+    "name": "Sam - Engaging Game Narrator",
+    "category": "library",
+    "labels": {
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "american"
+    },
+    "description": "Energetic play-by-play narrator; widest pitch range in the 2026-12-13 voice test."
+  },
+  {
+    "id": "XH9EfmIVCl4UzRIMWdMv",
+    "name": "Colton - Audiobook Storyteller",
+    "category": "library",
+    "labels": {
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "american"
+    },
+    "description": "Energetic American storyteller, bright."
+  },
+  {
+    "id": "gWaDC0oXAheKoZfljzuI",
+    "name": "Snap - Fast-paced Viral Narrator",
+    "category": "library",
+    "labels": {
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "american"
+    },
+    "description": "Fast, punchy viral narrator, deep."
   }
 ]

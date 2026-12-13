@@ -4,12 +4,12 @@
     "name": "Roger - Laid-Back, Casual, Resonant",
     "category": "premade",
     "labels": {
-      "age": "middle_aged",
-      "use_case": "conversational",
-      "descriptive": "classy",
+      "gender": "male",
       "accent": "american",
+      "use_case": "conversational",
+      "age": "middle_aged",
       "language": "en",
-      "gender": "male"
+      "descriptive": "classy"
     },
     "description": "Easy going and perfect for casual conversations."
   },
@@ -18,12 +18,12 @@
     "name": "Sarah - Mature, Reassuring, Confident",
     "category": "premade",
     "labels": {
-      "age": "young",
-      "use_case": "entertainment_tv",
-      "descriptive": "professional",
+      "gender": "female",
       "accent": "american",
+      "use_case": "entertainment_tv",
+      "age": "young",
       "language": "en",
-      "gender": "female"
+      "descriptive": "professional"
     },
     "description": "Young adult woman with a confident and warm, mature quality and a reassuring, professional tone."
   },
@@ -32,12 +32,12 @@
     "name": "Laura - Enthusiast, Quirky Attitude",
     "category": "premade",
     "labels": {
-      "age": "young",
-      "use_case": "social_media",
-      "descriptive": "sassy",
+      "gender": "female",
       "accent": "american",
+      "use_case": "social_media",
+      "age": "young",
       "language": "en",
-      "gender": "female"
+      "descriptive": "sassy"
     },
     "description": "This young adult female voice delivers sunny enthusiasm with a quirky attitude."
   },
@@ -46,12 +46,12 @@
     "name": "Charlie - Deep, Confident, Energetic",
     "category": "premade",
     "labels": {
-      "age": "young",
-      "use_case": "conversational",
-      "descriptive": "hyped",
+      "gender": "male",
       "accent": "australian",
+      "use_case": "conversational",
+      "age": "young",
       "language": "en",
-      "gender": "male"
+      "descriptive": "hyped"
     },
     "description": "A young Australian male with a confident and energetic voice."
   },
@@ -60,12 +60,12 @@
     "name": "George - Warm, Captivating Storyteller",
     "category": "premade",
     "labels": {
-      "age": "middle_aged",
-      "use_case": "narrative_story",
-      "descriptive": "mature",
+      "gender": "male",
       "accent": "british",
+      "use_case": "narrative_story",
+      "age": "middle_aged",
       "language": "en",
-      "gender": "male"
+      "descriptive": "mature"
     },
     "description": "Warm resonance that instantly captivates listeners."
   },
@@ -74,11 +74,11 @@
     "name": "Callum - Husky Trickster",
     "category": "premade",
     "labels": {
-      "age": "middle_aged",
-      "use_case": "characters_animation",
+      "gender": "male",
       "accent": "american",
-      "language": "en",
-      "gender": "male"
+      "use_case": "characters_animation",
+      "age": "middle_aged",
+      "language": "en"
     },
     "description": "Deceptively gravelly, yet unsettling edge."
   },
@@ -87,12 +87,12 @@
     "name": "River - Relaxed, Neutral, Informative",
     "category": "premade",
     "labels": {
-      "age": "middle_aged",
-      "use_case": "conversational",
-      "descriptive": "calm",
+      "gender": "neutral",
       "accent": "american",
+      "use_case": "conversational",
+      "age": "middle_aged",
       "language": "en",
-      "gender": "neutral"
+      "descriptive": "calm"
     },
     "description": "A relaxed, neutral voice ready for narrations or conversational projects."
   },
@@ -101,12 +101,12 @@
     "name": "Harry - Fierce Warrior",
     "category": "premade",
     "labels": {
-      "age": "young",
-      "use_case": "characters_animation",
-      "descriptive": "rough",
+      "gender": "male",
       "accent": "american",
+      "use_case": "characters_animation",
+      "age": "young",
       "language": "en",
-      "gender": "male"
+      "descriptive": "rough"
     },
     "description": "An animated warrior ready to charge forward."
   },
@@ -115,12 +115,12 @@
     "name": "Liam - Energetic, Social Media Creator",
     "category": "premade",
     "labels": {
-      "age": "young",
-      "use_case": "social_media",
-      "descriptive": "confident",
+      "gender": "male",
       "accent": "american",
+      "use_case": "social_media",
+      "age": "young",
       "language": "en",
-      "gender": "male"
+      "descriptive": "confident"
     },
     "description": "A young adult with energy and warmth - suitable for reels and shorts."
   },
@@ -129,12 +129,12 @@
     "name": "Alice - Clear, Engaging Educator",
     "category": "premade",
     "labels": {
-      "age": "middle_aged",
-      "use_case": "informative_educational",
-      "descriptive": "professional",
+      "gender": "female",
       "accent": "british",
+      "use_case": "informative_educational",
+      "age": "middle_aged",
       "language": "en",
-      "gender": "female"
+      "descriptive": "professional"
     },
     "description": "Clear and engaging, friendly woman with a British accent suitable for e-learning."
   },
@@ -143,12 +143,12 @@
     "name": "Matilda - Knowledgable, Professional",
     "category": "premade",
     "labels": {
-      "age": "middle_aged",
-      "use_case": "informative_educational",
-      "descriptive": "upbeat",
+      "gender": "female",
       "accent": "american",
+      "use_case": "informative_educational",
+      "age": "middle_aged",
       "language": "en",
-      "gender": "female"
+      "descriptive": "upbeat"
     },
     "description": "A professional woman with a pleasing alto pitch. Suitable for many use cases."
   },
@@ -157,12 +157,12 @@
     "name": "Will - Relaxed Optimist",
     "category": "premade",
     "labels": {
-      "age": "young",
-      "use_case": "conversational",
-      "descriptive": "chill",
+      "gender": "male",
       "accent": "american",
+      "use_case": "conversational",
+      "age": "young",
       "language": "en",
-      "gender": "male"
+      "descriptive": "chill"
     },
     "description": "Conversational and laid back."
   },
@@ -171,12 +171,12 @@
     "name": "Jessica - Playful, Bright, Warm",
     "category": "premade",
     "labels": {
-      "age": "young",
-      "use_case": "conversational",
-      "descriptive": "cute",
+      "gender": "female",
       "accent": "american",
+      "use_case": "conversational",
+      "age": "young",
       "language": "en",
-      "gender": "female"
+      "descriptive": "cute"
     },
     "description": "Young and popular, this playful American female voice is perfect for trendy content."
   },
@@ -185,12 +185,12 @@
     "name": "Eric - Smooth, Trustworthy",
     "category": "premade",
     "labels": {
-      "age": "middle_aged",
-      "use_case": "conversational",
-      "descriptive": "classy",
+      "gender": "male",
       "accent": "american",
+      "use_case": "conversational",
+      "age": "middle_aged",
       "language": "en",
-      "gender": "male"
+      "descriptive": "classy"
     },
     "description": "A smooth tenor pitch from a man in his 40s - perfect for agentic use cases."
   },
@@ -199,12 +199,12 @@
     "name": "Bella - Professional, Bright, Warm",
     "category": "premade",
     "labels": {
-      "age": "middle_aged",
-      "use_case": "informative_educational",
-      "descriptive": "professional",
+      "gender": "female",
       "accent": "american",
+      "use_case": "informative_educational",
+      "age": "middle_aged",
       "language": "en",
-      "gender": "female"
+      "descriptive": "professional"
     },
     "description": "This voice is warm, bright, and professional, characterized by a Standard American accent and a polished, narrative quality. It features a medium-high pitch with crisp diction and a deliberate, rhythmic pace that makes it highly intelligible and engaging for long-form listening."
   },
@@ -213,12 +213,12 @@
     "name": "Chris - Charming, Down-to-Earth",
     "category": "premade",
     "labels": {
-      "age": "middle_aged",
-      "use_case": "conversational",
-      "descriptive": "casual",
+      "gender": "male",
       "accent": "american",
+      "use_case": "conversational",
+      "age": "middle_aged",
       "language": "en",
-      "gender": "male"
+      "descriptive": "casual"
     },
     "description": "Natural and real, this down-to-earth voice is great across many use-cases."
   },
@@ -227,12 +227,12 @@
     "name": "Brian - Deep, Resonant and Comforting",
     "category": "premade",
     "labels": {
-      "age": "middle_aged",
-      "use_case": "social_media",
-      "descriptive": "classy",
+      "gender": "male",
       "accent": "american",
+      "use_case": "social_media",
+      "age": "middle_aged",
       "language": "en",
-      "gender": "male"
+      "descriptive": "classy"
     },
     "description": "Middle-aged man with a resonant and comforting tone. Great for narrations and advertisements."
   },
@@ -241,12 +241,12 @@
     "name": "Daniel - Steady Broadcaster",
     "category": "premade",
     "labels": {
-      "age": "middle_aged",
-      "use_case": "informative_educational",
-      "descriptive": "formal",
+      "gender": "male",
       "accent": "british",
+      "use_case": "informative_educational",
+      "age": "middle_aged",
       "language": "en",
-      "gender": "male"
+      "descriptive": "formal"
     },
     "description": "A strong voice perfect for delivering a professional broadcast or news story."
   },
@@ -255,12 +255,12 @@
     "name": "Lily - Velvety Actress",
     "category": "premade",
     "labels": {
-      "age": "middle_aged",
-      "use_case": "informative_educational",
-      "descriptive": "confident",
+      "gender": "female",
       "accent": "british",
+      "use_case": "informative_educational",
+      "age": "middle_aged",
       "language": "en",
-      "gender": "female"
+      "descriptive": "confident"
     },
     "description": "Velvety British female voice delivers news and narrations with warmth and clarity."
   },
@@ -269,11 +269,11 @@
     "name": "Adam - Dominant, Firm",
     "category": "premade",
     "labels": {
-      "age": "middle_aged",
-      "use_case": "social_media",
+      "gender": "male",
       "accent": "american",
-      "language": "en",
-      "gender": "male"
+      "use_case": "social_media",
+      "age": "middle_aged",
+      "language": "en"
     },
     "description": "A bright tenor pitch that immediately cuts through. The delivery is brash and openly confident, speaking with unwavering certainty and a slightly aggressive self-assurance."
   },
@@ -282,12 +282,12 @@
     "name": "Bill - Wise, Mature, Balanced",
     "category": "premade",
     "labels": {
-      "age": "old",
-      "use_case": "advertisement",
-      "descriptive": "crisp",
+      "gender": "male",
       "accent": "american",
+      "use_case": "advertisement",
+      "age": "old",
       "language": "en",
-      "gender": "male"
+      "descriptive": "crisp"
     },
     "description": "Friendly and comforting voice ready to narrate your stories."
   },
@@ -297,37 +297,79 @@
     "category": "professional",
     "labels": {
       "accent": "british",
-      "language": "en",
-      "descriptive": "professional",
       "use_case": "narrative_story",
       "age": "old",
+      "language": "en",
+      "descriptive": "professional",
       "gender": "male"
     },
     "description": "A mature male voice that could have read the news on the BBC in 1965 - proper British English, unhurried, with real authority and warmth underneath it. Deep and clear, easy on the ear over long passages, with the settled delivery of a career broadcaster rather than a read-through. Suits documentary and factual narration, corporate film, audiobooks, museum audio, and advertising that wants to be believed rather than shouted. English, beautiful pronunciation, distinctive."
+  },
+  {
+    "id": "jWKQ9ZMaw9ANaDZRrimc",
+    "name": "Mike Mills - Commercial & Advertising",
+    "category": "professional",
+    "labels": {
+      "accent": "american",
+      "use_case": "advertisement",
+      "language": "en",
+      "age": "middle_aged",
+      "descriptive": "casual",
+      "gender": "male"
+    },
+    "description": "Confident, engaging American male voice built for advertising. Authentic commercial delivery with natural energy, clear articulation, and persuasive emphasis. Ideal for TV and radio commercials, ads, social media campaigns, product promotions, brand videos, and direct-response advertising. Trained on recordings from a professional voice actor with over 10 years of commercial voiceover experience."
   },
   {
     "id": "UR972wNGq3zluze0LoIp",
     "name": "Haytham - Dramatic, Warm and Friendly",
     "category": "professional",
     "labels": {
-      "accent": "egyptian",
-      "age": "middle_aged",
       "language": "ar",
       "use_case": "narrative_story",
+      "age": "middle_aged",
+      "accent": "egyptian",
       "gender": "male"
     },
     "description": "Middle aged warm male voice good for narration, podcast, voice overs, voice acting."
+  },
+  {
+    "id": "sEvGe9OwdHzYMnAxOHZM",
+    "name": "Mike Mills - Natural Conversations",
+    "category": "professional",
+    "labels": {
+      "language": "en",
+      "use_case": "conversational",
+      "accent": "american",
+      "age": "middle_aged",
+      "descriptive": "casual",
+      "gender": "male"
+    },
+    "description": "Natural, approachable American male voice built for conversational AI. Authentic, humanlike delivery with relaxed pacing, natural inflection and clear articulation. Friendly, attentive and professional without sounding overly polished or scripted. Ideal for AI agents, virtual assistants, customer support, interactive applications, AI companions and real-time conversations. Trained on recordings from a professional voice actor with over 10 years of voiceover experience."
+  },
+  {
+    "id": "OjjbeZ9fYwwQS6wNbJCJ",
+    "name": "Mike Mills - Warm, Confident",
+    "category": "professional",
+    "labels": {
+      "language": "en",
+      "use_case": "narrative_story",
+      "accent": "american",
+      "age": "middle_aged",
+      "descriptive": "professional",
+      "gender": "male"
+    },
+    "description": "Warm, confident American male voice with a natural, conversational delivery. Professionally trained with over 10 years of voice acting experience. Versatile, articulate and approachable, with a polished yet authentic sound ideal for commercials, corporate narration, explainer videos, e-learning, YouTube and storytelling."
   },
   {
     "id": "cPoqAvGWCPfCfyPMwe4z",
     "name": "Victor - Deep, Malevolent and Ancient",
     "category": "professional",
     "labels": {
+      "language": "en",
+      "use_case": "characters_animation",
       "accent": "american",
       "age": "old",
       "descriptive": "deep",
-      "use_case": "characters_animation",
-      "language": "en",
       "gender": "male"
     },
     "description": "A deep ancient malevolence voice. Great for character & Animations."
@@ -337,13 +379,41 @@
     "name": "Wyatt- Wise Rustic Cowboy",
     "category": "professional",
     "labels": {
-      "accent": "american",
       "age": "old",
-      "descriptive": "wise",
       "use_case": "narrative_story",
       "language": "en",
+      "accent": "american",
+      "descriptive": "wise",
       "gender": "male"
     },
     "description": "Weathered wisdom from a Cowboy who's lived a hard life on the range.  An older American Deep Male voice with a Southern flavor.  Excellent for reading stories of the Wild West or American history.  "
+  },
+  {
+    "id": "OF8aycveTXJGiYWzf5IN",
+    "name": "Wyman - Conversational, Relaxed, Podcast",
+    "category": "professional",
+    "labels": {
+      "accent": "american",
+      "use_case": "conversational",
+      "age": "middle_aged",
+      "language": "en",
+      "descriptive": "chill",
+      "gender": "male"
+    },
+    "description": "Wyman is a chilled out, premium, ultra-natural voice captured on a world-class Neumann U87 and Manley Core analog signal chain. Characterized by his unhurried pacing, warm low-end, and effortless delivery, Wyman completely breaks away from the stiff, traditional \"AI announcer\" trope."
+  },
+  {
+    "id": "KYpkPJwl1dpLc9QpMwnO",
+    "name": "Wyman - The Storyteller, Audiobooks",
+    "category": "professional",
+    "labels": {
+      "accent": "american",
+      "use_case": "narrative_story",
+      "age": "middle-aged",
+      "language": "en",
+      "descriptive": "casual",
+      "gender": "male"
+    },
+    "description": "A deep, warm voice that brings stories to life with expressive narration and very natural dialogue. Perfect for audiobooks, fiction, mysteries, children's stories, and immersive storytelling."
   }
 ]

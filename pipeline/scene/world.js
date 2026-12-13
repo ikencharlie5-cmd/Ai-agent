@@ -154,7 +154,7 @@ const SETS = {
   park:    { ground: '#7cbf52', scatter: [['tree', 24, 9, 40], ['bench', 4, 7, 14], ['lamp', 6, 7, 16], ['flower', 30, 4, 18], ['bush', 12, 6, 22], ['grass', 80, 3, 22]], backdrop: [['tower', 16, 80, 150, 1, 1.5]] },
   city:    { ground: '#7b7f87', tex: 'tiles', road: true, scatter: [['building', 26, 13, 45], ['lamp', 8, 6, 14], ['car', 6, 7, 20]], backdrop: [['tower', 26, 55, 140, 1, 1.8], MTN(1, 8, 260, 330, 90, 140)] },
   night_city: { ground: '#4a4d55', tex: 'tiles', road: true, scatter: [['building', 28, 13, 45], ['lamp', 10, 6, 16], ['car', 5, 7, 20]], backdrop: [['tower', 30, 55, 140, 1, 1.8]] },
-  kitcity: { ground: '#86b86a', scatter: [], backdrop: [MTN(0, 12, 160, 240)] },
+  kitcity: { ground: '#86b86a', sink: 0.5, scatter: [], backdrop: [['tower', 40, 120, 220, 1, 2.2], MTN(1, 8, 260, 330, 90, 140)] },
   school:  { ground: '#8fbf62', scatter: [['building', 4, 16, 30], ['tree', 14, 9, 36], ['bench', 4, 7, 12], ['fence', 6, 11, 20], ['grass', 60, 3, 18]], backdrop: [MTN(0, 12, 160, 240)] },
   beach:   { ground: '#ead39a', tex: 'sand', water: true, scatter: [['rock', 10, 7, 30], ['tree', 6, 10, 26]], backdrop: [MTN(2, 9, 120, 200, 50, 90, [100, 260])] },
   mountains: { ground: '#7c9a5c', scatter: [['pine', 40, 8, 50], ['rock', 24, 6, 40], ['grass', 60, 3, 20]], backdrop: [MTN(1, 14, 70, 130, 50, 90), MTN(1, 10, 180, 280, 100, 160)] },
@@ -306,7 +306,7 @@ function buildScene(i) {
 
   const set = SETS[sc.set] || SETS.village;
   const snowy = (time === 'snow' || sc.snow) && !set.room;
-  scene.add(terrain(snowy ? '#eef2f7' : set.ground, r, set.room, snowy ? 'grass' : set.tex, set.road, set.water));
+  { const tg = terrain(snowy ? '#eef2f7' : set.ground, r, set.room, snowy ? 'grass' : set.tex, set.road, set.water); tg.position.y -= set.sink || 0; scene.add(tg); }   // sink: ground under a model-pack city sits below the street tiles
   if (set.road) {
     const road = new THREE.Mesh(new THREE.PlaneGeometry(7, 600, 2, 150), decal({ color: '#3a3d44', map: paint('road', 1) }, 2));
     road.rotation.x = -Math.PI / 2; road.position.set(-6, 0.04, 0); road.receiveShadow = true; scene.add(road);
