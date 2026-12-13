@@ -110,18 +110,21 @@ export function drawCharacter(g, L, p) {
   // everything is laid out for height 1 around the feet, then scaled
   g.translate(cx, feet);
   g.scale(s, s); g.translate(0, -p.bob - (p.sit ? -40 : 0)); g.rotate(p.tilt);
-  const turn = p.turn || 0, tx = turn * 10;
+  const turn = p.turn || 0, tx = turn * 10, prof = Math.min(1, Math.abs(turn) * 1.25);   // prof: 0 = facing us, 1 = side-on
+  const nearS = turn >= 0 ? 1 : -1;                     // side-on, the limbs on screen side nearS are nearer to us; the others go BEHIND the body
   const hipY = -95, shY = -205, headY = -285 + (p.headDy || 0), R = 74;
 
   // legs
-  const leg = (dx, a) => {
+  const leg = (dx, a, far) => {
     if (p.sit) { limb(g, dx, hipY + 4, dx + 46 * (turn >= 0 ? 1 : -1), hipY + 8, 30, L.pants); limb(g, dx + 46 * (turn >= 0 ? 1 : -1), hipY + 8, dx + 50 * (turn >= 0 ? 1 : -1), -10, 28, L.pants);
       shape(g, L.shoes, () => g.ellipse(dx + 56 * (turn >= 0 ? 1 : -1), -8, 22, 12, 0, 0, Math.PI * 2)); return; }
     const lift = dx < 0 ? (p.liftL || 0) : (p.liftR || 0), fx = dx + Math.sin(a) * 85, fy = hipY + Math.cos(a) * 85 - lift;
-    limb(g, dx, hipY, fx, fy - 6, 30, L.pants);
-    shape(g, L.shoes, () => g.ellipse(fx + turn * 8, fy, 23, 12, 0, 0, Math.PI * 2));
+    const dk = far ? 0.22 * prof : 0;
+    limb(g, dx, hipY, fx, fy - 6, 30, mix(L.pants, '#1b1b22', dk));
+    shape(g, mix(L.shoes, '#1b1b22', dk), () => g.ellipse(fx + turn * 8, fy, 23, 12, 0, 0, Math.PI * 2));
   };
-  leg(-22, p.legL); leg(22, p.legR);
+  const hip = 22 * (1 - 0.55 * prof);                   // hips narrow side-on; far leg first so the near one overlaps it
+  if (nearS > 0) { leg(-hip, p.legL, true); leg(hip, p.legR, false); } else { leg(hip, p.legR, true); leg(-hip, p.legL, false); }
 
   // long hair goes behind the body/head
 
@@ -133,7 +136,7 @@ export function drawCharacter(g, L, p) {
   // arms behind? (drawn after torso so hands read)
   const UA = 42, FA = 40;                                     // upper arm + forearm (a short cartoon arm with an elbow)
   const arm = (sx, a, hand) => {
-    const x0 = sx * 48, y0 = shY + 16;
+    const far = sx !== nearS && prof > 0.35, x0 = sx * 48 * (1 - 0.7 * prof), y0 = shY + 16;
     let hx, hy, ex, ey;
     if (hand) {                                               // reach for a point: 2-bone IK, elbow bends outward
       let dx = hand[0] - x0, dy = hand[1] - y0, d = Math.hypot(dx, dy) || 1; const m = Math.min(d, UA + FA - 1); dx *= m / d; dy *= m / d; d = m;
@@ -144,7 +147,7 @@ export function drawCharacter(g, L, p) {
       ex = x0 + sx * Math.sin(a) * UA; ey = y0 + Math.cos(a) * UA; hx = ex + sx * Math.sin(b) * FA; hy = ey + Math.cos(b) * FA;
     }
     const sword = L.sword && sx > 0; // sword: true → a cartoon sword in the right hand, pointing along the arm
-    return () => { const col = L.jacket || L.shirt;
+    const fn = () => { const col = mix(L.jacket || L.shirt, '#1b1b22', far ? 0.22 * prof : 0);
       g.lineCap = 'round'; g.lineJoin = 'round';
       const path = () => { g.beginPath(); g.moveTo(x0, y0); g.lineTo(ex, ey); g.lineTo(hx, hy); };
       path(); g.lineWidth = 22 + LW * 2; g.strokeStyle = INK; g.stroke(); path(); g.lineWidth = 22; g.strokeStyle = col; g.stroke();
@@ -155,10 +158,12 @@ export function drawCharacter(g, L, p) {
         g.strokeStyle = 'rgba(255,255,255,0.9)'; g.lineWidth = 3; g.beginPath(); g.moveTo(hx + ux * 14 + uy * 2, hy + uy * 14 - ux * 2); g.lineTo(hx + ux * 92 + uy * 2, hy + uy * 92 - ux * 2); g.stroke();
         limb(g, hx + ux * 8 - uy * 22, hy + uy * 8 + ux * 22, hx + ux * 8 + uy * 22, hy + uy * 8 - ux * 22, 10, '#b8923a'); }
       const ux = (hx - ex) / FA, uy = (hy - ey) / FA;            // mitten hand + thumb, along the forearm
-      shape(g, L.skin, () => g.ellipse(hx + ux * 6, hy + uy * 6, 15, 17, Math.atan2(uy, ux) - Math.PI / 2, 0, Math.PI * 2), 6);
+      shape(g, mix(L.skin, '#1b1b22', far ? 0.18 * prof : 0), () => g.ellipse(hx + ux * 6, hy + uy * 6, 15, 17, Math.atan2(uy, ux) - Math.PI / 2, 0, Math.PI * 2), 6);
     };
+    fn.far = far; return fn;
   };
   const armL = arm(-1, p.armL, p.handL), armR = arm(1, p.armR, p.handR);
+  for (const a of [armL, armR]) if (a.far) a();         // side-on: the far arm swings BEHIND the torso
 
   // torso
   shape(g, L.jacket || L.shirt, () => roundRect(g, -56, shY, 112, hipY - shY + 14, 30));
@@ -169,7 +174,7 @@ export function drawCharacter(g, L, p) {
     gloss(g, L.dress, skirt, -84, hipY - 14, 168, hem - hipY + 30, 6, 0.22);
     g.strokeStyle = mix(L.dress, '#1b1b22', 0.3); g.lineWidth = 3; for (const e of [-1, 0, 1]) { g.beginPath(); g.moveTo(e * 22, hipY + 4); g.lineTo(e * 40 + sw * 0.6, hem + 4); g.stroke(); }
   } else shape(g, L.pants, () => roundRect(g, -56, hipY - 8, 112, 26, 10), 5);
-  armL(); armR();
+  for (const a of [armL, armR]) if (!a.far) a();
 
   // head
   const hx = tx * 1.4, hy = headY, face = mix(L.skin, '#8e3fb0', 0.75 * (p.rage || 0));
