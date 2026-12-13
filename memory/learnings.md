@@ -64,3 +64,7 @@ Delete lines that later data proves wrong.
 - Every hit stalls at ~650 engaged / 1–1.4k views with 0 shares. Next lever: first 1s (stayed 48% → 70%) and a fact worth sending.
 - Charlie (2026-12-11): the art must look great — hair looked bad, arms glitched long, ears came off on pans. Fixed in cartoon2d.js
   (elbowed arms + correct hand coords, ears behind head, redrawn hair, sticky facing). Check with `node pipeline/charsheet.mjs`.
+- 037 crosswalk (2026-12-13, 3h19m): 613 engaged, avg 0:47 of 1:11 (66%), 34 likes (5.5% — best like rate yet), stayed 54.2% (up from 47.9% channel avg),
+  **0 shares even with the spoken 'send this to a femboy' line**. Same ~600 plateau after ~2.5h as 019/020/024/026 → the Shorts feed gives a fixed
+  first test batch; to break out we need a higher stayed-to-watch % (>60–70%), not a share prompt. Share line = no effect so far (1 video; recheck 038/039).
+

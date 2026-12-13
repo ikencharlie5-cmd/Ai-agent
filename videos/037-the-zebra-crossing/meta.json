@@ -1,16 +1,20 @@
 {
-  "status": "rendered",
+  "status": "posted",
   "created": "2026-12-13T03:13:16.868595+00:00",
   "youtube_id": "",
   "url": "",
-  "posted_at": "",
-  "title_posted": "",
+  "posted_at": "2026-12-13T09:00",
+  "title_posted": "Why Do Crosswalks Have Stripes?",
   "stats": {
     "views": 0,
-    "likes": 0,
+    "likes": 34,
     "comments": 0,
     "avg_view_pct": null,
-    "checked_at": ""
+    "checked_at": "2026-12-13T12:29 (3h19m in, from Charlie's screenshot)",
+    "engaged_views": 613,
+    "shares": 0,
+    "avg_view": "0:47/1:11",
+    "stayed_pct": 54.2
   },
   "notes": "Half-true legend: zebra crossings (real: UK 1951; high-contrast white bars on dark asphalt are the easiest thing to see, even in rain/headlights). Everyday object per the 28-day data. Charlie asked for a share line: 'Send this to a femboy who didn't know that.' + sticker, placed right before the loop line (first test of a share prompt \u2014 hits stalled at 0 shares). New props: crosswalk, roadster. Voice Mike Mills Natural v3, Wyman = driver."
 }
