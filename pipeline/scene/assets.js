@@ -416,6 +416,86 @@ export const PROPS = {
     if (v === 0) { m.sphere({ r: 0.08, seg: 12, rings: 6, scale: [1, 0.7, 1], pos: [0.43, 1.22, 0.14], color: '#e8b830' });
       m.cyl({ h: 0.04, r: 0.02, seg: 6, pos: [0.43, 1.17, 0.14], color: '#e8b830' }); }
   }),
+  crosswalk: (v = 0) => model('crosswalk' + v, (m) => {   // zebra stripes lying flat: 7 bars 0.5 wide x 3 long along z, spread across x -3..3 (lay it on a road that runs along z).
+    // v0 bright white, v1 only 3 bars painted (half done), v2 white + wet shine (rain)
+    const n = v === 1 ? 3 : 7;
+    for (let i = 0; i < n; i++) m.mat(v === 2 ? 'glass' : 'plastic').box({ size: [0.5, 0.02, 3], pos: [-3 + i, 0.075, 0], color: v === 2 ? '#ffffff' : '#f6f3ea' });
+  }),
+  roadster: (v = 0) => model('roadster' + v, (m) => {   // old open-top car ~3.2 long along x (front +x), driver seat local x -0.3 (sit actor y 0.2). v0 red, v1 blue, v2 cream, v3 green
+    const c = ['#d6453d', '#3d7dd6', '#efe2c0', '#4aa86a'][v % 4];
+    m.mat('metal').box({ size: [3.0, 0.55, 1.4], bevel: 0.2, pos: [0, 0.62, 0], color: c });
+    m.box({ size: [1.1, 0.3, 1.36], bevel: 0.12, pos: [0.85, 0.98, 0], color: c });
+    m.box({ size: [0.7, 0.35, 1.36], bevel: 0.12, pos: [-1.05, 0.95, 0], color: c });
+    m.mat('fabric').box({ size: [0.5, 0.55, 1.2], bevel: 0.08, pos: [-0.55, 1.05, 0], color: '#4a2e22' });
+    m.mat('metal').box({ size: [0.05, 0.05, 1.28], pos: [0.3, 1.42, 0], color: '#c8ccd4' });   // open windshield frame (no glass: it hid the driver)
+    for (const z of [-0.62, 0.62]) m.box({ size: [0.05, 0.36, 0.05], pos: [0.3, 1.24, z], color: '#c8ccd4' });
+    m.box({ size: [0.12, 0.2, 1.5], bevel: 0.05, pos: [1.52, 0.45, 0], color: '#c8ccd4' });
+    m.mat('rubber'); for (const [x, z] of [[-0.95, 0.7], [0.95, 0.7], [-0.95, -0.7], [0.95, -0.7]]) m.cyl({ h: 0.22, r: 0.34, seg: 14, bevel: 0.05, pos: [x, 0.34, z], rot: [90, 0, 0], color: '#222' });
+    m.mat('metal'); for (const [x, z] of [[-0.95, 0.82], [0.95, 0.82], [-0.95, -0.82], [0.95, -0.82]]) m.cyl({ h: 0.03, r: 0.16, seg: 10, pos: [x, 0.34, z], rot: [90, 0, 0], color: '#c8ccd4' });
+    m.cyl({ h: 0.06, r: 0.2, seg: 10, pos: [-0.05, 1.2, 0.3], rot: [0, 0, 70], color: '#2a2a2e' });
+    m.mat('neon'); m.mirror('z', (a) => a.sphere({ r: 0.13, seg: 10, rings: 6, pos: [1.5, 0.82, 0.48], color: '#fff6d0' }));
+  }),
+  cart: (v = 0) => model('cart' + v, (m) => {   // shopping cart ~1.1 tall, ~1 long along x, handle at -x, front +x.
+    // v0 modern wire cart, v1 the first one: a folding chair on wheels with two baskets (one on the seat, one underneath)
+    m.mat('metal');
+    if (v === 1) {
+      for (const [x, z] of [[-0.25, 0.25], [0.25, 0.25], [-0.25, -0.25], [0.25, -0.25]]) m.cyl({ h: 0.9, r: 0.025, seg: 6, pos: [x, 0.5, z], color: '#7a7e86' });
+      for (const z of [-0.25, 0.25]) m.cyl({ h: 0.75, r: 0.025, seg: 6, pos: [-0.3, 1.2, z], rot: [0, 0, 8], color: '#7a7e86' });
+      m.mat('wood').box({ size: [0.6, 0.06, 0.6], pos: [0, 0.92, 0], color: '#a8784a' });
+      m.box({ size: [0.06, 0.4, 0.58], pos: [-0.33, 1.35, 0], color: '#a8784a' });
+      for (const y of [0.98, 0.18]) { m.mat('wood').box({ size: [0.52, 0.28, 0.46], pos: [0.02, y + 0.14, 0], color: '#c8a060' });
+        m.box({ size: [0.44, 0.04, 0.38], pos: [0.02, y + 0.27, 0], color: '#8a6440' }); }
+      m.mat('rubber'); for (const [x, z] of [[-0.25, 0.25], [0.25, 0.25], [-0.25, -0.25], [0.25, -0.25]]) m.cyl({ h: 0.05, r: 0.06, seg: 10, pos: [x, 0.06, z], rot: [90, 0, 0], color: '#222' });
+      return;
+    }
+    for (let i = 0; i <= 5; i++) { const x = -0.45 + i * 0.18; m.box({ size: [0.02, 0.5, 0.02], pos: [x, 0.85, 0.3], color: '#b8bcc4' }); m.box({ size: [0.02, 0.5, 0.02], pos: [x, 0.85, -0.3], color: '#b8bcc4' }); }
+    for (let i = 0; i <= 4; i++) { const z = -0.3 + i * 0.15; m.box({ size: [0.02, 0.5, 0.02], pos: [0.45, 0.85, z], color: '#b8bcc4' }); m.box({ size: [0.02, 0.5, 0.02], pos: [-0.45, 0.85, z], color: '#b8bcc4' }); }
+    for (const y of [0.6, 1.1]) { m.box({ size: [0.92, 0.03, 0.03], pos: [0, y, 0.3], color: '#b8bcc4' }); m.box({ size: [0.92, 0.03, 0.03], pos: [0, y, -0.3], color: '#b8bcc4' });
+      m.box({ size: [0.03, 0.03, 0.62], pos: [0.45, y, 0], color: '#b8bcc4' }); m.box({ size: [0.03, 0.03, 0.62], pos: [-0.45, y, 0], color: '#b8bcc4' }); }
+    m.box({ size: [0.9, 0.03, 0.6], pos: [0, 0.6, 0], color: '#a8acb4' });
+    for (const z of [-0.28, 0.28]) { m.box({ size: [0.03, 0.55, 0.03], pos: [-0.4, 0.32, z], color: '#8a8e96' }); m.box({ size: [0.03, 0.55, 0.03], pos: [0.4, 0.32, z], color: '#8a8e96' }); }
+    m.box({ size: [0.8, 0.03, 0.56], pos: [0, 0.2, 0], color: '#8a8e96' });
+    m.box({ size: [0.04, 0.3, 0.04], pos: [-0.52, 1.2, 0.28], color: '#b8bcc4' }); m.box({ size: [0.04, 0.3, 0.04], pos: [-0.52, 1.2, -0.28], color: '#b8bcc4' });
+    m.mat('plastic').cyl({ h: 0.66, r: 0.04, seg: 8, pos: [-0.55, 1.33, 0], rot: [90, 0, 0], color: '#d6453d' });
+    m.mat('rubber'); for (const [x, z] of [[-0.4, 0.28], [0.4, 0.28], [-0.4, -0.28], [0.4, -0.28]]) m.cyl({ h: 0.05, r: 0.06, seg: 10, pos: [x, 0.06, z], rot: [90, 0, 0], color: '#222' });
+  }),
+  shelf: (v = 0) => model('shelf' + v, (m) => {   // grocery shelf 3 wide (x) x 2.2 tall, faces +z, 4 levels of colourful boxes/cans. v1 = empty (sold out)
+    m.mat('wood').box({ size: [3, 2.2, 0.08], pos: [0, 1.1, -0.3], color: '#c8a070' });
+    for (const x of [-1.5, 1.5]) m.box({ size: [0.08, 2.2, 0.66], pos: [x, 1.1, 0], color: '#a8784a' });
+    const cols = ['#d6453d', '#f0c23b', '#3d7dd6', '#4aa86a', '#e07a2a', '#efe2c0', '#b04ab0'];
+    for (let l = 0; l < 4; l++) { const y = 0.1 + l * 0.55; m.box({ size: [3, 0.06, 0.66], pos: [0, y, 0], color: '#a8784a' });
+      if (v === 1) continue;
+      for (let i = 0; i < 9; i++) { const c = cols[(i * 3 + l * 5) % cols.length], x = -1.3 + i * 0.32;
+        if ((i + l) % 3 === 0) m.mat('metal').cyl({ h: 0.34, r: 0.11, seg: 10, pos: [x, y + 0.2, 0.05], color: c });
+        else m.mat('plastic').box({ size: [0.26, 0.4, 0.3], bevel: 0.02, pos: [x, y + 0.23, 0.05], color: c }); } }
+  }),
+  exitsign: (v = 0) => model('exitsign' + v, (m) => {   // glowing exit sign 1.2 wide, faces +z, centre at y 0 (give it y ~3 over a door). v0 green, v1 red, v2 dark (off)
+    const c = ['#38e07a', '#ff3a3a', '#3a3d44'][v % 3];
+    m.mat('metal').box({ size: [1.3, 0.55, 0.14], bevel: 0.03, pos: [0, 0, -0.04], color: '#2a2a2e' });
+    m.mat(v === 2 ? 'plastic' : 'neon').box({ size: [1.18, 0.44, 0.04], pos: [0, 0, 0.04], color: c });
+    const W = v === 2 ? '#8a8e96' : '#ffffff';
+    m.mat('plastic').box({ size: [0.3, 0.34, 0.02], pos: [-0.36, 0, 0.07], color: W });
+    m.box({ size: [0.2, 0.3, 0.02], pos: [-0.36, -0.02, 0.08], color: c });
+    m.sphere({ r: 0.045, seg: 8, rings: 5, pos: [0.0, 0.12, 0.08], color: W });
+    m.box({ size: [0.05, 0.16, 0.02], pos: [0.0, 0.0, 0.08], rot: [0, 0, -15], color: W });
+    m.box({ size: [0.04, 0.13, 0.02], pos: [-0.04, -0.12, 0.08], rot: [0, 0, 30], color: W });
+    m.box({ size: [0.04, 0.13, 0.02], pos: [0.05, -0.12, 0.08], rot: [0, 0, -30], color: W });
+    m.box({ size: [0.04, 0.12, 0.02], pos: [-0.05, 0.03, 0.08], rot: [0, 0, 50], color: W });
+    m.box({ size: [0.04, 0.12, 0.02], pos: [0.05, 0.04, 0.08], rot: [0, 0, -60], color: W });
+    m.box({ size: [0.3, 0.05, 0.02], pos: [0.36, 0, 0.08], color: W });
+    m.cone({ h: 0.14, r: 0.08, seg: 3, pos: [0.54, 0, 0.08], rot: [0, 0, -90], color: W });
+  }),
+  curtain: (v = 0) => model('curtain' + v, (m) => {   // theatre stage: 10 wide, stage floor top y 1.0, red velvet curtains 6 tall behind it, faces +z. v1 = curtains open (dark stage behind)
+    m.mat('wood').box({ size: [10, 1.0, 3], pos: [0, 0.5, -1.5], color: '#6b4527' });
+    m.box({ size: [10.2, 0.12, 3.1], pos: [0, 1.0, -1.5], color: '#8a5a32' });
+    m.mat('fabric').box({ size: [10.6, 0.9, 0.3], bevel: 0.08, pos: [0, 6.3, -0.3], color: '#9a1e2a' });
+    const open = v === 1;
+    if (open) m.box({ size: [7, 5, 0.1], pos: [0, 3.5, -2.9], color: '#1a1416' });
+    for (let i = 0; i < 20; i++) { const x = -5 + i * 0.52 + 0.26;
+      if (open && Math.abs(x) < 3.4) continue;
+      m.mat('fabric').cyl({ h: 5.2, r: 0.3, seg: 8, pos: [x, 3.6, -0.5 - (i % 2) * 0.08], color: i % 2 ? '#b0262b' : '#9a1e2a' }); }
+    m.mat('metal').box({ size: [10.4, 0.15, 0.15], pos: [0, 1.06, 0.02], color: '#d9a640' });
+  }),
   hydrant: (v = 0) => model('hydrant' + v, (m) => {   // fire hydrant ~0.95 tall. v0 bright red, v1 dull grey iron, v2 grey buried in snow (only the cap pokes out),
     // v3 red + tall marker flag on a spring rod, half in a snow drift (you can spot it)
     const c = v === 0 || v === 3 ? '#d8262b' : '#6e7076', cap = v === 0 || v === 3 ? '#f2c230' : '#55575c';

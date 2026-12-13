@@ -1,0 +1,1399 @@
+{
+ "slug": "037-the-zebra-crossing",
+ "title": "Why Do Crosswalks Have Stripes?",
+ "hook": "THIS PAINT SAVED KIDS",
+ "description": "Crossing a big city street used to be a video game: cars flew past and nobody stopped. Ida, the crossing guard, painted big white stripes across the road one night. The city called it Ida's piano. Then came the storm.",
+ "moral": "White on black is the easiest thing to spot.",
+ "narrator": "Mike Mills - Natural",
+ "look": "cartoon",
+ "tags": [
+  "crosswalk",
+  "zebra crossing",
+  "history"
+ ],
+ "thumb": {
+  "scene": 1,
+  "shot": 0,
+  "text": "WHY STRIPES?"
+ },
+ "cast": {
+  "ida": {
+   "skin": "#f2c9a0",
+   "shirt": "#ffffff",
+   "jacket": "#f0a020",
+   "pants": "#2a2f3a",
+   "dress": "#2f5a8a",
+   "hairStyle": "bun",
+   "hair": "#9a9a9a",
+   "glasses": true,
+   "height": 1.05
+  },
+  "gus": {
+   "skin": "#e8b48a",
+   "shirt": "#ffffff",
+   "jacket": "#6b3a2a",
+   "pants": "#2a2a2e",
+   "hairStyle": "cap",
+   "capColor": "#2a2a2e",
+   "hair": "#3b2a1e",
+   "beard": "#5a3a22",
+   "height": 1.12
+  },
+  "p1": {
+   "skin": "#a86e4a",
+   "shirt": "#c8a060",
+   "pants": "#3a5a8a",
+   "hairStyle": "short",
+   "hair": "#1e1a16"
+  },
+  "p2": {
+   "skin": "#f2c9a0",
+   "shirt": "#e2558a",
+   "dress": "#6b4a8a",
+   "hairStyle": "long",
+   "hair": "#e0c070"
+  },
+  "k0": {
+   "skin": "#f2c9a0",
+   "shirt": "#e05fa8",
+   "pants": "#2f3b52",
+   "hairStyle": "long",
+   "hair": "#3b2a1e",
+   "height": 0.8
+  },
+  "k1": {
+   "skin": "#8d5a3b",
+   "shirt": "#4aa86a",
+   "pants": "#3a2a20",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16",
+   "height": 0.8
+  },
+  "k2": {
+   "skin": "#f0c8a0",
+   "shirt": "#3d7dd6",
+   "pants": "#2a2a2e",
+   "hairStyle": "short",
+   "hair": "#a8452a",
+   "height": 0.8
+  }
+ },
+ "scenes": [
+  {
+   "line": "This paint saved a whole street full of kids.",
+   "set": "city",
+   "time": "storm",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      -7.6,
+      -2.3
+     ],
+     "action": "shock",
+     "y": 0.4,
+     "yaw": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "extreme",
+     "target": "gus",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -2
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    }
+   ],
+   "fx": [
+    "boom"
+   ]
+  },
+  {
+   "line": "And it's why every crosswalk has stripes.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "aerial",
+     "at": [
+      -6,
+      0
+     ],
+     "move": "push",
+     "zoom": 0.9,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -16
+     ],
+     "variant": 1,
+     "rot": -1.5708,
+     "to": [
+      -7.6,
+      14
+     ]
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -4.4,
+      12
+     ],
+     "variant": 3,
+     "rot": 1.5708,
+     "to": [
+      -4.4,
+      -16
+     ]
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -30
+     ],
+     "variant": 2,
+     "rot": -1.5708,
+     "to": [
+      -7.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Back then, crossing a big city street was basically a video game.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "p1",
+     "pos": [
+      -2.4,
+      0.4
+     ],
+     "action": "run",
+     "to": [
+      -9.6,
+      0.4
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -6,
+      0
+     ],
+     "move": "pan",
+     "lookY": 0.9,
+     "zoom": 1.1,
+     "angle": 35
+    }
+   ],
+   "props": [
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -16
+     ],
+     "variant": 1,
+     "rot": -1.5708,
+     "to": [
+      -7.6,
+      14
+     ]
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -4.4,
+      12
+     ],
+     "variant": 3,
+     "rot": 1.5708,
+     "to": [
+      -4.4,
+      -16
+     ]
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -30
+     ],
+     "variant": 2,
+     "rot": -1.5708,
+     "to": [
+      -7.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Cars flew past. Nobody stopped. Nobody even slowed down.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "p1",
+     "pos": [
+      -2.4,
+      0.6
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -6,
+      0
+     ],
+     "move": "whip",
+     "lookY": 0.8,
+     "zoom": 0.9,
+     "angle": 300
+    },
+    {
+     "shot": "close",
+     "target": "p1",
+     "move": "crash",
+     "angle": 60
+    }
+   ],
+   "props": [
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -16
+     ],
+     "variant": 1,
+     "rot": -1.5708,
+     "to": [
+      -7.6,
+      14
+     ]
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -4.4,
+      12
+     ],
+     "variant": 3,
+     "rot": 1.5708,
+     "to": [
+      -4.4,
+      -16
+     ]
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -30
+     ],
+     "variant": 2,
+     "rot": -1.5708,
+     "to": [
+      -7.6,
+      0
+     ]
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ],
+   "punch": [
+    "flew"
+   ]
+  },
+  {
+   "line": "Ida was the crossing guard, and she was done.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ida",
+     "pos": [
+      -2.4,
+      1.6
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ida",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "target": "ida",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -16
+     ],
+     "variant": 1,
+     "rot": -1.5708,
+     "to": [
+      -7.6,
+      14
+     ]
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -4.4,
+      12
+     ],
+     "variant": 3,
+     "rot": 1.5708,
+     "to": [
+      -4.4,
+      -16
+     ]
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -30
+     ],
+     "variant": 2,
+     "rot": -1.5708,
+     "to": [
+      -7.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "line": "So one night, she grabbed a bucket of white paint.",
+   "set": "city",
+   "time": "night",
+   "actors": [
+    {
+     "id": "ida",
+     "pos": [
+      -5.4,
+      1.6
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ida",
+     "move": "push",
+     "zoom": 1.1
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "bucket",
+     "pos": [
+      -4.6,
+      1.4
+     ]
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "And painted big fat stripes right across the road.",
+   "set": "city",
+   "time": "night",
+   "actors": [
+    {
+     "id": "ida",
+     "pos": [
+      -3.0,
+      1.9
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "top",
+     "at": [
+      -6,
+      0
+     ],
+     "move": "push",
+     "zoom": 1.2
+    },
+    {
+     "shot": "close",
+     "target": "ida",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "bucket",
+     "pos": [
+      -3.6,
+      1.6
+     ]
+    }
+   ],
+   "punch": [
+    "stripes"
+   ]
+  },
+  {
+   "line": "The next morning, a driver stopped and leaned out his window.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      -7.6,
+      -2.9
+     ],
+     "action": "idle",
+     "y": 0.4,
+     "yaw": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      -7.6,
+      -2.6
+     ],
+     "move": "push",
+     "lookY": 1.0,
+     "zoom": 1.0,
+     "angle": 40
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -2.6
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "It's a road, lady. Not a piano.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      -7.6,
+      -2.9
+     ],
+     "action": "talk",
+     "y": 0.4,
+     "yaw": 0
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "gus",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -2.6
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    }
+   ],
+   "voice": "Wyman",
+   "speaker": "gus"
+  },
+  {
+   "line": "The whole city started calling it Ida's piano.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "p1",
+     "pos": [
+      -10.4,
+      1.2
+     ],
+     "action": "happy",
+     "face": "ida"
+    },
+    {
+     "id": "ida",
+     "pos": [
+      -6,
+      2.6
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      -1.8,
+      1.4
+     ],
+     "action": "cheer",
+     "face": "ida"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -6,
+      1.6
+     ],
+     "move": "pan",
+     "lookY": 1.1,
+     "zoom": 1.5,
+     "angle": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "city",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ida",
+     "pos": [
+      -2.4,
+      1.6
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "ida",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "One night, the worst storm of the year rolled in.",
+   "set": "city",
+   "time": "storm",
+   "actors": [],
+   "camera": {
+    "shot": "establishing",
+    "at": [
+     -6,
+     0
+    ],
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "The streetlights went out. You couldn't see a thing.",
+   "set": "city",
+   "time": "storm",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -6,
+      0
+     ],
+     "move": "push",
+     "lookY": 1.0,
+     "zoom": 1.3,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    }
+   ],
+   "fx": [
+    "mono"
+   ]
+  },
+  {
+   "line": "And a whole class of kids stepped onto the road.",
+   "set": "city",
+   "time": "storm",
+   "actors": [
+    {
+     "id": "k0",
+     "pos": [
+      -2.6,
+      0.0
+     ],
+     "action": "walk",
+     "to": [
+      -8.6,
+      0.0
+     ]
+    },
+    {
+     "id": "k1",
+     "pos": [
+      -3.7,
+      0.5
+     ],
+     "action": "walk",
+     "to": [
+      -8.9,
+      0.5
+     ]
+    },
+    {
+     "id": "k2",
+     "pos": [
+      -4.800000000000001,
+      0.0
+     ],
+     "action": "walk",
+     "to": [
+      -9.2,
+      0.0
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -5.5,
+      0.3
+     ],
+     "move": "pan",
+     "lookY": 0.9,
+     "zoom": 1.0,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "Right as a car came flying around the corner.",
+   "set": "city",
+   "time": "storm",
+   "actors": [
+    {
+     "id": "k0",
+     "pos": [
+      -2.6,
+      0.0
+     ],
+     "action": "walk",
+     "to": [
+      -8.6,
+      0.0
+     ]
+    },
+    {
+     "id": "k1",
+     "pos": [
+      -3.7,
+      0.5
+     ],
+     "action": "walk",
+     "to": [
+      -8.9,
+      0.5
+     ]
+    },
+    {
+     "id": "k2",
+     "pos": [
+      -4.800000000000001,
+      0.0
+     ],
+     "action": "walk",
+     "to": [
+      -9.2,
+      0.0
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -7.6,
+      -4
+     ],
+     "move": "crash",
+     "lookY": 0.9,
+     "zoom": 1.5,
+     "angle": 10
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -26
+     ],
+     "variant": 0,
+     "rot": -1.5708,
+     "to": [
+      -7.6,
+      -5
+     ]
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ],
+   "punch": [
+    "flying"
+   ]
+  },
+  {
+   "line": "The driver couldn't see the kids. But he saw the stripes.",
+   "set": "city",
+   "time": "storm",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      -7.6,
+      -4.3
+     ],
+     "action": "shock",
+     "y": 0.4,
+     "yaw": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "gus",
+     "move": "crash"
+    },
+    {
+     "shot": "wide",
+     "at": [
+      -6.8,
+      -2
+     ],
+     "move": "push",
+     "lookY": 0.5,
+     "zoom": 1.0,
+     "angle": 250
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -4
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "Bright white bars, glowing in his headlights.",
+   "set": "city",
+   "time": "storm",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      -6.5,
+      -1.2
+     ],
+     "move": "push",
+     "lookY": 0.3,
+     "zoom": 1.2,
+     "angle": 240
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -4.5
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    }
+   ],
+   "punch": [
+    "glowing"
+   ]
+  },
+  {
+   "line": "He slammed the brakes. And stopped an inch from the kids.",
+   "set": "city",
+   "time": "storm",
+   "actors": [
+    {
+     "id": "k0",
+     "pos": [
+      -2.6,
+      0.0
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "k1",
+     "pos": [
+      -3.7,
+      0.5
+     ],
+     "action": "shock"
+    },
+    {
+     "id": "k2",
+     "pos": [
+      -4.800000000000001,
+      0.0
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -6.5,
+      -1
+     ],
+     "move": "shake",
+     "lookY": 0.8,
+     "zoom": 1.2,
+     "angle": 330
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -9
+     ],
+     "variant": 0,
+     "rot": -1.5708,
+     "to": [
+      -7.6,
+      -2.4
+     ]
+    }
+   ],
+   "fx": [
+    "boom",
+    "flash"
+   ],
+   "punch": [
+    "slammed"
+   ],
+   "text": "NO WAY"
+  },
+  {
+   "line": "Here's why it works. White on black is the easiest thing for your eyes to catch.",
+   "set": "city",
+   "time": "day",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "top",
+     "at": [
+      -6,
+      0
+     ],
+     "move": "push",
+     "zoom": 1.2
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    }
+   ]
+  },
+  {
+   "line": "Today, almost every crosswalk on Earth has them.",
+   "set": "city",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     -6,
+     0
+    ],
+    "move": "orbit",
+    "zoom": 0.8
+   },
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -16
+     ],
+     "variant": 1,
+     "rot": -1.5708,
+     "to": [
+      -7.6,
+      14
+     ]
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -4.4,
+      12
+     ],
+     "variant": 3,
+     "rot": 1.5708,
+     "to": [
+      -4.4,
+      -16
+     ]
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -30
+     ],
+     "variant": 2,
+     "rot": -1.5708,
+     "to": [
+      -7.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "line": "And the driver? Same guy who called it a piano.",
+   "set": "city",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      -7.6,
+      -2.9
+     ],
+     "action": "smile",
+     "y": 0.4,
+     "yaw": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "gus",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -2.6
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    }
+   ],
+   "text": "HE DID NOT"
+  },
+  {
+   "line": "Now he stops at every single one.",
+   "set": "city",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "gus",
+     "pos": [
+      -7.6,
+      -2.9
+     ],
+     "action": "wave",
+     "y": 0.4,
+     "yaw": 0
+    },
+    {
+     "id": "k0",
+     "pos": [
+      -2.6,
+      0.2
+     ],
+     "action": "walk",
+     "to": [
+      -8.6,
+      0.2
+     ]
+    },
+    {
+     "id": "k1",
+     "pos": [
+      -3.7,
+      0.7
+     ],
+     "action": "walk",
+     "to": [
+      -8.9,
+      0.7
+     ]
+    },
+    {
+     "id": "k2",
+     "pos": [
+      -4.800000000000001,
+      0.2
+     ],
+     "action": "walk",
+     "to": [
+      -9.2,
+      0.2
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -6.8,
+      -1
+     ],
+     "move": "push",
+     "lookY": 0.9,
+     "zoom": 1.2,
+     "angle": 30
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -2.6
+     ],
+     "variant": 0,
+     "rot": -1.5708
+    }
+   ]
+  },
+  {
+   "line": "Send this to a femboy who didn't know that.",
+   "set": "city",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "ida",
+     "pos": [
+      -2.4,
+      1.6
+     ],
+     "action": "cheer"
+    },
+    {
+     "id": "p2",
+     "pos": [
+      -1.2,
+      0.6
+     ],
+     "action": "happy"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "ida",
+     "move": "push",
+     "zoom": 1.1
+    }
+   ],
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    }
+   ],
+   "text": "SEND TO A FEMBOY",
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "All because this paint saved a whole street full of kids.",
+   "set": "city",
+   "time": "sunset",
+   "actors": [],
+   "camera": {
+    "shot": "drone",
+    "at": [
+     -6,
+     0
+    ],
+    "move": "pull",
+    "zoom": 1.0
+   },
+   "props": [
+    {
+     "type": "crosswalk",
+     "pos": [
+      -6,
+      0
+     ],
+     "variant": 0
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -16
+     ],
+     "variant": 1,
+     "rot": -1.5708,
+     "to": [
+      -7.6,
+      14
+     ]
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -4.4,
+      12
+     ],
+     "variant": 3,
+     "rot": 1.5708,
+     "to": [
+      -4.4,
+      -16
+     ]
+    },
+    {
+     "type": "roadster",
+     "pos": [
+      -7.6,
+      -30
+     ],
+     "variant": 2,
+     "rot": -1.5708,
+     "to": [
+      -7.6,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

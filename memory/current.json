@@ -1,5 +1,6 @@
 {
-  "step": "idle",
-  "msg": "034 traffic light, 035 rear-view mirror, 036 bike bell rendered with fixed character art",
-  "time": "2026-12-11T08:22:32.009Z"
+  "step": "voice",
+  "video": "037-the-zebra-crossing",
+  "msg": "voice: Mike Mills + Wyman",
+  "time": "2026-12-13T03:14:50.868Z"
 }
