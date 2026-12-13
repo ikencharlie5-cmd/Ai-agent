@@ -65,6 +65,9 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [x] 034 Why Are Traffic Lights Red, Yellow and Green? Lena hangs the railway's red/green lanterns at the crossroads; the chief calls it a Christmas tree; the fog night with the fire wagon.
 - [x] 035 Why Do Cars Have Rear-View Mirrors? Rudy races alone with a mirror on a stick ('mirror boy'); sees the pileup behind and swerves through.
 - [x] 036 Why Do Bikes Have Bells? Milo bolts the bakery door bell on his bike ('Ding Ding'); the runaway melon cart and the crowd that parts.
-- [ ] Why Do Zebra Crossings Have Stripes? (everyday) A crossing guard paints white stripes; drivers mock the 'piano road'; the rainy dusk when a driver sees them in time.
-- [ ] Why Do Shopping Carts Exist? A grocer bolts wheels to two baskets on a folding chair; shoppers mock it; the day the store sells out in an hour.
-- [ ] Why Are Exit Signs Green (or red)? A theatre usher paints the door; laughed at; the smoky night everyone finds the door.
+- [x] Why Do Zebra Crossings Have Stripes? (everyday) A crossing guard paints white stripes; drivers mock the 'piano road'; the rainy dusk when a driver sees them in time.
+- [x] Why Do Shopping Carts Exist? A grocer bolts wheels to two baskets on a folding chair; shoppers mock it; the day the store sells out in an hour.
+- [x] Why Are Exit Signs Green (or red)? A theatre usher paints the door; laughed at; the smoky night everyone finds the door.
+- [ ] Why Are Pencil Erasers Pink? (everyday) A schoolteacher dyes rubber pink so kids stop chewing the grey ones; the class mocks it; exam day.
+- [ ] Why Do Elevators Have Mirrors? (everyday) A hotel owner hangs a mirror so guests stop complaining the lift is slow; it works because they look at themselves.
+- [ ] Why Do Fire Trucks Have Ladders on Top? (everyday) A firefighter straps a ladder to the wagon roof; the chief says it'll fall off; the tower fire.

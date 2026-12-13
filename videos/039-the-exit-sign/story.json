@@ -1,0 +1,4815 @@
+{
+ "slug": "039-the-exit-sign",
+ "title": "Why Do Exit Signs Glow Green?",
+ "hook": "THIS SIGN SAVED 500",
+ "description": "Theater exits used to have little red lamps over the doors. Nell, an usher, noticed they vanished under the red stage lights, so she swapped the glass for green. The crew called it the pickle light. Then came opening night.",
+ "moral": "Your eyes catch green fastest, and nothing in a fire is green.",
+ "narrator": "Mike Mills - Natural",
+ "look": "cartoon",
+ "tags": [
+  "exit sign",
+  "fire safety",
+  "history"
+ ],
+ "thumb": {
+  "scene": 1,
+  "shot": 0,
+  "text": "WHY GREEN?"
+ },
+ "cast": {
+  "nell": {
+   "skin": "#f2c9a0",
+   "shirt": "#ffffff",
+   "jacket": "#b0262b",
+   "pants": "#2a2a2e",
+   "dress": "#2a2a2e",
+   "hairStyle": "bun",
+   "hair": "#3b2a1e",
+   "tie": "#d9a640"
+  },
+  "max": {
+   "skin": "#e8b48a",
+   "shirt": "#ffffff",
+   "jacket": "#4a2a6a",
+   "pants": "#2a2a2e",
+   "hairStyle": "bald",
+   "hair": "#5a3a22",
+   "beard": "#5a3a22",
+   "height": 1.15
+  },
+  "c1": {
+   "skin": "#a86e4a",
+   "shirt": "#c8a060",
+   "pants": "#3a5a8a",
+   "hairStyle": "cap",
+   "capColor": "#7a4a2a",
+   "hair": "#1e1a16"
+  },
+  "c2": {
+   "skin": "#f0c8a0",
+   "shirt": "#4aa86a",
+   "pants": "#3a2a20",
+   "hairStyle": "short",
+   "hair": "#a8452a"
+  },
+  "a0": {
+   "skin": "#f2c9a0",
+   "shirt": "#e2558a",
+   "dress": "#6b4a8a",
+   "hairStyle": "long",
+   "hair": "#e0c070"
+  },
+  "a1": {
+   "skin": "#8d5a3b",
+   "shirt": "#f0a020",
+   "dress": "#a8452a",
+   "hairStyle": "bun",
+   "hair": "#1e1a16",
+   "tie": "#e2455a"
+  },
+  "a2": {
+   "skin": "#c98e62",
+   "shirt": "#ffffff",
+   "jacket": "#2f5a8a",
+   "pants": "#2a2f3a",
+   "hairStyle": "spiky",
+   "hair": "#1e1a16"
+  },
+  "a3": {
+   "skin": "#f2c9a0",
+   "shirt": "#e0a020",
+   "pants": "#2f3b52",
+   "hairStyle": "bald",
+   "hair": "#9a9a9a",
+   "beard": "#9a9a9a",
+   "glasses": true
+  },
+  "a4": {
+   "skin": "#f2c9a0",
+   "shirt": "#3d7dd6",
+   "dress": "#2f3b52",
+   "hairStyle": "long",
+   "hair": "#3b2a1e"
+  },
+  "a5": {
+   "skin": "#f2c9a0",
+   "shirt": "#e05fa8",
+   "pants": "#2f3b52",
+   "hairStyle": "long",
+   "hair": "#a8452a",
+   "height": 0.85
+  }
+ },
+ "scenes": [
+  {
+   "line": "This green sign saved a whole theater full of people.",
+   "set": "room",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "max",
+     "pos": [
+      0,
+      1.4
+     ],
+     "action": "shock"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "extreme",
+     "target": "max",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      1.8,
+      -3.4
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      -2.2,
+      -3.6
+     ],
+     "y": 1.0,
+     "scale": 0.8
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0,
+      -3.4
+     ],
+     "y": 3,
+     "variant": 1,
+     "bob": true
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -3,
+      -2
+     ],
+     "y": 4,
+     "variant": 1,
+     "bob": true
+    }
+   ],
+   "fx": [
+    "boom"
+   ]
+  },
+  {
+   "line": "And it's why exit signs glow green.",
+   "set": "room",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      -6.45,
+      2.0
+     ],
+     "move": "push",
+     "lookY": 3.05,
+     "zoom": 0.85,
+     "angle": 90
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ]
+  },
+  {
+   "line": "Back then, theater exits had little red lamps over the door.",
+   "set": "room",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      -6.45,
+      2.0
+     ],
+     "move": "push",
+     "lookY": 3.05,
+     "zoom": 0.9,
+     "angle": 70
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 1
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ]
+  },
+  {
+   "line": "Red meant exit. Everybody knew that.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "a0",
+     "pos": [
+      -3.6,
+      0.95
+     ],
+     "action": "happy",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a1",
+     "pos": [
+      0,
+      0.95
+     ],
+     "action": "happy",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a2",
+     "pos": [
+      3.6,
+      0.95
+     ],
+     "action": "happy",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a3",
+     "pos": [
+      -1.8,
+      2.5500000000000003
+     ],
+     "action": "happy",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a4",
+     "pos": [
+      1.8,
+      2.5500000000000003
+     ],
+     "action": "happy",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a5",
+     "pos": [
+      0,
+      4.1499999999999995
+     ],
+     "action": "happy",
+     "yaw": 3.1416
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      1.5
+     ],
+     "move": "pan",
+     "lookY": 1.3,
+     "zoom": 0.75,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 1
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ]
+  },
+  {
+   "line": "Nell was an usher, and something about it bugged her.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      -4.6,
+      2.6
+     ],
+     "action": "think",
+     "yaw": -1.2
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "nell",
+     "move": "push",
+     "angle": 60
+    },
+    {
+     "shot": "close",
+     "target": "nell",
+     "move": "crash",
+     "angle": 60
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 1
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ]
+  },
+  {
+   "line": "The whole stage was lit with red lights.",
+   "set": "room",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -2.8
+     ],
+     "move": "push",
+     "lookY": 2.8,
+     "zoom": 0.8,
+     "angle": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 1
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 1
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ],
+   "fx": [
+    "red"
+   ]
+  },
+  {
+   "line": "So during the show, the red exit lamp just vanished.",
+   "set": "room",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      -6.45,
+      2.0
+     ],
+     "move": "pull",
+     "lookY": 3.05,
+     "zoom": 1.1,
+     "angle": 60
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 1
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 1
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ],
+   "fx": [
+    "red"
+   ],
+   "punch": [
+    "vanished"
+   ]
+  },
+  {
+   "line": "So Nell swapped the red glass for green.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      -5.4,
+      3.2
+     ],
+     "action": "happy",
+     "yaw": -1.0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      -6.0,
+      2.6
+     ],
+     "move": "push",
+     "lookY": 2.2,
+     "zoom": 1.35,
+     "angle": 60
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ],
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "The owner was furious.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "max",
+     "pos": [
+      -4.4,
+      2.2
+     ],
+     "action": "angry"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "max",
+     "move": "crash",
+     "angle": 40
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ]
+  },
+  {
+   "line": "Green is for frogs, Nell. Exits are red.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "max",
+     "pos": [
+      0,
+      1.4
+     ],
+     "action": "talk"
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "target": "max",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ],
+   "voice": "Wyman",
+   "speaker": "max"
+  },
+  {
+   "line": "The whole crew started calling it the pickle light.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "c1",
+     "pos": [
+      -3.6,
+      1.2
+     ],
+     "action": "happy",
+     "face": "nell"
+    },
+    {
+     "id": "nell",
+     "pos": [
+      -1.2,
+      1.4
+     ],
+     "action": "sad"
+    },
+    {
+     "id": "c2",
+     "pos": [
+      1.4,
+      1.2
+     ],
+     "action": "cheer",
+     "face": "nell"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -1.2,
+      1.3
+     ],
+     "move": "pan",
+     "lookY": 1.2,
+     "zoom": 1.0,
+     "angle": 10
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ],
+   "text": "PICKLE LIGHT"
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      1.4
+     ],
+     "action": "think"
+    }
+   ],
+   "camera": {
+    "shot": "extreme",
+    "target": "nell",
+    "move": "push"
+   },
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ],
+   "fx": [
+    "zoom"
+   ]
+  },
+  {
+   "line": "Opening night. Five hundred people. Packed.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "a0",
+     "pos": [
+      -3.6,
+      0.95
+     ],
+     "action": "happy",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a1",
+     "pos": [
+      0,
+      0.95
+     ],
+     "action": "happy",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a2",
+     "pos": [
+      3.6,
+      0.95
+     ],
+     "action": "happy",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a3",
+     "pos": [
+      -1.8,
+      2.5500000000000003
+     ],
+     "action": "happy",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a4",
+     "pos": [
+      1.8,
+      2.5500000000000003
+     ],
+     "action": "happy",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a5",
+     "pos": [
+      0,
+      4.1499999999999995
+     ],
+     "action": "happy",
+     "yaw": 3.1416
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      1.6
+     ],
+     "move": "push",
+     "lookY": 1.2,
+     "zoom": 0.85,
+     "angle": 20
+    },
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      1.6
+     ],
+     "move": "whip",
+     "lookY": 1.2,
+     "zoom": 0.75,
+     "angle": 330
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 1
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ]
+  },
+  {
+   "line": "And then a spotlight set the curtain on fire.",
+   "set": "room",
+   "time": "night",
+   "actors": [
+    {
+     "id": "a0",
+     "pos": [
+      -3.6,
+      0.95
+     ],
+     "action": "shock",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a1",
+     "pos": [
+      0,
+      0.95
+     ],
+     "action": "shock",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a2",
+     "pos": [
+      3.6,
+      0.95
+     ],
+     "action": "shock",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a3",
+     "pos": [
+      -1.8,
+      2.5500000000000003
+     ],
+     "action": "shock",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a4",
+     "pos": [
+      1.8,
+      2.5500000000000003
+     ],
+     "action": "shock",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a5",
+     "pos": [
+      0,
+      4.1499999999999995
+     ],
+     "action": "shock",
+     "yaw": 3.1416
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -2.8
+     ],
+     "move": "crash",
+     "lookY": 2.6,
+     "zoom": 0.85,
+     "angle": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 1
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      1.8,
+      -3.4
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      -2.2,
+      -3.6
+     ],
+     "y": 1.0,
+     "scale": 0.8
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0,
+      -3.4
+     ],
+     "y": 3,
+     "variant": 1,
+     "bob": true
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -3,
+      -2
+     ],
+     "y": 4,
+     "variant": 1,
+     "bob": true
+    }
+   ],
+   "fx": [
+    "boom",
+    "flash",
+    "red"
+   ],
+   "punch": [
+    "fire"
+   ],
+   "text": "BRO WHAT"
+  },
+  {
+   "line": "Smoke filled the room. Red flames everywhere.",
+   "set": "room",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "a0",
+     "pos": [
+      -3.6,
+      0.95
+     ],
+     "action": "shock",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a1",
+     "pos": [
+      0,
+      0.95
+     ],
+     "action": "shock",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a2",
+     "pos": [
+      3.6,
+      0.95
+     ],
+     "action": "shock",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a3",
+     "pos": [
+      -1.8,
+      2.5500000000000003
+     ],
+     "action": "shock",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a4",
+     "pos": [
+      1.8,
+      2.5500000000000003
+     ],
+     "action": "shock",
+     "yaw": 3.1416
+    },
+    {
+     "id": "a5",
+     "pos": [
+      0,
+      4.1499999999999995
+     ],
+     "action": "shock",
+     "yaw": 3.1416
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "shake",
+     "lookY": 1.6,
+     "zoom": 0.9,
+     "angle": 20
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 1
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      1.8,
+      -3.4
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      -2.2,
+      -3.6
+     ],
+     "y": 1.0,
+     "scale": 0.8
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0,
+      -3.4
+     ],
+     "y": 3,
+     "variant": 1,
+     "bob": true
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -3,
+      -2
+     ],
+     "y": 4,
+     "variant": 1,
+     "bob": true
+    }
+   ],
+   "fx": [
+    "red",
+    "shake"
+   ]
+  },
+  {
+   "line": "You couldn't see the walls. You couldn't see the doors.",
+   "set": "room",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "a1",
+     "pos": [
+      0,
+      1.2
+     ],
+     "action": "cry"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "a1",
+     "move": "crash"
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 1
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      1.8,
+      -3.4
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      -2.2,
+      -3.6
+     ],
+     "y": 1.0,
+     "scale": 0.8
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0,
+      -3.4
+     ],
+     "y": 3,
+     "variant": 1,
+     "bob": true
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -3,
+      -2
+     ],
+     "y": 4,
+     "variant": 1,
+     "bob": true
+    }
+   ]
+  },
+  {
+   "line": "Except one thing. A green glow, right over the door.",
+   "set": "room",
+   "time": "fog",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      -6.45,
+      2.0
+     ],
+     "move": "push",
+     "lookY": 3.05,
+     "zoom": 1.2,
+     "angle": 80
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 1
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      1.8,
+      -3.4
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      -2.2,
+      -3.6
+     ],
+     "y": 1.0,
+     "scale": 0.8
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0,
+      -3.4
+     ],
+     "y": 3,
+     "variant": 1,
+     "bob": true
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -3,
+      -2
+     ],
+     "y": 4,
+     "variant": 1,
+     "bob": true
+    }
+   ],
+   "punch": [
+    "green"
+   ]
+  },
+  {
+   "line": "Everyone ran straight for it. Every single person got out.",
+   "set": "room",
+   "time": "fog",
+   "actors": [
+    {
+     "id": "a0",
+     "pos": [
+      -3.6,
+      0.9
+     ],
+     "action": "run",
+     "to": [
+      -5.55,
+      1.1
+     ]
+    },
+    {
+     "id": "a1",
+     "pos": [
+      0,
+      0.9
+     ],
+     "action": "run",
+     "to": [
+      -5.25,
+      1.7000000000000002
+     ]
+    },
+    {
+     "id": "a2",
+     "pos": [
+      3.6,
+      0.9
+     ],
+     "action": "run",
+     "to": [
+      -4.95,
+      2.3
+     ]
+    },
+    {
+     "id": "a3",
+     "pos": [
+      -1.8,
+      2.5
+     ],
+     "action": "run",
+     "to": [
+      -5.55,
+      1.1
+     ]
+    },
+    {
+     "id": "a4",
+     "pos": [
+      1.8,
+      2.5
+     ],
+     "action": "run",
+     "to": [
+      -5.25,
+      1.7000000000000002
+     ]
+    },
+    {
+     "id": "a5",
+     "pos": [
+      0,
+      4.1
+     ],
+     "action": "run",
+     "to": [
+      -4.95,
+      2.3
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -4,
+      2
+     ],
+     "move": "pan",
+     "lookY": 1.2,
+     "zoom": 0.6,
+     "angle": 40
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 1
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      1.8,
+      -3.4
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      -2.2,
+      -3.6
+     ],
+     "y": 1.0,
+     "scale": 0.8
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0,
+      -3.4
+     ],
+     "y": 3,
+     "variant": 1,
+     "bob": true
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -3,
+      -2
+     ],
+     "y": 4,
+     "variant": 1,
+     "bob": true
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "line": "Here's why it works. Your eyes notice green faster than any other color.",
+   "set": "room",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      -6.45,
+      2.0
+     ],
+     "move": "push",
+     "lookY": 3.05,
+     "zoom": 0.75,
+     "angle": 75
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ]
+  },
+  {
+   "line": "And nothing in a fire is ever green.",
+   "set": "room",
+   "time": "night",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      -2.8
+     ],
+     "move": "push",
+     "lookY": 2.6,
+     "zoom": 0.85,
+     "angle": 10
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 1
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      1.8,
+      -3.4
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      -2.2,
+      -3.6
+     ],
+     "y": 1.0,
+     "scale": 0.8
+    }
+   ],
+   "fx": [
+    "red"
+   ]
+  },
+  {
+   "line": "Today, exit signs in most of the world glow green.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      -6.45,
+      2.0
+     ],
+     "move": "pull",
+     "lookY": 3.05,
+     "zoom": 0.8,
+     "angle": 70
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ]
+  },
+  {
+   "line": "And the owner? He hung green lights over every door he owned.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "max",
+     "pos": [
+      -4.8,
+      2.6
+     ],
+     "action": "smile",
+     "yaw": -1.0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "max",
+     "move": "push",
+     "angle": 60
+    },
+    {
+     "shot": "close",
+     "target": "max",
+     "move": "crash",
+     "angle": 60
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ]
+  },
+  {
+   "line": "Send this to a femboy who didn't know that.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "nell",
+     "pos": [
+      0,
+      1.4
+     ],
+     "action": "cheer"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "nell",
+     "move": "push",
+     "zoom": 1.1
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    }
+   ],
+   "text": "SEND TO A FEMBOY",
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "line": "All because this green sign saved a whole theater full of people.",
+   "set": "room",
+   "time": "fog",
+   "actors": [],
+   "camera": [
+    {
+     "shot": "medium",
+     "at": [
+      -6.45,
+      2.0
+     ],
+     "move": "pull",
+     "lookY": 3.05,
+     "zoom": 0.6,
+     "angle": 90
+    }
+   ],
+   "props": [
+    {
+     "type": "curtain",
+     "pos": [
+      0,
+      -2.8
+     ],
+     "variant": 0
+    },
+    {
+     "type": "door",
+     "pos": [
+      -6.75,
+      2.0
+     ],
+     "rot": 1.5708
+    },
+    {
+     "type": "exitsign",
+     "pos": [
+      -6.5,
+      2.0
+     ],
+     "rot": 1.5708,
+     "y": 3.05,
+     "variant": 0
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      -1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      0,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      1.8,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      0.6
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      2.2
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "chair",
+     "pos": [
+      3.6,
+      3.8
+     ],
+     "rot": 3.1416
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      1.8,
+      -3.4
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "bigfire",
+     "pos": [
+      -2.2,
+      -3.6
+     ],
+     "y": 1.0,
+     "scale": 0.8
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      0,
+      -3.4
+     ],
+     "y": 3,
+     "variant": 1,
+     "bob": true
+    },
+    {
+     "type": "smoke",
+     "pos": [
+      -3,
+      -2
+     ],
+     "y": 4,
+     "variant": 1,
+     "bob": true
+    }
+   ]
+  }
+ ]
+}
