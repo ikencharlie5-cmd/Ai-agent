@@ -594,7 +594,8 @@
     "shot": "medium",
     "target": "max",
     "angle": 90,
-    "zoom": 1.25
+    "zoom": 1.15,
+    "lookY": 0.2
    }
   },
   {
@@ -606,11 +607,11 @@
      "id": "max",
      "pos": [
       2,
-      -9
+      -7
      ],
      "to": [
       2,
-      6
+      4
      ],
      "action": "run",
      "y": 0.12
@@ -1147,10 +1148,11 @@
     }
    ],
    "camera": {
-    "shot": "wide",
+    "shot": "medium",
     "target": "max",
     "angle": -90,
-    "zoom": 0.45
+    "zoom": 1.4,
+    "lookY": 0.2
    }
   },
   {
