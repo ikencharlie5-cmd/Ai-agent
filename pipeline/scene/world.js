@@ -5,6 +5,7 @@ import * as THREE from 'three';
 import { PROPS, makeCharacter } from './assets.js';
 import { makeCartoon, poseFor } from './cartoon2d.js';
 import { rng, LOWPOLY } from './mini3d.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
 const hash = (str) => [...str].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 
@@ -153,6 +154,7 @@ const SETS = {
   park:    { ground: '#7cbf52', scatter: [['tree', 24, 9, 40], ['bench', 4, 7, 14], ['lamp', 6, 7, 16], ['flower', 30, 4, 18], ['bush', 12, 6, 22], ['grass', 80, 3, 22]], backdrop: [['tower', 16, 80, 150, 1, 1.5]] },
   city:    { ground: '#7b7f87', tex: 'tiles', road: true, scatter: [['building', 26, 13, 45], ['lamp', 8, 6, 14], ['car', 6, 7, 20]], backdrop: [['tower', 26, 55, 140, 1, 1.8], MTN(1, 8, 260, 330, 90, 140)] },
   night_city: { ground: '#4a4d55', tex: 'tiles', road: true, scatter: [['building', 28, 13, 45], ['lamp', 10, 6, 16], ['car', 5, 7, 20]], backdrop: [['tower', 30, 55, 140, 1, 1.8]] },
+  kitcity: { ground: '#86b86a', scatter: [], backdrop: [MTN(0, 12, 160, 240)] },
   school:  { ground: '#8fbf62', scatter: [['building', 4, 16, 30], ['tree', 14, 9, 36], ['bench', 4, 7, 12], ['fence', 6, 11, 20], ['grass', 60, 3, 18]], backdrop: [MTN(0, 12, 160, 240)] },
   beach:   { ground: '#ead39a', tex: 'sand', water: true, scatter: [['rock', 10, 7, 30], ['tree', 6, 10, 26]], backdrop: [MTN(2, 9, 120, 200, 50, 90, [100, 260])] },
   mountains: { ground: '#7c9a5c', scatter: [['pine', 40, 8, 50], ['rock', 24, 6, 40], ['grass', 60, 3, 20]], backdrop: [MTN(1, 14, 70, 130, 50, 90), MTN(1, 10, 180, 280, 100, 160)] },
@@ -378,6 +380,13 @@ function buildScene(i) {
         blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false }));
       b.position.set(x, pr.y ?? 12, z); b.rotation.y = pr.rot ?? 0; b.rotation.x = pr.tilt ?? 0.04; scene.add(b);
       addPointLight(x, pr.y ?? 12, z, '#fff1a0', 30); continue;
+    }
+    if (pr.type === 'kit') {   // artist-made model from pipeline/scene/models/<pack>/<name>.glb (Kenney, MIT): {type:'kit', model:'city/road-straight', scale, rot, y}
+      const src = KIT[pr.model]; if (!src) { console.log('kit: missing ' + pr.model); continue; }
+      const o = src.clone(true); toonAll(o); const flat = /road|pavement|grass\b|track-(straight|corner|finish|bump)/.test(pr.model); o.traverse((m) => { if (m.isMesh) { m.castShadow = !flat; m.receiveShadow = true; } });
+      o.scale.setScalar(pr.scale ?? 1); o.position.set(x, pr.y ?? (flat ? 0.1 : 0), z); o.rotation.y = pr.rot ?? 0; scene.add(o);   // flat tiles sit just above the bumpy ground
+      if (pr.to) movers.push({ o, a: [x, z], b: pr.to, from: pr.from ?? 0, tilt: 0 });
+      continue;
     }
     if (!PROPS[pr.type]) continue;
     const o = place(PROPS[pr.type](pr.variant || 0), x, z, pr.rot ?? 0, pr.scale ?? 1);
@@ -718,4 +727,11 @@ window.renderArt = (t, lw, lh) => {
   updateScene(i, t, p); camera.aspect = lw / lh; camera.updateProjectionMatrix(); renderFrame();
   return gl.toDataURL('image/png');
 };
-window.ready = true;
+// preload the artist model packs (pipeline/scene/models), then tell the renderer we're ready
+const KIT = {};
+const KIT_LIST = { city: ['building-garage', 'building-small-a', 'building-small-b', 'building-small-c', 'building-small-d', 'grass-trees-tall', 'grass-trees', 'grass', 'pavement-fountain', 'pavement', 'road-corner', 'road-intersection', 'road-split', 'road-straight-lightposts', 'road-straight'],
+  racing: ['decoration-empty', 'decoration-forest', 'decoration-tents', 'track-bump', 'track-corner', 'track-finish', 'track-straight', 'track-tents', 'vehicle-motorcycle', 'vehicle-truck-green', 'vehicle-truck-purple', 'vehicle-truck-red', 'vehicle-truck-yellow'] };
+const loader = new GLTFLoader();
+Promise.all(Object.entries(KIT_LIST).flatMap(([pack, names]) => names.map((n) => loader.loadAsync(`./models/${pack}/${n}.glb`)
+  .then((g) => { KIT[pack + '/' + n] = g.scene; }).catch((e) => console.log('kit load failed ' + pack + '/' + n + ': ' + e.message)))))
+  .finally(() => { window.ready = true; });
