@@ -47,7 +47,7 @@
    "time": "day",
    "actors": [
     {
-     "id": "holt",
+     "id": "max",
      "pos": [
       -2.5,
       -5
@@ -592,7 +592,7 @@
    ],
    "camera": {
     "shot": "medium",
-    "target": "holt",
+    "target": "max",
     "angle": 90,
     "zoom": 1.25
    }
@@ -1165,7 +1165,7 @@
       0
      ],
      "to": [
-      -2.5,
+      -1.8,
       0
      ],
      "action": "knocked",
@@ -1712,15 +1712,28 @@
      "scale": 5
     }
    ],
-   "camera": {
-    "shot": "wide",
-    "at": [
-     0,
-     0
-    ],
-    "angle": 0,
-    "zoom": 0.5
-   }
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      1.5,
+      0
+     ],
+     "angle": 0,
+     "zoom": 0.55,
+     "dur": 0.35
+    },
+    {
+     "shot": "wide",
+     "at": [
+      -1.8,
+      0
+     ],
+     "angle": 0,
+     "zoom": 0.5,
+     "dur": 0.65
+    }
+   ]
   },
   {
    "line": "Close up on the beard, which finally looks like a real beard.",
