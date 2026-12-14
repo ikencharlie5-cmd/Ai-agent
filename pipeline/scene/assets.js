@@ -317,14 +317,15 @@ export const PROPS = {
       m.cyl({ h: 0.14, r: 0.12, seg: 8, pos: [x, 0.07, z], color: d }); }
     m.cyl({ h: 0.8, rTop: 0.16, rBot: 0.06, seg: 8, pos: [0, 1.2, -0.95], rot: [-25, 0, 0], color: d });
   }),
-  firewagon: () => model('firewagon', (m) => {       // old horse-drawn fire wagon, ~3.6 long, faces +z (hitch pole out front), brass tank + ladder + bell
+  firewagon: (v = 0) => model('firewagon' + v, (m) => {       // old horse-drawn fire wagon, ~3.6 long, faces +z (hitch pole out front), brass tank + ladder + bell. v1 = no ladder
     m.mat('wood').box({ size: [1.6, 0.3, 3.2], pos: [0, 0.95, 0], color: '#c8282b' });
     m.box({ size: [1.66, 0.12, 3.26], pos: [0, 1.12, 0], color: '#f2c230' });
     m.mat('metal').cyl({ h: 1.3, r: 0.5, seg: 14, pos: [0, 1.75, -0.6], color: '#d9a640' });
     m.sphere({ r: 0.3, seg: 10, rings: 6, scale: [1, 0.6, 1], pos: [0, 2.45, -0.6], color: '#e8b850' });
     m.mat('wood').box({ size: [1.3, 0.5, 0.9], pos: [0, 1.4, 1.0], color: '#c8282b' });
-    for (const x of [-0.85, 0.85]) { m.box({ size: [0.06, 0.06, 3.3], pos: [x, 2.0, 0], color: '#a87a48' });
-      for (let i = 0; i < 7; i++) m.box({ size: [0.06, 0.06, 0.06], pos: [x, 2.0, -1.5 + i * 0.5], color: '#a87a48' }); }
+    if (v !== 1) { for (const x of [-0.55, 0.55]) m.mat('wood').box({ size: [0.1, 0.1, 3.6], pos: [x, 2.62, 0.1], color: '#c89858' });   // long ladder strapped on top
+      for (let i = 0; i < 9; i++) m.box({ size: [1.1, 0.07, 0.07], pos: [0, 2.62, -1.5 + i * 0.4], color: '#b8884a' });
+      for (const z of [-0.9, 0.9]) m.mat('metal').box({ size: [1.3, 0.5, 0.08], pos: [0, 2.4, z], color: '#2a2a2e' }); }
     m.mat('metal').sphere({ r: 0.16, seg: 8, rings: 5, scale: [1, 1.1, 1], pos: [0, 2.0, 1.0], color: '#f2c230' });
     for (const x of [-0.92, 0.92]) for (const z of [-1.1, 1.1]) m.mat('wood').cyl({ h: 0.12, r: 0.55, seg: 12, pos: [x, 0.55, z], rot: [0, 0, 90], color: '#f2c230' });
     m.mat('wood').box({ size: [0.1, 0.1, 1.8], pos: [0, 0.8, 2.4], color: '#5a3a22' });
@@ -495,6 +496,16 @@ export const PROPS = {
       if (open && Math.abs(x) < 3.4) continue;
       m.mat('fabric').cyl({ h: 5.2, r: 0.3, seg: 8, pos: [x, 3.6, -0.5 - (i % 2) * 0.08], color: i % 2 ? '#b0262b' : '#9a1e2a' }); }
     m.mat('metal').box({ size: [10.4, 0.15, 0.15], pos: [0, 1.06, 0.02], color: '#d9a640' });
+  }),
+  trafficcone: (v = 0) => model('trafficcone' + v, (m) => {   // road cone ~0.8 tall on a square base. v0 plain orange, v1 orange + 2 white stripes, v2 stripes glow (night, headlights)
+    m.mat('plastic').box({ size: [0.62, 0.06, 0.62], bevel: 0.04, pos: [0, 0.03, 0], color: '#2a2a2e' });
+    m.cone({ r: 0.24, h: 0.74, seg: 16, pos: [0, 0.43, 0], color: '#ff6a1a' });
+    const cr = (y) => 0.24 * (1 - (y - 0.06) / 0.74) + 0.012;      // band hugs the slope, just outside it
+    if (v) for (const y of [0.34, 0.56]) { if (v === 2) m.mat('neon'); m.cyl({ h: 0.1, rBot: cr(y - 0.05), rTop: cr(y + 0.05), seg: 16, pos: [0, y, 0], color: v === 2 ? '#ffffff' : '#f4f4f0' }); m.mat('plastic'); }
+  }),
+  ladder: (v = 0) => model('ladder' + v, (m) => {   // wooden ladder 7 tall standing along y, 0.9 wide in x, faces +z (lean it with tilt, radians, negative = top toward -z)
+    for (const x of [-0.42, 0.42]) m.mat('wood').box({ size: [0.12, 7, 0.12], pos: [x, 3.5, 0], color: '#c89858' });
+    for (let i = 0; i < 14; i++) m.box({ size: [0.84, 0.08, 0.08], pos: [0, 0.4 + i * 0.47, 0], color: '#b8884a' });
   }),
   speedbump: (v = 0) => model('speedbump' + v, (m) => {   // speed bump across a road: 5 long along x, ~0.25 tall, ~1 deep. v0 yellow/black stripes, v1 the first one: a hump of red bricks
     if (v === 1) { for (let i = 0; i < 10; i++) for (const [z, y] of [[-0.3, 0.07], [0.3, 0.07], [0, 0.07], [-0.15, 0.2], [0.15, 0.2]]) m.mat('brick').box({ size: [0.46, 0.13, 0.26], bevel: 0.02, pos: [-2.25 + i * 0.5 + (y > 0.1 ? 0.12 : 0), y, z], rot: [0, (i * 37 % 9) - 4, 0], color: (i + z * 10) % 3 > 1 ? '#a8452a' : '#b8583a' }); return; }

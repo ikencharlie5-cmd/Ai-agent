@@ -61,7 +61,7 @@ export function poseFor(action, t, local, seed, turn, talk, phase) {
       p.tilt = b * 0.1; p.bob = Math.abs(b) * 10; p.eyes = 'happy'; p.mouth = 'grin'; break; }
     case 'laugh': p.handL = [-36, -140]; p.handR = [36, -140]; p.eyes = 'happy'; p.mouth = 'open'; p.open = 0.6 + Math.abs(Math.sin(t * 16)) * 0.5;
       p.bob = Math.abs(Math.sin(t * 16)) * 5; p.tilt = Math.sin(t * 3) * 0.06 - 0.06; break;
-    case 'facepalm': p.handR = [22, -288]; p.mouth = 'frown'; p.brow = 0.3; p.eyes = 'shut'; p.headDy = 6; break;
+    case 'facepalm': p.handR = [22, -288]; p.armOver = 'R'; p.mouth = 'frown'; p.brow = 0.3; p.eyes = 'shut'; p.headDy = 6; break;
     case 'push': p.handL = [side * 70 - 30, -190]; p.handR = [side * 70 + 30, -190]; p.tilt = side * 0.16; p.brow = 0.45; p.mouth = 'teeth'; p.legL = -0.35 * side; p.legR = 0.2 * side; break;
     case 'wave': p.armR = 2.6 + Math.sin(t * 10) * 0.35; p.mouth = 'grin'; break;
     case 'talk': p.armR = 1.0 + Math.sin(t * 3) * 0.35; p.mouth = 'open'; p.open = 0.3 + Math.abs(Math.sin(t * 13)) * 0.7; p.brow = Math.max(0, Math.sin(t * 2)) * 0.2; break;
@@ -174,7 +174,7 @@ export function drawCharacter(g, L, p) {
     gloss(g, L.dress, skirt, -84, hipY - 14, 168, hem - hipY + 30, 6, 0.22);
     g.strokeStyle = mix(L.dress, '#1b1b22', 0.3); g.lineWidth = 3; for (const e of [-1, 0, 1]) { g.beginPath(); g.moveTo(e * 22, hipY + 4); g.lineTo(e * 40 + sw * 0.6, hem + 4); g.stroke(); }
   } else shape(g, L.pants, () => roundRect(g, -56, hipY - 8, 112, 26, 10), 5);
-  for (const a of [armL, armR]) if (!a.far) a();
+  for (const a of [armL, armR]) if (!a.far && !(p.armOver && a === (p.armOver === 'R' ? armR : armL))) a();
 
   // head
   const hx = tx * 1.4, hy = headY, face = mix(L.skin, '#8e3fb0', 0.75 * (p.rage || 0));
@@ -203,6 +203,7 @@ export function drawCharacter(g, L, p) {
     g.strokeStyle = mix(mc, '#1b1b22', 0.35); g.lineWidth = 3; for (const e of [-1, 1]) { g.beginPath(); g.moveTo(mx + e * 40, hy + 14); g.quadraticCurveTo(mx + e * 22, hy + 50, mx, hy + R * 1.05); g.stroke(); }
     if (new THREE.Color(mc).getHSL({}).l > 0.35) { g.fillStyle = mix(mc, '#ffffff', 0.35); } else g.fillStyle = 'rgba(0,0,0,0)'; for (const [dx, dy] of [[-30, 30], [10, 44], [34, 22], [-8, 62]]) { g.beginPath(); g.arc(mx + dx, hy + dy, 5, 0, Math.PI * 2); g.fill(); } }
   if (L.helmet) helmet(g, L, hx, hy, R, fx);
+  if (p.armOver) (p.armOver === 'R' ? armR : armL)();      // a hand ON the face (facepalm) goes over the head
   if (L.patch) { const e = L.patch === 'right' ? 1 : -1, ex = hx + fx + e * 28, ey = hy - 6;   // pirate eye patch (patch: true | 'left' | 'right')
     g.lineWidth = 7; g.strokeStyle = INK; g.beginPath(); g.moveTo(hx - R * 0.95, hy - 40 - e * 6); g.lineTo(hx + R * 0.95, hy - 22 + e * 6); g.stroke();
     shape(g, '#1c1c22', () => g.ellipse(ex, ey, 24, 27, 0, 0, Math.PI * 2), 6); }
