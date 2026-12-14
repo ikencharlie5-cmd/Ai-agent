@@ -1,5 +1,6 @@
 {
-  "step": "idle",
-  "msg": "037 crosswalk, 038 shopping cart, 039 exit sign rendered, each with a share line",
-  "time": "2026-12-13T04:03:36.071Z"
+  "step": "voice",
+  "video": "041-the-yellow-taxi",
+  "msg": "Alan narrates Why Are Taxis Yellow",
+  "time": "2026-12-14T00:16:41.926Z"
 }
