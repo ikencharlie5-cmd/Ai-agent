@@ -497,6 +497,14 @@ export const PROPS = {
       m.mat('fabric').cyl({ h: 5.2, r: 0.3, seg: 8, pos: [x, 3.6, -0.5 - (i % 2) * 0.08], color: i % 2 ? '#b0262b' : '#9a1e2a' }); }
     m.mat('metal').box({ size: [10.4, 0.15, 0.15], pos: [0, 1.06, 0.02], color: '#d9a640' });
   }),
+  apartment: (v = 0) => model('apartment' + v, (m) => {   // 3-floor apartment 6×8×6, front faces +z, flat roof at y 8 (stand on it with y 8.05) + parapet. v1 = top floors on fire (glowing windows)
+    m.mat('brick').box({ size: [6, 8, 6], pos: [0, 4, 0], color: '#b8583a' });
+    for (const [x, z, w, d] of [[0, 2.9, 6.2, 0.2], [0, -2.9, 6.2, 0.2], [2.9, 0, 0.2, 6.2], [-2.9, 0, 0.2, 6.2]]) m.mat('concrete').box({ size: [w, 0.5, d], pos: [x, 8.25, z], color: '#d6cfc2' });
+    for (let f = 0; f < 3; f++) for (const x of [-1.9, 0, 1.9]) { const fire = v === 1 && f > 0;
+      m.mat('concrete').box({ size: [1.3, 1.6, 0.12], pos: [x, 1.4 + f * 2.5, 3.0], color: '#e8e0d0' });
+      if (f === 0 && x === 0) { m.mat('wood').box({ size: [1.1, 1.9, 0.16], pos: [0, 0.95, 3.04], color: '#5a3a22' }); continue; }
+      m.mat(fire ? 'neon' : 'plastic').box({ size: [1.0, 1.3, 0.16], pos: [x, 1.4 + f * 2.5, 3.04], color: fire ? '#ff8a2a' : '#7fb3d9' }); }
+  }),
   trafficcone: (v = 0) => model('trafficcone' + v, (m) => {   // road cone ~0.8 tall on a square base. v0 plain orange, v1 orange + 2 white stripes, v2 stripes glow (night, headlights)
     m.mat('plastic').box({ size: [0.62, 0.06, 0.62], bevel: 0.04, pos: [0, 0.03, 0], color: '#2a2a2e' });
     m.cone({ r: 0.24, h: 0.74, seg: 16, pos: [0, 0.43, 0], color: '#ff6a1a' });
