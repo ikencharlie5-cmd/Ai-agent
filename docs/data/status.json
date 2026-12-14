@@ -1,14 +1,13 @@
 {
-  "updated": "2026-12-14T04:17:32.950Z",
+  "updated": "2026-12-14T05:00:00.655Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "render",
-    "video": "044-the-backwards-ambulance",
-    "msg": "QA + render",
-    "time": "2026-12-14T03:43:34.575Z"
+    "step": "idle",
+    "msg": "044 backwards ambulance rendered: first video with auto sound effects, new kits, cast variety, payoff-first opening",
+    "time": "2026-12-14T04:17:32.980Z"
   },
   "totals": {
     "views": 5068,
@@ -2757,6 +2756,12 @@
   ],
   "log": [
     {
+      "time": "2026-12-14T04:17:32.980Z",
+      "step": null,
+      "video": null,
+      "msg": "044 backwards ambulance rendered: first video with auto sound effects, new kits, cast variety, payoff-first opening"
+    },
+    {
       "time": "2026-12-14T03:43:34.575Z",
       "step": "render",
       "video": "044-the-backwards-ambulance",
@@ -2989,12 +2994,6 @@
       "step": "scenes",
       "video": "019-the-middle-line",
       "msg": "Stills fixed; motion QA"
-    },
-    {
-      "time": "2026-12-06T16:57:52.473Z",
-      "step": "voice",
-      "video": "021-the-moat",
-      "msg": "Voicing (shorter 60-66s batch)"
     }
   ]
 }
