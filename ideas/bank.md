@@ -70,8 +70,10 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [x] Why Are Exit Signs Green (or red)? A theatre usher paints the door; laughed at; the smoky night everyone finds the door.
 - [ ] Why Are Pencil Erasers Pink? (everyday) A schoolteacher dyes rubber pink so kids stop chewing the grey ones; the class mocks it; exam day.
 - [ ] Why Do Elevators Have Mirrors? (everyday) A hotel owner hangs a mirror so guests stop complaining the lift is slow; it works because they look at themselves.
-- [ ] Why Do Fire Trucks Have Ladders on Top? (everyday) A firefighter straps a ladder to the wagon roof; the chief says it'll fall off; the tower fire.
+- [x] Why Do Fire Trucks Have Ladders on Top? (everyday) A firefighter straps a ladder to the wagon roof; the chief says it'll fall off; the tower fire.
 - [x] Why Do Roads Have Speed Bumps? (040, first video in the model-pack street look)
-- [ ] Why Do Traffic Cones Have Stripes? (street kit)
-- [ ] Why Are Taxis Yellow? (street kit, yellow truck)
-
+- [x] Why Do Traffic Cones Have Stripes? (street kit)
+- [x] Why Are Taxis Yellow? (street kit, yellow truck)
+- [ ] Why Do Manhole Covers Have Holes? (street kit) A sewer worker drills holes in his cover so he can hook it open; the crew calls it swiss cheese; the flood night the covers blow off but his breathes.
+- [ ] Why Are Stop Lights Red, Yellow, Green? (street kit) A railway signalman brings train lights to a crossroads; the town says it's for trains; the first gridlock.
+- [ ] Why Do Streets Have Curbs? (street kit) A shopkeeper raises the sidewalk one brick; carts keep splashing mud on customers; the flood.
