@@ -1,6 +1,5 @@
 {
-  "step": "render",
-  "video": "044-the-backwards-ambulance",
-  "msg": "QA + render",
-  "time": "2026-12-14T03:43:34.575Z"
+  "step": "idle",
+  "msg": "044 backwards ambulance rendered: first video with auto sound effects, new kits, cast variety, payoff-first opening",
+  "time": "2026-12-14T04:17:32.980Z"
 }

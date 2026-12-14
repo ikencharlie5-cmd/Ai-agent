@@ -88,3 +88,4 @@
 {"time":"2026-12-14T03:41:23.246Z","step":"voice","video":"044-the-backwards-ambulance","msg":"Voicing with Alan"}
 {"time":"2026-12-14T03:41:44.138Z","step":"scenes","video":"044-the-backwards-ambulance","msg":"Stills"}
 {"time":"2026-12-14T03:43:34.575Z","step":"render","video":"044-the-backwards-ambulance","msg":"QA + render"}
+{"time":"2026-12-14T04:17:32.980Z","step":null,"video":null,"msg":"044 backwards ambulance rendered: first video with auto sound effects, new kits, cast variety, payoff-first opening"}

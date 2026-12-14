@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T03:45:17.816Z",
+  "updated": "2026-12-14T04:17:32.950Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
@@ -21,11 +21,11 @@
       "title": "Why Is AMBULANCE Written Backwards?",
       "hook": "SPELLED IT BACKWARDS",
       "moral": "",
-      "status": "scripted",
+      "status": "rendered",
       "scenes": 23,
       "script": "This woman spelled one word backwards on purpose. And it's why ambulances have it written backwards on the front. Back then, ambulances got stuck in traffic like everybody else. Drivers heard the siren, but couldn't tell where it was. Bea drove the night shift, and she was done waiting. So she painted the word on the hood. Backwards. The chief laughed so hard he had to sit down. The whole station called it Bea's big mistake. But that's not even the crazy part. One night, a kid crashed his bike across town. Bea hit the siren and floored it. Then she hit the biggest traffic jam in the city. Nobody moved. Not one car. Then the taxi driver in front glanced at his mirror. He saw one word. Ambulance. Spelled perfectly. He pulled over. Then every single car pulled over. And Bea flew right through the gap. The kid was totally fine. Here's why it works. A mirror flips everything. So backwards on the hood reads forwards in the mirror. And the chief? Now every ambulance has Bea's mistake. Tag a femboy who didn't know that. All because one woman spelled one word backwards on purpose.",
-      "thumb": null,
-      "video": null,
+      "thumb": "videos/044-the-backwards-ambulance/thumb.jpg",
+      "video": "videos/044-the-backwards-ambulance/video.mp4",
       "stills": [
         "videos/044-the-backwards-ambulance/scene01a.jpg",
         "videos/044-the-backwards-ambulance/scene01b.jpg",
@@ -71,7 +71,7 @@
         "checked_at": ""
       },
       "notes": "Half-true legend: mirror-writing on ambulances (real: it's so drivers read it right in their rear-view mirror; common since the 1970s-80s). First video with automatic sound effects, the lowpoly car kit (steady-speed traffic), the decal + flip fx payoff (the word flips to read correctly), cast variety (big chief with moustache, stocky bearded crew, kid in a beanie), payoff in the first 2s (shot 2 of scene 1 = the backwards word), 45-52s target, and the new 'Tag a femboy' comment-bait line.",
-      "status_label": "scripted"
+      "status_label": "rendered"
     },
     {
       "slug": "043-the-fire-ladder",
