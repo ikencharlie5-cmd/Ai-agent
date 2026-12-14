@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-14T03:15:00.529Z",
+  "updated": "2026-12-14T03:45:17.816Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "voice",
-    "video": "041-the-yellow-taxi",
-    "msg": "Alan narrates Why Are Taxis Yellow",
-    "time": "2026-12-14T00:16:41.926Z"
+    "step": "render",
+    "video": "044-the-backwards-ambulance",
+    "msg": "QA + render",
+    "time": "2026-12-14T03:43:34.575Z"
   },
   "totals": {
     "views": 5068,
@@ -16,6 +16,63 @@
     "posted": 29
   },
   "videos": [
+    {
+      "slug": "044-the-backwards-ambulance",
+      "title": "Why Is AMBULANCE Written Backwards?",
+      "hook": "SPELLED IT BACKWARDS",
+      "moral": "",
+      "status": "scripted",
+      "scenes": 23,
+      "script": "This woman spelled one word backwards on purpose. And it's why ambulances have it written backwards on the front. Back then, ambulances got stuck in traffic like everybody else. Drivers heard the siren, but couldn't tell where it was. Bea drove the night shift, and she was done waiting. So she painted the word on the hood. Backwards. The chief laughed so hard he had to sit down. The whole station called it Bea's big mistake. But that's not even the crazy part. One night, a kid crashed his bike across town. Bea hit the siren and floored it. Then she hit the biggest traffic jam in the city. Nobody moved. Not one car. Then the taxi driver in front glanced at his mirror. He saw one word. Ambulance. Spelled perfectly. He pulled over. Then every single car pulled over. And Bea flew right through the gap. The kid was totally fine. Here's why it works. A mirror flips everything. So backwards on the hood reads forwards in the mirror. And the chief? Now every ambulance has Bea's mistake. Tag a femboy who didn't know that. All because one woman spelled one word backwards on purpose.",
+      "thumb": null,
+      "video": null,
+      "stills": [
+        "videos/044-the-backwards-ambulance/scene01a.jpg",
+        "videos/044-the-backwards-ambulance/scene01b.jpg",
+        "videos/044-the-backwards-ambulance/scene02.jpg",
+        "videos/044-the-backwards-ambulance/scene03.jpg",
+        "videos/044-the-backwards-ambulance/scene04.jpg",
+        "videos/044-the-backwards-ambulance/scene05.jpg",
+        "videos/044-the-backwards-ambulance/scene06a.jpg",
+        "videos/044-the-backwards-ambulance/scene06b.jpg",
+        "videos/044-the-backwards-ambulance/scene07a.jpg",
+        "videos/044-the-backwards-ambulance/scene07b.jpg",
+        "videos/044-the-backwards-ambulance/scene08.jpg",
+        "videos/044-the-backwards-ambulance/scene09.jpg",
+        "videos/044-the-backwards-ambulance/scene10.jpg",
+        "videos/044-the-backwards-ambulance/scene11a.jpg",
+        "videos/044-the-backwards-ambulance/scene11b.jpg",
+        "videos/044-the-backwards-ambulance/scene12.jpg",
+        "videos/044-the-backwards-ambulance/scene13.jpg",
+        "videos/044-the-backwards-ambulance/scene14.jpg",
+        "videos/044-the-backwards-ambulance/scene15.jpg",
+        "videos/044-the-backwards-ambulance/scene16.jpg",
+        "videos/044-the-backwards-ambulance/scene17.jpg",
+        "videos/044-the-backwards-ambulance/scene18.jpg",
+        "videos/044-the-backwards-ambulance/scene19.jpg",
+        "videos/044-the-backwards-ambulance/scene20a.jpg",
+        "videos/044-the-backwards-ambulance/scene20b.jpg",
+        "videos/044-the-backwards-ambulance/scene21a.jpg",
+        "videos/044-the-backwards-ambulance/scene21b.jpg",
+        "videos/044-the-backwards-ambulance/scene22.jpg",
+        "videos/044-the-backwards-ambulance/scene23a.jpg",
+        "videos/044-the-backwards-ambulance/scene23b.jpg"
+      ],
+      "created": "2026-12-14T03:41:20.376742+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Half-true legend: mirror-writing on ambulances (real: it's so drivers read it right in their rear-view mirror; common since the 1970s-80s). First video with automatic sound effects, the lowpoly car kit (steady-speed traffic), the decal + flip fx payoff (the word flips to read correctly), cast variety (big chief with moustache, stocky bearded crew, kid in a beanie), payoff in the first 2s (shot 2 of scene 1 = the backwards word), 45-52s target, and the new 'Tag a femboy' comment-bait line.",
+      "status_label": "scripted"
+    },
     {
       "slug": "043-the-fire-ladder",
       "title": "Why Do Fire Trucks Have Ladders on Top?",
@@ -2661,7 +2718,10 @@
     "Why Do Elevators Have Mirrors? (everyday) A hotel owner hangs a mirror so guests stop complaining the lift is slow; it works because they look at themselves.",
     "Why Do Manhole Covers Have Holes? (street kit) A sewer worker drills holes in his cover so he can hook it open; the crew calls it swiss cheese; the flood night the covers blow off but his breathes.",
     "Why Are Stop Lights Red, Yellow, Green? (street kit) A railway signalman brings train lights to a crossroads; the town says it's for trains; the first gridlock.",
-    "Why Do Streets Have Curbs? (street kit) A shopkeeper raises the sidewalk one brick; carts keep splashing mud on customers; the flood."
+    "Why Do Streets Have Curbs? (street kit) A shopkeeper raises the sidewalk one brick; carts keep splashing mud on customers; the flood.",
+    "Why Do Trucks Beep When They Back Up? (lowpoly garbage_truck) A garbage man tapes a bell to his truck's back so it rings in reverse; the crew calls it the ice cream truck; the kid on the scooter behind it. Cutaway: you can't see behind a truck, so it tells you.",
+    "Why Do Tractors Have Giant Back Wheels? (kitfarm, tractor) A farmer bolts wagon wheels on the back of his tractor; the town says it looks silly; the mud season every other tractor sinks. Cutaway: big wheels spread the weight.",
+    "Why Are Pizza Boxes Square? (food kit) A pizza maker folds his pies into square cardboard instead of round tins; the other shops laugh; the delivery rush where his stack doesn't topple. Cutaway: squares stack and cut from one flat sheet."
   ],
   "learnings": [
     "11 public (004–013, 015), 15 lifetime views total. 007 eye patch 10, 011 salute 3, 008 stairs 2, rest 0.",
@@ -2692,9 +2752,40 @@
     "Every hit stalls at ~650 engaged / 1–1.4k views with 0 shares. Next lever: first 1s (stayed 48% → 70%) and a fact worth sending.",
     "Charlie (2026-12-11): the art must look great — hair looked bad, arms glitched long, ears came off on pans. Fixed in cartoon2d.js",
     "037 crosswalk (2026-12-13, 3h19m): 613 engaged, avg 0:47 of 1:11 (66%), 34 likes (5.5% — best like rate yet), stayed 54.2% (up from 47.9% channel avg),",
-    "2026-12-13 channel (28 days): 8.8K views, 57.8 watch hours, 13 subs (+9). Last 48h: crosswalk 1.1K (broke the ~600 plateau, best start since 019), bike bells 434, pencil erasers 264. Everyday-object + new art (arms/hair/ears fixed) is working; keep everyday 'Why do X have Y?' titles."
+    "2026-12-13 channel (28 days): 8.8K views, 57.8 watch hours, 13 subs (+9). Last 48h: crosswalk 1.1K (broke the ~600 plateau, best start since 019), bike bells 434, pencil erasers 264. Everyday-object + new art (arms/hair/ears fixed) is working; keep everyday 'Why do X have Y?' titles.",
+    "2026-12-14: the share line is now getting comments. One viewer quoted it back: \"Send this to an femboy that didn't know that\" WHAT."
   ],
   "log": [
+    {
+      "time": "2026-12-14T03:43:34.575Z",
+      "step": "render",
+      "video": "044-the-backwards-ambulance",
+      "msg": "QA + render"
+    },
+    {
+      "time": "2026-12-14T03:41:44.138Z",
+      "step": "scenes",
+      "video": "044-the-backwards-ambulance",
+      "msg": "Stills"
+    },
+    {
+      "time": "2026-12-14T03:41:23.246Z",
+      "step": "voice",
+      "video": "044-the-backwards-ambulance",
+      "msg": "Voicing with Alan"
+    },
+    {
+      "time": "2026-12-14T03:41:20.307Z",
+      "step": "script",
+      "video": "044-the-backwards-ambulance",
+      "msg": "Writing: Why is AMBULANCE written backwards?"
+    },
+    {
+      "time": "2026-12-14T03:15:00.558Z",
+      "step": null,
+      "video": null,
+      "msg": "041 taxi, 042 cone stripes, 043 fire ladder rendered with the new motion engine"
+    },
     {
       "time": "2026-12-14T00:16:41.926Z",
       "step": "voice",
@@ -2904,36 +2995,6 @@
       "step": "voice",
       "video": "021-the-moat",
       "msg": "Voicing (shorter 60-66s batch)"
-    },
-    {
-      "time": "2026-12-06T16:57:44.772Z",
-      "step": "voice",
-      "video": "020-the-round-window",
-      "msg": "Voicing (shorter 60-66s batch)"
-    },
-    {
-      "time": "2026-12-06T16:57:33.160Z",
-      "step": "voice",
-      "video": "019-the-middle-line",
-      "msg": "Voicing (shorter 60-66s batch)"
-    },
-    {
-      "time": "2026-12-04T08:08:25.569Z",
-      "step": "stats",
-      "video": null,
-      "msg": "Banner set, stats linked 004-018, Ricks Clips numbers pulled"
-    },
-    {
-      "time": "2026-12-04T05:41:28.755Z",
-      "step": null,
-      "video": null,
-      "msg": "Made 016 sidewalk lines, 017 tall chimney, 018 bridesmaids; ready for Charlie to upload"
-    },
-    {
-      "time": "2026-12-04T05:14:55.924Z",
-      "step": "voice",
-      "video": "016-the-sidewalk-lines",
-      "msg": "Laura narrates the sidewalk lines legend"
     }
   ]
 }
