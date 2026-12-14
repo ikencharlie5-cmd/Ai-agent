@@ -14,6 +14,7 @@ const cast = [
   { hairStyle: 'spiky', hair: '#1e1a16', beard: '#1e1a16', shirt: '#3d7dd6', skin: '#8d5a3b' },
   { hairStyle: 'cap', capColor: '#d6453d', hair: '#5a3a1e', shirt: '#e0a020', skin: '#e0b088', jacket: '#8a5a2a' },
 ];
+if (window.CAST) cast.splice(0, cast.length, ...window.CAST);
 const cols = (window.COLS || 'idle:0,idle:0.5,idle:1,idle:-0.8,shock:0,cheer:0.3,think:0.4,give:0,point:0.6,talk:-0.4,angry:0,walk:0.9').split(',').map((s) => s.split(':'));
 const W = window.CWD || 200, H = W * 1.5, c = document.getElementById('c'); c.width = W * cols.length; c.height = H * cast.length;
 const g = c.getContext('2d'); g.fillStyle = '#8fd06a'; g.fillRect(0, 0, c.width, c.height);
