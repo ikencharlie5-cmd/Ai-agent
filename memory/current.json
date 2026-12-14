@@ -1,6 +1,5 @@
 {
-  "step": "voice",
-  "video": "041-the-yellow-taxi",
-  "msg": "Alan narrates Why Are Taxis Yellow",
-  "time": "2026-12-14T00:16:41.926Z"
+  "step": "idle",
+  "msg": "041 taxi, 042 cone stripes, 043 fire ladder rendered with the new motion engine",
+  "time": "2026-12-14T03:15:00.558Z"
 }

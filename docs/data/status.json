@@ -1,13 +1,14 @@
 {
-  "updated": "2026-12-13T21:40:57.471Z",
+  "updated": "2026-12-14T03:15:00.529Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
-    "step": "idle",
-    "msg": "037 crosswalk, 038 shopping cart, 039 exit sign rendered, each with a share line",
-    "time": "2026-12-13T04:03:36.071Z"
+    "step": "voice",
+    "video": "041-the-yellow-taxi",
+    "msg": "Alan narrates Why Are Taxis Yellow",
+    "time": "2026-12-14T00:16:41.926Z"
   },
   "totals": {
     "views": 5068,
@@ -15,6 +16,170 @@
     "posted": 29
   },
   "videos": [
+    {
+      "slug": "043-the-fire-ladder",
+      "title": "Why Do Fire Trucks Have Ladders on Top?",
+      "hook": "1 LADDER SAVED THEM",
+      "moral": "When the ladder rides on the truck, it gets there with the truck.",
+      "status": "rendered",
+      "scenes": 22,
+      "script": "This one ladder on a wagon saved a whole family. And it's why fire trucks carry ladders on top. Back then, fire wagons carried water. That's it. If a fire was up high, somebody had to run and find a ladder. Finn was the shortest firefighter in the whole station. So he strapped the tallest ladder he could find on top of the wagon. The chief laughed. It'll fall off at the first corner. The other guys called it the giraffe. But that's not even the crazy part. One night, an apartment building caught fire. And a whole family got stuck on the roof. The other wagons showed up. No ladder. Someone ran off to go find one. Then the giraffe came flying around the corner. Finn threw the ladder up against the wall. One by one, the whole family climbed down. Not one second wasted. Here's why it works. When the ladder rides on the truck, it gets there with the truck. Today, some ladder trucks reach ten stories up. And the chief who laughed? He rides the giraffe now. Send this to a femboy who didn't know that. All because one ladder on a wagon saved a whole family.",
+      "thumb": "videos/043-the-fire-ladder/thumb.jpg",
+      "video": "videos/043-the-fire-ladder/video.mp4",
+      "stills": [
+        "videos/043-the-fire-ladder/scene01a.jpg",
+        "videos/043-the-fire-ladder/scene01b.jpg",
+        "videos/043-the-fire-ladder/scene02.jpg",
+        "videos/043-the-fire-ladder/scene03.jpg",
+        "videos/043-the-fire-ladder/scene04.jpg",
+        "videos/043-the-fire-ladder/scene05.jpg",
+        "videos/043-the-fire-ladder/scene06.jpg",
+        "videos/043-the-fire-ladder/scene07a.jpg",
+        "videos/043-the-fire-ladder/scene07b.jpg",
+        "videos/043-the-fire-ladder/scene08.jpg",
+        "videos/043-the-fire-ladder/scene09.jpg",
+        "videos/043-the-fire-ladder/scene10a.jpg",
+        "videos/043-the-fire-ladder/scene10b.jpg",
+        "videos/043-the-fire-ladder/scene11.jpg",
+        "videos/043-the-fire-ladder/scene12.jpg",
+        "videos/043-the-fire-ladder/scene13.jpg",
+        "videos/043-the-fire-ladder/scene14.jpg",
+        "videos/043-the-fire-ladder/scene15.jpg",
+        "videos/043-the-fire-ladder/scene16.jpg",
+        "videos/043-the-fire-ladder/scene17.jpg",
+        "videos/043-the-fire-ladder/scene18.jpg",
+        "videos/043-the-fire-ladder/scene19.jpg",
+        "videos/043-the-fire-ladder/scene20.jpg",
+        "videos/043-the-fire-ladder/scene21.jpg",
+        "videos/043-the-fire-ladder/scene22.jpg"
+      ],
+      "created": "2026-12-14T00:22:35.055369+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "City kit + new apartment prop (burning top floors, family on the roof), firewagon v1 (no ladder) vs v0 (ladder on top), horses pulling, ladder prop leaned on the wall. Opening = close crash on Mia scared on the burning roof, then the wagon racing in. Motion: run/panic/laugh/facepalm/dance. Half-true legend: horse-drawn ladder wagons ('hook and ladder') came in the 1800s. Narrator Alan tempo 1.18.",
+      "status_label": "rendered"
+    },
+    {
+      "slug": "042-the-cone-stripes",
+      "title": "Why Do Traffic Cones Have Stripes?",
+      "hook": "2 STRIPES SAVED THEM",
+      "moral": "Glass beads bounce light straight back at the driver.",
+      "status": "rendered",
+      "scenes": 24,
+      "script": "These two white stripes saved a whole road crew. And it's why traffic cones have stripes. Back then, cones were just plain orange. In the daytime, every driver could see them. Dot fixed potholes on the night shift. And at night, those cones turned invisible. One night, a truck didn't see them at all. Cones everywhere. Dot dove out of the way. So she had an idea. She wrapped every cone in white tape covered in tiny glass beads. The crew laughed. She's decorating cones now. Her boss called it arts and crafts. But that's not even the crazy part. The next night, another truck came flying down the road. Dot froze. Then the headlights hit the stripes. And every cone lit up like a neon sign. The truck stopped one cone away from Dot. Here's why it works. Those glass beads bounce light straight back at the driver. So the brighter the headlights, the brighter the stripes. Today, almost every cone in the world has them. And the crew who laughed? They buy the tape now. Send this to a femboy who didn't know that. All because two white stripes saved a whole road crew.",
+      "thumb": "videos/042-the-cone-stripes/thumb.jpg",
+      "video": "videos/042-the-cone-stripes/video.mp4",
+      "stills": [
+        "videos/042-the-cone-stripes/scene01a.jpg",
+        "videos/042-the-cone-stripes/scene01b.jpg",
+        "videos/042-the-cone-stripes/scene02.jpg",
+        "videos/042-the-cone-stripes/scene03.jpg",
+        "videos/042-the-cone-stripes/scene04.jpg",
+        "videos/042-the-cone-stripes/scene05a.jpg",
+        "videos/042-the-cone-stripes/scene05b.jpg",
+        "videos/042-the-cone-stripes/scene06.jpg",
+        "videos/042-the-cone-stripes/scene07.jpg",
+        "videos/042-the-cone-stripes/scene08.jpg",
+        "videos/042-the-cone-stripes/scene09.jpg",
+        "videos/042-the-cone-stripes/scene10a.jpg",
+        "videos/042-the-cone-stripes/scene10b.jpg",
+        "videos/042-the-cone-stripes/scene11.jpg",
+        "videos/042-the-cone-stripes/scene12a.jpg",
+        "videos/042-the-cone-stripes/scene12b.jpg",
+        "videos/042-the-cone-stripes/scene13.jpg",
+        "videos/042-the-cone-stripes/scene14.jpg",
+        "videos/042-the-cone-stripes/scene15.jpg",
+        "videos/042-the-cone-stripes/scene16.jpg",
+        "videos/042-the-cone-stripes/scene17.jpg",
+        "videos/042-the-cone-stripes/scene18a.jpg",
+        "videos/042-the-cone-stripes/scene18b.jpg",
+        "videos/042-the-cone-stripes/scene19.jpg",
+        "videos/042-the-cone-stripes/scene20.jpg",
+        "videos/042-the-cone-stripes/scene21.jpg",
+        "videos/042-the-cone-stripes/scene22.jpg",
+        "videos/042-the-cone-stripes/scene23.jpg",
+        "videos/042-the-cone-stripes/scene24.jpg"
+      ],
+      "created": "2026-12-14T00:19:26.888959+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Night roadwork in the city kit. New: trafficcone prop (v2 glowing stripes), a truck that knocks the plain cones flying (cone to/toTilt/from), Dot 'knocked' out of the way, crew 'laugh', boss 'facepalm'. Opening = close crash on Dot scared with a truck rushing at the glowing cones. Half-true legend: cone stripes = retroreflective sheeting (glass beads), added decades after cones were invented. Narrator Alan tempo 1.18.",
+      "status_label": "rendered"
+    },
+    {
+      "slug": "041-the-yellow-taxi",
+      "title": "Why Are Taxis Yellow?",
+      "hook": "1 COLOR. EVERY TAXI.",
+      "moral": "Yellow is the color your eye catches first.",
+      "status": "rendered",
+      "scenes": 22,
+      "script": "This one paint job made every taxi on earth yellow. And it's why taxis are yellow. Back then, cabs came in every color, and they all blended into traffic. Rosa drove the emptiest cab in the whole city. People stood on the corner, waving at the wrong cars. So she painted her cab the loudest yellow she could buy. The other drivers laughed. They called it the banana. Her boss said it would scare the customers away. But that's not even the crazy part. One night, a huge storm hit the city. Ned had to get across town. Right now. He waved at cab after cab. They all drove right past. Then, six blocks away, he spotted something yellow. The banana. Rosa got him there with one minute to spare. The next day, everybody wanted the banana. Here's why it works. Yellow is the color your eye catches first. Even out of the corner of your eye. Even in the rain. So every cab company in town painted theirs yellow too. And the boss who laughed? His whole fleet is bananas now. Send this to a femboy who didn't know that. All because one paint job made every taxi on earth yellow.",
+      "thumb": "videos/041-the-yellow-taxi/thumb.jpg",
+      "video": "videos/041-the-yellow-taxi/video.mp4",
+      "stills": [
+        "videos/041-the-yellow-taxi/scene01a.jpg",
+        "videos/041-the-yellow-taxi/scene01b.jpg",
+        "videos/041-the-yellow-taxi/scene02.jpg",
+        "videos/041-the-yellow-taxi/scene03a.jpg",
+        "videos/041-the-yellow-taxi/scene03b.jpg",
+        "videos/041-the-yellow-taxi/scene04a.jpg",
+        "videos/041-the-yellow-taxi/scene04b.jpg",
+        "videos/041-the-yellow-taxi/scene05.jpg",
+        "videos/041-the-yellow-taxi/scene06.jpg",
+        "videos/041-the-yellow-taxi/scene07.jpg",
+        "videos/041-the-yellow-taxi/scene08a.jpg",
+        "videos/041-the-yellow-taxi/scene08b.jpg",
+        "videos/041-the-yellow-taxi/scene09.jpg",
+        "videos/041-the-yellow-taxi/scene10a.jpg",
+        "videos/041-the-yellow-taxi/scene10b.jpg",
+        "videos/041-the-yellow-taxi/scene11.jpg",
+        "videos/041-the-yellow-taxi/scene12a.jpg",
+        "videos/041-the-yellow-taxi/scene12b.jpg",
+        "videos/041-the-yellow-taxi/scene13a.jpg",
+        "videos/041-the-yellow-taxi/scene13b.jpg",
+        "videos/041-the-yellow-taxi/scene14.jpg",
+        "videos/041-the-yellow-taxi/scene15.jpg",
+        "videos/041-the-yellow-taxi/scene16.jpg",
+        "videos/041-the-yellow-taxi/scene17.jpg",
+        "videos/041-the-yellow-taxi/scene18.jpg",
+        "videos/041-the-yellow-taxi/scene19.jpg",
+        "videos/041-the-yellow-taxi/scene20.jpg",
+        "videos/041-the-yellow-taxi/scene21.jpg",
+        "videos/041-the-yellow-taxi/scene22.jpg"
+      ],
+      "created": "2026-12-14T00:16:38.109095+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "First video with the new motion engine (planted walk/run, panic, laugh, facepalm, dance) + fast opening rule: shot 1 (0.35) = extreme crash on Ned panic-running in the rain with the yellow cab whooshing past, then the cab in traffic. Narrator Alan tempo 1.18 (same as 040, compare). Half-true legend: taxis yellow (real: a 1900s cab company owner picked yellow after a study said it's the easiest color to spot). City kit, rain/storm scenes.",
+      "status_label": "rendered"
+    },
     {
       "slug": "040-the-speed-bump",
       "title": "Why Do Roads Have Speed Bumps?",
@@ -2494,9 +2659,9 @@
     "Why Do Ships Have Round Lifebuoys? A deckhand ties cork into a ring instead of a plank; the captain laughs; the storm where you can throw a ring but not a plank. Cutaway: a ring flies straight and you can grab it from any side.",
     "Why Are Pencil Erasers Pink? (everyday) A schoolteacher dyes rubber pink so kids stop chewing the grey ones; the class mocks it; exam day.",
     "Why Do Elevators Have Mirrors? (everyday) A hotel owner hangs a mirror so guests stop complaining the lift is slow; it works because they look at themselves.",
-    "Why Do Fire Trucks Have Ladders on Top? (everyday) A firefighter straps a ladder to the wagon roof; the chief says it'll fall off; the tower fire.",
-    "Why Do Traffic Cones Have Stripes? (street kit)",
-    "Why Are Taxis Yellow? (street kit, yellow truck)"
+    "Why Do Manhole Covers Have Holes? (street kit) A sewer worker drills holes in his cover so he can hook it open; the crew calls it swiss cheese; the flood night the covers blow off but his breathes.",
+    "Why Are Stop Lights Red, Yellow, Green? (street kit) A railway signalman brings train lights to a crossroads; the town says it's for trains; the first gridlock.",
+    "Why Do Streets Have Curbs? (street kit) A shopkeeper raises the sidewalk one brick; carts keep splashing mud on customers; the flood."
   ],
   "learnings": [
     "11 public (004–013, 015), 15 lifetime views total. 007 eye patch 10, 011 salute 3, 008 stairs 2, rest 0.",
@@ -2530,6 +2695,12 @@
     "2026-12-13 channel (28 days): 8.8K views, 57.8 watch hours, 13 subs (+9). Last 48h: crosswalk 1.1K (broke the ~600 plateau, best start since 019), bike bells 434, pencil erasers 264. Everyday-object + new art (arms/hair/ears fixed) is working; keep everyday 'Why do X have Y?' titles."
   ],
   "log": [
+    {
+      "time": "2026-12-14T00:16:41.926Z",
+      "step": "voice",
+      "video": "041-the-yellow-taxi",
+      "msg": "Alan narrates Why Are Taxis Yellow"
+    },
     {
       "time": "2026-12-13T04:03:36.071Z",
       "step": null,
@@ -2763,12 +2934,6 @@
       "step": "voice",
       "video": "016-the-sidewalk-lines",
       "msg": "Laura narrates the sidewalk lines legend"
-    },
-    {
-      "time": "2026-12-04T04:56:25.870Z",
-      "step": null,
-      "video": null,
-      "msg": "012-015 rendered: clink glasses, soap doctor, pebble count, fog bell; shaded accessories locked to head"
     }
   ]
 }
