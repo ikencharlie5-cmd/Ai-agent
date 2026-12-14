@@ -70,7 +70,7 @@ After every step that changes something: `node pipeline/dashboard.mjs`, then com
 ## Story format now: half-true history legends (Charlie prefers these, like @RicksClips3000)
 A "kind of real" legend about an invention or why something exists (lighthouse lens, sidewalk cracks, bridges).
 Arc: underdog has an idea → everyone mocks it (king, town) → disaster → idea saves the day → quick "here's how it
-actually works" payoff shot → loop ending back into the first line. **~55–66s, ~210–225 words, 22–26 scenes** (Charlie OK'd shorter
+actually works" payoff shot → loop ending back into the first line. **45–52s, ~165–190 words, 20–23 scenes** (2026-12-14: every video stalls ~600 views until >60% stay past the start; shorter = higher % watched. Was ~55–66s) (Charlie OK'd shorter
 on 2026-12-06: @RicksClips3000's legends are 40–67s, median ~10M views at 60–69s; see `memory/research-ricks-clips.md`).
 Titles: try their pattern too — "The <thing> That Stopped an Entire Army" — not only "Why do…".
 **Voice (Charlie, 2026-12-08: the old hyped settings sounded "so AI"; he picked the natural v3 sample):** narrator = `Mike Mills - Natural` (Voice Library), model `eleven_v3`, stability 0.5, style 0, speed 1.0, `tempo` 1.06, pauses trimmed to `max_gap` 0.32 (≈3–3.2 words/s, 67–76s for ~225 words). voice.mjs re-aligns v3 audio with ElevenLabs forced alignment (v3's own timings are smeared). MALE voices only (no Laura/Jessica). Leave `voice_speed`/`voice_settings` unset so config applies. **Never start a line with "Ok so"** (Charlie: "the OK so is always bad"). One voice per main character. Smooth camera,
@@ -79,6 +79,11 @@ hook, mid-hooks, pacing and loop ending.
 
 ## Writing stories that hold attention (brainrot style — NOT a gentle kids' drama)
 - **Opening (since 2026-12-08, analytics showed viewers swipe in the first second):** scene 1 = `extreme` close-up `crash` on a big reaction face, `hook` = 3–5 huge words (it slams in), and the first line IS the claim ("This girl cut the corners off ONE sign."). Titles = what people search: "Why Are Stop Signs Octagons?" (search brings most of our views).
+- **Payoff first (2026-12-14):** within the first 2 seconds show THE thing the title asks about, working (the backwards word,
+  the glowing stripes, the ladder on the truck) — scene 1 shot 2 or scene 2. The viewer should see the answer-object before the story starts.
+- **Share line = comment bait (2026-12-14, it's drawing comments):** near the end, the line "Tag a femboy who didn't know that." with
+  `text` "TAG A FEMBOY" (was "Send this to a femboy…", sticker "SEND TO A FEMBOY"). Keep it in every video.
+- **Cast variety:** no two characters alike — mix `build`, `hat`, `beard`/`mustache`, kids, `cane`, skin and hair (see Look).
 - **Opening motion (2026-12-13: on 037, 54% stayed past the start; the rest swiped):** frame 1 must already be MOVING and show a FACE:
   scene 1 = 2 shots, the first `dur` ≤ 0.4 (an `extreme`/`close` `crash` on a reacting face WITH action behind it: a truck flying,
   someone `knocked`/`panic`-running), then the big payoff image. No wide/establishing/drone shot as the very first shot; the

@@ -35,27 +35,27 @@ rt.depthTexture = new THREE.DepthTexture(LW, LH);
 let TOON = false, CARTOON = false; // cartoon = toon world + flat drawn 2D characters
 const postScene = new THREE.Scene(), postCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
 const postMat = new THREE.ShaderMaterial({
-  uniforms: { toon: { value: 0 }, dtex: { value: rt.depthTexture }, texel: { value: new THREE.Vector2(1 / LW, 1 / LH) }, tex: { value: rt.texture }, levels: { value: COLOR_LEVELS }, warm: { value: 0 }, mono: { value: 0 }, tint: { value: new THREE.Vector3(0, 0, 0) }, inkFade: { value: new THREE.Vector2(590, 600) }, inkW: { value: 1.5 }, glow: { value: 0 } },
+  uniforms: { toon: { value: 0 }, dtex: { value: rt.depthTexture }, texel: { value: new THREE.Vector2(1 / LW, 1 / LH) }, tex: { value: rt.texture }, levels: { value: COLOR_LEVELS }, warm: { value: 0 }, mono: { value: 0 }, flip: { value: 0 }, tint: { value: new THREE.Vector3(0, 0, 0) }, inkFade: { value: new THREE.Vector2(590, 600) }, inkW: { value: 1.5 }, glow: { value: 0 } },
   vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
-  fragmentShader: `uniform sampler2D tex, dtex; uniform float levels, warm, mono, toon; uniform vec2 texel; uniform vec3 tint; uniform vec2 inkFade; uniform float inkW, glow; varying vec2 vUv;
+  fragmentShader: `uniform sampler2D tex, dtex; uniform float levels, warm, mono, toon, flip; uniform vec2 texel; uniform vec3 tint; uniform vec2 inkFade; uniform float inkW, glow; varying vec2 vUv;
     float lin(vec2 uv){ float z = texture2D(dtex, uv).r; return 0.3 * 1200.0 / (1200.0 - z * (1200.0 - 0.3)); }
     float bayer(vec2 p){ int x = int(mod(p.x, 4.0)), y = int(mod(p.y, 4.0));
       float m[16] = float[16](0.,8.,2.,10.,12.,4.,14.,6.,3.,11.,1.,9.,15.,7.,13.,5.); return m[y*4+x] / 16.0 - 0.5; }
     vec3 toSRGB(vec3 c){ return mix(c * 12.92, 1.055 * pow(c, vec3(1.0/2.4)) - 0.055, step(0.0031308, c)); }
-    void main(){ vec3 c = toSRGB(max(texture2D(tex, vUv).rgb, 0.0));
+    void main(){ vec2 uv = flip > 0.5 ? vec2(1.0 - vUv.x, vUv.y) : vUv; vec3 c = toSRGB(max(texture2D(tex, uv).rgb, 0.0));
       c += vec3(warm, warm * 0.4, -warm * 0.6);
       c = mix(c, vec3(dot(c, vec3(0.3, 0.59, 0.11))), mono); c = mix(c, tint, length(tint) > 0.0 ? 0.35 : 0.0);
-      vec2 d = vUv - 0.5; c *= 1.0 - 0.28 * smoothstep(0.3, 0.8, length(d * vec2(0.5625, 1.0)) * 1.5);
+      vec2 d = uv - 0.5; c *= 1.0 - 0.28 * smoothstep(0.3, 0.8, length(d * vec2(0.5625, 1.0)) * 1.5);
       if (toon > 0.5) {
         // ink outlines where depth jumps (relative, so far scenery gets lines too), then punchier colour
-        float d0 = lin(vUv), e = 0.0;
+        float d0 = lin(uv), e = 0.0;
         for (int k = 0; k < 4; k++) { vec2 o = inkW * (k == 0 ? vec2(texel.x, 0.) : k == 1 ? vec2(-texel.x, 0.) : k == 2 ? vec2(0., texel.y) : vec2(0., -texel.y));
-          e = max(e, abs(lin(vUv + o) - d0) / d0); }
+          e = max(e, abs(lin(uv + o) - d0) / d0); }
         float ink = smoothstep(0.05, 0.22, e) * (1.0 - smoothstep(inkFade.x, inkFade.y, d0)); // far lines fade out (fog: with the fog)
         // soft bloom: bright parts (fire, lamps, sun on white) bleed a little light around them
         vec3 b = vec3(0.0);
         for (int k = 0; k < 12; k++) { float a = float(k) * 0.5236; for (int r = 1; r <= 2; r++) {
-          vec3 sm = toSRGB(max(texture2D(tex, vUv + vec2(cos(a), sin(a)) * texel * 7.0 * float(r) * inkW / 1.5).rgb, 0.0));
+          vec3 sm = toSRGB(max(texture2D(tex, uv + vec2(cos(a), sin(a)) * texel * 7.0 * float(r) * inkW / 1.5).rgb, 0.0));
           float sl = dot(sm, vec3(0.3, 0.59, 0.11)); b += sm * max(sl - 0.86, 0.0); } }
         c += glow * b / 24.0 * 3.0;
         float l = dot(c, vec3(0.3, 0.59, 0.11)); c = mix(vec3(l), c, 1.32); c = (c - 0.5) * 1.08 + 0.535;
@@ -398,11 +398,25 @@ function buildScene(i) {
       b.position.set(x, pr.y ?? 12, z); b.rotation.y = pr.rot ?? 0; b.rotation.x = pr.tilt ?? 0.04; scene.add(b);
       addPointLight(x, pr.y ?? 12, z, '#fff1a0', 30); continue;
     }
+    if (pr.type === 'decal') {   // painted text on a flat plate: {type:'decal', text, pos, y, rot, tilt, w, h, color, bg, mirror}
+      const c = document.createElement('canvas'); c.width = 1024; c.height = Math.round(1024 * (pr.h ?? 0.4) / (pr.w ?? 2)); const g = c.getContext('2d');
+      if (pr.bg) { g.fillStyle = pr.bg; g.fillRect(0, 0, c.width, c.height); }
+      g.save(); if (pr.mirror) { g.translate(c.width, 0); g.scale(-1, 1); }
+      g.fillStyle = pr.color || '#d6202a'; g.textAlign = 'center'; g.textBaseline = 'middle';
+      let fs = c.height * 0.8; g.font = `900 ${fs}px Arial Black, Arial, sans-serif`;
+      while (g.measureText(pr.text || '').width > c.width * 0.94 && fs > 8) { fs -= 4; g.font = `900 ${fs}px Arial Black, Arial, sans-serif`; }
+      g.fillText(pr.text || '', c.width / 2, c.height / 2 + fs * 0.04); g.restore();
+      const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(pr.w ?? 2, pr.h ?? 0.4), new THREE.MeshBasicMaterial({ map: tex, transparent: !pr.bg, toneMapped: false }));
+      const d = new THREE.Group(); m.rotation.x = -(pr.tilt ?? 0); d.add(m); d.position.set(x, pr.y ?? 1, z); d.rotation.y = pr.rot ?? 0; scene.add(d);
+      if (pr.to) movers.push({ o: d, a: [x, z], b: pr.to, from: pr.from ?? 0, tilt: 0 });
+      continue;
+    }
     if (pr.type === 'kit') {   // artist-made model from pipeline/scene/models/<pack>/<name>.glb (Kenney, MIT): {type:'kit', model:'city/road-straight', scale, rot, y}
       const o = kitClone(pr.model); if (!o) { console.log('kit: missing ' + pr.model); continue; }
       toonAll(o); const flat = /road|pavement|grass\b|track-(straight|corner|finish|bump)/.test(pr.model); o.traverse((m) => { if (m.isMesh) { m.castShadow = !flat; m.receiveShadow = true; } });
       o.scale.setScalar(pr.scale ?? 1); o.position.set(x, pr.y ?? (flat ? 0.1 : 0), z); o.rotation.y = pr.rot ?? 0; scene.add(o);   // flat tiles sit just above the bumpy ground
-      if (pr.to) movers.push({ o, a: [x, z], b: pr.to, from: pr.from ?? 0, tilt: 0, hopZ: pr.hopZ, hopAmp: pr.hop ?? 0.25 });   // hopZ: bounce once while driving over z (a speed bump)
+      if (pr.to) movers.push({ o, a: [x, z], b: pr.to, from: pr.from ?? 0, until: pr.until, tilt: 0, hopZ: pr.hopZ, hopAmp: pr.hop ?? 0.25, lin: pr.drive ?? /vehicle|lowpoly/.test(pr.model) });   // hopZ: bounce once while driving over z (a speed bump)
       else if (pr.bob) bobbers.push({ o, base: o.position.y, amp: +pr.bob || 0.15, hz: pr.bobHz ?? 3, grow: pr.grow });
       continue;
     }
@@ -511,7 +525,7 @@ function updateScene(i, t, p, probe = false) {
   if (camera.userData.rain) camera.userData.rain.position.y = -((t * 16) % 18);
   for (const mv of movers) {
     if (mv.y0 == null) mv.y0 = mv.o.position.y;
-    const k = ease(Math.max(0, Math.min(1, (p - mv.from) / Math.max(0.05, 1 - mv.from))));
+    const q = Math.max(0, Math.min(1, (p - mv.from) / Math.max(0.05, (mv.until ?? 1) - mv.from))), k = mv.lin ? q : ease(q);   // kit vehicles drive at a steady speed (drive:false eases)
     mv.o.position.x = mv.a[0] + (mv.b[0] - mv.a[0]) * k; mv.o.position.z = mv.a[1] + (mv.b[1] - mv.a[1]) * k;
     if (mv.y1 != null) mv.o.position.y = mv.y0 + (mv.y1 - mv.y0) * k;
     if (mv.hopZ != null) { const d = Math.abs(mv.o.position.z - mv.hopZ); mv.o.position.y = mv.y0 + (d < 1.3 ? mv.hopAmp * Math.cos(d / 1.3 * Math.PI / 2) : 0); mv.o.rotation.x = d < 1.3 ? -0.12 * Math.sin((mv.o.position.z - mv.hopZ) / 1.3 * Math.PI) : 0; }
@@ -631,6 +645,7 @@ function updateScene(i, t, p, probe = false) {
     if (ud.side && Math.sign(turn) !== ud.side) turn = ud.side * Math.max(Math.abs(turn) * 0.2, 1e-3);
     obj.userData.draw(poseFor(q.action, q.t, q.p, q.seed, turn, q.talk, q.phase)); }
   postMat.uniforms.mono.value = fx.includes('mono') ? 1 : 0;
+  postMat.uniforms.flip.value = fx.includes('flip') && p >= (sc.flipFrom ?? 0) ? 1 : 0;   // mirror the picture (captions stay readable): 'flip' + flipFrom 0-1
   postMat.uniforms.tint.value.set(...(fx.includes('red') ? [1, 0.05, 0.05] : fx.includes('blue') ? [0.1, 0.3, 1] : [0, 0, 0]));
 
 }
