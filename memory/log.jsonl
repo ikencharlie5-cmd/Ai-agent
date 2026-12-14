@@ -84,3 +84,7 @@
 {"time":"2026-12-13T04:03:36.071Z","step":null,"video":null,"msg":"037 crosswalk, 038 shopping cart, 039 exit sign rendered, each with a share line"}
 {"time":"2026-12-14T00:16:41.926Z","step":"voice","video":"041-the-yellow-taxi","msg":"Alan narrates Why Are Taxis Yellow"}
 {"time":"2026-12-14T03:15:00.558Z","step":null,"video":null,"msg":"041 taxi, 042 cone stripes, 043 fire ladder rendered with the new motion engine"}
+{"time":"2026-12-14T03:41:20.307Z","step":"script","video":"044-the-backwards-ambulance","msg":"Writing: Why is AMBULANCE written backwards?"}
+{"time":"2026-12-14T03:41:23.246Z","step":"voice","video":"044-the-backwards-ambulance","msg":"Voicing with Alan"}
+{"time":"2026-12-14T03:41:44.138Z","step":"scenes","video":"044-the-backwards-ambulance","msg":"Stills"}
+{"time":"2026-12-14T03:43:34.575Z","step":"render","video":"044-the-backwards-ambulance","msg":"QA + render"}

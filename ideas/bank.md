@@ -77,3 +77,7 @@ Learnings in memory/learnings.md decide which kinds of ideas move to the top.
 - [ ] Why Do Manhole Covers Have Holes? (street kit) A sewer worker drills holes in his cover so he can hook it open; the crew calls it swiss cheese; the flood night the covers blow off but his breathes.
 - [ ] Why Are Stop Lights Red, Yellow, Green? (street kit) A railway signalman brings train lights to a crossroads; the town says it's for trains; the first gridlock.
 - [ ] Why Do Streets Have Curbs? (street kit) A shopkeeper raises the sidewalk one brick; carts keep splashing mud on customers; the flood.
+- [x] Why Is AMBULANCE Written Backwards? (044) A night-shift driver paints the word backwards; the chief laughs; the traffic jam where the taxi driver reads it in his mirror. Cutaway: mirrors flip left-right.
+- [ ] Why Do Trucks Beep When They Back Up? (lowpoly garbage_truck) A garbage man tapes a bell to his truck's back so it rings in reverse; the crew calls it the ice cream truck; the kid on the scooter behind it. Cutaway: you can't see behind a truck, so it tells you.
+- [ ] Why Do Tractors Have Giant Back Wheels? (kitfarm, tractor) A farmer bolts wagon wheels on the back of his tractor; the town says it looks silly; the mud season every other tractor sinks. Cutaway: big wheels spread the weight.
+- [ ] Why Are Pizza Boxes Square? (food kit) A pizza maker folds his pies into square cardboard instead of round tins; the other shops laugh; the delivery rush where his stack doesn't topple. Cutaway: squares stack and cut from one flat sheet.

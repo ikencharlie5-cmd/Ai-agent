@@ -1,5 +1,6 @@
 {
-  "step": "idle",
-  "msg": "041 taxi, 042 cone stripes, 043 fire ladder rendered with the new motion engine",
-  "time": "2026-12-14T03:15:00.558Z"
+  "step": "render",
+  "video": "044-the-backwards-ambulance",
+  "msg": "QA + render",
+  "time": "2026-12-14T03:43:34.575Z"
 }
