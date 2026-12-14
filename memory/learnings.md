@@ -68,3 +68,7 @@ Delete lines that later data proves wrong.
   **0 shares even with the spoken 'send this to a femboy' line**. Same ~600 plateau after ~2.5h as 019/020/024/026 → the Shorts feed gives a fixed
   first test batch; to break out we need a higher stayed-to-watch % (>60–70%), not a share prompt. Share line = no effect so far (1 video; recheck 038/039).
 - 2026-12-13 channel (28 days): 8.8K views, 57.8 watch hours, 13 subs (+9). Last 48h: crosswalk 1.1K (broke the ~600 plateau, best start since 019), bike bells 434, pencil erasers 264. Everyday-object + new art (arms/hair/ears fixed) is working; keep everyday 'Why do X have Y?' titles.
+- 2026-12-14: the share line is now getting comments. One viewer quoted it back: "Send this to an femboy that didn't know that" WHAT.
+  This is the first sign it does something (comments, not shares). Keep it in every video. Next check: does the comment count rise on
+  videos with the line? Plan: Charlie replies to these comments (replies add to the thread count). We may also try a sticker that asks
+  people to comment ("TAG A FEMBOY WHO DIDN'T KNOW").
