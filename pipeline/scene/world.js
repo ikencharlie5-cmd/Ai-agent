@@ -6,6 +6,8 @@ import { PROPS, makeCharacter } from './assets.js';
 import { makeCartoon, poseFor } from './cartoon2d.js';
 import { rng, LOWPOLY } from './mini3d.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import * as SkeletonUtils from 'three/addons/utils/SkeletonUtils.js';
 
 const hash = (str) => [...str].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 
@@ -161,6 +163,13 @@ const SETS = {
   desert:  { ground: '#e0b27a', tex: 'sand', scatter: [['rock', 18, 7, 50], ['mountain', 6, 30, 60]], backdrop: [MTN(3, 16, 110, 220, 35, 80)], scatterScale: { mountain: [6, 12, 3] } },
   kingdom: { ground: '#86c15a', scatter: [['house', 10, 14, 45], ['tree', 18, 10, 50], ['fence', 6, 9, 18], ['grass', 80, 3, 24]], backdrop: [['castle', 1, 70, 70, 3, 3, 0, [0, 0]], MTN(0, 14, 170, 260, 60, 110)] },
   room:    { ground: '#b98e64', room: true, scatter: [] },
+  // sets built from the CC0 lowpoly kit (kit:<pack/model> scatter): real trees, rocks, buildings
+  kitpark:   { ground: '#7cbf52', scatter: [['kit:lowpoly/tree_oak', 14, 9, 40], ['kit:lowpoly/tree_autumn', 8, 10, 40], ['kit:lowpoly/bush', 14, 6, 26], ['kit:lowpoly/bush_large', 6, 8, 30], ['kit:lowpoly/flower_red', 30, 4, 18], ['kit:lowpoly/rock_small', 8, 6, 22], ['grass', 80, 3, 22]], backdrop: [['tower', 16, 80, 150, 1, 1.5]] },
+  kitforest: { ground: '#5f9c48', scatter: [['kit:lowpoly/tree_pine_tall', 26, 8, 60], ['kit:lowpoly/tree_pine', 26, 7, 50], ['kit:lowpoly/tree_dark', 10, 8, 45], ['kit:lowpoly/rock_large', 8, 7, 30], ['kit:lowpoly/stump', 8, 5, 22], ['kit:lowpoly/log', 5, 6, 22], ['kit:lowpoly/mushroom_red', 14, 4, 16], ['kit:lowpoly/bush', 12, 5, 22], ['grass', 80, 3, 22]], backdrop: [MTN(2, 16, 110, 180), MTN(1, 8, 220, 300, 90, 140)] },
+  kitfarm:   { ground: '#9ccf5f', scatter: [['kit:lowpoly/tree_fat', 8, 12, 50], ['kit:lowpoly/tree_oak', 6, 14, 55], ['kit:lowpoly/fence', 14, 8, 20], ['kit:lowpoly/barrels', 3, 7, 14], ['kit:lowpoly/pumpkin', 10, 5, 16], ['kit:lowpoly/flower_red', 30, 4, 24], ['grass', 120, 3, 30]], backdrop: [MTN(0, 12, 170, 260, 55, 100)] },
+  kitdesert: { ground: '#e0b27a', tex: 'sand', scatter: [['kit:lowpoly/cactus', 18, 6, 45], ['kit:lowpoly/rock_tall', 10, 8, 50], ['kit:lowpoly/rock_large', 12, 6, 40], ['kit:lowpoly/rock_small', 16, 4, 25]], backdrop: [MTN(3, 16, 110, 220, 35, 80)] },
+  kittown:   { ground: '#86b86a', scatter: [['kit:lowpoly/building_a', 3, 13, 40], ['kit:lowpoly/building_b', 3, 13, 40], ['kit:lowpoly/building_c', 3, 13, 40], ['kit:lowpoly/building_d', 3, 13, 40], ['kit:lowpoly/building_e', 3, 13, 40], ['kit:lowpoly/building_f', 3, 13, 40], ['kit:lowpoly/tree_oak', 10, 8, 40], ['kit:lowpoly/bush', 12, 6, 24], ['grass', 60, 3, 20]], backdrop: [['kit:lowpoly/skyscraper_a', 6, 90, 160, 1, 1.4], ['tower', 20, 90, 170, 1, 1.8]] },
+  kitbeach:  { ground: '#ead39a', tex: 'sand', water: true, scatter: [['kit:lowpoly/tree_palm', 12, 8, 30], ['kit:lowpoly/rock_large', 8, 7, 30], ['kit:lowpoly/crab', 4, 5, 12]], backdrop: [MTN(2, 9, 120, 200, 50, 90, [100, 260])] },
 };
 
 // ---------- actors ----------
@@ -335,7 +344,10 @@ function buildScene(i) {
     cl.traverse((o) => (o.castShadow = false)); scene.add(cl);
   }
   // the story's own props go first so scenery keeps clear of them
-  for (const pr of sc.props || []) if (FOOT[pr.type]) taken.push({ type: pr.type, x: pr.pos?.[0] ?? 0, z: pr.pos?.[1] ?? 0, rad: FOOT[pr.type] * (pr.scale ?? 1) });
+  for (const pr of sc.props || []) { const f = pr.type === 'kit' ? (/^(lowpoly|furniture)\//.test(pr.model) ? KIT_FOOT[pr.model] : null) : FOOT[pr.type];
+    if (f) taken.push({ type: pr.type, x: pr.pos?.[0] ?? 0, z: pr.pos?.[1] ?? 0, rad: f * (pr.scale ?? 1) }); }
+  const bFoot = (type) => type.startsWith('kit:') ? KIT_FOOT[type.slice(4)] ?? 1 : FOOT[type];
+  const bMake = (type, v) => { if (!type.startsWith('kit:')) return PROPS[type](v); const o = kitClone(type.slice(4)) || new THREE.Group(); toonAll(o); return o; };
   for (const [type, n, rMin, rMax, s0, s1, variant, arc] of set.backdrop || []) {
     for (let k = 0; k < n; k++) {
       let x, z, sc, ok = false;
@@ -343,31 +355,36 @@ function buildScene(i) {
         const deg = arc ? arc[0] + (n > 1 ? (k / (n - 1)) : 0.5) * (arc[1] - arc[0]) + (r() - 0.5) * 10 * (arc[1] !== arc[0]) : r() * 360;
         const a = deg * Math.PI / 180, d = rMin + r() * (rMax - rMin);
         x = Math.sin(a) * d; z = -Math.cos(a) * d; sc = s0 + r() * (s1 - s0);
-        ok = !(set.road && Math.abs(x + 6) < 8 && type !== 'mountain') && !(set.water && z < -13 && type !== 'mountain') && free(type, x, z, FOOT[type] * sc);
+        ok = !(set.road && Math.abs(x + 6) < 8 && type !== 'mountain') && !(set.water && z < -13 && type !== 'mountain') && free(type, x, z, bFoot(type) * sc);
       }
       if (!ok) continue;
-      taken.push({ type, x, z, rad: FOOT[type] * sc });
-      const o = place(PROPS[type](snowy && type === 'mountain' ? 0 : variant ?? k % 4), x, z, type === 'mountain' ? r() * 6.3 : Math.atan2(-x, -z), sc);
-      if (type !== 'mountain') o.userData.foot = FOOT[type] * sc;
+      taken.push({ type, x, z, rad: bFoot(type) * sc });
+      const o = place(bMake(type, snowy && type === 'mountain' ? 0 : variant ?? k % 4), x, z, type === 'mountain' ? r() * 6.3 : Math.atan2(-x, -z), sc);
+      if (type !== 'mountain') o.userData.foot = bFoot(type) * sc;
       o.traverse((m) => { m.castShadow = false; });
     }
   }
   for (const [type, n, rMin, rMax] of set.scatter) {
     if (snowy && (type === 'grass' || type === 'flower')) continue; // buried under the snow
     for (let k = 0; k < n; k++) {
-      const big = type === 'house' || type === 'building', cs = set.scatterScale?.[type], solid = FOOT[type] != null;
+      const isKit = type.startsWith('kit:'), kname = type.slice(4);
+      if (isKit && !KIT[kname]) break;
+      const foot = isKit ? KIT_FOOT[kname] : FOOT[type];
+      const big = type === 'house' || type === 'building' || (isKit && /building|skyscraper|hangar/.test(kname)), cs = set.scatterScale?.[type], solid = foot != null;
       let x, z, sc, ok = false;
       for (let tries = 0; tries < (solid ? 14 : 1) && !ok; tries++) {
         const ang = r() * Math.PI * 2, d = rMin + r() * (rMax - rMin); x = Math.cos(ang) * d; z = Math.sin(ang) * d;
         sc = cs ? cs[0] + r() * (cs[1] - cs[0]) : type === 'grass' || type === 'flower' ? 0.8 + r() * 0.6 : 0.85 + r() * 0.3;
         // big pieces keep their whole footprint off the road and out of the action area
-        const rad = solid ? FOOT[type] * sc : 0;
+        const rad = solid ? foot * sc : 0;
         ok = !(set.road && x < -1.5 + rad && x > -10.5 - rad) && (!solid || (d - rad > 5 && free(type, x, z, rad)));
       }
       if (!ok) continue;
-      if (solid) taken.push({ type, x, z, rad: FOOT[type] * sc });
-      const o = place(PROPS[type](cs ? cs[2] : k % 4), x, z, big ? Math.atan2(-x, -z) : r() * Math.PI * 2, sc);
-      if (solid && type !== 'mountain') o.userData.foot = FOOT[type] * sc;
+      if (solid) taken.push({ type, x, z, rad: foot * sc });
+      let mk = isKit ? kitClone(kname) : PROPS[type](cs ? cs[2] : k % 4);
+      if (isKit) { toonAll(mk); mk.traverse((m) => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } }); }
+      const o = place(mk, x, z, big ? Math.atan2(-x, -z) : r() * Math.PI * 2, sc);
+      if (solid && type !== 'mountain') o.userData.foot = foot * sc;
       if (T.night && type === 'lamp') addPointLight(x, 3.3, z);
     }
   }
@@ -382,8 +399,8 @@ function buildScene(i) {
       addPointLight(x, pr.y ?? 12, z, '#fff1a0', 30); continue;
     }
     if (pr.type === 'kit') {   // artist-made model from pipeline/scene/models/<pack>/<name>.glb (Kenney, MIT): {type:'kit', model:'city/road-straight', scale, rot, y}
-      const src = KIT[pr.model]; if (!src) { console.log('kit: missing ' + pr.model); continue; }
-      const o = src.clone(true); toonAll(o); const flat = /road|pavement|grass\b|track-(straight|corner|finish|bump)/.test(pr.model); o.traverse((m) => { if (m.isMesh) { m.castShadow = !flat; m.receiveShadow = true; } });
+      const o = kitClone(pr.model); if (!o) { console.log('kit: missing ' + pr.model); continue; }
+      toonAll(o); const flat = /road|pavement|grass\b|track-(straight|corner|finish|bump)/.test(pr.model); o.traverse((m) => { if (m.isMesh) { m.castShadow = !flat; m.receiveShadow = true; } });
       o.scale.setScalar(pr.scale ?? 1); o.position.set(x, pr.y ?? (flat ? 0.1 : 0), z); o.rotation.y = pr.rot ?? 0; scene.add(o);   // flat tiles sit just above the bumpy ground
       if (pr.to) movers.push({ o, a: [x, z], b: pr.to, from: pr.from ?? 0, tilt: 0, hopZ: pr.hopZ, hopAmp: pr.hop ?? 0.25 });   // hopZ: bounce once while driving over z (a speed bump)
       else if (pr.bob) bobbers.push({ o, base: o.position.y, amp: +pr.bob || 0.15, hz: pr.bobHz ?? 3, grow: pr.grow });
@@ -748,7 +765,43 @@ window.renderArt = (t, lw, lh) => {
 const KIT = {};
 const KIT_LIST = { city: ['building-garage', 'building-small-a', 'building-small-b', 'building-small-c', 'building-small-d', 'grass-trees-tall', 'grass-trees', 'grass', 'pavement-fountain', 'pavement', 'road-corner', 'road-intersection', 'road-split', 'road-straight-lightposts', 'road-straight'],
   racing: ['decoration-empty', 'decoration-forest', 'decoration-tents', 'track-bump', 'track-corner', 'track-finish', 'track-straight', 'track-tents', 'vehicle-motorcycle', 'vehicle-truck-green', 'vehicle-truck-purple', 'vehicle-truck-red', 'vehicle-truck-yellow'] };
+KIT_LIST.lowpoly = ['ambulance', 'apple', 'banana', 'barrel', 'barrels', 'building_a', 'building_b', 'building_c', 'building_d', 'building_e', 'building_f', 'building_g', 'building_h', 'burger', 'bush', 'bush_large', 'cactus', 'cake', 'campfire', 'cargo_ship', 'carrot', 'cat', 'cheese', 'chest', 'coin', 'column', 'column_broken', 'cookie', 'crab', 'crate', 'cupcake', 'deer', 'delivery_flat', 'delivery_van', 'digger', 'donut', 'fence', 'firetruck', 'fish', 'flower_red', 'fox', 'fries', 'frog', 'garbage_truck', 'hangar', 'hatchback_sports', 'hot_dog', 'husky', 'ice_cream', 'log', 'mushroom_red', 'obelisk', 'pizza', 'police_car', 'pug', 'pumpkin', 'race_car', 'rock_large', 'rock_small', 'rock_tall', 'rocket', 'satellite_dish', 'sedan', 'sedan_sports', 'shiba', 'skyscraper_a', 'skyscraper_b', 'skyscraper_c', 'stag', 'stump', 'sushi', 'suv', 'suv_luxury', 'taco', 'target', 'taxi', 'tent', 'tractor', 'tree_autumn', 'tree_dark', 'tree_fat', 'tree_oak', 'tree_palm', 'tree_pine', 'tree_pine_tall', 'truck', 'truck_flat', 'van', 'watermelon', 'wolf'];
+KIT_LIST.furniture = ['bathroomMirror', 'bathroomSink', 'bear', 'bedDouble', 'bookcaseClosedWide', 'bookcaseOpen', 'books', 'cabinetBedDrawerTable', 'cabinetTelevisionDoors', 'chairDesk', 'chairModernCushion', 'computerKeyboard', 'computerScreen', 'desk', 'hoodModern', 'kitchenCabinet', 'kitchenCoffeeMachine', 'kitchenFridgeBuiltIn', 'kitchenSink', 'kitchenStove', 'lampRoundFloor', 'lampRoundTable', 'lampSquareTable', 'loungeChairRelax', 'loungeSofa', 'loungeSofaCorner', 'plantSmall1', 'plantSmall2', 'pottedPlant', 'radio', 'rugRectangle', 'rugRound', 'shower', 'speaker', 'table', 'tableCoffee', 'tableRound', 'televisionModern', 'toilet'];
+// lowpoly (Quaternius + Kenney CC0) and furniture (Kenney CC0) are normalized on load to a real-world size, standing on y=0, centred:
+//   h = height, m = longest side, k = plain scale factor. A prop's own `scale` multiplies on top.
+const CAR = { m: 4.4 }, BIG = { m: 7 }, FOOD = { m: 0.35 };
+const KIT_SIZE = { taxi: CAR, police_car: CAR, sedan: CAR, sedan_sports: CAR, hatchback_sports: CAR, race_car: CAR, suv: { m: 4.6 }, suv_luxury: { m: 4.6 },
+  van: { m: 5 }, delivery_van: { m: 5 }, ambulance: { m: 5.5 }, delivery_flat: BIG, truck: BIG, truck_flat: BIG, garbage_truck: BIG, firetruck: BIG, tractor: { m: 3.8 }, digger: { m: 6 },
+  cargo_ship: { m: 30 }, rocket: { h: 12 },
+  cat: { h: 0.5 }, pug: { h: 0.5 }, shiba: { h: 0.7 }, husky: { h: 0.85 }, fox: { h: 0.6 }, wolf: { h: 0.95 }, deer: { h: 1.7 }, stag: { h: 2.2 }, frog: { h: 0.3 }, crab: { h: 0.35 }, fish: { m: 0.6 },
+  tree_oak: { h: 6 }, tree_pine: { h: 7 }, tree_pine_tall: { h: 10 }, tree_autumn: { h: 6 }, tree_palm: { h: 7 }, tree_fat: { h: 5 }, tree_dark: { h: 6 }, bush: { h: 0.9 }, bush_large: { h: 1.6 },
+  rock_large: { h: 1.8 }, rock_small: { h: 0.5 }, rock_tall: { h: 3.5 }, stump: { h: 0.6 }, log: { m: 2.2 }, mushroom_red: { h: 0.45 }, flower_red: { h: 0.45 }, cactus: { h: 2.5 },
+  cake: { m: 0.5 }, pizza: { m: 0.45 }, watermelon: { m: 0.45 }, pumpkin: { m: 0.6 },
+  building_a: { h: 9 }, building_b: { h: 9 }, building_c: { h: 9 }, building_d: { h: 9 }, building_e: { h: 9 }, building_f: { h: 9 }, building_g: { h: 9 }, building_h: { h: 9 },
+  skyscraper_a: { h: 30 }, skyscraper_b: { h: 30 }, skyscraper_c: { h: 30 }, hangar: { h: 7 }, tent: { h: 2.4 },
+  barrel: { h: 1.1 }, barrels: { h: 1.2 }, crate: { h: 0.9 }, fence: { h: 1.1 }, campfire: { m: 1.1 }, chest: { h: 0.8 }, column: { h: 5 }, column_broken: { h: 3 },
+  satellite_dish: { h: 3.5 }, coin: { m: 0.5 }, target: { h: 1.6 }, obelisk: { h: 6 } };
+export const KIT_FOOT = {};   // footprint radius of each normalized kit model (for scatter spacing)
+function normalizeKit(pack, n, root) {
+  if (pack !== 'lowpoly' && pack !== 'furniture') return root;
+  let skinned = false; root.traverse((m) => { if (m.isSkinnedMesh) { skinned = true; m.frustumCulled = false; } });
+  root.updateMatrixWorld(true);
+  const box = new THREE.Box3().setFromObject(root), sz = box.getSize(new THREE.Vector3());
+  const want = pack === 'furniture' ? { k: 2.3 } : KIT_SIZE[n] || (/burger|donut|hot_dog|ice_cream|apple|banana|carrot|cheese|cookie|cupcake|fries|taco|sushi/.test(n) ? FOOD : { h: 1 });
+  const f = want.k ?? (want.h ? want.h / Math.max(1e-6, sz.y) : want.m / Math.max(1e-6, sz.x, sz.y, sz.z));
+  const g = new THREE.Group(); root.scale.multiplyScalar(f);
+  const c = box.getCenter(new THREE.Vector3()).multiplyScalar(f);
+  root.position.set(root.position.x * f - c.x, root.position.y * f - box.min.y * f, root.position.z * f - c.z);
+  g.add(root); g.userData.skinned = skinned;
+  KIT_FOOT[pack + '/' + n] = Math.max(sz.x, sz.z) * f * 0.5;
+  return g;
+}
+export function kitClone(name) {
+  const src = KIT[name]; if (!src) return null;
+  const o = src.userData.skinned ? SkeletonUtils.clone(src) : src.clone(true); o.userData = {}; return o;
+}
 const loader = new GLTFLoader();
+loader.setMeshoptDecoder(MeshoptDecoder);
 Promise.all(Object.entries(KIT_LIST).flatMap(([pack, names]) => names.map((n) => loader.loadAsync(`./models/${pack}/${n}.glb`)
-  .then((g) => { KIT[pack + '/' + n] = g.scene; }).catch((e) => console.log('kit load failed ' + pack + '/' + n + ': ' + e.message)))))
+  .then((g) => { KIT[pack + '/' + n] = normalizeKit(pack, n, g.scene); }).catch((e) => console.log('kit load failed ' + pack + '/' + n + ': ' + e.message)))))
   .finally(() => { window.ready = true; });

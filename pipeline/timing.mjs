@@ -99,9 +99,10 @@ export function autoSfx(story, timing) {
       if (p.bg || !p.to) continue;
       const moved = Math.hypot(p.to[0] - p.pos[0], p.to[1] - p.pos[1]) > 2;
       if (!moved) continue;
-      const type = p.type === 'kit' ? (/truck/.test(p.model) ? 'truck' : /car|vehicle|taxi|police|van/.test(p.model) ? 'car' : null) : p.type;
+      const m = p.model || '', type = p.type === 'kit' ? (/truck|digger|tractor|garbage/.test(m) ? 'truck' : /car|vehicle|taxi|police|van|sedan|suv|ambulance|hatchback/.test(m) ? 'car' : /cargo_ship/.test(m) ? 'ship' : null) : p.type;
       const k = VEH[type];
       if (k) add({ t: at(p.from ?? 0), kind: k, dur: Math.min(len, 3) });
+      if (/police_car|ambulance|firetruck/.test(m)) add({ t: at(p.from ?? 0), kind: 'siren', dur: Math.min(len, 3) });
       if (type === 'firewagon') add({ t: at(p.from ?? 0), kind: 'fire_bell', dur: Math.min(len, 2) });
     }
     for (const p of sc.props || []) {

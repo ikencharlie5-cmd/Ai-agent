@@ -1,0 +1,341 @@
+{
+ "slug": "kits",
+ "title": "kits",
+ "narrator": "Alan",
+ "look": "cartoon",
+ "cast": {
+  "a": {
+   "shirt": "#d94f4f",
+   "hairStyle": "short"
+  },
+  "b": {
+   "shirt": "#3d7dd6",
+   "hat": "cowboy",
+   "build": "big"
+  }
+ },
+ "scenes": [
+  {
+   "line": "Vehicles lineup on a lawn for scale.",
+   "set": "kitpark",
+   "time": "day",
+   "actors": [
+    {
+     "id": "a",
+     "pos": [
+      0,
+      2
+     ],
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "lowpoly/taxi",
+     "pos": [
+      -5,
+      -2
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/police_car",
+     "pos": [
+      -1,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/ambulance",
+     "pos": [
+      4,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/firetruck",
+     "pos": [
+      9,
+      -4
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     2,
+     -1
+    ],
+    "zoom": 1.6
+   }
+  },
+  {
+   "line": "Animals lineup next to a person.",
+   "set": "kitfarm",
+   "time": "day",
+   "actors": [
+    {
+     "id": "a",
+     "pos": [
+      0,
+      1
+     ],
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "lowpoly/cat",
+     "pos": [
+      -2.2,
+      1
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/shiba",
+     "pos": [
+      -1.2,
+      1
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/husky",
+     "pos": [
+      1.3,
+      1
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/fox",
+     "pos": [
+      2.4,
+      1
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/deer",
+     "pos": [
+      4.2,
+      0.5
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/stag",
+     "pos": [
+      -4.2,
+      0.5
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     1
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "line": "Furniture in a room.",
+   "set": "room",
+   "time": "indoor",
+   "actors": [
+    {
+     "id": "a",
+     "pos": [
+      -1.5,
+      1
+     ],
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "furniture/desk",
+     "pos": [
+      1,
+      0
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "furniture/chairDesk",
+     "pos": [
+      1,
+      1
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "furniture/loungeSofa",
+     "pos": [
+      -3,
+      -3
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "furniture/bookcaseOpen",
+     "pos": [
+      3,
+      -5
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "furniture/televisionModern",
+     "pos": [
+      -3,
+      -5.2
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "at": [
+     0,
+     -1
+    ],
+    "zoom": 1.2
+   }
+  },
+  {
+   "line": "A forest of new trees.",
+   "set": "kitforest",
+   "time": "day",
+   "actors": [
+    {
+     "id": "a",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "walk",
+     "to": [
+      0,
+      3
+     ]
+    }
+   ],
+   "props": [],
+   "camera": {
+    "shot": "wide",
+    "target": "a"
+   }
+  },
+  {
+   "line": "A town of new buildings.",
+   "set": "kittown",
+   "time": "day",
+   "actors": [
+    {
+     "id": "a",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle"
+    },
+    {
+     "id": "b",
+     "pos": [
+      3,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "lowpoly/sedan",
+     "pos": [
+      -3,
+      -2
+     ],
+     "rot": 1.57
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/garbage_truck",
+     "pos": [
+      3,
+      -5
+     ],
+     "rot": 1.57
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "target": "a",
+    "target2": "b"
+   }
+  },
+  {
+   "line": "The desert.",
+   "set": "kitdesert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "a",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "props": [],
+   "camera": {
+    "shot": "wide",
+    "target": "a"
+   }
+  },
+  {
+   "line": "The beach.",
+   "set": "kitbeach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "a",
+     "pos": [
+      0,
+      0
+     ],
+     "action": "idle"
+    }
+   ],
+   "props": [],
+   "camera": {
+    "shot": "wide",
+    "target": "a"
+   }
+  }
+ ]
+}
