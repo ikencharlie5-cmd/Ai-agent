@@ -414,7 +414,9 @@ function buildScene(i) {
     }
     if (pr.type === 'kit') {   // artist-made model from pipeline/scene/models/<pack>/<name>.glb (Kenney, MIT): {type:'kit', model:'city/road-straight', scale, rot, y}
       const o = kitClone(pr.model); if (!o) { console.log('kit: missing ' + pr.model); continue; }
-      toonAll(o); const flat = /road|pavement|grass\b|track-(straight|corner|finish|bump)/.test(pr.model); o.traverse((m) => { if (m.isMesh) { m.castShadow = !flat; m.receiveShadow = true; } });
+      for (const d of [].concat(pr.decal || [])) o.add(decalMesh(d));   // decal: {text, mirror, x, y, z (vehicle-local), w, h, color, outline, bg, tilt}
+      toonAll(o); if (pr.glass ?? /^lowpoly\/(taxi|police_car|ambulance|firetruck|sedan|suv|van|delivery|truck|garbage|hatchback|race_car|tractor)/.test(pr.model)) glassify(o);
+      const flat = /road|pavement|grass\b|track-(straight|corner|finish|bump)/.test(pr.model); o.traverse((m) => { if (m.isMesh) { m.castShadow = !flat; m.receiveShadow = true; } });
       o.scale.setScalar(pr.scale ?? 1); o.position.set(x, pr.y ?? (flat ? 0.1 : 0), z); o.rotation.y = pr.rot ?? 0; scene.add(o);   // flat tiles sit just above the bumpy ground
       if (pr.to) movers.push({ o, a: [x, z], b: pr.to, from: pr.from ?? 0, until: pr.until, tilt: 0, hopZ: pr.hopZ, hopAmp: pr.hop ?? 0.25, lin: pr.drive ?? /vehicle|lowpoly/.test(pr.model) });   // hopZ: bounce once while driving over z (a speed bump)
       else if (pr.bob) bobbers.push({ o, base: o.position.y, amp: +pr.bob || 0.15, hz: pr.bobHz ?? 3, grow: pr.grow });
@@ -489,7 +491,8 @@ const LOCO = ['walk', 'run', 'panic'];
 const cruise = (q) => { const a = 0.12; if (q <= 0) return 0; if (q >= 1) return 1; const v = 1 / (1 - a);   // trapezoid speed profile
   return q < a ? v * q * q / (2 * a) : q > 1 - a ? 1 - v * (1 - q) * (1 - q) / (2 * a) : v * (q - a / 2); };
 function actorQ(spec, p) { const f = spec.from ?? 0, u = spec.until ?? 1; return Math.max(0, Math.min(1, (p - f) / Math.max(0.05, u - f))); }
-function actorK(spec, q) { const act = spec.action; return LOCO.includes(act) ? cruise(q) : act === 'knocked' ? 1 - Math.pow(1 - Math.min(1, q * 1.25), 2) : ease(q); }
+function actorK(spec, q) { const act = spec.action; if (spec.drive) return q;   // drive: true = rides in a vehicle (same steady speed as kit cars)
+  return LOCO.includes(act) ? cruise(q) : act === 'knocked' ? 1 - Math.pow(1 - Math.min(1, q * 1.25), 2) : ease(q); }
 function actorPos(spec, p) {
   const a = spec.pos || [0, 0], b = spec.to || a, k = spec.to ? actorK(spec, actorQ(spec, p)) : 0;
   return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
@@ -784,9 +787,9 @@ KIT_LIST.lowpoly = ['ambulance', 'apple', 'banana', 'barrel', 'barrels', 'buildi
 KIT_LIST.furniture = ['bathroomMirror', 'bathroomSink', 'bear', 'bedDouble', 'bookcaseClosedWide', 'bookcaseOpen', 'books', 'cabinetBedDrawerTable', 'cabinetTelevisionDoors', 'chairDesk', 'chairModernCushion', 'computerKeyboard', 'computerScreen', 'desk', 'hoodModern', 'kitchenCabinet', 'kitchenCoffeeMachine', 'kitchenFridgeBuiltIn', 'kitchenSink', 'kitchenStove', 'lampRoundFloor', 'lampRoundTable', 'lampSquareTable', 'loungeChairRelax', 'loungeSofa', 'loungeSofaCorner', 'plantSmall1', 'plantSmall2', 'pottedPlant', 'radio', 'rugRectangle', 'rugRound', 'shower', 'speaker', 'table', 'tableCoffee', 'tableRound', 'televisionModern', 'toilet'];
 // lowpoly (Quaternius + Kenney CC0) and furniture (Kenney CC0) are normalized on load to a real-world size, standing on y=0, centred:
 //   h = height, m = longest side, k = plain scale factor. A prop's own `scale` multiplies on top.
-const CAR = { m: 4.4 }, BIG = { m: 7 }, FOOD = { m: 0.35 };
-const KIT_SIZE = { taxi: CAR, police_car: CAR, sedan: CAR, sedan_sports: CAR, hatchback_sports: CAR, race_car: CAR, suv: { m: 4.6 }, suv_luxury: { m: 4.6 },
-  van: { m: 5 }, delivery_van: { m: 5 }, ambulance: { m: 5.5 }, delivery_flat: BIG, truck: BIG, truck_flat: BIG, garbage_truck: BIG, firetruck: BIG, tractor: { m: 3.8 }, digger: { m: 6 },
+const CAR = { m: 3.5 }, BIG = { m: 5.6 }, FOOD = { m: 0.35 };
+const KIT_SIZE = { taxi: CAR, police_car: CAR, sedan: CAR, sedan_sports: CAR, hatchback_sports: CAR, race_car: CAR, suv: { m: 3.7 }, suv_luxury: { m: 3.7 },
+  van: { m: 4 }, delivery_van: { m: 4 }, ambulance: { m: 4.4 }, delivery_flat: BIG, truck: BIG, truck_flat: BIG, garbage_truck: BIG, firetruck: BIG, tractor: { m: 3.2 }, digger: { m: 5 },
   cargo_ship: { m: 30 }, rocket: { h: 12 },
   cat: { h: 0.5 }, pug: { h: 0.5 }, shiba: { h: 0.7 }, husky: { h: 0.85 }, fox: { h: 0.6 }, wolf: { h: 0.95 }, deer: { h: 1.7 }, stag: { h: 2.2 }, frog: { h: 0.3 }, crab: { h: 0.35 }, fish: { m: 0.6 },
   tree_oak: { h: 6 }, tree_pine: { h: 7 }, tree_pine_tall: { h: 10 }, tree_autumn: { h: 6 }, tree_palm: { h: 7 }, tree_fat: { h: 5 }, tree_dark: { h: 6 }, bush: { h: 0.9 }, bush_large: { h: 1.6 },
@@ -810,6 +813,29 @@ function normalizeKit(pack, n, root) {
   g.add(root); g.userData.skinned = skinned;
   KIT_FOOT[pack + '/' + n] = Math.max(sz.x, sz.z) * f * 0.5;
   return g;
+}
+const glassCache = new Map();
+function glassify(o) {   // car-kit windows (the light-blue palette cell) become open: you see the driver inside; body panels show their inside
+  o.traverse((m) => { if (!m.isMesh) return;
+    const one = (mt) => { if (glassCache.has(mt)) return glassCache.get(mt); const g = mt.clone(); g.side = THREE.DoubleSide;
+      g.onBeforeCompile = (sh) => { sh.fragmentShader = sh.fragmentShader.replace('#include <map_fragment>', '#include <map_fragment>\n if (diffuseColor.b > 0.88 && diffuseColor.g > 0.55 && diffuseColor.r > 0.4 && diffuseColor.b - diffuseColor.r > 0.12) discard;'); };
+      g.customProgramCacheKey = () => 'glass'; glassCache.set(mt, g); return g; };
+    m.material = Array.isArray(m.material) ? m.material.map(one) : one(m.material); });
+}
+function decalMesh(d) {   // painted lettering: lit like the paint it sits on, dark ink outline, fits its plate
+  const c = document.createElement('canvas'); c.width = 1024; c.height = Math.max(64, Math.round(1024 * (d.h ?? 0.3) / (d.w ?? 1.5))); const g = c.getContext('2d');
+  if (d.bg) { g.fillStyle = d.bg; g.fillRect(0, 0, c.width, c.height); }
+  g.save(); if (d.mirror) { g.translate(c.width, 0); g.scale(-1, 1); }
+  g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round';
+  let fs = c.height * 0.78; const font = (f) => `900 ${f}px "Arial Black", Impact, Arial, sans-serif`; g.font = font(fs);
+  while (g.measureText(d.text || '').width > c.width * 0.9 && fs > 8) { fs -= 4; g.font = font(fs); }
+  const y = c.height / 2 + fs * 0.05;
+  if (d.outline !== false) { g.lineWidth = fs * 0.16; g.strokeStyle = d.outline || '#1b1b22'; g.strokeText(d.text || '', c.width / 2, y); }
+  g.fillStyle = d.color || '#d6202a'; g.fillText(d.text || '', c.width / 2, y); g.restore();
+  const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+  const mat = TOON ? new THREE.MeshToonMaterial({ map: tex, gradientMap: grad, transparent: !d.bg, alphaTest: 0.05 }) : new THREE.MeshLambertMaterial({ map: tex, transparent: !d.bg, alphaTest: 0.05 });
+  mat.polygonOffset = true; mat.polygonOffsetFactor = -2; mat.polygonOffsetUnits = -2;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(d.w ?? 1.5, d.h ?? 0.3), mat); m.rotation.x = -(d.tilt ?? 0); m.position.set(d.x ?? 0, d.y ?? 1, d.z ?? 0); return m;
 }
 export function kitClone(name) {
   const src = KIT[name]; if (!src) return null;
