@@ -1,5 +1,6 @@
 // Steps 3+4: build the low-poly scenes and render the final 1080x1920 MP4.
-// Usage: node pipeline/render.mjs videos/<slug> [--silent] [--preview]
+// Usage: node pipeline/render.mjs videos/<slug> [--silent] [--preview] [--stills] [--remix]
+//   --remix    keep final.mp4's frames, rebuild its audio (voice + sound effects)
 //   --silent   no voice needed (estimated timings, no audio) — for testing
 //   --preview  540x960, 15fps, fast
 import fs from 'node:fs';
@@ -118,14 +119,23 @@ const SFX = {
   hit: "aevalsrc='0.8*sin(2*PI*(70+140*exp(-t*30))*t)*exp(-t*9)':s=44100:d=0.4",
   ding: "aevalsrc='0.45*(sin(2*PI*1568*t)+0.5*sin(2*PI*2352*t))*exp(-t*4)':s=44100:d=1.0",
 };
+const SFXLIB = (() => { try { return JSON.parse(fs.readFileSync('config/sfx.json', 'utf8')); } catch { return {}; } })();
 function makeSfxTrack(cues, dur) {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'sfx-')), out = path.join(tmp, 'sfx.wav');
-  const use = cues.filter((c) => SFX[c.kind]);
+  const lib = (k) => k !== '_' && SFXLIB[k] && fs.existsSync(path.join('sfx', `${k}.mp3`));
+  const use = cues.filter((c) => (SFX[c.kind] || lib(c.kind)) && c.t < dur);
   if (!use.length) return null;
   const args = ['-loglevel', 'error', '-y'];
-  use.forEach((c) => args.push('-f', 'lavfi', '-i', SFX[c.kind]));
-  const chains = use.map((c, j) => `[${j}:a]aformat=channel_layouts=stereo,adelay=${Math.round(c.t * 1000)}:all=1[s${j}]`);
-  args.push('-filter_complex', chains.join(';') + ';' + use.map((_, j) => `[s${j}]`).join('') + `amix=inputs=${use.length}:normalize=0,apad,atrim=0:${dur.toFixed(2)}[o]`, '-map', '[o]', out);
+  const chains = use.map((c, j) => {
+    if (SFX[c.kind]) { args.push('-f', 'lavfi', '-i', SFX[c.kind]); return `[${j}:a]aformat=sample_rates=44100:channel_layouts=stereo,adelay=${Math.round(c.t * 1000)}:all=1[s${j}]`; }
+    const e = SFXLIB[c.kind], d = Math.max(0.2, Math.min(c.dur ?? 99, dur - c.t));
+    const loop = e.loop || /^step_/.test(c.kind);
+    if (loop) args.push('-stream_loop', '-1');
+    args.push('-i', path.join('sfx', `${c.kind}.mp3`));
+    const fin = c.bed ? 0.15 : 0.02, fout = Math.min(c.bed ? 0.35 : 0.2, d / 3);
+    return `[${j}:a]aformat=sample_rates=44100:channel_layouts=stereo,atrim=0:${d.toFixed(2)},asetpts=PTS-STARTPTS,afade=t=in:d=${fin},afade=t=out:st=${(d - fout).toFixed(2)}:d=${fout.toFixed(2)},volume=${(e.vol ?? 0.4).toFixed(2)},adelay=${Math.round(c.t * 1000)}:all=1[s${j}]`;
+  });
+  args.push('-filter_complex', chains.join(';') + ';' + use.map((_, j) => `[s${j}]`).join('') + `amix=inputs=${use.length}:normalize=0,alimiter=limit=0.9,apad,atrim=0:${dur.toFixed(2)}[o]`, '-map', '[o]', out);
   execFileSync('ffmpeg', args);
   return out;
 }
@@ -159,8 +169,22 @@ export async function stills(dir) {
   console.log(`stills: saved ${timing.scenes.length} to ${dir}/stills`);
 }
 
+// Rebuild only the audio of an existing final.mp4 (voice + sfx), keeping its frames: new sound without a re-render.
+export async function remix(dir) {
+  const story = JSON.parse(fs.readFileSync(path.join(dir, 'story.json'), 'utf8'));
+  const timing = buildTiming(dir, story), src = path.join(dir, 'final.mp4'), tmp = path.join(dir, 'final.remix.mp4');
+  const sfxFile = makeSfxTrack(sfxCues(story, timing), timing.end);
+  const args = ['-loglevel', 'error', '-y', '-i', src, '-i', path.join(dir, 'voice.mp3')];
+  if (sfxFile) args.push('-i', sfxFile);
+  const mix = sfxFile ? '[1:a]volume=1[a0];[2:a]volume=0.7[a1];[a0][a1]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]' : '[1:a]anull[a]';
+  args.push('-filter_complex', mix, '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', String(timing.end), '-movflags', '+faststart', tmp);
+  execFileSync('ffmpeg', args);
+  fs.renameSync(tmp, src);
+  console.log(`remix: new audio → ${src}`);
+}
+
 if (import.meta.url === `file://${process.argv[1]}`) {
   const [dir, ...flags] = process.argv.slice(2);
-  const job = flags.includes('--stills') ? stills(dir) : render(dir, { silent: flags.includes('--silent'), preview: flags.includes('--preview') });
+  const job = flags.includes('--stills') ? stills(dir) : flags.includes('--remix') ? remix(dir) : render(dir, { silent: flags.includes('--silent'), preview: flags.includes('--preview') });
   job.catch((e) => { console.error(e.message); process.exit(1); });
 }
