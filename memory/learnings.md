@@ -76,3 +76,7 @@ Delete lines that later data proves wrong.
   687 engaged, **65.7% stayed to watch (best ever: 037 54.2%, 019 61%)**, avg 0:35 of 0:54 (65%), 20 likes (2.9%), 0 shares.
   The curve climbed fastest in hour 4 (it was still being pushed), then flattened near ~690. Only 1 video, so this isn't a rule yet. Watch whether it
   breaks the ~600-1.1k plateau, and whether 045-047 (same recipe) also stay above 60%. If they do, the payoff-first + short recipe is the lever.
+- 2026-12-15 channel (28 days, Charlie's screenshot): 14.5K views (8.8K on 12-13, 5.1K on 12-11), 7.9K engaged, 356 likes, **+31 subs** (13 on 12-13),
+  stayed-to-watch 55.4% (47.9% on 12-11), Shorts feed 97.1%. Daily views ~3K on Dec 14 (up from ~0.4-1.7K/day before). Top: pencil erasers, red barns,
+  road middle line at ~1.3K each. Trend: daily views, subs and the stayed % are all rising since the art fixes + everyday 'Why…?' topics + shorter videos.
+  Monetisation needs 10M Shorts views/90 days (~110K/day) or long-form watch hours, so growth per video still matters most.
