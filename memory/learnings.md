@@ -80,3 +80,7 @@ Delete lines that later data proves wrong.
   stayed-to-watch 55.4% (47.9% on 12-11), Shorts feed 97.1%. Daily views ~3K on Dec 14 (up from ~0.4-1.7K/day before). Top: pencil erasers, red barns,
   road middle line at ~1.3K each. Trend: daily views, subs and the stayed % are all rising since the art fixes + everyday 'Why…?' topics + shorter videos.
   Monetisation needs 10M Shorts views/90 days (~110K/day) or long-form watch hours, so growth per video still matters most.
+  UPDATE 14:48: flat at ~700 engaged since ~13:20 (66.1% stayed, avg 0:35/0:54 = 65%, 20 likes, 0 shares). Same stall point as 019/020/024/026/037
+  despite the best stayed %. So stayed-to-watch alone doesn't unlock the next push. The other weak numbers: average % viewed (65%: looping hits are
+  usually near or over 100%) and 0 shares. Next lever: get people to the END + rewatch (shorter, tighter loop, cut the slow middle); check the
+  retention graph (ready in ~2 days) for where they leave. Earlier videos (019, 037) got later second waves, so check again in 24h.
