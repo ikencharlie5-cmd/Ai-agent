@@ -1,5 +1,10 @@
 {
   "_": "Sound-effect library. node pipeline/sfxgen.mjs makes any missing sfx/<name>.mp3 with ElevenLabs sound generation. loop = ambience bed (cut to scene length). vol = mix level.",
+  "backup_beep": { "text": "truck reversing backup alarm, repeated loud electronic beep beep beep, steady, outdoors", "dur": 3, "vol": 0.55 },
+  "small_bell":  { "text": "small brass hand bell ringing quickly, ding ding ding", "dur": 1.5, "vol": 0.55 },
+  "tractor":     { "text": "old farm tractor diesel engine chugging and driving slowly past, outdoors", "dur": 4, "vol": 0.45 },
+  "mud_squelch": { "text": "wheels stuck spinning in thick wet mud, squelching, engine straining", "dur": 3, "vol": 0.5 },
+  "rolling_tin": { "text": "metal pizza tins falling and clattering, rolling across the floor", "dur": 2.5, "vol": 0.5 },
   "step_walk":   { "text": "footsteps of one person walking on a city sidewalk, sneakers, steady pace, close, no other sounds", "dur": 3, "vol": 0.35 },
   "step_run":    { "text": "fast footsteps of one person running on pavement, close, no breathing, no other sounds", "dur": 3, "vol": 0.4 },
   "cartoon_bonk":{ "text": "cartoon bonk hit sound, comedic, short", "dur": 0.7, "vol": 0.6 },

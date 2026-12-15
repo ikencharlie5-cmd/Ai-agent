@@ -62,7 +62,7 @@ export function sfxCues(story, timing) {
 //   engines/hooves/train for story vehicles that move (props with bg:true are background traffic: skipped),
 //   animals, a pop under meme stickers, a swish on whip pans, and one ambience bed per set/time (merged across scenes).
 //   A scene can turn it off with "sfx": false; the story with "autosfx": false.
-const VEH = { car: 'car_pass', truck: 'truck_pass', firewagon: 'hooves', train: 'train', carriage: 'hooves', ship: null };
+const VEH = { tractor: 'tractor', car: 'car_pass', truck: 'truck_pass', firewagon: 'hooves', train: 'train', carriage: 'hooves', ship: null };
 function ambFor(sc) {
   const props = sc.props || [], time = sc.time || (sc.set === 'room' ? 'indoor' : 'day');
   if (props.some((p) => p.type === 'bigfire' || (p.type === 'apartment' && p.variant === 1) || (p.type === 'smoke' && p.variant === 1))) return 'amb_fire';
@@ -99,7 +99,7 @@ export function autoSfx(story, timing) {
       if (p.bg || !p.to) continue;
       const moved = Math.hypot(p.to[0] - p.pos[0], p.to[1] - p.pos[1]) > 2;
       if (!moved) continue;
-      const m = p.model || '', type = p.type === 'kit' ? (/truck|digger|tractor|garbage/.test(m) ? 'truck' : /car|vehicle|taxi|police|van|sedan|suv|ambulance|hatchback/.test(m) ? 'car' : /cargo_ship/.test(m) ? 'ship' : null) : p.type;
+      const m = p.model || '', type = p.type === 'kit' ? (/tractor/.test(m) ? 'tractor' : /truck|digger|garbage/.test(m) ? 'truck' : /car|vehicle|taxi|police|van|sedan|suv|ambulance|hatchback/.test(m) ? 'car' : /cargo_ship/.test(m) ? 'ship' : null) : p.type;
       const k = VEH[type];
       if (k) add({ t: at(p.from ?? 0), kind: k, dur: Math.min(len, 3) });
       if (/police_car|ambulance|firetruck/.test(m)) add({ t: at(p.from ?? 0), kind: 'siren', dur: Math.min(len, 3) });

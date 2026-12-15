@@ -1,5 +1,6 @@
 {
-  "step": "idle",
-  "msg": "044 backwards ambulance rendered: first video with auto sound effects, new kits, cast variety, payoff-first opening",
-  "time": "2026-12-14T04:17:32.980Z"
+  "step": "voice",
+  "video": "045-the-backup-beep",
+  "msg": "Voicing 045",
+  "time": "2026-12-15T04:27:27.481Z"
 }

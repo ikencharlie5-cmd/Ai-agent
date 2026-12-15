@@ -613,6 +613,25 @@ export const PROPS = {
     m.sphere({ r: 0.55, seg: 14, rings: 6, scale: [1, 0.5, 1], pos: [0, 1.8, 0], color: '#d4a23a' });
     m.cyl({ h: 0.14, r: 1.05, seg: 16, pos: [0, 0.35, 0], color: '#b8862a' });
   }),
+  pizzabox: (v = 0) => model('pizzabox' + v, (m) => {   // pizza box ~0.5 square x 0.07 tall (stack them with y += 0.075). v0 closed square cardboard box,
+    // v1 open square box with a pizza inside (lid up at the back, -z), v2 round metal pizza tin with a domed lid (the 'old way': it rolls)
+    if (v === 2) { m.mat('metal').cyl({ h: 0.05, r: 0.26, seg: 18, pos: [0, 0.025, 0], color: '#b8bcc4' });
+      m.sphere({ r: 0.26, seg: 18, rings: 6, scale: [1, 0.22, 1], pos: [0, 0.05, 0], color: '#cfd3da' });
+      m.mat('plastic').cyl({ h: 0.03, r: 0.04, seg: 8, pos: [0, 0.11, 0], color: '#2a2a2e' }); return; }
+    m.mat('fabric').box({ size: [0.5, 0.06, 0.5], pos: [0, 0.03, 0], color: '#c99a5e' });
+    if (v === 1) { m.mat('plastic').cyl({ h: 0.02, r: 0.22, seg: 18, pos: [0, 0.065, 0], color: '#e8b04a' });
+      m.cyl({ h: 0.012, r: 0.19, seg: 18, pos: [0, 0.075, 0], color: '#d8482a' });
+      for (let k = 0; k < 7; k++) { const a = k * 0.9, r = k ? 0.12 : 0; m.cyl({ h: 0.014, r: 0.035, seg: 10, pos: [Math.cos(a) * r, 0.084, Math.sin(a) * r], color: '#a8282a' }); }
+      m.mat('fabric').box({ size: [0.5, 0.5, 0.012], pos: [0, 0.3, -0.25], color: '#d8ac70' }); return; }
+    m.box({ size: [0.5, 0.004, 0.5], pos: [0, 0.062, 0], color: '#d8ac70' });
+    m.mat('plastic').cyl({ h: 0.006, r: 0.12, seg: 16, pos: [0, 0.065, 0], color: '#d8262b' });
+    m.cyl({ h: 0.008, r: 0.07, seg: 16, pos: [0, 0.067, 0], color: '#f4f1ea' });
+  }),
+  mud: (v = 0) => model('mud' + v, (m) => {           // muddy field patch ~6 x 6 lying on the ground (a few overlapping wet brown blobs + puddles); v1 = big ~12 x 12
+    const S = v === 1 ? 2 : 1, r = (i) => ((Math.sin(i * 57.3) * 43758.5) % 1 + 1) % 1;
+    for (let k = 0; k < 9; k++) m.mat('rubber').cyl({ h: 0.02, r: (1.4 + r(k) * 1.2) * S, seg: 12, pos: [(r(k + 3) - 0.5) * 3.4 * S, 0.012 + k * 0.001, (r(k + 9) - 0.5) * 3.4 * S], color: k % 3 ? '#5a3e26' : '#4a321e' });
+    for (let k = 0; k < 4; k++) m.mat('glass').cyl({ h: 0.02, r: (0.4 + r(k + 20) * 0.5) * S, seg: 12, pos: [(r(k + 30) - 0.5) * 3 * S, 0.03, (r(k + 40) - 0.5) * 3 * S], color: '#6e5a44' });
+  }),
   eraser: () => model('eraser', (m) => {            // pink rubber eraser block ~0.3 long
     m.mat('rubber').box({ size: [0.3, 0.1, 0.15], bevel: 0.03, pos: [0, 0.05, 0], color: '#f08aa0' });
   }),
