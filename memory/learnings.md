@@ -84,3 +84,8 @@ Delete lines that later data proves wrong.
   despite the best stayed %. So stayed-to-watch alone doesn't unlock the next push. The other weak numbers: average % viewed (65%: looping hits are
   usually near or over 100%) and 0 shares. Next lever: get people to the END + rewatch (shorter, tighter loop, cut the slow middle); check the
   retention graph (ready in ~2 days) for where they leave. Earlier videos (019, 037) got later second waves, so check again in 24h.
+- **Charlie, 2026-12-15 (why people swipe): our topics are too obvious.** The reference videos pick things whose reason you CAN'T guess and that need
+  explaining. Ours (square pizza boxes, tractor wheels, backup beeps) answer themselves, and the "here's why it works" demo of something you already
+  know makes you scroll. That fits the data: 044 kept 66% past the start but only 65% of the length watched (people leave in the middle).
+  Our best: red barns (rust/linseed paint, non-obvious), round ship windows (corners crack), road middle line. → Pick topics where most viewers would
+  guess WRONG, and only show a demo if it reveals something surprising. 045-047 have this flaw.
