@@ -32,21 +32,31 @@ const camera = new THREE.PerspectiveCamera(48, LW / LH, 0.3, 1200);
 const rt = new THREE.WebGLRenderTarget(LW, LH, { minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter, type: THREE.HalfFloatType });
 rt.depthTexture = new THREE.DepthTexture(LW, LH);
 // Looks: 'ps1' (270x480, vertex snap, 6 colours + dither) or 'toon' (540x960 cel shading, ink outlines, rich colour).
-let TOON = false, CARTOON = false; // cartoon = toon world + flat drawn 2D characters
+let TOON = false, CARTOON = false, CLAY = false; // cartoon = toon world + flat drawn 2D characters
 const postScene = new THREE.Scene(), postCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
 const postMat = new THREE.ShaderMaterial({
-  uniforms: { toon: { value: 0 }, dtex: { value: rt.depthTexture }, texel: { value: new THREE.Vector2(1 / LW, 1 / LH) }, tex: { value: rt.texture }, levels: { value: COLOR_LEVELS }, warm: { value: 0 }, mono: { value: 0 }, flip: { value: 0 }, tint: { value: new THREE.Vector3(0, 0, 0) }, inkFade: { value: new THREE.Vector2(590, 600) }, inkW: { value: 1.5 }, glow: { value: 0 } },
+  uniforms: { toon: { value: 0 }, dtex: { value: rt.depthTexture }, texel: { value: new THREE.Vector2(1 / LW, 1 / LH) }, tex: { value: rt.texture }, levels: { value: COLOR_LEVELS }, warm: { value: 0 }, mono: { value: 0 }, flip: { value: 0 }, clay: { value: 0 }, gseed: { value: 0 }, tint: { value: new THREE.Vector3(0, 0, 0) }, inkFade: { value: new THREE.Vector2(590, 600) }, inkW: { value: 1.5 }, glow: { value: 0 } },
   vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
-  fragmentShader: `uniform sampler2D tex, dtex; uniform float levels, warm, mono, toon, flip; uniform vec2 texel; uniform vec3 tint; uniform vec2 inkFade; uniform float inkW, glow; varying vec2 vUv;
+  fragmentShader: `uniform sampler2D tex, dtex; uniform float levels, warm, mono, toon, flip, clay, gseed; uniform vec2 texel; uniform vec3 tint; uniform vec2 inkFade; uniform float inkW, glow; varying vec2 vUv;
     float lin(vec2 uv){ float z = texture2D(dtex, uv).r; return 0.3 * 1200.0 / (1200.0 - z * (1200.0 - 0.3)); }
     float bayer(vec2 p){ int x = int(mod(p.x, 4.0)), y = int(mod(p.y, 4.0));
       float m[16] = float[16](0.,8.,2.,10.,12.,4.,14.,6.,3.,11.,1.,9.,15.,7.,13.,5.); return m[y*4+x] / 16.0 - 0.5; }
     vec3 toSRGB(vec3 c){ return mix(c * 12.92, 1.055 * pow(c, vec3(1.0/2.4)) - 0.055, step(0.0031308, c)); }
     void main(){ vec2 uv = flip > 0.5 ? vec2(1.0 - vUv.x, vUv.y) : vUv; vec3 c = toSRGB(max(texture2D(tex, uv).rgb, 0.0));
+      if (clay > 0.5) {   // claymation: shallow depth of field around what's in the middle of the frame (a tabletop miniature)
+        float d0 = lin(uv), df = lin(vec2(0.5, 0.52)), coc = clamp(abs(d0 - df) / max(df, 1.0) * 2.2, 0.0, 1.0);
+        vec3 acc = c; float ws = 1.0;
+        for (int k = 0; k < 12; k++) { float a = float(k) * 0.5236; for (int r = 1; r <= 2; r++) {
+          acc += toSRGB(max(texture2D(tex, uv + vec2(cos(a), sin(a)) * texel * float(r) * 5.0 * coc * inkW).rgb, 0.0)); ws += 1.0; } }
+        c = acc / ws; }
       c += vec3(warm, warm * 0.4, -warm * 0.6);
       c = mix(c, vec3(dot(c, vec3(0.3, 0.59, 0.11))), mono); c = mix(c, tint, length(tint) > 0.0 ? 0.35 : 0.0);
       vec2 d = uv - 0.5; c *= 1.0 - 0.28 * smoothstep(0.3, 0.8, length(d * vec2(0.5625, 1.0)) * 1.5);
-      if (toon > 0.5) {
+      if (clay > 0.5) {   // soft, warm, a little desaturated, with film grain that changes every stop-motion step
+        float l = dot(c, vec3(0.3, 0.59, 0.11)); c *= mix(1.75, 1.0, smoothstep(0.08, 0.42, l)); l = dot(c, vec3(0.3, 0.59, 0.11)); c = mix(vec3(l), c, 1.1); c = (c - 0.5) * 1.04 + 0.52;
+        c += vec3(0.018, 0.008, -0.014);
+        c += (fract(sin(dot(gl_FragCoord.xy + gseed * 13.7, vec2(12.9898, 78.233))) * 43758.5453) - 0.5) * 0.045;
+      } else if (toon > 0.5) {
         // ink outlines where depth jumps (relative, so far scenery gets lines too), then punchier colour
         float d0 = lin(uv), e = 0.0;
         for (int k = 0; k < 4; k++) { vec2 o = inkW * (k == 0 ? vec2(texel.x, 0.) : k == 1 ? vec2(-texel.x, 0.) : k == 2 ? vec2(0., texel.y) : vec2(0., -texel.y));
@@ -95,7 +105,27 @@ function toonAll(root) {
   root.traverse((o) => { if (!o.material) return;
     o.material = Array.isArray(o.material) ? o.material.map(toonOf) : toonOf(o.material); });
 }
+const CLAY_GLSL = `varying vec3 vClayP;
+  float ch3(vec3 p){ return fract(sin(dot(p, vec3(127.1, 311.7, 74.7))) * 43758.5453); }
+  float cvn(vec3 p){ vec3 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f);
+    return mix(mix(mix(ch3(i), ch3(i + vec3(1,0,0)), f.x), mix(ch3(i + vec3(0,1,0)), ch3(i + vec3(1,1,0)), f.x), f.y),
+               mix(mix(ch3(i + vec3(0,0,1)), ch3(i + vec3(1,0,1)), f.x), mix(ch3(i + vec3(0,1,1)), ch3(i + vec3(1,1,1)), f.x), f.y), f.z); }
+  vec3 clayN(vec3 p){ p *= 4.0; float n = cvn(p) + 0.5 * cvn(p * 2.3); float e = 0.15;
+    return vec3(cvn(p + vec3(e,0,0)) - cvn(p), cvn(p + vec3(0,e,0)) - cvn(p), cvn(p + vec3(0,0,e)) - cvn(p)) / e + 0.0 * n; }`;
+const clayCache = new Map();
+const fract = (x) => x - Math.floor(x);
+function clayOf(m) {   // plasticine: matte, soft sheen, thumb-print bumps in world space (no UVs needed)
+  if (clayCache.has(m)) return clayCache.get(m);
+  const c = new THREE.MeshStandardMaterial({ color: m.color, map: m.map, vertexColors: m.vertexColors, roughness: 0.72, metalness: 0,
+    transparent: m.transparent, opacity: m.opacity, side: m.side, emissive: m.emissive, emissiveIntensity: m.emissiveIntensity ?? 1 });
+  c.onBeforeCompile = (sh) => {
+    sh.vertexShader = 'varying vec3 vClayP;\n' + sh.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\n vClayP = (modelMatrix * vec4(transformed, 1.0)).xyz;');
+    sh.fragmentShader = CLAY_GLSL + '\n' + sh.fragmentShader.replace('#include <normal_fragment_maps>', '#include <normal_fragment_maps>\n normal = normalize(normal + 0.22 * clayN(vClayP));');
+  };
+  c.customProgramCacheKey = () => 'clay'; clayCache.set(m, c); return c;
+}
 function toonOf(m) {
+  if (CLAY) return (m.isMeshLambertMaterial || m.isMeshStandardMaterial || m.isMeshPhongMaterial || m.isMeshToonMaterial) ? clayOf(m) : m;
   if (!(m.isMeshLambertMaterial || m.isMeshStandardMaterial)) return m;
   if (toonCache.has(m)) return toonCache.get(m);
   const t = new THREE.MeshToonMaterial({ color: m.color, map: m.map, vertexColors: m.vertexColors, gradientMap: grad,
@@ -728,29 +758,39 @@ function wrap(text, max) {
 // ---------- public API ----------
 window.setup = (s, tm) => {
   story = s; timing = tm; built = -1;
-  CARTOON = s.look === 'cartoon'; TOON = s.look === 'toon' || CARTOON; LOWPOLY.on = !TOON; // toon = smooth round models
+  CARTOON = s.look === 'cartoon'; CLAY = s.look === 'clay'; TOON = s.look === 'toon' || CARTOON || CLAY; LOWPOLY.on = !TOON; // toon = smooth round models
   const lw = TOON ? 1080 : LW, lh = TOON ? 1920 : LH;
   gl.width = lw; gl.height = lh; renderer.setSize(lw, lh, false); rt.setSize(lw, lh);
-  postMat.uniforms.texel.value.set(1 / lw, 1 / lh); postMat.uniforms.toon.value = TOON ? 1 : 0;
+  postMat.uniforms.texel.value.set(1 / lw, 1 / lh); postMat.uniforms.toon.value = TOON ? 1 : 0; postMat.uniforms.clay.value = CLAY ? 1 : 0;
   postMat.uniforms.inkW.value = TOON ? 1.5 * lw / 540 * 0.9 : 1.5; postMat.uniforms.glow.value = TOON ? 1 : 0;
   ctx.imageSmoothingEnabled = TOON;
   if (TOON) { renderer.shadowMap.type = THREE.PCFSoftShadowMap; }
   return true;
 };
-window.renderAt = (t, opts = {}) => {
+window.renderAt = (t0, opts = {}) => {
+  // claymation: the world moves in 12 fps steps (animated "on twos"), with a tiny boil each step; captions stay smooth
+  const step = CLAY ? Math.floor(t0 * 12) : 0, t = CLAY ? Math.max(t0 - (t0 * 12 - step) / 12, 0) : t0;
   let i = timing.scenes.findIndex((sc) => t >= sc.start && t < sc.end);
   if (i < 0) i = t < timing.scenes[0].start ? 0 : timing.scenes.length - 1;
   if (i !== built) buildScene(i);
   const sc = timing.scenes[i];
   const p = Math.min(1, Math.max(0, (t - sc.start) / (sc.end - sc.start)));
   updateScene(i, t, p);
+  if (CLAY) { postMat.uniforms.gseed.value = step % 61;
+    // stop-motion figures are posed for the camera: anyone not walking/driving turns most of the way to the lens
+    for (const id in actors) { const A = actors[id], o = A.obj, sp = A.spec; if (!o || sp.drive || sp.action === 'sit' || sp.action === 'lie') continue;
+      const moving = sp.to && ['walk', 'run', 'panic', 'jump', 'knocked'].includes(sp.action);
+      if (moving) continue; const want = Math.atan2(camera.position.x - o.position.x, camera.position.z - o.position.z);
+      let d = want - o.rotation.y; d = Math.atan2(Math.sin(d), Math.cos(d)); o.rotation.y += d * 0.8; } const h = (k) => fract(Math.sin(step * 91.7 + k * 13.3) * 43758.5);
+    let k = 0; for (const id in actors) { const o = actors[id].obj; if (!o) continue; o.position.x += (h(k++) - 0.5) * 0.02; o.position.z += (h(k++) - 0.5) * 0.02; }
+    camera.rotation.z += (h(99) - 0.5) * 0.004; }
   renderFrame();
   ctx.drawImage(gl, 0, 0, W, H);
   const since = t - sc.start, fx = [].concat(story.scenes[i].fx || []);
   // hard cuts (no fades). 'flash' = white flash frame on the cut.
   if (fx.includes('flash') && since < 0.18) { ctx.fillStyle = `rgba(255,255,255,${1 - since / 0.18})`; ctx.fillRect(0, 0, W, H); }
   drawSticker(i, t);
-  drawCaptions(t); drawHook(t);
+  drawCaptions(t0); drawHook(t0);
   return out.toDataURL('image/jpeg', 0.92);
 };
 // QA: render the 3D picture only (no captions/stickers/flash) and return it as 135x240 grey levels.
