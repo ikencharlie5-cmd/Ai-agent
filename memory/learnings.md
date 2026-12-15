@@ -72,3 +72,7 @@ Delete lines that later data proves wrong.
   This is the first sign it does something (comments, not shares). Keep it in every video. Next check: does the comment count rise on
   videos with the line? Plan: Charlie replies to these comments (replies add to the thread count). We may also try a sticker that asks
   people to comment ("TAG A FEMBOY WHO DIDN'T KNOW").
+- 2026-12-15, 044 ambulance (first video with payoff-in-2s, 45-52s length, SFX, people in cars, TAG A FEMBOY sticker), 4h16m after posting:
+  687 engaged, **65.7% stayed to watch (best ever: 037 54.2%, 019 61%)**, avg 0:35 of 0:54 (65%), 20 likes (2.9%), 0 shares.
+  The curve climbed fastest in hour 4 (it was still being pushed), then flattened near ~690. Only 1 video, so this isn't a rule yet. Watch whether it
+  breaks the ~600-1.1k plateau, and whether 045-047 (same recipe) also stay above 60%. If they do, the payoff-first + short recipe is the lever.
