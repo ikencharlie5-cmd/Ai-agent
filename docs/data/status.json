@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-14T05:31:21.410Z",
+  "updated": "2026-12-15T06:07:57.584Z",
   "channel": {
     "name": "LowPoly Twist",
     "niche": "Low-poly 3D story shorts: unhinged, fast-cut, brainrot-style stories with a twist, set in big epic worlds"
   },
   "current": {
     "step": "idle",
-    "msg": "044 backwards ambulance rendered: first video with auto sound effects, new kits, cast variety, payoff-first opening",
-    "time": "2026-12-14T04:17:32.980Z"
+    "msg": "045-047 rendered: truck backup beeper, square pizza boxes, tractor back wheels",
+    "time": "2026-12-15T06:05:40.276Z"
   },
   "totals": {
     "views": 5068,
@@ -15,6 +15,177 @@
     "posted": 29
   },
   "videos": [
+    {
+      "slug": "047-the-tractor-wheels",
+      "title": "Why Do Tractors Have Giant Back Wheels?",
+      "hook": "WHY SO BIG??",
+      "moral": "",
+      "status": "rendered",
+      "scenes": 22,
+      "script": "This farmer got laughed at for his giant back wheels. And it's why every tractor has huge wheels in the back. Back then, farm trucks had tiny wheels, like cars. And every spring, the fields turned to mud. So Otto bolted two giant wheels on the back of his tractor. The whole valley laughed. He looked like a monster truck. Hank called it the clown tractor. But that's not even the crazy part. Then came the rainiest spring in fifty years. Hank drove his truck into the field, and it sank. Then the next truck sank. And the next. The whole harvest was stuck in the mud. Then Otto rolled in on his giant wheels. He didn't sink. Not one inch. He pulled out every truck in the valley. Hank just stood there in the rain. Here's why it works. Wide wheels spread the weight out. Small wheels dig in. Big wheels float. Now every tractor on earth has Otto's giant back wheels. And Hank? He bought one the next day. Tag a femboy who didn't know that. All because one farmer got laughed at for his giant back wheels.",
+      "thumb": "videos/047-the-tractor-wheels/thumb.jpg",
+      "video": "videos/047-the-tractor-wheels/video.mp4",
+      "stills": [
+        "videos/047-the-tractor-wheels/scene01a.jpg",
+        "videos/047-the-tractor-wheels/scene01b.jpg",
+        "videos/047-the-tractor-wheels/scene02.jpg",
+        "videos/047-the-tractor-wheels/scene03.jpg",
+        "videos/047-the-tractor-wheels/scene04.jpg",
+        "videos/047-the-tractor-wheels/scene05a.jpg",
+        "videos/047-the-tractor-wheels/scene05b.jpg",
+        "videos/047-the-tractor-wheels/scene06a.jpg",
+        "videos/047-the-tractor-wheels/scene06b.jpg",
+        "videos/047-the-tractor-wheels/scene07.jpg",
+        "videos/047-the-tractor-wheels/scene08.jpg",
+        "videos/047-the-tractor-wheels/scene09a.jpg",
+        "videos/047-the-tractor-wheels/scene09b.jpg",
+        "videos/047-the-tractor-wheels/scene10.jpg",
+        "videos/047-the-tractor-wheels/scene11.jpg",
+        "videos/047-the-tractor-wheels/scene12.jpg",
+        "videos/047-the-tractor-wheels/scene13a.jpg",
+        "videos/047-the-tractor-wheels/scene13b.jpg",
+        "videos/047-the-tractor-wheels/scene14.jpg",
+        "videos/047-the-tractor-wheels/scene15.jpg",
+        "videos/047-the-tractor-wheels/scene16.jpg",
+        "videos/047-the-tractor-wheels/scene17a.jpg",
+        "videos/047-the-tractor-wheels/scene17b.jpg",
+        "videos/047-the-tractor-wheels/scene18a.jpg",
+        "videos/047-the-tractor-wheels/scene18b.jpg",
+        "videos/047-the-tractor-wheels/scene19a.jpg",
+        "videos/047-the-tractor-wheels/scene19b.jpg",
+        "videos/047-the-tractor-wheels/scene20.jpg",
+        "videos/047-the-tractor-wheels/scene21.jpg",
+        "videos/047-the-tractor-wheels/scene22a.jpg",
+        "videos/047-the-tractor-wheels/scene22b.jpg"
+      ],
+      "created": "2026-12-15T04:43:55.221708+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Half-true legend: big rear tractor tyres (real: large, wide rear tyres spread the weight to cut soil compaction and sinking, and give the drive wheels traction/pulling power). kitfarm (first video there), new mud prop + trucks sinking with toY, new tractor/mud_squelch sounds. Narrator Alan. Loop: last line repeats the first. QA flags = laughing body edges + rain streaks + a thin ink shimmer on the mountain line during drone flies (accepted). Low/medium 'at' shots near vehicles put the camera under ground/inside them -> wide shots. Thumb = Otto in the tractor cab in the rain, big wheels (scene 13).",
+      "status_label": "rendered"
+    },
+    {
+      "slug": "046-the-square-pizza-box",
+      "title": "Why Are Pizza Boxes Square?",
+      "hook": "A SQUARE BOX??",
+      "moral": "",
+      "status": "rendered",
+      "scenes": 22,
+      "script": "This pizza chef got laughed at for one square box. And it's why every pizza box on earth is square. Back then, pizza went out in round metal tins. Heavy, slippery, and they rolled everywhere. Rosa folded one flat sheet of cardboard into a square. The other chefs laughed. A square box, for a round pizza? Vinny called it a pizza coffin. But that's not even the crazy part. One evening, the whole town ordered pizza at once. A hundred pizzas, all going out the door. Vinny stacked his tins, and the whole tower slid. Pizza. Everywhere. Rosa stacked her squares twenty high. Flat, tight, and not one box moved. Her delivery kid carried the whole tower across town. Every pizza arrived hot and on time. Vinny's pizzas? Still on the floor. Here's why it works. Squares stack flat, and fold from one sheet. No rolling, no sliding, no wasted cardboard. Now every pizza on earth comes in Rosa's square box. Tag a femboy who didn't know that. All because one pizza chef got laughed at for one square box.",
+      "thumb": "videos/046-the-square-pizza-box/thumb.jpg",
+      "video": "videos/046-the-square-pizza-box/video.mp4",
+      "stills": [
+        "videos/046-the-square-pizza-box/scene01a.jpg",
+        "videos/046-the-square-pizza-box/scene01b.jpg",
+        "videos/046-the-square-pizza-box/scene02a.jpg",
+        "videos/046-the-square-pizza-box/scene02b.jpg",
+        "videos/046-the-square-pizza-box/scene03.jpg",
+        "videos/046-the-square-pizza-box/scene04.jpg",
+        "videos/046-the-square-pizza-box/scene05a.jpg",
+        "videos/046-the-square-pizza-box/scene05b.jpg",
+        "videos/046-the-square-pizza-box/scene06a.jpg",
+        "videos/046-the-square-pizza-box/scene06b.jpg",
+        "videos/046-the-square-pizza-box/scene07.jpg",
+        "videos/046-the-square-pizza-box/scene08.jpg",
+        "videos/046-the-square-pizza-box/scene09.jpg",
+        "videos/046-the-square-pizza-box/scene10.jpg",
+        "videos/046-the-square-pizza-box/scene11a.jpg",
+        "videos/046-the-square-pizza-box/scene11b.jpg",
+        "videos/046-the-square-pizza-box/scene12.jpg",
+        "videos/046-the-square-pizza-box/scene13a.jpg",
+        "videos/046-the-square-pizza-box/scene13b.jpg",
+        "videos/046-the-square-pizza-box/scene14.jpg",
+        "videos/046-the-square-pizza-box/scene15.jpg",
+        "videos/046-the-square-pizza-box/scene16.jpg",
+        "videos/046-the-square-pizza-box/scene17.jpg",
+        "videos/046-the-square-pizza-box/scene18a.jpg",
+        "videos/046-the-square-pizza-box/scene18b.jpg",
+        "videos/046-the-square-pizza-box/scene19.jpg",
+        "videos/046-the-square-pizza-box/scene20a.jpg",
+        "videos/046-the-square-pizza-box/scene20b.jpg",
+        "videos/046-the-square-pizza-box/scene21.jpg",
+        "videos/046-the-square-pizza-box/scene22a.jpg",
+        "videos/046-the-square-pizza-box/scene22b.jpg"
+      ],
+      "created": "2026-12-15T04:39:12.906270+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Half-true legend: square pizza boxes (real: corrugated boxes fold from one flat die-cut sheet, stack stably, and are cheaper than round ones; round tins/plates came first). kittown set (first video there), new pizzabox prop (square closed/open + round tin), tin tower collapse with toY/toTilt movers, a carried stack (drive:true props). Narrator Alan. Loop: last line repeats the first. QA: only the laughing chef's body edges flagged. Night scenes in kittown were too dark -> the rush is at sunset. Thumb = Rosa beside her 20-box tower (scene 13).",
+      "status_label": "rendered"
+    },
+    {
+      "slug": "045-the-backup-beep",
+      "title": "Why Do Trucks Beep When They Back Up?",
+      "hook": "HE PUT A BELL ON IT",
+      "moral": "",
+      "status": "rendered",
+      "scenes": 22,
+      "script": "This garbage man got laughed at for one tiny bell. And it's why every truck beeps when it backs up. Gus drove the biggest garbage truck in the city. But backing up, he couldn't see a thing behind him. Not in the mirror. Not out the window. Nothing. So he tied a bell to the back that rang when he reversed. The crew laughed so hard they dropped the trash. They called him the ice cream man. But that's not even the crazy part. One morning, a kid's puppy ran into the street. Right behind Gus's truck. And Gus was backing up. He couldn't see them. At all. But the kid heard the bell. He grabbed the puppy and jumped out of the way. The truck stopped one inch from the spot. Gus jumped out. The kid was totally fine. Here's why it works. You can't see behind a truck, so the truck tells you. Now the bell is a beep, and every truck has one. And the crew? They're all ice cream men now. Tag a femboy who didn't know that. All because of one garbage man, and one tiny bell.",
+      "thumb": "videos/045-the-backup-beep/thumb.jpg",
+      "video": "videos/045-the-backup-beep/video.mp4",
+      "stills": [
+        "videos/045-the-backup-beep/scene01a.jpg",
+        "videos/045-the-backup-beep/scene01b.jpg",
+        "videos/045-the-backup-beep/scene02.jpg",
+        "videos/045-the-backup-beep/scene03.jpg",
+        "videos/045-the-backup-beep/scene04a.jpg",
+        "videos/045-the-backup-beep/scene04b.jpg",
+        "videos/045-the-backup-beep/scene05.jpg",
+        "videos/045-the-backup-beep/scene06a.jpg",
+        "videos/045-the-backup-beep/scene06b.jpg",
+        "videos/045-the-backup-beep/scene07a.jpg",
+        "videos/045-the-backup-beep/scene07b.jpg",
+        "videos/045-the-backup-beep/scene08.jpg",
+        "videos/045-the-backup-beep/scene09.jpg",
+        "videos/045-the-backup-beep/scene10.jpg",
+        "videos/045-the-backup-beep/scene11.jpg",
+        "videos/045-the-backup-beep/scene12.jpg",
+        "videos/045-the-backup-beep/scene13.jpg",
+        "videos/045-the-backup-beep/scene14.jpg",
+        "videos/045-the-backup-beep/scene15.jpg",
+        "videos/045-the-backup-beep/scene16.jpg",
+        "videos/045-the-backup-beep/scene17.jpg",
+        "videos/045-the-backup-beep/scene18.jpg",
+        "videos/045-the-backup-beep/scene19a.jpg",
+        "videos/045-the-backup-beep/scene19b.jpg",
+        "videos/045-the-backup-beep/scene20.jpg",
+        "videos/045-the-backup-beep/scene21.jpg",
+        "videos/045-the-backup-beep/scene22a.jpg",
+        "videos/045-the-backup-beep/scene22b.jpg"
+      ],
+      "created": "2026-12-15T04:23:40.180616+00:00",
+      "youtube_id": "",
+      "url": "",
+      "posted_at": "",
+      "title_posted": "",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "avg_view_pct": null,
+        "checked_at": ""
+      },
+      "notes": "Half-true legend: backup alarms (real: reversing beepers spread in the 1960s-70s for big vehicles with rear blind spots; required on many work trucks). Everyday-object 'Why do...?' search title. Payoff in the first 2s (truck backing up with the bell, then BEEP BEEP aerial). New sounds: backup_beep, small_bell. Shiba puppy (lowpoly kit) as the kid's dog. Narrator Alan (default). Loop: last line 'one garbage man, and one tiny bell' -> first line 'This garbage man got laughed at for one tiny bell.' QA: only laughing-body edges flagged. Thumb = Rico shocked with the garbage truck behind (scene 19) - the first auto pick (laughing boss) didn't show a truck.",
+      "status_label": "rendered"
+    },
     {
       "slug": "044-the-backwards-ambulance",
       "title": "Why Is AMBULANCE Written Backwards?",
@@ -2718,9 +2889,10 @@
     "Why Do Manhole Covers Have Holes? (street kit) A sewer worker drills holes in his cover so he can hook it open; the crew calls it swiss cheese; the flood night the covers blow off but his breathes.",
     "Why Are Stop Lights Red, Yellow, Green? (street kit) A railway signalman brings train lights to a crossroads; the town says it's for trains; the first gridlock.",
     "Why Do Streets Have Curbs? (street kit) A shopkeeper raises the sidewalk one brick; carts keep splashing mud on customers; the flood.",
-    "Why Do Trucks Beep When They Back Up? (lowpoly garbage_truck) A garbage man tapes a bell to his truck's back so it rings in reverse; the crew calls it the ice cream truck; the kid on the scooter behind it. Cutaway: you can't see behind a truck, so it tells you.",
-    "Why Do Tractors Have Giant Back Wheels? (kitfarm, tractor) A farmer bolts wagon wheels on the back of his tractor; the town says it looks silly; the mud season every other tractor sinks. Cutaway: big wheels spread the weight.",
-    "Why Are Pizza Boxes Square? (food kit) A pizza maker folds his pies into square cardboard instead of round tins; the other shops laugh; the delivery rush where his stack doesn't topple. Cutaway: squares stack and cut from one flat sheet."
+    "Why Do Ice Cream Trucks Play Music? (kitcity, van) A vendor ties a music box to his truck because nobody hears him over traffic; the street calls it noise; the heatwave where every kid on the block finds him. Cutaway: a tune carries further than a shout and means one thing.",
+    "Why Are Mailboxes Blue? (kittown) A mail carrier paints the boxes the brightest blue in town; people say it clashes; the snowstorm where only hers can be found. Cutaway: a colour nothing else on the street uses.",
+    "Why Do Delivery Vans Have Sliding Doors? (kitcity, delivery_van) A driver cuts a sliding door so it never swings into traffic; the garage laughs; the narrow street where every swinging door gets ripped off. Cutaway: slides along the side, needs no space.",
+    "Why Do Barns Have Big Round Hay Bales? (kitfarm) A farmer rolls hay instead of stacking squares; the neighbours call it lazy; the storm that soaks every square stack while his rolls shed the rain. Cutaway: round tops shed water."
   ],
   "learnings": [
     "11 public (004–013, 015), 15 lifetime views total. 007 eye patch 10, 011 salute 3, 008 stairs 2, rest 0.",
@@ -2755,6 +2927,54 @@
     "2026-12-14: the share line is now getting comments. One viewer quoted it back: \"Send this to an femboy that didn't know that\" WHAT."
   ],
   "log": [
+    {
+      "time": "2026-12-15T06:05:40.276Z",
+      "step": null,
+      "video": null,
+      "msg": "045-047 rendered: truck backup beeper, square pizza boxes, tractor back wheels"
+    },
+    {
+      "time": "2026-12-15T05:15:12.518Z",
+      "step": "post",
+      "video": "045-the-backup-beep",
+      "msg": "Post text + thumbnail for 045"
+    },
+    {
+      "time": "2026-12-15T04:46:14.349Z",
+      "step": "voice",
+      "video": "047-the-tractor-wheels",
+      "msg": "Voicing 047"
+    },
+    {
+      "time": "2026-12-15T04:43:55.256Z",
+      "step": "script",
+      "video": "047-the-tractor-wheels",
+      "msg": "Writing 047: why tractors have giant back wheels"
+    },
+    {
+      "time": "2026-12-15T04:42:14.810Z",
+      "step": "voice",
+      "video": "046-the-square-pizza-box",
+      "msg": "Voicing 046"
+    },
+    {
+      "time": "2026-12-15T04:39:12.937Z",
+      "step": "script",
+      "video": "046-the-square-pizza-box",
+      "msg": "Writing 046: why pizza boxes are square"
+    },
+    {
+      "time": "2026-12-15T04:27:27.481Z",
+      "step": "voice",
+      "video": "045-the-backup-beep",
+      "msg": "Voicing 045"
+    },
+    {
+      "time": "2026-12-15T04:23:40.225Z",
+      "step": "script",
+      "video": "045-the-backup-beep",
+      "msg": "Writing 045: why trucks beep when they back up"
+    },
     {
       "time": "2026-12-14T04:17:32.980Z",
       "step": null,
@@ -2945,54 +3165,6 @@
       "time": "2026-12-08T00:53:06.499Z",
       "step": "scenes",
       "video": "022-the-stop-sign",
-      "msg": "Stills fixed; motion QA"
-    },
-    {
-      "time": "2026-12-08T00:51:49.172Z",
-      "step": "voice",
-      "video": "022-the-stop-sign",
-      "msg": "Voicing 022: Jessica narrates, Bill as the mayor"
-    },
-    {
-      "time": "2026-12-06T18:02:19.024Z",
-      "step": null,
-      "video": null,
-      "msg": "Sunday stats: 15 views across 11 public videos; 007 leads with 10"
-    },
-    {
-      "time": "2026-12-06T18:00:44.291Z",
-      "step": "stats",
-      "video": null,
-      "msg": "Sunday stats check"
-    },
-    {
-      "time": "2026-12-06T17:23:38.102Z",
-      "step": null,
-      "video": null,
-      "msg": "Made 019 middle line, 020 round window, 021 moat (shorter 54-60s batch)"
-    },
-    {
-      "time": "2026-12-06T17:08:23.130Z",
-      "step": "render",
-      "video": "019-the-middle-line",
-      "msg": "Rendering 019-021 (shorter batch)"
-    },
-    {
-      "time": "2026-12-06T17:04:48.215Z",
-      "step": "scenes",
-      "video": "021-the-moat",
-      "msg": "Stills fixed; motion QA"
-    },
-    {
-      "time": "2026-12-06T17:03:42.864Z",
-      "step": "scenes",
-      "video": "020-the-round-window",
-      "msg": "Stills fixed; motion QA"
-    },
-    {
-      "time": "2026-12-06T17:02:30.607Z",
-      "step": "scenes",
-      "video": "019-the-middle-line",
       "msg": "Stills fixed; motion QA"
     }
   ]
