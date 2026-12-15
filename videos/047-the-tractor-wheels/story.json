@@ -1,0 +1,1303 @@
+{
+ "title": "Why Do Tractors Have Giant Back Wheels?",
+ "hook": "WHY SO BIG??",
+ "cast": {
+  "otto": {
+   "skin": "#e0b088",
+   "hair": "#9a9a9a",
+   "hairStyle": "short",
+   "hat": "cowboy",
+   "hatColor": "#8a5a2a",
+   "beard": "#9a9a9a",
+   "shirt": "#d94f4f",
+   "pants": "#3d5a9a",
+   "height": 1.1
+  },
+  "hank": {
+   "skin": "#8d5a3b",
+   "hair": "#1e1a16",
+   "hairStyle": "cap",
+   "capColor": "#2a6a3a",
+   "build": "big",
+   "mustache": "#1e1a16",
+   "shirt": "#f0c23b",
+   "pants": "#3d5a9a"
+  },
+  "june": {
+   "skin": "#f2c9a0",
+   "hair": "#c8822a",
+   "hairStyle": "bun",
+   "apron": "#ffffff",
+   "dress": "#7a5ad8",
+   "shirt": "#e05fa8",
+   "freckles": true
+  },
+  "pip": {
+   "skin": "#c98e62",
+   "hair": "#2a1a12",
+   "hat": "beanie",
+   "hatColor": "#d6453d",
+   "height": 0.78,
+   "shirt": "#4aa86a",
+   "pants": "#3d5a9a"
+  },
+  "sal": {
+   "skin": "#f2c9a0",
+   "hair": "#2a1a12",
+   "hairStyle": "short",
+   "build": "slim",
+   "glasses": true,
+   "hat": "bowler",
+   "hatColor": "#3a3a3a",
+   "scarf": "#3d7dd6",
+   "shirt": "#ffffff",
+   "jacket": "#4a4a5a",
+   "pants": "#2e2e3a"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This farmer got laughed at for his giant back wheels.",
+   "set": "kitfarm",
+   "time": "day",
+   "actors": [
+    {
+     "id": "hank",
+     "pos": [
+      -3.4,
+      8.5
+     ],
+     "action": "laugh",
+     "y": 0.4,
+     "yaw": 0.4
+    },
+    {
+     "id": "otto",
+     "pos": [
+      2.5,
+      -7.3
+     ],
+     "action": "sit",
+     "y": 0.72,
+     "yaw": 0,
+     "look": {
+      "height": 0.82
+     },
+     "to": [
+      2.5,
+      5.7
+     ],
+     "drive": true,
+     "from": 0,
+     "until": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "mud",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      2.5,
+      -7
+     ],
+     "rot": 0,
+     "to": [
+      2.5,
+      6
+     ],
+     "from": 0,
+     "drive": true
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "hank",
+     "move": "crash",
+     "angle": 20,
+     "dur": 0.35
+    },
+    {
+     "shot": "medium",
+     "target": "otto",
+     "move": "pan",
+     "angle": 90,
+     "zoom": 1.7
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "giant"
+   ]
+  },
+  {
+   "line": "And it's why every tractor has huge wheels in the back.",
+   "set": "kitfarm",
+   "time": "day",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      2.5,
+      -6.3
+     ],
+     "action": "sit",
+     "y": 0.72,
+     "yaw": 0,
+     "look": {
+      "height": 0.82
+     },
+     "to": [
+      2.5,
+      5.7
+     ],
+     "drive": true,
+     "from": 0,
+     "until": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "mud",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      2.5,
+      -6
+     ],
+     "rot": 0,
+     "to": [
+      2.5,
+      6
+     ],
+     "from": 0,
+     "drive": true
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      2.5,
+      0
+     ],
+     "move": "pan",
+     "lookY": 1.0,
+     "zoom": 1.05,
+     "angle": 60
+    }
+   ]
+  },
+  {
+   "line": "Back then, farm trucks had tiny wheels, like cars.",
+   "set": "kitfarm",
+   "time": "day",
+   "actors": [
+    {
+     "id": "hank",
+     "pos": [
+      -2.6,
+      -2.2
+     ],
+     "action": "sit",
+     "y": 0.85,
+     "yaw": 0,
+     "look": {
+      "height": 0.82
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "lowpoly/truck_flat",
+     "pos": [
+      -3,
+      -4
+     ],
+     "rot": 0,
+     "y": 0.0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -3,
+      -4
+     ],
+     "move": "push",
+     "lookY": 0.9,
+     "zoom": 0.8,
+     "angle": 40
+    }
+   ]
+  },
+  {
+   "line": "And every spring, the fields turned to mud.",
+   "set": "kitfarm",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "june",
+     "pos": [
+      -4,
+      3
+     ],
+     "action": "sad",
+     "y": 0.4,
+     "yaw": 0.6
+    }
+   ],
+   "props": [
+    {
+     "type": "mud",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ],
+   "camera": [
+    {
+     "shot": "drone",
+     "at": [
+      0,
+      0
+     ],
+     "move": "fly",
+     "zoom": 0.8,
+     "angle": 20
+    }
+   ]
+  },
+  {
+   "line": "So Otto bolted two giant wheels on the back of his tractor.",
+   "set": "kitfarm",
+   "time": "day",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      4.4,
+      0.5
+     ],
+     "action": "give",
+     "y": 0.4,
+     "yaw": -1.2
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      2.5,
+      0
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      2.5,
+      0
+     ],
+     "move": "push",
+     "lookY": 1.0,
+     "zoom": 0.9,
+     "angle": 110
+    },
+    {
+     "shot": "close",
+     "target": "otto",
+     "move": "crash",
+     "angle": 40
+    }
+   ],
+   "fx": [
+    "ding"
+   ],
+   "punch": [
+    "giant"
+   ]
+  },
+  {
+   "line": "The whole valley laughed. He looked like a monster truck.",
+   "set": "kitfarm",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "hank",
+     "pos": [
+      -1.5,
+      3.5
+     ],
+     "action": "laugh",
+     "y": 0.12,
+     "face": "otto"
+    },
+    {
+     "id": "sal",
+     "pos": [
+      -3.4,
+      2.2
+     ],
+     "action": "laugh",
+     "y": 0.4,
+     "face": "otto"
+    },
+    {
+     "id": "otto",
+     "pos": [
+      3.6,
+      2.4
+     ],
+     "action": "sad",
+     "y": 0.4,
+     "face": "hank"
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      2.5,
+      0
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "hank",
+     "move": "push",
+     "target2": "sal",
+     "angle": 20
+    },
+    {
+     "shot": "close",
+     "target": "sal",
+     "move": "crash",
+     "angle": 30
+    }
+   ],
+   "text": "MONSTER TRUCK??"
+  },
+  {
+   "line": "Hank called it the clown tractor.",
+   "set": "kitfarm",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "hank",
+     "pos": [
+      -1.5,
+      3.5
+     ],
+     "action": "point",
+     "y": 0.12,
+     "face": "otto"
+    },
+    {
+     "id": "otto",
+     "pos": [
+      3.6,
+      2.4
+     ],
+     "action": "facepalm",
+     "y": 0.4,
+     "face": "hank"
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      2.5,
+      0
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "otto",
+     "move": "push",
+     "angle": -30,
+     "zoom": 1.1
+    }
+   ]
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "kitfarm",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      3.6,
+      2.4
+     ],
+     "action": "smile",
+     "y": 0.4,
+     "yaw": -0.3
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      2.5,
+      0
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "otto",
+     "move": "push",
+     "angle": -20
+    }
+   ]
+  },
+  {
+   "line": "Then came the rainiest spring in fifty years.",
+   "set": "kitfarm",
+   "time": "storm",
+   "actors": [
+    {
+     "id": "pip",
+     "pos": [
+      -2,
+      4
+     ],
+     "action": "scared",
+     "y": 0.12,
+     "yaw": 0.3
+    },
+    {
+     "id": "june",
+     "pos": [
+      -3.4,
+      4.6
+     ],
+     "action": "scared",
+     "y": 0.4,
+     "yaw": 0.3
+    }
+   ],
+   "props": [
+    {
+     "type": "mud",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ],
+   "camera": [
+    {
+     "shot": "establishing",
+     "at": [
+      0,
+      0
+     ],
+     "move": "fly",
+     "zoom": 0.7,
+     "angle": 10
+    },
+    {
+     "shot": "medium",
+     "target": "pip",
+     "move": "crash",
+     "target2": "june",
+     "angle": 10
+    }
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": "Hank drove his truck into the field, and it sank.",
+   "set": "kitfarm",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "hank",
+     "pos": [
+      -2.6,
+      0.8
+     ],
+     "action": "sit",
+     "y": 0.85,
+     "yaw": 0,
+     "look": {
+      "height": 0.82
+     },
+     "toY": 0.4
+    }
+   ],
+   "props": [
+    {
+     "type": "mud",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/truck_flat",
+     "pos": [
+      -3,
+      -1
+     ],
+     "rot": 0,
+     "y": 0.0,
+     "toY": -0.45
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -3,
+      -1
+     ],
+     "move": "push",
+     "lookY": 0.6,
+     "zoom": 0.95,
+     "angle": 50
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "mud_squelch",
+     "at": 0.4
+    }
+   ],
+   "punch": [
+    "sank"
+   ]
+  },
+  {
+   "line": "Then the next truck sank. And the next.",
+   "set": "kitfarm",
+   "time": "rain",
+   "actors": [],
+   "props": [
+    {
+     "type": "mud",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/truck_flat",
+     "pos": [
+      -3,
+      -1
+     ],
+     "rot": 0,
+     "y": -0.45
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/delivery_flat",
+     "pos": [
+      -6.5,
+      2.5
+     ],
+     "rot": 0.5,
+     "y": 0.0,
+     "toY": -0.4
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/van",
+     "pos": [
+      1,
+      -5
+     ],
+     "rot": -0.4,
+     "y": 0.0,
+     "toY": -0.4
+    }
+   ],
+   "camera": [
+    {
+     "shot": "aerial",
+     "at": [
+      -2,
+      0
+     ],
+     "move": "push",
+     "zoom": 1.0,
+     "angle": 30
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "text": "BRO.",
+   "sfx": [
+    {
+     "kind": "mud_squelch",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "line": "The whole harvest was stuck in the mud.",
+   "set": "kitfarm",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "hank",
+     "pos": [
+      -4.8,
+      -0.4
+     ],
+     "action": "cry",
+     "y": 0.4,
+     "yaw": 0.4
+    }
+   ],
+   "props": [
+    {
+     "type": "mud",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/truck_flat",
+     "pos": [
+      -3,
+      -1
+     ],
+     "rot": 0,
+     "y": -0.45
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "hank",
+     "move": "push",
+     "angle": -40
+    }
+   ]
+  },
+  {
+   "line": "Then Otto rolled in on his giant wheels.",
+   "set": "kitfarm",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      2.5,
+      -7.3
+     ],
+     "action": "sit",
+     "y": 0.72,
+     "yaw": 0,
+     "look": {
+      "height": 0.82
+     },
+     "to": [
+      2.5,
+      5.7
+     ],
+     "drive": true,
+     "from": 0,
+     "until": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "mud",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      2.5,
+      -7
+     ],
+     "rot": 0,
+     "to": [
+      2.5,
+      6
+     ],
+     "from": 0,
+     "drive": true
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/truck_flat",
+     "pos": [
+      -3,
+      -1
+     ],
+     "rot": 0,
+     "y": -0.45
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      2.5,
+      -2
+     ],
+     "move": "push",
+     "lookY": 1.0,
+     "zoom": 0.8,
+     "angle": 60
+    },
+    {
+     "shot": "medium",
+     "target": "otto",
+     "move": "crash",
+     "angle": 20,
+     "zoom": 1.2
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "giant"
+   ]
+  },
+  {
+   "line": "He didn't sink. Not one inch.",
+   "set": "kitfarm",
+   "time": "rain",
+   "actors": [],
+   "props": [
+    {
+     "type": "mud",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      2.5,
+      1
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      2.5,
+      1
+     ],
+     "move": "push",
+     "lookY": 0.7,
+     "zoom": 0.6,
+     "angle": 95
+    }
+   ]
+  },
+  {
+   "line": "He pulled out every truck in the valley.",
+   "set": "kitfarm",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      -3,
+      4.2
+     ],
+     "action": "sit",
+     "y": 0.72,
+     "yaw": 0,
+     "look": {
+      "height": 0.82
+     },
+     "to": [
+      -3,
+      9.2
+     ],
+     "drive": true
+    }
+   ],
+   "props": [
+    {
+     "type": "mud",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      -3,
+      4.5
+     ],
+     "rot": 0,
+     "to": [
+      -3,
+      9.5
+     ],
+     "from": 0,
+     "drive": true
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/truck_flat",
+     "pos": [
+      -3,
+      -1
+     ],
+     "rot": 0,
+     "to": [
+      -3,
+      4
+     ],
+     "from": 0,
+     "drive": true,
+     "y": -0.45,
+     "toY": 0.0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -3,
+      4
+     ],
+     "move": "pan",
+     "lookY": 0.9,
+     "zoom": 1.15,
+     "angle": 60
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "mud_squelch",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "line": "Hank just stood there in the rain.",
+   "set": "kitfarm",
+   "time": "rain",
+   "actors": [
+    {
+     "id": "hank",
+     "pos": [
+      -4.6,
+      6.2
+     ],
+     "action": "shock",
+     "y": 0.4,
+     "yaw": 0.5
+    }
+   ],
+   "props": [
+    {
+     "type": "mud",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "hank",
+     "move": "crash",
+     "angle": 25
+    }
+   ]
+  },
+  {
+   "line": "Here's why it works. Wide wheels spread the weight out.",
+   "set": "kitfarm",
+   "time": "day",
+   "actors": [],
+   "props": [
+    {
+     "type": "mud",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      2.5,
+      0
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/truck_flat",
+     "pos": [
+      -3,
+      -1
+     ],
+     "rot": 0,
+     "y": -0.45
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      2.5,
+      0
+     ],
+     "move": "push",
+     "lookY": 0.7,
+     "zoom": 0.65,
+     "angle": 90
+    },
+    {
+     "shot": "aerial",
+     "at": [
+      0,
+      0
+     ],
+     "move": "push",
+     "zoom": 0.9,
+     "angle": 40
+    }
+   ]
+  },
+  {
+   "line": "Small wheels dig in. Big wheels float.",
+   "set": "kitfarm",
+   "time": "day",
+   "actors": [],
+   "props": [
+    {
+     "type": "mud",
+     "pos": [
+      0,
+      0
+     ],
+     "variant": 1
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      2.5,
+      0
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/truck_flat",
+     "pos": [
+      -3,
+      -1
+     ],
+     "rot": 0,
+     "y": -0.45
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      -3,
+      -1
+     ],
+     "move": "push",
+     "lookY": 0.4,
+     "zoom": 0.65,
+     "angle": 60
+    },
+    {
+     "shot": "wide",
+     "at": [
+      2.5,
+      0
+     ],
+     "move": "crash",
+     "lookY": 0.7,
+     "zoom": 0.6,
+     "angle": 90
+    }
+   ],
+   "punch": [
+    "float"
+   ]
+  },
+  {
+   "line": "Now every tractor on earth has Otto's giant back wheels.",
+   "set": "kitfarm",
+   "time": "day",
+   "actors": [
+    {
+     "id": "sal",
+     "pos": [
+      -3,
+      4
+     ],
+     "action": "shock",
+     "y": 0.4,
+     "yaw": 0.4
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      2.5,
+      -1
+     ],
+     "rot": 0
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      -1.5,
+      -6
+     ],
+     "rot": 0.6
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      5.5,
+      -9
+     ],
+     "rot": -0.5
+    }
+   ],
+   "camera": [
+    {
+     "shot": "drone",
+     "at": [
+      0,
+      -2
+     ],
+     "move": "fly",
+     "zoom": 0.8,
+     "angle": 20
+    },
+    {
+     "shot": "close",
+     "target": "sal",
+     "move": "crash",
+     "angle": 20
+    }
+   ]
+  },
+  {
+   "line": "And Hank? He bought one the next day.",
+   "set": "kitfarm",
+   "time": "day",
+   "actors": [
+    {
+     "id": "hank",
+     "pos": [
+      0,
+      -0.3
+     ],
+     "action": "sit",
+     "y": 0.72,
+     "yaw": 0,
+     "look": {
+      "height": 0.82
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      0,
+      0
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "hank",
+     "move": "push",
+     "angle": 20,
+     "zoom": 1.2
+    }
+   ]
+  },
+  {
+   "line": "Tag a femboy who didn't know that.",
+   "set": "kitfarm",
+   "time": "day",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      3.6,
+      2.4
+     ],
+     "action": "cheer",
+     "y": 0.4
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      1.2,
+      -1.5
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "otto",
+     "move": "push",
+     "angle": -20,
+     "zoom": 1.1
+    }
+   ],
+   "text": "TAG A FEMBOY"
+  },
+  {
+   "line": "All because one farmer got laughed at for his giant back wheels.",
+   "set": "kitfarm",
+   "time": "day",
+   "actors": [
+    {
+     "id": "otto",
+     "pos": [
+      3.6,
+      2.4
+     ],
+     "action": "smile",
+     "y": 0.4,
+     "yaw": -0.3
+    }
+   ],
+   "props": [
+    {
+     "type": "kit",
+     "model": "lowpoly/tractor",
+     "pos": [
+      1.2,
+      -1.5
+     ],
+     "rot": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "otto",
+     "move": "push",
+     "angle": -20
+    },
+    {
+     "shot": "wide",
+     "at": [
+      1.2,
+      -1.5
+     ],
+     "move": "push",
+     "lookY": 1.0,
+     "zoom": 0.75,
+     "angle": 90
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "tractor",
+  "farm",
+  "history"
+ ],
+ "thumb": {
+  "scene": 6,
+  "shot": 1,
+  "text": "WHY SO BIG?"
+ },
+ "description": "Farm trucks used to have tiny wheels, like cars, and every spring the fields turned to mud. Otto bolted two giant wheels on the back of his tractor. The whole valley called it the clown tractor. Then came the rainiest spring in fifty years.\nWide wheels spread the weight, so you roll on top of the mud.",
+ "notes": "Half-true legend: big rear tractor tyres (real: large, wide rear tyres spread the weight to cut soil compaction and sinking, and give the drive wheels traction/pulling power). kitfarm (first video there), new mud prop + trucks sinking with toY, new tractor/mud_squelch sounds. Narrator Alan. Loop: last line repeats the first.",
+ "narrator": "Alan",
+ "tempo": 1.18,
+ "max_gap": 0.2,
+ "look": "cartoon",
+ "slug": "047-the-tractor-wheels"
+}
