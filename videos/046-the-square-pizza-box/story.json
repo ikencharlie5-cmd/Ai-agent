@@ -1,0 +1,3295 @@
+{
+ "title": "Why Are Pizza Boxes Square?",
+ "hook": "A SQUARE BOX??",
+ "cast": {
+  "rosa": {
+   "skin": "#d8a070",
+   "hair": "#3a2418",
+   "hairStyle": "long",
+   "bow": "#d8262b",
+   "apron": "#ffffff",
+   "shirt": "#d94f4f",
+   "pants": "#2f3b52"
+  },
+  "vinny": {
+   "skin": "#f2c9a0",
+   "hair": "#1e1a16",
+   "hairStyle": "bald",
+   "build": "big",
+   "mustache": "#1e1a16",
+   "hat": "chef",
+   "apron": "#ffffff",
+   "shirt": "#4aa86a",
+   "pants": "#2f3b52"
+  },
+  "bert": {
+   "skin": "#8d5a3b",
+   "hair": "#cfcfcf",
+   "hairStyle": "short",
+   "beard": "#cfcfcf",
+   "cane": true,
+   "glasses": true,
+   "shirt": "#7a5ad8",
+   "pants": "#3a3a3a"
+  },
+  "kid": {
+   "skin": "#f2c9a0",
+   "hair": "#e07a30",
+   "hairStyle": "cap",
+   "capColor": "#3d7dd6",
+   "build": "slim",
+   "height": 0.9,
+   "freckles": true,
+   "shirt": "#f0c23b",
+   "pants": "#2f3b52"
+  },
+  "mia": {
+   "skin": "#8d5a3b",
+   "hair": "#1e1a16",
+   "hairStyle": "bun",
+   "scarf": "#3aa0a0",
+   "shirt": "#e05fa8",
+   "dress": "#3d7dd6"
+  }
+ },
+ "scenes": [
+  {
+   "line": "This pizza chef got laughed at for one square box.",
+   "set": "kittown",
+   "time": "day",
+   "actors": [
+    {
+     "id": "vinny",
+     "pos": [
+      3.4,
+      -0.9
+     ],
+     "action": "laugh",
+     "y": 0.4,
+     "yaw": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.935
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.065
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.13
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.195
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.26
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.325
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.3900000000000001
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -2.65,
+      0.1
+     ],
+     "variant": 1,
+     "y": 0.87
+    },
+    {
+     "type": "table",
+     "pos": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      4.8,
+      -2.2
+     ],
+     "rot": -0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.87,
+     "to": [
+      4.6,
+      1.0
+     ],
+     "toY": 0.0,
+     "from": 0.15,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.94,
+     "to": [
+      3.6213654215501068,
+      1.5351898073223018
+     ],
+     "toY": 0.0,
+     "from": 0.12,
+     "toTilt": -0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.01,
+     "to": [
+      3.5587652607933706,
+      0.35503392841394477
+     ],
+     "toY": 0.0,
+     "from": 0.09,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.08,
+     "to": [
+      5.049851568202586,
+      1.0144599544165416
+     ],
+     "toY": 0.0,
+     "from": 0.06,
+     "toTilt": -0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.15,
+     "to": [
+      3.3768536150599773,
+      1.8375069299265148
+     ],
+     "toY": 0.0,
+     "from": 0.03,
+     "toTilt": 0.4
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "vinny",
+     "move": "crash",
+     "angle": -15,
+     "dur": 0.35
+    },
+    {
+     "shot": "aerial",
+     "at": [
+      -3.25,
+      0.05
+     ],
+     "move": "push",
+     "lookY": 0.87,
+     "zoom": 0.11,
+     "angle": 20
+    }
+   ],
+   "fx": [
+    "boom"
+   ],
+   "punch": [
+    "square"
+   ]
+  },
+  {
+   "line": "And it's why every pizza box on earth is square.",
+   "set": "kittown",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -3.0,
+      -0.9
+     ],
+     "action": "happy",
+     "y": 0.4,
+     "yaw": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.935
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -2.65,
+      0.1
+     ],
+     "variant": 1,
+     "y": 0.87
+    }
+   ],
+   "camera": [
+    {
+     "shot": "aerial",
+     "at": [
+      -2.65,
+      0.1
+     ],
+     "move": "push",
+     "lookY": 0.87,
+     "zoom": 0.07,
+     "angle": 10
+    },
+    {
+     "shot": "medium",
+     "target": "rosa",
+     "move": "push",
+     "angle": 10
+    }
+   ]
+  },
+  {
+   "line": "Back then, pizza went out in round metal tins.",
+   "set": "kittown",
+   "time": "day",
+   "actors": [
+    {
+     "id": "vinny",
+     "pos": [
+      3.4,
+      -0.9
+     ],
+     "action": "idle",
+     "y": 0.4,
+     "yaw": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      4.8,
+      -2.2
+     ],
+     "rot": -0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.94
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.01
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.08
+    }
+   ],
+   "camera": [
+    {
+     "shot": "aerial",
+     "at": [
+      3.4,
+      0
+     ],
+     "move": "push",
+     "lookY": 0.87,
+     "zoom": 0.1,
+     "angle": -10
+    }
+   ]
+  },
+  {
+   "line": "Heavy, slippery, and they rolled everywhere.",
+   "set": "kittown",
+   "time": "day",
+   "actors": [
+    {
+     "id": "vinny",
+     "pos": [
+      3.4,
+      -0.9
+     ],
+     "action": "panic",
+     "y": 0.4,
+     "to": [
+      5.0,
+      0.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      4.8,
+      -2.2
+     ],
+     "rot": -0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.87,
+     "to": [
+      4.6,
+      1.0
+     ],
+     "toY": 0.0,
+     "from": 0.16999999999999998,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.94,
+     "to": [
+      3.6213654215501068,
+      1.5351898073223018
+     ],
+     "toY": 0.0,
+     "from": 0.14,
+     "toTilt": -0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.01,
+     "to": [
+      3.5587652607933706,
+      0.35503392841394477
+     ],
+     "toY": 0.0,
+     "from": 0.11,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.08,
+     "to": [
+      5.049851568202586,
+      1.0144599544165416
+     ],
+     "toY": 0.0,
+     "from": 0.08,
+     "toTilt": -0.4
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "vinny",
+     "move": "shake",
+     "angle": -25
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "rolling_tin",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "line": "Rosa folded one flat sheet of cardboard into a square.",
+   "set": "kittown",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -3.0,
+      -0.9
+     ],
+     "action": "give",
+     "y": 0.4,
+     "yaw": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -2.65,
+      0.1
+     ],
+     "variant": 1,
+     "y": 0.87
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "rosa",
+     "move": "push",
+     "angle": 15
+    },
+    {
+     "shot": "aerial",
+     "at": [
+      -2.65,
+      0.1
+     ],
+     "move": "crash",
+     "lookY": 0.87,
+     "zoom": 0.07,
+     "angle": 15
+    }
+   ],
+   "fx": [
+    "ding"
+   ],
+   "punch": [
+    "square"
+   ]
+  },
+  {
+   "line": "The other chefs laughed. A square box, for a round pizza?",
+   "set": "kittown",
+   "time": "day",
+   "actors": [
+    {
+     "id": "vinny",
+     "pos": [
+      3.4,
+      -0.9
+     ],
+     "action": "laugh",
+     "y": 0.4,
+     "face": "rosa"
+    },
+    {
+     "id": "mia",
+     "pos": [
+      5.0,
+      1.4
+     ],
+     "action": "laugh",
+     "y": 0.4,
+     "face": "rosa"
+    },
+    {
+     "id": "rosa",
+     "pos": [
+      -3.0,
+      -0.9
+     ],
+     "action": "sad",
+     "y": 0.4,
+     "face": "vinny"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -2.65,
+      0.1
+     ],
+     "variant": 1,
+     "y": 0.87
+    },
+    {
+     "type": "table",
+     "pos": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      4.8,
+      -2.2
+     ],
+     "rot": -0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.94
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.01
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "vinny",
+     "move": "push",
+     "target2": "mia",
+     "angle": -20
+    },
+    {
+     "shot": "close",
+     "target": "rosa",
+     "move": "crash",
+     "angle": 20
+    }
+   ],
+   "text": "A SQUARE??"
+  },
+  {
+   "line": "Vinny called it a pizza coffin.",
+   "set": "kittown",
+   "time": "day",
+   "actors": [
+    {
+     "id": "vinny",
+     "pos": [
+      3.4,
+      -0.9
+     ],
+     "action": "point",
+     "y": 0.4,
+     "face": "rosa"
+    },
+    {
+     "id": "rosa",
+     "pos": [
+      -3.0,
+      -0.9
+     ],
+     "action": "facepalm",
+     "y": 0.4,
+     "face": "vinny"
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -2.65,
+      0.1
+     ],
+     "variant": 1,
+     "y": 0.87
+    },
+    {
+     "type": "table",
+     "pos": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      4.8,
+      -2.2
+     ],
+     "rot": -0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.94
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.01
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "vinny",
+     "move": "push",
+     "angle": -30,
+     "zoom": 1.1
+    }
+   ]
+  },
+  {
+   "line": "But that's not even the crazy part.",
+   "set": "kittown",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -3.0,
+      -0.9
+     ],
+     "action": "smile",
+     "y": 0.4,
+     "yaw": 0.2
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.935
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.065
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -2.65,
+      0.1
+     ],
+     "variant": 1,
+     "y": 0.87
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "rosa",
+     "move": "push",
+     "angle": 10
+    }
+   ]
+  },
+  {
+   "line": "One evening, the whole town ordered pizza at once.",
+   "set": "kittown",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "mia",
+     "pos": [
+      -1,
+      4
+     ],
+     "action": "cheer",
+     "y": 0.12
+    },
+    {
+     "id": "bert",
+     "pos": [
+      1.6,
+      5
+     ],
+     "action": "cheer",
+     "y": 0.12,
+     "face": "mia"
+    },
+    {
+     "id": "kid",
+     "pos": [
+      0.2,
+      6.5
+     ],
+     "action": "run",
+     "y": 0.12,
+     "to": [
+      0,
+      2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.935
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.065
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -2.65,
+      0.1
+     ],
+     "variant": 1,
+     "y": 0.87
+    },
+    {
+     "type": "table",
+     "pos": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      4.8,
+      -2.2
+     ],
+     "rot": -0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.94
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.01
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.08
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0.2,
+      2.5
+     ],
+     "move": "fly",
+     "lookY": 1.0,
+     "zoom": 1.0,
+     "angle": 0
+    }
+   ],
+   "fx": [
+    "boom"
+   ]
+  },
+  {
+   "line": "A hundred pizzas, all going out the door.",
+   "set": "kittown",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "vinny",
+     "pos": [
+      3.4,
+      -0.9
+     ],
+     "action": "panic",
+     "y": 0.4,
+     "to": [
+      4.6,
+      1.2
+     ]
+    },
+    {
+     "id": "rosa",
+     "pos": [
+      -3.0,
+      -0.9
+     ],
+     "action": "think",
+     "y": 0.4,
+     "yaw": 0.3
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.935
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.065
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -2.65,
+      0.1
+     ],
+     "variant": 1,
+     "y": 0.87
+    },
+    {
+     "type": "table",
+     "pos": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      4.8,
+      -2.2
+     ],
+     "rot": -0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.94
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.01
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.08
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.15
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.22
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "push",
+     "lookY": 0.9,
+     "zoom": 1.15,
+     "angle": 0
+    }
+   ]
+  },
+  {
+   "line": "Vinny stacked his tins, and the whole tower slid.",
+   "set": "kittown",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "vinny",
+     "pos": [
+      3.1999999999999997,
+      -0.9
+     ],
+     "action": "shock",
+     "y": 0.4,
+     "yaw": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      4.8,
+      -2.2
+     ],
+     "rot": -0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.87,
+     "to": [
+      4.6,
+      1.0
+     ],
+     "toY": 0.0,
+     "from": 0.49,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.94,
+     "to": [
+      3.6213654215501068,
+      1.5351898073223018
+     ],
+     "toY": 0.0,
+     "from": 0.45999999999999996,
+     "toTilt": -0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.01,
+     "to": [
+      3.5587652607933706,
+      0.35503392841394477
+     ],
+     "toY": 0.0,
+     "from": 0.43,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.08,
+     "to": [
+      5.049851568202586,
+      1.0144599544165416
+     ],
+     "toY": 0.0,
+     "from": 0.4,
+     "toTilt": -0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.15,
+     "to": [
+      3.3768536150599773,
+      1.8375069299265148
+     ],
+     "toY": 0.0,
+     "from": 0.37,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.22,
+     "to": [
+      3.35802514720541,
+      0.03233466403116292
+     ],
+     "toY": 0.0,
+     "from": 0.33999999999999997,
+     "toTilt": -0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.29,
+     "to": [
+      5.4991518782515065,
+      1.041020117609789
+     ],
+     "toY": 0.0,
+     "from": 0.31,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.36,
+     "to": [
+      3.1195857621279535,
+      2.1333007537315307
+     ],
+     "toY": 0.0,
+     "from": 0.28,
+     "toTilt": -0.4
+    }
+   ],
+   "camera": [
+    {
+     "shot": "aerial",
+     "at": [
+      3.4,
+      0
+     ],
+     "move": "push",
+     "lookY": 0.87,
+     "zoom": 0.13,
+     "angle": -20
+    },
+    {
+     "shot": "close",
+     "target": "vinny",
+     "move": "crash",
+     "angle": -20
+    }
+   ],
+   "fx": [
+    "boom",
+    "shake"
+   ],
+   "punch": [
+    "slid"
+   ],
+   "sfx": [
+    {
+     "kind": "rolling_tin",
+     "at": 0.3
+    }
+   ],
+   "text": "BRO."
+  },
+  {
+   "line": "Pizza. Everywhere.",
+   "set": "kittown",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "vinny",
+     "pos": [
+      3.4,
+      -0.9
+     ],
+     "action": "cry",
+     "y": 0.4,
+     "yaw": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      4.8,
+      -2.2
+     ],
+     "rot": -0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.87,
+     "to": [
+      4.6,
+      1.0
+     ],
+     "toY": 0.0,
+     "from": -0.76,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.94,
+     "to": [
+      3.6213654215501068,
+      1.5351898073223018
+     ],
+     "toY": 0.0,
+     "from": -0.79,
+     "toTilt": -0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.01,
+     "to": [
+      3.5587652607933706,
+      0.35503392841394477
+     ],
+     "toY": 0.0,
+     "from": -0.8200000000000001,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.08,
+     "to": [
+      5.049851568202586,
+      1.0144599544165416
+     ],
+     "toY": 0.0,
+     "from": -0.85,
+     "toTilt": -0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.15,
+     "to": [
+      3.3768536150599773,
+      1.8375069299265148
+     ],
+     "toY": 0.0,
+     "from": -0.88,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.22,
+     "to": [
+      3.35802514720541,
+      0.03233466403116292
+     ],
+     "toY": 0.0,
+     "from": -0.91,
+     "toTilt": -0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.29,
+     "to": [
+      5.4991518782515065,
+      1.041020117609789
+     ],
+     "toY": 0.0,
+     "from": -0.94,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.36,
+     "to": [
+      3.1195857621279535,
+      2.1333007537315307
+     ],
+     "toY": 0.0,
+     "from": -0.97,
+     "toTilt": -0.4
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/pizza",
+     "pos": [
+      4.8,
+      1.6
+     ],
+     "rot": 0.4
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/pizza",
+     "pos": [
+      3.1,
+      1.9
+     ],
+     "rot": 1.2
+    }
+   ],
+   "camera": [
+    {
+     "shot": "top",
+     "at": [
+      4.0,
+      1
+     ],
+     "move": "push",
+     "zoom": 1.0
+    }
+   ]
+  },
+  {
+   "line": "Rosa stacked her squares twenty high.",
+   "set": "kittown",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -3.0,
+      -0.9
+     ],
+     "action": "happy",
+     "y": 0.4,
+     "yaw": 0.2
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.935
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.065
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.13
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.195
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.26
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.325
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.3900000000000001
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.455
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.52
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.585
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.65
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.7149999999999999
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.78
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.8450000000000002
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.9100000000000001
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.975
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 2.04
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 2.105
+    }
+   ],
+   "camera": [
+    {
+     "shot": "aerial",
+     "at": [
+      -3.25,
+      0.05
+     ],
+     "move": "rise",
+     "lookY": 0.87,
+     "zoom": 0.16,
+     "angle": 25
+    },
+    {
+     "shot": "medium",
+     "target": "rosa",
+     "move": "push",
+     "angle": 20
+    }
+   ],
+   "punch": [
+    "twenty"
+   ]
+  },
+  {
+   "line": "Flat, tight, and not one box moved.",
+   "set": "kittown",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -3.0,
+      -0.9
+     ],
+     "action": "smile",
+     "y": 0.4,
+     "yaw": 0.2
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.935
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.065
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.13
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.195
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.26
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.325
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.3900000000000001
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.455
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.52
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.585
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.65
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.7149999999999999
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.78
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.8450000000000002
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.9100000000000001
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.975
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 2.04
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 2.105
+    }
+   ],
+   "camera": [
+    {
+     "shot": "aerial",
+     "at": [
+      -3.25,
+      0.05
+     ],
+     "move": "orbit",
+     "lookY": 0.87,
+     "zoom": 0.13,
+     "angle": 40
+    }
+   ]
+  },
+  {
+   "line": "Her delivery kid carried the whole tower across town.",
+   "set": "kittown",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "kid",
+     "pos": [
+      0.2,
+      -3
+     ],
+     "action": "walk",
+     "y": 0.12,
+     "to": [
+      0.2,
+      4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      0.2,
+      -2.7
+     ],
+     "y": 0.42,
+     "to": [
+      0.2,
+      4.3
+     ],
+     "drive": true,
+     "from": 0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      0.2,
+      -2.7
+     ],
+     "y": 0.485,
+     "to": [
+      0.2,
+      4.3
+     ],
+     "drive": true,
+     "from": 0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      0.2,
+      -2.7
+     ],
+     "y": 0.55,
+     "to": [
+      0.2,
+      4.3
+     ],
+     "drive": true,
+     "from": 0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      0.2,
+      -2.7
+     ],
+     "y": 0.615,
+     "to": [
+      0.2,
+      4.3
+     ],
+     "drive": true,
+     "from": 0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      0.2,
+      -2.7
+     ],
+     "y": 0.6799999999999999,
+     "to": [
+      0.2,
+      4.3
+     ],
+     "drive": true,
+     "from": 0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      0.2,
+      -2.7
+     ],
+     "y": 0.745,
+     "to": [
+      0.2,
+      4.3
+     ],
+     "drive": true,
+     "from": 0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      0.2,
+      -2.7
+     ],
+     "y": 0.81,
+     "to": [
+      0.2,
+      4.3
+     ],
+     "drive": true,
+     "from": 0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      0.2,
+      -2.7
+     ],
+     "y": 0.875,
+     "to": [
+      0.2,
+      4.3
+     ],
+     "drive": true,
+     "from": 0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      0.2,
+      -2.7
+     ],
+     "y": 0.94,
+     "to": [
+      0.2,
+      4.3
+     ],
+     "drive": true,
+     "from": 0
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "kid",
+     "move": "pan",
+     "angle": 95,
+     "zoom": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step_walk",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "line": "Every pizza arrived hot and on time.",
+   "set": "kittown",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "mia",
+     "pos": [
+      -1,
+      4
+     ],
+     "action": "cheer",
+     "y": 0.12
+    },
+    {
+     "id": "bert",
+     "pos": [
+      1.6,
+      5
+     ],
+     "action": "happy",
+     "y": 0.12,
+     "face": "mia"
+    },
+    {
+     "id": "kid",
+     "pos": [
+      0.3,
+      3.2
+     ],
+     "action": "cheer",
+     "y": 0.12,
+     "face": "mia"
+    }
+   ],
+   "props": [
+    {
+     "type": "pizzabox",
+     "pos": [
+      0.6,
+      4.0
+     ],
+     "y": 0.0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      0.6,
+      4.0
+     ],
+     "y": 0.065
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      0.6,
+      4.0
+     ],
+     "y": 0.13
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "bert",
+     "move": "push",
+     "target2": "mia",
+     "angle": 10
+    }
+   ]
+  },
+  {
+   "line": "Vinny's pizzas? Still on the floor.",
+   "set": "kittown",
+   "time": "sunset",
+   "actors": [
+    {
+     "id": "vinny",
+     "pos": [
+      3.4,
+      -0.9
+     ],
+     "action": "sit_sad",
+     "y": 0.4,
+     "yaw": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      4.8,
+      -2.2
+     ],
+     "rot": -0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.87,
+     "to": [
+      4.6,
+      1.0
+     ],
+     "toY": 0.0,
+     "from": -0.76,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.94,
+     "to": [
+      3.6213654215501068,
+      1.5351898073223018
+     ],
+     "toY": 0.0,
+     "from": -0.79,
+     "toTilt": -0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.01,
+     "to": [
+      3.5587652607933706,
+      0.35503392841394477
+     ],
+     "toY": 0.0,
+     "from": -0.8200000000000001,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.08,
+     "to": [
+      5.049851568202586,
+      1.0144599544165416
+     ],
+     "toY": 0.0,
+     "from": -0.85,
+     "toTilt": -0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.15,
+     "to": [
+      3.3768536150599773,
+      1.8375069299265148
+     ],
+     "toY": 0.0,
+     "from": -0.88,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.22,
+     "to": [
+      3.35802514720541,
+      0.03233466403116292
+     ],
+     "toY": 0.0,
+     "from": -0.91,
+     "toTilt": -0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.29,
+     "to": [
+      5.4991518782515065,
+      1.041020117609789
+     ],
+     "toY": 0.0,
+     "from": -0.94,
+     "toTilt": 0.4
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 1.36,
+     "to": [
+      3.1195857621279535,
+      2.1333007537315307
+     ],
+     "toY": 0.0,
+     "from": -0.97,
+     "toTilt": -0.4
+    },
+    {
+     "type": "kit",
+     "model": "lowpoly/pizza",
+     "pos": [
+      4.8,
+      1.6
+     ],
+     "rot": 0.4
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "vinny",
+     "move": "pull",
+     "angle": -20
+    }
+   ]
+  },
+  {
+   "line": "Here's why it works. Squares stack flat, and fold from one sheet.",
+   "set": "kittown",
+   "time": "day",
+   "actors": [],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.935
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.065
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.13
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.195
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.26
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.325
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.3900000000000001
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.455
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.52
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.585
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -2.65,
+      0.1
+     ],
+     "variant": 1,
+     "y": 0.87
+    }
+   ],
+   "camera": [
+    {
+     "shot": "aerial",
+     "at": [
+      -3.25,
+      0.05
+     ],
+     "move": "push",
+     "lookY": 0.87,
+     "zoom": 0.14,
+     "angle": 30
+    },
+    {
+     "shot": "aerial",
+     "at": [
+      -2.65,
+      0.1
+     ],
+     "move": "crash",
+     "lookY": 0.87,
+     "zoom": 0.07,
+     "angle": 0
+    }
+   ]
+  },
+  {
+   "line": "No rolling, no sliding, no wasted cardboard.",
+   "set": "kittown",
+   "time": "day",
+   "actors": [
+    {
+     "id": "vinny",
+     "pos": [
+      3.4,
+      -0.9
+     ],
+     "action": "shock",
+     "y": 0.4,
+     "yaw": -0.2
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      4.8,
+      -2.2
+     ],
+     "rot": -0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4499999999999997,
+      0.0
+     ],
+     "variant": 2,
+     "y": 0.94
+    },
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.935
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.065
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.13
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.195
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -2.65,
+      0.1
+     ],
+     "variant": 1,
+     "y": 0.87
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "vinny",
+     "move": "crash",
+     "angle": -20
+    }
+   ]
+  },
+  {
+   "line": "Now every pizza on earth comes in Rosa's square box.",
+   "set": "kittown",
+   "time": "day",
+   "actors": [
+    {
+     "id": "vinny",
+     "pos": [
+      3.4,
+      -0.9
+     ],
+     "action": "facepalm",
+     "y": 0.4
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.935
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.065
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.13
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.195
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.26
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.325
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.3900000000000001
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.455
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -2.65,
+      0.1
+     ],
+     "variant": 1,
+     "y": 0.87
+    },
+    {
+     "type": "table",
+     "pos": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      4.8,
+      -2.2
+     ],
+     "rot": -0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0
+     ],
+     "y": 0.935
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0
+     ],
+     "y": 1.065
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0
+     ],
+     "y": 1.13
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      3.4,
+      0
+     ],
+     "y": 1.195
+    }
+   ],
+   "camera": [
+    {
+     "shot": "wide",
+     "at": [
+      0,
+      0
+     ],
+     "move": "push",
+     "lookY": 0.9,
+     "zoom": 1.1,
+     "angle": 0
+    },
+    {
+     "shot": "medium",
+     "target": "vinny",
+     "move": "push",
+     "angle": -20
+    }
+   ]
+  },
+  {
+   "line": "Tag a femboy who didn't know that.",
+   "set": "kittown",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -3.0,
+      -0.9
+     ],
+     "action": "cheer",
+     "y": 0.4
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.935
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.065
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.13
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.195
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.26
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.325
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -2.65,
+      0.1
+     ],
+     "variant": 1,
+     "y": 0.87
+    }
+   ],
+   "camera": [
+    {
+     "shot": "medium",
+     "target": "rosa",
+     "move": "push",
+     "angle": 15,
+     "zoom": 1.1
+    }
+   ],
+   "text": "TAG A FEMBOY"
+  },
+  {
+   "line": "All because one pizza chef got laughed at for one square box.",
+   "set": "kittown",
+   "time": "day",
+   "actors": [
+    {
+     "id": "rosa",
+     "pos": [
+      -3.0,
+      -0.9
+     ],
+     "action": "smile",
+     "y": 0.4,
+     "yaw": 0.2
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "pos": [
+      -3.0,
+      0
+     ]
+    },
+    {
+     "type": "oven",
+     "pos": [
+      -4.4,
+      -2.2
+     ],
+     "rot": 0.3
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.87
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 0.935
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.0
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.065
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.13
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.195
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.26
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.325
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -3.25,
+      0.05
+     ],
+     "y": 1.3900000000000001
+    },
+    {
+     "type": "pizzabox",
+     "pos": [
+      -2.65,
+      0.1
+     ],
+     "variant": 1,
+     "y": 0.87
+    }
+   ],
+   "camera": [
+    {
+     "shot": "close",
+     "target": "rosa",
+     "move": "push",
+     "angle": 15
+    },
+    {
+     "shot": "aerial",
+     "at": [
+      -3.25,
+      0.05
+     ],
+     "move": "push",
+     "lookY": 0.87,
+     "zoom": 0.11,
+     "angle": 20
+    }
+   ]
+  }
+ ],
+ "tags": [
+  "pizza",
+  "pizza box",
+  "food"
+ ],
+ "thumb": {
+  "scene": 6,
+  "shot": 0,
+  "text": "WHY SQUARE?"
+ },
+ "description": "Pizza used to go out in round metal tins: heavy, slippery, and they rolled everywhere. Rosa folded one flat sheet of cardboard into a square. The other chefs called it a pizza coffin. Then the whole town ordered pizza at once.\nSquares stack flat and fold from one sheet.",
+ "notes": "Half-true legend: square pizza boxes (real: corrugated boxes fold from one flat die-cut sheet, stack stably, and are cheaper than round ones; round tins/plates came first). kittown set (first video there), new pizzabox prop (square closed/open + round tin), tin tower collapse with toY/toTilt movers, a carried stack (drive:true props). Narrator Alan. Loop: last line repeats the first.",
+ "narrator": "Alan",
+ "tempo": 1.18,
+ "max_gap": 0.2,
+ "look": "cartoon",
+ "slug": "046-the-square-pizza-box"
+}
