@@ -1,16 +1,21 @@
 {
-  "status": "rendered",
+  "status": "posted",
   "created": "2026-12-15T04:39:12.906270+00:00",
   "youtube_id": "",
   "url": "",
-  "posted_at": "",
-  "title_posted": "",
+  "posted_at": "2026-12-15T13:00",
+  "title_posted": "Why Are Pizza Boxes Square?",
   "stats": {
     "views": 0,
-    "likes": 0,
+    "likes": 17,
     "comments": 0,
-    "avg_view_pct": null,
-    "checked_at": ""
+    "avg_view_pct": 58,
+    "checked_at": "2026-12-15T16:33",
+    "engaged_views": 690,
+    "shares": 0,
+    "avg_view_duration": "0:30",
+    "stayed_pct": 63.0,
+    "source": "Charlie's screenshot"
   },
   "notes": "Half-true legend: square pizza boxes (real: corrugated boxes fold from one flat die-cut sheet, stack stably, and are cheaper than round ones; round tins/plates came first). kittown set (first video there), new pizzabox prop (square closed/open + round tin), tin tower collapse with toY/toTilt movers, a carried stack (drive:true props). Narrator Alan. Loop: last line repeats the first. QA: only the laughing chef's body edges flagged. Night scenes in kittown were too dark -> the rush is at sunset. Thumb = Rosa beside her 20-box tower (scene 13)."
 }

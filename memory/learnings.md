@@ -89,3 +89,6 @@ Delete lines that later data proves wrong.
   know makes you scroll. That fits the data: 044 kept 66% past the start but only 65% of the length watched (people leave in the middle).
   Our best: red barns (rust/linseed paint, non-obvious), round ship windows (corners crack), road middle line. → Pick topics where most viewers would
   guess WRONG, and only show a demo if it reveals something surprising. 045-047 have this flaw.
+- 046 pizza (obvious topic) at 3.5h: flat at ~690 engaged, 63.0% stayed, avg 0:30/0:52 = 58% watched (044: 65%), 17 likes, 0 shares.
+  2 videos now (044, 046): 63-66% stay past the start, then the same ~700 wall, and watched-% is the weak number, lower on the more obvious topic.
+  Backs Charlie's point: the hook works, the story/explanation loses them. Fix = non-obvious topics with a real mechanism (see CLAUDE.md Topic test).
