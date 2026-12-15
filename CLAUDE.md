@@ -82,6 +82,7 @@ Only pick things whose reason is NOT obvious: if a viewer could guess the answer
 don't sink, trucks beep so you hear them), skip it. Good topics need explaining and surprise people (why barns are red: rust paint; why ship
 windows are round: corners crack; why the F and J keys have bumps). Never spend scenes demonstrating something the viewer already understands;
 the "here's why it works" beat must reveal the non-obvious part, or cut it.
+The best topics have a clever MECHANISM the viewer couldn't have worked out (a lens that bends light into one beam, wet sand that halves the drag, a lighthouse floating on mercury). The demo should make them go "wait, what". Ease of animating with our props is never a reason to pick a topic.
 
 ## Writing stories that hold attention (brainrot style — NOT a gentle kids' drama)
 - **Opening (since 2026-12-08, analytics showed viewers swipe in the first second):** scene 1 = `extreme` close-up `crash` on a big reaction face, `hook` = 3–5 huge words (it slams in), and the first line IS the claim ("This girl cut the corners off ONE sign."). Titles = what people search: "Why Are Stop Signs Octagons?" (search brings most of our views).
